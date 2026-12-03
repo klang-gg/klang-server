@@ -1,0 +1,765 @@
+{
+  "language": {
+    "title": "Dil",
+    "explanation": "Hesabına kaydedilir ve tüm cihazlarında anında değişir.",
+    "legend": "Arayüz dili"
+  },
+  "dialog": {
+    "title": "Ayarlar",
+    "navigation": "Bölümler",
+    "logOut": "Çıkış yap",
+    "version": "Klang {{version}}",
+    "loggingOut": "Çıkış yapılıyor",
+    "search": {
+      "label": "Ayarlarda ara",
+      "placeholder": "Ara",
+      "clear": "Aramayı temizle",
+      "matches": "Bulunan ayarlar",
+      "nothing": "“{{query}}” için sonuç yok. Başka bir kelime dene."
+    }
+  },
+  "groups": {
+    "yourAccount": "Hesabın",
+    "app": "Uygulama"
+  },
+  "sections": {
+    "profile": "Profil",
+    "account": "Hesap",
+    "security": "Güvenlik",
+    "privacy": "Gizlilik",
+    "subscription": "Abonelik",
+    "appearance": "Görünüm",
+    "messages": "Mesajlar",
+    "notifications": "Bildirimler",
+    "voice": "Ses",
+    "games": "Oyunlar",
+    "desktop": "Masaüstü",
+    "language": "Dil",
+    "streamer": "Yayıncı modu",
+    "developers": "Geliştiriciler"
+  },
+  "index": {
+    "avatar": {
+      "title": "Avatar",
+      "words": "fotoğraf foto resim görsel profil gif hareketli"
+    },
+    "banner": {
+      "title": "Banner",
+      "words": "kapak görsel resim arka plan şerit başlık"
+    },
+    "name": {
+      "title": "Görünen ad",
+      "words": "takma ad lakap isim"
+    },
+    "bio": {
+      "title": "Hakkımda",
+      "words": "biyografi bio açıklama tanıtım hakkında"
+    },
+    "color": {
+      "title": "Vurgu rengi",
+      "words": "renk ton şerit"
+    },
+    "username": {
+      "title": "Kullanıcı adı",
+      "words": "username @ kullanıcı"
+    },
+    "email": {
+      "title": "E-posta",
+      "words": "eposta email mail posta adres"
+    },
+    "password": {
+      "title": "Şifre",
+      "words": "parola password değiştir oturumlar cihazlar"
+    },
+    "twoFactor": {
+      "title": "İki adımlı doğrulama",
+      "words": "2fa kimlik doğrulama authenticator kod kodlar yedek totp iki faktörlü telefon"
+    },
+    "sessions": {
+      "title": "Açık oturumlar",
+      "words": "cihazlar çıkış oturumu kapat tarayıcı telefon bilgisayar ip chrome firefox"
+    },
+    "directMessages": {
+      "title": "Sana kimler doğrudan mesaj gönderebilir",
+      "words": "doğrudan mesaj dm özel mesaj yabancı arkadaş sunucu spam"
+    },
+    "messageRequests": {
+      "title": "Mesaj istekleri",
+      "words": "mesaj istekleri özel mesaj dm yabancılar spam"
+    },
+    "friendRequests": {
+      "title": "Sana kimler arkadaşlık isteği gönderebilir",
+      "words": "arkadaşlık istekleri arkadaş ekle yabancılar spam hiç kimse"
+    },
+    "presenceAudience": {
+      "title": "Durumunu kimler görebilir",
+      "words": "durum çevrimiçi çevrimdışı varlık görünmez arkadaşlar sunucular gizle gizlilik"
+    },
+    "showGame": {
+      "title": "Ne oynadığını göster",
+      "words": "oyun oynuyor etkinlik gizle sakla özel"
+    },
+    "showRecent": {
+      "title": "Ne oynadığını göster",
+      "words": "geçmiş son oynanan oyunlar etkinlik profil gizle sil"
+    },
+    "download": {
+      "title": "Verilerini indir",
+      "words": "dışa aktar yedek kopya kvkk gdpr json veri"
+    },
+    "delete": {
+      "title": "Hesabını sil",
+      "words": "kaldır kapat hesap silme ayrıl"
+    },
+    "plan": {
+      "title": "Planın",
+      "words": "plus pro ücretsiz öde ödeme fiyat fatura faturalandırma iptal yönet yükselt abonelik"
+    },
+    "tier": {
+      "title": "Yükselttiğin sunucular",
+      "words": "tier dahil yükselt sunucu boost takviye"
+    },
+    "theme": {
+      "title": "Tema",
+      "words": "koyu açık sistem mod gece karanlık renkler"
+    },
+    "ownThemes": {
+      "title": "Temaların",
+      "words": "tema oluştur özel yükle paylaş galeri yayınla renkler gradyan arka plan görsel"
+    },
+    "accent": {
+      "title": "Vurgu rengi",
+      "words": "vurgu renk düğmeler odak mor"
+    },
+    "fontSize": {
+      "title": "Yazı boyutu",
+      "words": "yazı metin font boyut büyük küçük yakınlaştırma"
+    },
+    "corners": {
+      "title": "Köşeler",
+      "words": "köşeler yuvarlak keskin yarıçap kenarlık"
+    },
+    "density": {
+      "title": "Yoğunluk",
+      "words": "kompakt sıkı rahat avatarlar boşluk"
+    },
+    "callsToFront": {
+      "title": "Aramada Klang’i öne getir",
+      "words": "gelen arama simge durumu tepsi pencere öne"
+    },
+    "notifyFrom": {
+      "title": "Direkt mesajlar kimden",
+      "words": "arkadaşlar herkes dm direkt mesajlar uyarılar"
+    },
+    "messageSound": {
+      "title": "Yeni mesaj sesi",
+      "words": "ses mesaj bildirim ton"
+    },
+    "desktopNotifications": {
+      "title": "Masaüstü bildirimleri",
+      "words": "uyarılar sistem masaüstü ses direkt mesajlar gruplar bahsetmeler everyone here roller aramalar tarayıcı izin sekme"
+    },
+    "bell": {
+      "title": "Gelen kutusuna neler düşer",
+      "words": "gelen kutusu zil bildirimler bahsetmeler yanıtlar arkadaşlık istekleri uyarılar"
+    },
+    "devices": {
+      "title": "Mikrofon ve çıkış",
+      "words": "mikrofon mik hoparlör hoparlörler kulaklık cihazlar giriş"
+    },
+    "micTest": {
+      "title": "Mikrofonu test et",
+      "words": "test deneme sesimi duy dinle seviye"
+    },
+    "volume": {
+      "title": "Duyduklarının ses düzeyi",
+      "words": "ses seviye sesi"
+    },
+    "noiseSuppression": {
+      "title": "Gürültü engelleme",
+      "words": "rnnoise gürültü arka plan klavye fan"
+    },
+    "echoCancellation": {
+      "title": "Yankı engelleme",
+      "words": "yankı eko hoparlörler"
+    },
+    "autoGain": {
+      "title": "Otomatik kazanç kontrolü",
+      "words": "ses düzeyi agc kazanç"
+    },
+    "sounds": {
+      "title": "Ses kanalı sesleri",
+      "words": "uyarı girme çıkma susturma sağırlaştırma"
+    },
+    "screenSounds": {
+      "title": "Ekran sesleri",
+      "words": "ekran paylaşma yayın stream uyarı"
+    },
+    "ringtones": {
+      "title": "Zil sesleri",
+      "words": "arama aramak çalma zil ringtone gelen giden"
+    },
+    "ptt": {
+      "title": "Bas-konuş",
+      "words": "tuş kısayol ptt push talk bas konuş fare tuş yan"
+    },
+    "currentGame": {
+      "title": "Şu anki oyun",
+      "words": "oynuyor algılandı algılama etkinlik açık ad yeniden adlandırma"
+    },
+    "ownGames": {
+      "title": "Oyunların",
+      "words": "ekle kaydet program işlem yeniden adlandır kaldır kumanda"
+    },
+    "startup": {
+      "title": "Bilgisayar açılınca Klang’ı başlat",
+      "words": "başlangıç açılış başlat sistem windows tepsi otomatik"
+    },
+    "close": {
+      "title": "Pencereyi kapatınca",
+      "words": "tepsi simge durumuna küçült çık kapat"
+    },
+    "language": {
+      "title": "Arayüz dili",
+      "words": "dil lisan türkçe ingilizce english language"
+    },
+    "showInStats": {
+      "title": "Sunucu istatistiklerinde görün",
+      "words": "istatistik istatistikler sıralama sunucu yöneticiler ad anonim gizle"
+    },
+    "showMutuals": {
+      "title": "Ortak sunucuları ve arkadaşları göster",
+      "words": "ortak sunucular arkadaşlar profil gizle gizlilik"
+    },
+    "keybinds": {
+      "title": "Mikrofon ve ses kısayolları",
+      "words": "kısayol tuş kombinasyon genel sustur mikrofon ses fare düğme"
+    },
+    "streamerMode": {
+      "title": "Yayıncı modu",
+      "words": "yayın canlı stream twitch youtube gizle gizlilik"
+    },
+    "streamerAuto": {
+      "title": "Yayıncı modunu otomatik aç",
+      "words": "otomatik obs streamlabs xsplit program"
+    },
+    "streamerHides": {
+      "title": "Yayıncı modunun gizledikleri",
+      "words": "e-posta kullanıcı davet bağlantı bildirim ses kişisel bilgi"
+    },
+    "pronouns": {
+      "title": "Zamirler",
+      "words": "zamirler o onun"
+    },
+    "customStatus": {
+      "title": "Özel durum",
+      "words": "durum mesaj uzakta ruh hali emoji"
+    },
+    "profileTheme": {
+      "title": "Profil teması",
+      "words": "tema renkler gradyan iki renk arka plan kart"
+    },
+    "links": {
+      "title": "Bağlantılar",
+      "words": "bağlantılar site url sosyal medya link"
+    }
+  },
+  "appearance": {
+    "theme": "Tema",
+    "themes": {
+      "dark": "Koyu",
+      "light": "Açık",
+      "system": "Sistemle aynı"
+    }
+  },
+  "messages": {
+    "density": "Yoğunluk",
+    "densities": {
+      "cozy": "Rahat",
+      "compact": "Kompakt"
+    },
+    "explanation": "Kompakt görünümde her şey tek satırda ve avatarsız: ekrana iki kat fazlası sığar."
+  },
+  "notifications": {
+    "inKlang": {
+      "title": "Klang’de",
+      "description": "Gelen kutundaki bildirimlere düşenler. Burada kapattıkların kaydedilmez ve sayılmaz.",
+      "mentions": "Bahsetmeler",
+      "replies": "Mesajlarına yanıtlar",
+      "requests": "Arkadaşlık istekleri",
+      "accepted": "Kabul edilen arkadaşlık istekleri",
+      "always": "Ekipten gelen uyarılar ve bildirimlerinle ilgili sonuçlar her zaman gelir."
+    },
+    "notices": {
+      "title": "Ses ve bildirimler",
+      "description": "Sana yazıldığında ve bakmıyorken. Rahatsız Etmeyin açıkken hiçbir şey çalmaz ya da görünmez.",
+      "sound": "Yeni mesaj sesi",
+      "soundDescription": "Klang’in kendi sesi; uygulama açıkken de başka bir sohbetteysen çalar. Kapalıyken sistem bildirimleri de sessiz olur.",
+      "enabled": "Masaüstü bildirimleri",
+      "enabledDesktop": "Klang simge durumundayken, tepsideyken ya da başka bir pencerenin arkasındayken.",
+      "enabledBrowser": "Klang başka bir sekmedeyken ya da başka bir pencerenin arkasındayken.",
+      "browser": "Tarayıcı bildirimleri",
+      "browserEnabled": "Bu tarayıcıda açık.",
+      "browserNotAsked": "Açık değil: tarayıcı senden izin isteyecek.",
+      "enable": "Aç",
+      "browserBlocked": "Tarayıcı tarafından engellendi. Engeli kaldırmak için adresin yanındaki kilide tıkla ve bildirimlere izin ver.",
+      "browserUnsupported": "Bu tarayıcı sistem bildirimlerini desteklemiyor.",
+      "notifyAbout": "Şunlar için bildir",
+      "dm": "Direkt mesajlar",
+      "groups": "Gruplar",
+      "mentions": "Sunuculardaki bahsetmeler",
+      "general": "@everyone ve roller",
+      "requests": "Arkadaşlık istekleri",
+      "calls": "Gelen aramalar",
+      "from": "Direkt mesajlar kimden",
+      "anyone": "Herkes",
+      "friends": "Yalnızca arkadaşlar",
+      "toFront": "Aramada Klang’i öne getir",
+      "toFrontDescription": "Pencere simge durumundayken ya da tepsideyken biri ararsa öne açılır. Sistem izin vermezse görev çubuğunda ya da Dock’ta yanıp söner."
+    }
+  },
+  "common": {
+    "change": "Değiştir",
+    "changing": "Değiştiriliyor",
+    "claimAccount": "Bu hesabı kaydet",
+    "yourPassword": "Şifren",
+    "verificationCode": "Doğrulama kodu",
+    "verificationCodeHint": "Kimlik doğrulama uygulamanın şu anda gösterdiği 6 haneli kod.",
+    "wrongPassword": "Bu senin şifren değil.",
+    "tooManyAttempts": "Arka arkaya çok fazla deneme yaptın. Biraz bekle ve tekrar dene."
+  },
+  "change": {
+    "errors": {
+      "couldNotSave": "Kaydedilemedi. Tekrar dene.",
+      "samePassword": "Yeni şifre şimdikiyle aynı.",
+      "alreadyYourEmail": "Bu zaten senin e-postan."
+    }
+  },
+  "profile": {
+    "uploading": "Yükleniyor",
+    "saving": "Kaydediliyor",
+    "saved": "Kaydedildi",
+    "unsaved": "Kaydedilmemiş değişikliklerin var.",
+    "preview": "Önizleme",
+    "images": {
+      "formatsWithAnimated": "PNG, JPEG, WebP ya da hareketli GIF. Avatar en fazla {{avatarSize}}; banner en fazla {{bannerSize}}, 5:2 oranında kırpılır (en iyisi 1500 × 600).",
+      "formats": "PNG, JPEG ya da WebP; hareketli olanlar Plus ve Pro’da. Avatar en fazla {{avatarSize}}; banner en fazla {{bannerSize}}, 5:2 oranında kırpılır (en iyisi 1500 × 600)."
+    },
+    "avatar": {
+      "alt": "Avatarın",
+      "change": "Avatarı değiştir",
+      "animatedIsPaid": "Hareketli avatarlar Plus ve Pro’ya özel."
+    },
+    "banner": {
+      "title": "Banner",
+      "guest": "Kayıtlı bir hesapla renkli şerit yerine bir görsel koyabilirsin.",
+      "add": "Banner ekle",
+      "change": "Banner’ı değiştir",
+      "removing": "Kaldırılıyor",
+      "animatedIsPaid": "Hareketli banner’lar Plus ve Pro’ya özel."
+    },
+    "name": "Görünen ad",
+    "bio": {
+      "title": "Hakkımda"
+    },
+    "color": {
+      "title": "Vurgu rengi",
+      "swatch": "Renk {{color}}",
+      "other": "Başka renk"
+    },
+    "guest": {
+      "text": "Bu hesap yalnızca bu tarayıcıda yaşıyor. Kaydedersen hiçbir şey kaybetmeden her cihazda kullanırsın.",
+      "claim": "Hesabımı kaydet"
+    },
+    "pronouns": {
+      "title": "Zamirler",
+      "placeholder": "o/onun"
+    },
+    "customStatus": {
+      "title": "Özel durum",
+      "none": "Özel durum yok.",
+      "set": "Durum ayarla",
+      "edit": "Düzenle",
+      "clears": "{{when}} tarihinde temizlenir."
+    },
+    "theme": {
+      "title": "Profil teması",
+      "top": "Üst",
+      "bottom": "Alt",
+      "add": "Tema ekle",
+      "remove": "Temayı kaldır",
+      "locked": "İki renkli profil teması Plus ve Pro ile gelir.",
+      "keeps": "Teman kalır, ama değiştirmek için Plus ya da Pro gerekir. Kaldırmak her zaman mümkün.",
+      "upgrade": "Planlara bak",
+      "isPaid": "İki renkli profil teması Plus ve Pro’ya özel."
+    },
+    "links": {
+      "title": "Bağlantılar",
+      "hint": "En fazla üç tane, hepsi https:// ile başlar. Herkes nereye gittiklerini görür.",
+      "url": "Bağlantı {{number}}",
+      "label": "{{number}}. bağlantının etiketi",
+      "labelPlaceholder": "Etiket",
+      "add": "Bağlantı ekle",
+      "remove": "{{number}}. bağlantıyı kaldır",
+      "invalid": "https:// ile başlayan tam bağlantıyı yaz."
+    }
+  },
+  "account": {
+    "guest": {
+      "title": "Hesabın kayıtlı değil",
+      "text": "Bu tarayıcıda yaşıyor; e-postası ya da şifresi yok. Kaydedersen kullanıcı adını seçer ve hiçbir şey kaybetmeden her cihazdan giriş yaparsın."
+    },
+    "username": {
+      "title": "Kullanıcı adı",
+      "changeTitle": "Kullanıcı adını değiştir",
+      "explanation": "İnsanlar sana arkadaşlık isteği göndermek için seni bununla bulur. Şimdiki adın herkesin alabileceği hâle gelir.",
+      "action": "Kullanıcı adını değiştir",
+      "hint": "Harf, rakam, nokta, kısa çizgi ve alt çizgi. Büyük harf yok.",
+      "done": "Artık @{{username}} olarak görünüyorsun.",
+      "errors": {
+        "tooShort_one": "Kullanıcı adı en az {{count}} karakter olmalı.",
+        "tooShort_other": "Kullanıcı adı en az {{count, number}} karakter olmalı.",
+        "tooLong_one": "Kullanıcı adı en fazla {{count}} karakter olabilir.",
+        "tooLong_other": "Kullanıcı adı en fazla {{count, number}} karakter olabilir.",
+        "characters": "Yalnızca harf, rakam, nokta, kısa çizgi ve alt çizgi kullan."
+      }
+    },
+    "email": {
+      "title": "E-posta",
+      "changeTitle": "E-postanı değiştir",
+      "explanation": "Yeni e-postana bir bağlantı göndereceğiz. Bağlantıyı açana kadar şimdiki e-postan geçerli kalır.",
+      "sending": "Gönderiliyor",
+      "action": "Bağlantıyı gönder",
+      "new": "Yeni e-posta",
+      "unverified": "(doğrulanmadı)",
+      "resend": "Bağlantıyı yeniden gönder",
+      "resent": "{{email}} adresine yeni bir bağlantı gönderdik. Bir saat geçerli.",
+      "resendFailed": "Bağlantı gönderilemedi. Biraz sonra yeniden dene.",
+      "done": "Bağlantıyı şu adrese gönderdik: {{email}}. Bağlantıyı açınca e-postan değişir."
+    }
+  },
+  "security": {
+    "invalidCode": "Bu kod geçersiz. Uygulamanın şu anda gösterdiği kodu yaz.",
+    "guest": {
+      "title": "Hesabının şifresi yok",
+      "text": "Kayıtlı olmayan bir hesap bu tarayıcıda yaşar. Kaydedersen bir şifre belirleyebilir ve istersen her girişte telefonundan bir kod da isteyebilirsin."
+    },
+    "password": {
+      "title": "Şifre",
+      "description": "Başka birinin bildiğini düşünüyorsan değiştir.",
+      "changeTitle": "Şifreni değiştir",
+      "explanation": "Yeni şifre, tüm cihazlarında giriş için hemen geçerli olur.",
+      "action": "Şifreyi değiştir",
+      "current": "Mevcut şifre",
+      "new": "Yeni şifre",
+      "hint_one": "En az {{count}} karakter.",
+      "hint_other": "En az {{count, number}} karakter.",
+      "logOutOthers": "Diğer cihazlarda oturumu kapat",
+      "logOutOthersHint": "Yeni şifreyle giriş yapmaları gerekecek. Bu cihazda oturumun açık kalır.",
+      "done": "Şifre değiştirildi.",
+      "doneAndLoggedOut": "Şifre değiştirildi. Diğer cihazlarındaki oturumlarını kapattık.",
+      "errors": {
+        "short_one": "Şifre en az {{count}} karakter olmalı.",
+        "short_other": "Şifre en az {{count, number}} karakter olmalı.",
+        "long_one": "Şifre en fazla {{count}} karakter olabilir.",
+        "long_other": "Şifre en fazla {{count, number}} karakter olabilir."
+      }
+    },
+    "twoFactor": {
+      "title": "İki adımlı doğrulama",
+      "description": "Girişte şifrenin yanında telefonundan bir kod da istenir. Biri şifreni ele geçirse bile bu ona yetmez.",
+      "enabled": "Açık",
+      "enable": "Aç"
+    },
+    "scan": {
+      "title": "Bu kodu kimlik doğrulama uygulamanla tara",
+      "apps": "Google Authenticator, 1Password, Authy ya da hangisini kullanıyorsan. Tarayamıyorsan anahtarı elle yaz.",
+      "qr": "Kimlik doğrulama uygulaman için QR kod",
+      "key": "Anahtar",
+      "copyKey": "Anahtarı kopyala",
+      "open": "Uygulamada aç",
+      "code": "Uygulamadaki kod",
+      "codeHint": "Şu anda gösterdiği 6 haneli kod.",
+      "checking": "Kontrol ediliyor",
+      "enable": "Doğrulamayı aç"
+    },
+    "backupCodes": {
+      "title": "Yedek kodlar",
+      "explanation": "Kaybetmeyeceğin bir yere kaydet. Bir gün telefonun yanında olmazsa her biri bir kez giriş yapmanı sağlar.",
+      "copy": "Kodları kopyala",
+      "justEnabled": "Açıldı. Şimdi yedek kodların",
+      "new": "Yeni yedek kodların",
+      "oldOnesInvalid": "Eskileri artık geçersiz.",
+      "saved": "Kaydettim",
+      "description": "Kaybettiysen ya da bazılarını kullandıysan yenilerini oluştur.",
+      "regenerate": "Yeni kodlar oluştur",
+      "dialogTitle": "Yeni yedek kodlar oluştur",
+      "dialogExplanation": "Şimdiki kodların geçersiz olacak."
+    },
+    "enable": {
+      "dialogTitle": "İki adımlı doğrulamayı aç",
+      "dialogExplanation": "Sen olduğunu doğrula.",
+      "failed": "Açılamadı. Tekrar dene."
+    },
+    "remove": {
+      "title": "Doğrulamayı kapat",
+      "description": "Giriş için yeniden şifre yeterli olacak.",
+      "dialogTitle": "İki adımlı doğrulamayı kapat",
+      "dialogExplanation": "Giriş için yeniden şifren yeterli olacak ve yedek kodların geçersiz hâle gelecek."
+    },
+    "sessions": {
+      "title": "Açık oturumlar",
+      "description": "Hesabının şu anda açık olduğu yerler. Tanımadığın bir oturum varsa kapat ve şifreni değiştir.",
+      "logOutOthers": "Diğerlerinin hepsini kapat",
+      "thisDevice": "Bu cihaz",
+      "browserOn": "{{os}} üzerinde {{browser}}",
+      "appOn": "{{os}} üzerinde masaüstü uygulaması",
+      "app": "Masaüstü uygulaması",
+      "unknownBrowserOn": "{{os}} üzerinde tarayıcı",
+      "unknown": "Bilinmeyen cihaz",
+      "activeToday": "Son etkinlik: bugün",
+      "activeAgo": "Son etkinlik: {{when}}",
+      "openedAt": "Giriş: {{date}}",
+      "ip": "IP {{ip}}",
+      "close": "Bu oturumu kapat",
+      "closeTitle": "Oturumu kapat: {{device}}",
+      "closeText": "O cihazdaki Klang oturumu hemen kapanır ve yeniden giriş yapmak gerekir.",
+      "logOutTitle": "Bu cihazdaki oturumu kapat",
+      "logOutText": "Burada Klang’dan çıkar ve giriş ekranına dönersin.",
+      "logOut": "Çıkış yap",
+      "othersTitle": "Diğer tüm oturumları kapat",
+      "othersText": "Diğer cihazlarındaki Klang oturumları hemen kapanır ve yeniden giriş yapmak gerekir. Bu cihazdaki oturumun açık kalır.",
+      "error": "Oturumların yüklenemedi. Tekrar dene."
+    }
+  },
+  "privacy": {
+    "directMessages": {
+      "title": "Sana kimler doğrudan mesaj gönderebilir",
+      "description": "Arkadaşların sana her zaman yazabilir; daha önce yazdığın kişiler de.",
+      "options": {
+        "everyone": "Herkes",
+        "servers": "Ortak sunucun olan kişiler",
+        "friends": "Yalnızca arkadaşlar"
+      }
+    },
+    "messageRequests": {
+      "title": "Mesaj istekleri",
+      "description": "Arkadaşın olmayan birinin ilk mesajı, sana bildirim göndermeden İstekler’de bekler. Yalnızca yeni konuşmalar için geçerlidir."
+    },
+    "friendRequests": {
+      "title": "Sana kimler arkadaşlık isteği gönderebilir",
+      "description": "Seni bekleyen istekler olduğu gibi kalır.",
+      "options": {
+        "everyone": "Herkes",
+        "friendsOfFriends": "Arkadaşlarının arkadaşları",
+        "servers": "Aynı sunucuda olduğun kişiler",
+        "nobody": "Hiç kimse"
+      }
+    },
+    "presenceAudience": {
+      "title": "Durumunu kimler görebilir",
+      "description": "Göremeyenler seni çevrimdışı görür; oyunun ve özel durumun da görünmez. Mesajların, bir ses kanalında olman ve “yazıyor” bulunduğun yerde yine görünür.",
+      "options": {
+        "everyone": "Herkes",
+        "friends": "Yalnızca arkadaşlar",
+        "servers": "Ortak sunucun olan kişiler"
+      }
+    },
+    "showGame": {
+      "title": "Ne oynadığını göster",
+      "description": "Başkaları açık olan oyununu adının altında ve profilinde görür. Kapalıyken kimseye söylemeyiz ve masaüstü uygulaması da bakmayı bırakır."
+    },
+    "showRecent": {
+      "title": "Ne oynadığını göster",
+      "description": "Profilin son oynadığın oyunları ve ne zaman oynadığını gösterir, ne kadar süre oynadığını asla. Kapalıyken kaydetmeyiz ve kimseye göstermeyiz."
+    },
+    "clearHistory": {
+      "button": "Oyun geçmişimi sil",
+      "title": "Oyun geçmişin silinsin mi?",
+      "text": "Oynadığın tüm oyunlar profilinden kaybolur. Bu geri alınamaz.",
+      "confirm": "Geçmişi sil",
+      "done": "Geçmiş silindi.",
+      "error": "Silinemedi. Tekrar dene."
+    },
+    "download": {
+      "title": "Verilerini indir",
+      "button": "İndir",
+      "preparing": "Hazırlanıyor",
+      "description": "Hesabınla ilgili sakladığımız her şeyin bir kopyası: profil, mesajlar, arkadaşlıklar, sunucular, bildirimler ve abonelikler, tek bir JSON dosyasında. Dosyaların bağlantı olarak yer alır.",
+      "done": "İndirildi. İndirilenler klasörüne bak.",
+      "limit": "Bugün verilerini zaten iki kez indirdin. Yarın tekrar dene.",
+      "error": "İndirme hazırlanamadı. Tekrar dene."
+    },
+    "delete": {
+      "title": "Hesabını sil",
+      "button": "Hesabımı sil",
+      "guest": "Hemen silinir: kayıtlı olmayan bir hesaba geri dönmenin yolu yoktur.",
+      "gracePeriod_one": "Fikrini değiştirmek için {{count}} günün var: o süre dolmadan yeniden giriş yaparsan hesabını geri alırsın.",
+      "gracePeriod_other": "Fikrini değiştirmek için {{count, number}} günün var: o süre dolmadan yeniden giriş yaparsan hesabını geri alırsın."
+    },
+    "legal": "Verilerini nasıl işlediğimizi <privacy>gizlilik politikasında</privacy>, Klang’ı kullanırken neyi kabul ettiğini de <terms>hizmet şartlarında</terms> bulabilirsin.",
+    "showInStats": {
+      "title": "Sunucu istatistiklerinde görün",
+      "description": "Bir sunucuyu yönetenler, istatistiklerde en çok kimin yazdığını ya da seste en çok kimin kaldığını görür. Kapalıyken adın hiçbirinde görünmez; toplamlarda adsız olarak sayılmaya devam edersin."
+    },
+    "showMutuals": {
+      "title": "Profilimde ortak sunucuları ve arkadaşları göster",
+      "description": "Kapalıyken ortak sunucularınızı ve arkadaşlarınızı senden başka kimse görmez."
+    }
+  },
+  "deleted": {
+    "deleting": "Siliniyor",
+    "guest": "Hesabın kayıtlı olmadığı için hemen silinir ve geri alınamaz.",
+    "scheduled": "Silinme tarihi: {{date}}. O zamana kadar yeniden giriş yaparsan hesabını geri alabilirsin.",
+    "consequences": {
+      "messages": "Mesajların sohbetlerde kalır ve “Silinmiş kullanıcı” adıyla görünür.",
+      "files": "Dosyaların, profilin ve arkadaşlıkların silinir.",
+      "subscription": "{{plan}} aboneliğin ve ödediğin sunucu yükseltmeleri, dönem sonunu beklemeden hesap silinince iptal edilir.",
+      "servers": "Sunucularından ve gruplarından çıkarsın. Yalnızca senin olduğun sunucular seninle birlikte silinir."
+    },
+    "ownsServers_one": "Başka üyeleri olan bir sunucunun sahibisin. Hesabını silmeden önce onu birine aktar ya da sil:",
+    "ownsServers_other": "Başka üyeleri olan sunucuların sahibisin. Hesabını silmeden önce onları birine aktar ya da sil:",
+    "people_one": "{{count}} kişi",
+    "people_other": "{{count, number}} kişi",
+    "transfer": "Aktar",
+    "transferServer": "{{server}} sahipliğini aktar",
+    "confirmUsername": "Onaylamak için kullanıcı adını yaz: {{username}}",
+    "error": "Hesap silinemedi. Tekrar dene.",
+    "done": {
+      "titleScheduled": "Hesabın silinecek",
+      "titleImmediate": "Hesabın silindi",
+      "textScheduled": "Kalıcı olarak silinme tarihi: {{date}}. Tüm cihazlarındaki oturumlarını kapattık. Fikrini değiştirirsen o tarihten önce giriş yap ve hesabını geri al.",
+      "textImmediate": "Ondan geriye hiçbir şey kalmadı. Uğradığın için teşekkürler.",
+      "gotIt": "Anladım"
+    },
+    "screen": {
+      "title": "Hesabın silinmek üzere",
+      "withDate": "Kalıcı olarak silinme tarihi: {{date}}. İçindeki her şeyle birlikte gidecek. Saklamak istiyorsan şimdi geri al, her şey bıraktığın gibi kalsın.",
+      "withoutDate": "Silinmesini istedin; süre dolunca kalıcı olarak silinecek. Saklamak istiyorsan şimdi geri al, her şey bıraktığın gibi kalsın.",
+      "error": "Geri alınamadı. Tekrar dene.",
+      "recover": "Hesabımı geri al",
+      "recovering": "Geri alınıyor"
+    }
+  },
+  "voice": {
+    "keys": {
+      "noKey": "Tuş yok",
+      "space": "Boşluk",
+      "backquote": "é",
+      "capsLock": "Caps Lock",
+      "shiftLeft": "Sol Shift",
+      "shiftRight": "Sağ Shift",
+      "controlLeft": "Sol Ctrl",
+      "controlRight": "Sağ Ctrl",
+      "alt": "Alt",
+      "altGr": "Alt Gr",
+      "middleButton": "Fare orta tuşu",
+      "mouseButton": "Fare tuşu {{number}}",
+      "ctrl": "Ctrl",
+      "shift": "Shift",
+      "windows": "Win"
+    },
+    "permission": {
+      "text": "Cihazlarını adlarıyla görmek için tarayıcının mikrofonu kullanma iznine ihtiyacı var.",
+      "button": "İzin ver"
+    },
+    "devices": {
+      "microphone": "Mikrofon",
+      "default": "Varsayılan",
+      "output": "Çıkış",
+      "defaultOutput": "Varsayılan",
+      "speaker": "Hoparlör"
+    },
+    "handsFree": "Bu mikrofon bir Bluetooth kulaklığa ait. Onu kullandığında Windows kulaklığı eller serbest moduna geçirir: duyduğun her şey telefon kalitesine düşer ve tüm ekranın sesi paylaşılamaz. Başka bir mikrofonun varsa (dizüstünün ya da web kamerasının), burada onu seç ve kulaklığı yalnızca dinlemek için kullan.",
+    "micTest": {
+      "test": "Mikrofonu test et",
+      "stop": "Durdur",
+      "hearMyself": "Sesimi duy",
+      "hearingYourself": "Kendi sesini duyuyorsun",
+      "couldNotOpen": "Mikrofon açılamadı.",
+      "hearingYourselfHint": "Kulaklıkla dinle: hoparlörle geri besleme olur. Duyduğun, diğerlerinin duyduğuyla aynı.",
+      "explanation": "Konuş ve göstergeye bak. Ayarları karşılaştırmak için test sırasında açıp kapat."
+    },
+    "volume": {
+      "title": "Duyduklarının ses düzeyi",
+      "value": "%{{value}}"
+    },
+    "noiseSuppression": {
+      "title": "Gürültü engelleme",
+      "rnnoise": "Bilgisayarında çalışan yapay zekâyla (RNNoise): klavyeyi, fanı ve sesten başka neredeyse her şeyi temizler."
+    },
+    "echoCancellation": {
+      "title": "Yankı engelleme",
+      "description": "Hoparlör kullanıyorsan gerekli. Kulaklıkla kapatabilirsin: ses daha doğal çıkar."
+    },
+    "autoGain": {
+      "title": "Otomatik kazanç kontrolü",
+      "description": "Ses düzeyini kendiliğinden yükseltip alçaltır. İyi bir mikrofonla genelde kapalıyken daha iyi duyulur."
+    },
+    "sounds": {
+      "title": "Ses kanalı sesleri",
+      "description": "Bir kanala girip çıktığında, biri girip çıktığında, kendini susturduğunda ya da sağırlaştırdığında ve konuşma tuşuna basıp bıraktığında."
+    },
+    "screenSounds": {
+      "title": "Ekran sesleri",
+      "description": "Sen ya da kanalındaki veya aramandaki biri ekran paylaşmaya başladığında ya da bıraktığında."
+    },
+    "ringtones": {
+      "title": "Zil sesleri",
+      "description": "Biri seni aradığında çalan ses ve karşı tarafın açmasını beklerken duyduğun ses. “Rahatsız etmeyin” açıkken aramaları görürsün ama zil çalmaz."
+    },
+    "ptt": {
+      "title": "Bas-konuş",
+      "descriptionGlobal": "Mikrofon yalnızca tuşu basılı tuttuğun sürece açık olur. Klang arka planda ya da simge durumunda olsa bile çalışır.",
+      "descriptionBrowser": "Mikrofon yalnızca tuşu basılı tuttuğun sürece açık olur. Tarayıcıda pencere öndeyken çalışır; masaüstü uygulamasında her zaman.",
+      "key": "Konuşma tuşu",
+      "pressKey": "Bir tuşa ya da fare tuşuna bas…"
+    },
+    "keybinds": {
+      "title": "Kısayollar",
+      "descriptionGlobal": "Bir tuş kombinasyonu ya da fare tuşu. Klang arka planda ya da simge durumunda olsa bile çalışır.",
+      "descriptionBrowser": "Bir tuş kombinasyonu ya da fare tuşu. Tarayıcıda sekme öndeyken çalışır; masaüstü uygulamasında her zaman.",
+      "mute": "Mikrofonu sustur ya da aç",
+      "deafen": "Sağırlaştır ya da sesi aç",
+      "noKeybind": "Kısayol yok",
+      "pressCombination": "Bir kombinasyona bas…",
+      "removeMute": "Mikrofon kısayolunu kaldır",
+      "removeDeafen": "Ses kısayolunu kaldır",
+      "clashesWithMute": "Mikrofon kısayoluyla çakışıyor. Başka birini seç.",
+      "clashesWithDeafen": "Ses kısayoluyla çakışıyor. Başka birini seç.",
+      "clashesWithPushToTalk": "Konuşma tuşuyla çakışıyor. Başka birini seç.",
+      "clashesWithSwitcher": "Bu, hızlı geçişin kısayolu. Başka birini seç.",
+      "clashesWithInbox": "Bu, gelen kutusunun kısayolu. Başka birini seç."
+    }
+  },
+  "streamer": {
+    "explanation": "Yayın yaparken göstermek istemediklerini gizler. Bu cihaza özeldir: Başka bir cihazda ayrıca ayarlanır.",
+    "enable": {
+      "title": "Yayıncı modu",
+      "description": "Yayına başlamadan önce kendin aç.",
+      "byProgram": "Kendiliğinden açıldı: {{program}} açık."
+    },
+    "auto": {
+      "title": "Otomatik aç",
+      "description": "OBS Studio, Streamlabs, XSplit, Twitch Studio ya da başka bir yayın programı açılınca. Kapatınca kapanır.",
+      "browser": "OBS ya da başka bir yayın programı açılınca otomatik açılması yalnızca masaüstü uygulamasında var."
+    },
+    "whatItHides": "Açıkken",
+    "data": {
+      "title": "Kişisel bilgilerini gizle",
+      "description": "E-postan ve profilindeki kullanıcı adı."
+    },
+    "invites": {
+      "title": "Davet bağlantılarını gizle",
+      "description": "Yine de kopyalayabilirsin."
+    },
+    "notices": {
+      "title": "Bildirim içeriğini gizle",
+      "description": "Sistem bildirimleri kimin yazdığını söyler, ne yazdığını değil."
+    },
+    "sounds": {
+      "title": "Bildirim seslerini kapat",
+      "description": "Sistem bildirimlerinin sesleri ve gelen aramaların zil sesi."
+    }
+  }
+}

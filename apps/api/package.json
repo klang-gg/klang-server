@@ -1,0 +1,47 @@
+{
+  "name": "@klang/api",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch --env-file-if-exists=../../.env src/index.ts",
+    "build": "tsc -p tsconfig.build.json",
+    "start": "node --env-file-if-exists=../../.env dist/index.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "staff": "tsx --env-file-if-exists=../../.env src/cli/staff.ts",
+    "create-admin": "tsx --env-file-if-exists=../../.env src/cli/create-admin.ts",
+    "purge-accounts": "tsx --env-file-if-exists=../../.env src/cli/purge-accounts.ts",
+    "beta": "tsx --env-file-if-exists=../../.env src/cli/beta.ts",
+    "games": "tsx --env-file-if-exists=../../.env src/cli/games.ts",
+    "stats": "tsx --env-file-if-exists=../../.env src/cli/stats.ts",
+    "signup-blocks": "tsx --env-file-if-exists=../../.env src/cli/signup-blocks.ts",
+    "fake-igdb": "tsx src/cli/fake-igdb.ts",
+    "fake-discord": "tsx src/cli/fake-discord.ts"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1131.0",
+    "@aws-sdk/s3-request-presigner": "^3.1131.0",
+    "@klang/bot-api": "workspace:*",
+    "@klang/db": "workspace:*",
+    "@klang/protocol": "workspace:*",
+    "@klang/shared": "workspace:*",
+    "@sentry/node": "^11.6.0",
+    "better-auth": "^1.7.11",
+    "fastify": "^5.12.7",
+    "htmlparser2": "^12.0.0",
+    "iovalkey": "^0.4.0",
+    "livekit-server-sdk": "^2.19.1",
+    "nodemailer": "10.6.0",
+    "pino": "^9.14.0",
+    "stripe": "^23.2.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.18.0",
+    "discord-api-types": "0.38.58",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0",
+    "vitest": "^3.2.7"
+  }
+}

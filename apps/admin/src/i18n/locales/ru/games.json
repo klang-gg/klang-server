@@ -1,0 +1,206 @@
+{
+  "hidden": "Скрыта",
+  "platform": "Операционная система",
+  "igdbId": "ID в IGDB",
+  "list": {
+    "title": "Игры",
+    "description": "Каталог, который распознаёт приложение для компьютера, с обложками из IGDB.",
+    "filtersLabel": "Какие",
+    "filters": {
+      "all": {
+        "label": "Все",
+        "empty": "Каталог пуст. Синхронизируйте его с Discord."
+      },
+      "withCover": {
+        "label": "С обложкой",
+        "empty": "Ни у одной пока нет обложки."
+      },
+      "withoutCover": {
+        "label": "Без обложки",
+        "empty": "У всех проверенных в IGDB есть обложка."
+      },
+      "unchecked": {
+        "label": "Не проверены",
+        "empty": "Все уже проверены в IGDB."
+      },
+      "discord": {
+        "label": "Из Discord",
+        "empty": "Из списка Discord нет ни одной."
+      },
+      "staff": {
+        "label": "От команды",
+        "empty": "Команда не добавила ни одной."
+      },
+      "hidden": {
+        "label": "Скрытые",
+        "empty": "Скрытых нет."
+      }
+    },
+    "search": "Поиск по названию, исполняемому файлу или ID",
+    "noMatch": "Ничего не подходит.",
+    "andMore_one": "и ещё {{count, number}}",
+    "andMore_few": "и ещё {{count, number}}",
+    "andMore_many": "и ещё {{count, number}}",
+    "andMore_other": "и ещё {{count, number}}",
+    "byStaff": "От команды",
+    "edited": "Изменена",
+    "coverSetByStaff": "Задана командой",
+    "checkedInIgdb": "Проверена в IGDB",
+    "notChecked": "Не проверена"
+  },
+  "stats": {
+    "inCatalog": "В каталоге",
+    "inCatalogDetail": "{{byStaff}} от команды, {{hidden}}",
+    "hidden_one": "{{count, number}} скрыта",
+    "hidden_few": "{{count, number}} скрыты",
+    "hidden_many": "{{count, number}} скрыто",
+    "hidden_other": "{{count, number}} скрыто",
+    "games_one": "{{count, number}} игра",
+    "games_few": "{{count, number}} игры",
+    "games_many": "{{count, number}} игр",
+    "games_other": "{{count, number}} игры",
+    "withoutCoverDetail": "Проверены в IGDB, обложка не найдена",
+    "uncheckedDetail": "Ждут поиска в IGDB"
+  },
+  "tasks": {
+    "names": {
+      "sync": "Синхронизация с Discord",
+      "missingCovers": "Поиск недостающих обложек",
+      "renewCovers": "Обновление всех обложек",
+      "sweep": "Автоматический обход"
+    },
+    "phases": {
+      "catalog": "Скачиваем список Discord",
+      "covers": "Ищем обложки в IGDB"
+    },
+    "running": "Выполняется",
+    "savingList": "Сохраняем список Discord",
+    "starting": "Запускается",
+    "progress": "{{phase}}: {{done}} из {{total}}.",
+    "phaseOnly": "{{phase}}…",
+    "startedByAgo": "Запустил(а) {{name}} {{when}}.",
+    "progressLabel": "Прогресс",
+    "noneYet": "Ни одна задача пока не завершилась. Автоматический обход каждые шесть часов проверяет, не пора ли, и раз в неделю скачивает список Discord.",
+    "last": "Последняя: {{task}}",
+    "failed": "С ошибкой",
+    "done": "Готово",
+    "finished": "Завершена {{when}}, за {{duration}}.",
+    "finishedNoDate": "Завершена.",
+    "startedBy": "Запустил(а) {{name}}.",
+    "failures": {
+      "steps": {
+        "catalog": "Список Discord",
+        "covers": "IGDB"
+      },
+      "inStep": "{{step}}: {{text}}",
+      "cutOff": "Прервана на полпути: API остановился во время работы. Сделанное сохраняется; запустите задачу снова, чтобы завершить её.",
+      "unreachable": "Не удалось подключиться: нет ответа или ответ слишком долгий.",
+      "noIgdbKeys": "Без ключей IGDB (IGDB_CLIENT_ID и IGDB_CLIENT_SECRET) обложек не будет.",
+      "failed": "Не удалось."
+    },
+    "result": {
+      "discordList": "Список Discord",
+      "games": "Игры",
+      "unchanged": "Без изменений",
+      "added": "Новые",
+      "removed": "Удалены",
+      "igdbCovers": "Обложки IGDB",
+      "checked": "Проверено",
+      "found": "Найдено",
+      "renewed": "Обновлено",
+      "notFound": "Не найдено",
+      "fromPeople": "От пользователей"
+    }
+  },
+  "maintenance": {
+    "title": "Обслуживание",
+    "sync": "Синхронизировать",
+    "syncText": "То же, что еженедельный обход: скачивает список Discord, добавляет новые игры и ищет обложки, которым пора обновиться.",
+    "missingCovers": "Найти недостающие обложки",
+    "missingCoversText": "Ищет в IGDB игры без обложки, даже если их недавно проверяли. Кроме тех, которые команда оставила без обложки.",
+    "noIgdb": "Без ключей IGDB в этой среде искать нельзя.",
+    "renewCovers": "Обновить все обложки",
+    "renewCoversText": "Заново запрашивает у IGDB обложки всего каталога. Это занимает около минуты.",
+    "renewConfirmText": "У IGDB заново запрашивается обложка каждой игры, включая недавно проверенные. Это около 90 запросов и около минуты; всё это время другую задачу запустить нельзя.",
+    "renewAll": "Обновить все",
+    "renewConfirmNote": "Обложки, выбранные командой вручную, обновляются по их ID в IGDB: игра не меняется."
+  },
+  "newGame": {
+    "title": "Добавить игру",
+    "description": "Ту, которой нет в списке Discord. Обход её не трогает и не удаляет.",
+    "add": "Добавить игру",
+    "adding": "Добавляем…",
+    "name": "Название",
+    "namePlaceholder": "Как её знают люди",
+    "executable": "Исполняемый файл",
+    "executablePlaceholder": "game.exe",
+    "executableHelp": "Имя процесса или конец его пути. Остальное — на её странице."
+  },
+  "cover": {
+    "title": "Обложка",
+    "removedByStaff": "Команда убрала её {{when}}. Обход её не ищет.",
+    "chosenByStaff": "Выбрана командой {{when}}. Обход её только обновляет.",
+    "notChecked": "В IGDB пока не проверена.",
+    "foundBySweep": "Найдена обходом {{when}}.",
+    "notFoundBySweep": "Обход не нашёл её {{when}}.",
+    "noYearOrPlatforms": "Без года и платформ",
+    "current": "Текущая",
+    "noCoverInIgdb": "В IGDB у неё нет обложки.",
+    "useThis": "Выбрать эту",
+    "remove": "Убрать обложку",
+    "automatic": "Вернуть автоматическую",
+    "set": "Задать",
+    "search": "Искать в IGDB",
+    "searchPlaceholder": "Название в IGDB",
+    "searching": "Ищем…",
+    "nothingFound": "В IGDB нет ничего с названием «{{name}}». Попробуйте английское название или без указания издания.",
+    "candidates": "Варианты из IGDB"
+  },
+  "page": {
+    "nameAndAliases": "Название и альтернативные названия",
+    "aliases": "Альтернативные названия",
+    "removeAlias": "Удалить название {{alias}}",
+    "aliasPlaceholder": "Другое название, под которым её знают",
+    "aliasesHelp": "Помогают найти обложку в IGDB. Для распознавания не используются.",
+    "undo": "Отменить",
+    "saving": "Сохраняем…",
+    "save": "Сохранить изменения",
+    "executables": "Исполняемые файлы ({{n}})",
+    "removeExecutable": "Удалить {{name}}",
+    "onlyExecutable": "Он единственный: добавьте другой, прежде чем удалять его.",
+    "newExecutable": "Новый исполняемый файл",
+    "newExecutablePlaceholder": "game.exe или win64/game.exe",
+    "executablesHelp": "Имя процесса или конец его пути. Сохраняется строчными буквами.",
+    "fromDiscord": "Из списка Discord",
+    "addedByStaff": "Добавлена командой",
+    "editedByHand": "Изменена вручную",
+    "coverSet": "Обложка задана",
+    "backToDiscordHint": "Следующая синхронизация вернёт название, альтернативные названия и исполняемые файлы из Discord.",
+    "backToDiscord": "Вернуть данные Discord",
+    "hide": "Скрыть",
+    "unhide": "Показать снова",
+    "hiddenNote": "Скрыта {{when}}: её нет в каталоге приложения для компьютера, поэтому она не распознаётся и не показывается в статусе.",
+    "data": "Данные",
+    "discordId": "ID в Discord",
+    "steamId": "ID в Steam",
+    "seenInList": "Замечена в списке",
+    "added": "Добавлена",
+    "staffLog": "Что с ней делала команда",
+    "staffLogEmpty": "Ничего: она такая, какой её принёс обход.",
+    "someone": "Кто-то",
+    "log": {
+      "game_create": "Добавил(а) игру",
+      "game_update": "Изменил(а) игру",
+      "changedWhat": "Изменения: {{what}}"
+    },
+    "changed": {
+      "name": "название",
+      "aliases": "альтернативные названия",
+      "executables": "исполняемые файлы",
+      "cover": "обложка",
+      "hid": "скрытие",
+      "unhid": "повторный показ",
+      "backToDiscord": "возврат к данным Discord"
+    }
+  }
+}

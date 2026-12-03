@@ -1,0 +1,75 @@
+{
+  "actions": {
+    "accept": "Accepter",
+    "add": "Ajouter",
+    "delete": "Supprimer",
+    "cancel": "Annuler",
+    "close": "Fermer",
+    "confirm": "Confirmer",
+    "continue": "Continuer",
+    "copy": "Copier",
+    "copied": "Copié",
+    "undo": "Annuler",
+    "edit": "Modifier",
+    "send": "Envoyer",
+    "save": "Enregistrer",
+    "saveChanges": "Enregistrer les modifications",
+    "saving": "Enregistrement…",
+    "remove": "Retirer",
+    "retry": "Réessayer",
+    "logOut": "Quitter",
+    "back": "Retour"
+  },
+  "presence": {
+    "online": "En ligne",
+    "idle": "Absent",
+    "dnd": "Ne pas déranger",
+    "invisible": "Hors ligne",
+    "offline": "Hors ligne"
+  },
+  "language": {
+    "sameAsDevice": "Comme l’appareil"
+  },
+  "characterCount_one": "{{written}} sur {{count}} caractère",
+  "characterCount_many": "{{written}} sur {{count, number}} de caractères",
+  "characterCount_other": "{{written}} sur {{count, number}} caractères",
+  "startupFailed": {
+    "title": "Impossible d’ouvrir Klang",
+    "noNetwork": "Impossible de joindre le serveur. Vérifiez votre connexion et réessayez.",
+    "limit": "Trop de requêtes d’affilée. Patientez un instant et réessayez.",
+    "failed": "Le serveur n’a pas renvoyé votre compte. Cela se règle souvent en un instant : réessayez.",
+    "status": "Réponse du serveur : {{status}}",
+    "retrying": "Nouvel essai…"
+  },
+  "notices": {
+    "idCopied": "Identifiant copié",
+    "usernameCopied": "Nom d’utilisateur copié",
+    "linkCopied": "Lien copié",
+    "textCopied": "Texte copié",
+    "copyFailed": "Impossible de copier. Réessayez.",
+    "markReadFailed": "Impossible de marquer comme lu. Réessayez.",
+    "requestSent": "Demande d’ami envoyée à {{name}}",
+    "nowFriends": "{{name}} et vous êtes maintenant amis",
+    "requestCanceled": "Demande d’ami annulée",
+    "friendRemoved": "Vous avez retiré {{name}} de vos amis",
+    "locked": "Vous avez bloqué {{name}}",
+    "unblocked": "Vous avez débloqué {{name}}",
+    "friendshipFailed": "Impossible de modifier l’amitié. Réessayez.",
+    "roleFailed": "Impossible de modifier le rôle. Réessayez.",
+    "groupFailed": "Impossible de retirer du groupe. Réessayez.",
+    "inviteSent": "Invitation à {{server}} envoyée à {{name}}.",
+    "inviteFailed": "Impossible d'envoyer l'invitation."
+  },
+  "streamer": {
+    "hidden": "Masqué",
+    "inviteHidden": "Invitation masquée"
+  },
+  "renderFailed": {
+    "title": "Impossible d’afficher cet écran",
+    "text": "Une partie n’a pas pu s’afficher. Réessayez et, si cela se reproduit, rechargez Klang.",
+    "message": "Ce message ne peut pas être affiché."
+  },
+  "sidebar": {
+    "resize": "Redimensionner la liste des salons"
+  }
+}

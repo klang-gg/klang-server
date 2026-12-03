@@ -1,0 +1,177 @@
+{
+  "appearance": {
+    "ours": {
+      "midnight": "ミッドナイト",
+      "oled": "ピュアブラック",
+      "sakura": "さくら",
+      "forest": "フォレスト",
+      "ember": "エンバー",
+      "high-contrast": "ハイコントラスト",
+      "sand": "サンド",
+      "mist": "ミスト",
+      "overture": "Overture",
+      "overture-dawn": "Overture · 夜明け",
+      "overture-velvet": "Overture · ベルベット"
+    },
+    "yours": "あなたのテーマ",
+    "browse": "テーマを探す",
+    "create": "テーマを作成",
+    "withPlus": "PlusまたはProで利用可能",
+    "published_zero": "公開中",
+    "published_other": "公開中、{{count, number}}件のインストール",
+    "private": "自分だけ",
+    "from": "作成者：{{name}}",
+    "full_other": "テーマはすでに{{count, number}}個あり、プランの上限です。新しく作るにはどれかを削除してください。",
+    "noPlan": "テーマはそのまま使えます。編集したり新しく作ったりするには、PlusかProに戻してください。",
+    "whatIsPaid": "自分の色やグラデーション、背景画像でテーマを作るのはPlusとProの機能です。ほかの人が共有したテーマのインストールは無料です。",
+    "actions": {
+      "menu": "{{name}}のオプション",
+      "edit": "編集",
+      "duplicate": "複製",
+      "publish": "公開",
+      "unpublish": "公開をやめる",
+      "copyLink": "リンクをコピー",
+      "delete": "削除",
+      "remove": "あなたのテーマから外す"
+    },
+    "accent": {
+      "title": "アクセントカラー",
+      "hint": "メインの操作やフォーカス、注目してほしいものに使われる色です。どのテーマの上にも適用されます。",
+      "fromTheme": "テーマの色",
+      "swatch": "アクセント {{color}}",
+      "other": "ほかの色"
+    },
+    "fontSize": {
+      "title": "文字の大きさ",
+      "small": "小さく",
+      "tooBig": "大きく",
+      "example": "この大きさだと、メッセージはこう表示されます。"
+    },
+    "corners": {
+      "title": "角",
+      "square": "直角",
+      "round": "丸く"
+    },
+    "reset": {
+      "button": "Klangの外観に戻す",
+      "hint": "テーマ、アクセント、文字の大きさ、角をリセットします。テーマのせいでアプリが読めなくなったときは、アドレスの最後に<code>?theme=default</code>を付けてKlangを開いてください。"
+    },
+    "delete": {
+      "title": "「{{name}}」を削除",
+      "confirm": "テーマを削除",
+      "text": "完全に削除されます。",
+      "textPublished_other": "完全に、全員から削除されます。インストールしていた{{count, number}}人はKlangのテーマに戻ります。"
+    },
+    "overture": "Overtureテーマ",
+    "overtureText": "Overture Passのメンバー専用です。"
+  },
+  "editor": {
+    "defaultName": "マイテーマ",
+    "copy": "{{name}}（コピー）",
+    "back": "外観に戻る",
+    "createTitle": "テーマを作成",
+    "editTitle": "「{{name}}」を編集",
+    "name": "名前",
+    "from": "もとにするテーマ",
+    "groups": {
+      "backgrounds": "背景",
+      "text": "テキスト",
+      "accent": "アクセント",
+      "states": "ステータス",
+      "borders": "枠線"
+    },
+    "derive": "ほかの色を自動で調整",
+    "colors": {
+      "surfaceGround": "フレーム",
+      "surfaceBase": "パネル",
+      "surfaceRaised": "カードと入力欄",
+      "surfaceOverlay": "メニューとダイアログ",
+      "surfaceHover": "ホバー時",
+      "surfaceSelected": "選択中",
+      "textPrimary": "メインのテキスト",
+      "textSecondary": "サブのテキスト",
+      "textMuted": "控えめなテキスト",
+      "accent": "アクセント",
+      "accentHover": "ホバー時のアクセント",
+      "accentText": "アクセント色のテキスト",
+      "accentSoft": "メンション",
+      "onAccent": "アクセント上のテキスト",
+      "online": "オンライン",
+      "idle": "退席中",
+      "dnd": "取り込み中",
+      "danger": "危険",
+      "dangerText": "エラーのテキスト",
+      "success": "完了",
+      "warning": "注意",
+      "border": "区切り線",
+      "borderStrong": "入力欄の輪郭"
+    },
+    "code": "{{color}}のカラーコード",
+    "opacity": "区切り線の不透明度",
+    "gradient": {
+      "title": "グラデーション",
+      "hint": "フレームの、サーバーバーとリストの後ろに、単色の代わりに表示されます。",
+      "angle": "角度",
+      "color": "色{{n}}",
+      "remove": "この色を外す",
+      "add": "色を追加"
+    },
+    "background": {
+      "title": "背景画像",
+      "hint": "フレームに、文字が読めるようその色のベールを重ねて表示されます。{{size}}までのPNG、JPEG、WebP。",
+      "upload": "画像をアップロード",
+      "change": "変更",
+      "uploading": "アップロード中…",
+      "remove": "外す",
+      "visibility": "見え方",
+      "blur": "ぼかし",
+      "tooMuch": "画像をここまで見せると、フレームの文字が読みにくくなるかもしれません。",
+      "invalid": "PNG、JPEG、WebPの画像を使ってください。",
+      "tooBig": "画像が{{size}}を超えています。",
+      "uploadFailed": "画像をアップロードできませんでした。もう一度お試しください。"
+    },
+    "preview": "プレビュー",
+    "previewHint": "編集中はアプリ全体にこのテーマが適用されます。保存せずに終えると、もとのテーマに戻ります。",
+    "contrast": {
+      "title": "読みやすさ",
+      "good": "すべて読みやすい状態です。",
+      "unreadable": "メインのテキストがパネル、フレーム、グラデーションの上で読めません。保存するにはコントラストを上げてください。",
+      "pair": "{{background}}上の{{foreground}}：{{ratio}}:1（必要なのは{{min}}:1）",
+      "more_other": "ほかに{{count, number}}件。"
+    },
+    "create": "テーマを作成",
+    "save": "変更を保存"
+  },
+  "gallery": {
+    "title": "テーマを探す",
+    "description": "みんなが公開しているテーマです。インストールする前に試せます。",
+    "empty": "まだ誰もテーマを公開していません。最初のひとつはあなたのものかもしれません。",
+    "more": "もっと見る",
+    "byAndCount_zero": "作成者：{{name}}",
+    "byAndCount_other": "{{name}}、{{count, number}}件のインストール"
+  },
+  "shared": {
+    "title": "テーマ",
+    "notFound": "このテーマは存在しないか、共有が終了しています。",
+    "from": "作成者：{{name}}",
+    "trying": "アプリ全体で試しています。閉じるとあなたのテーマに戻ります。",
+    "installs_zero": "まだ誰もインストールしていません。",
+    "installs_other": "{{installs}}人がインストールしています。",
+    "test": "試す",
+    "stopTrying": "試すのをやめる",
+    "copy": "リンクをコピー",
+    "copied": "リンクをコピーしました",
+    "remove": "外す",
+    "inUse": "使用中",
+    "use": "使う",
+    "installAndUse": "インストールして使う"
+  },
+  "card": {
+    "sharedWithYou": "テーマが共有されました",
+    "youShared": "テーマを共有しました",
+    "view": "テーマを見る",
+    "label": "テーマ「{{name}}」",
+    "loading": "テーマを読み込み中",
+    "unavailable": "テーマは利用できません"
+  }
+}

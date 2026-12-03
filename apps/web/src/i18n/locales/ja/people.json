@@ -1,0 +1,297 @@
+{
+  "friends": {
+    "title": "フレンド",
+    "tabs": {
+      "whatToShow": "表示",
+      "everyone": "すべて",
+      "requests": "リクエスト",
+      "newGroup": "新しいグループ",
+      "blocked": "ブロック中",
+      "addFriend": "フレンドを追加"
+    },
+    "allFriends": "すべてのフレンド",
+    "messageTo": "{{name}}にメッセージを送信",
+    "empty": {
+      "title": "まだ誰とも話していません",
+      "text": "話したい人にユーザー名を聞いて、フレンドリクエストを送りましょう。"
+    },
+    "requests": {
+      "emptyTitle": "保留中のリクエストはありません",
+      "emptyText": "受け取ったリクエストと送ったリクエストがここに表示されます。",
+      "incoming": "受け取ったリクエスト",
+      "outgoing": "返事を待っています",
+      "pending": "保留中",
+      "acceptUser": "{{name}}を承認",
+      "declineUser": "{{name}}を拒否"
+    },
+    "groupWithoutFriends": {
+      "title": "グループを作るにはフレンドが必要です",
+      "text": "フレンドを1人以上追加すると、グループで集まれるようになります。"
+    },
+    "blocked": {
+      "emptyTitle": "ブロックしている人はいません",
+      "emptyText": "プロフィールから相手をブロックできます。ブロックした相手はメッセージやリクエストを送れなくなり、相手には通知されません。",
+      "unblock": "ブロック解除"
+    }
+  },
+  "add": {
+    "title": "フレンドを追加",
+    "explanation": "ユーザー名を空白なしで、そのとおりに入力してください。リクエストはすぐに届きます。",
+    "label": "ユーザー名",
+    "placeholder": "user.name",
+    "send": "フレンドリクエストを送信",
+    "sending": "送信中",
+    "sent": "{{username}}にフレンドリクエストを送信しました",
+    "error": "フレンドリクエストを送信できませんでした。もう一度お試しください。"
+  },
+  "newGroup": {
+    "title": "新しいグループ",
+    "explanation": "グループに入れる人を選んでください。あとからメンバーを追加することもできます。",
+    "whoIsIn": "メンバー",
+    "selected_other": "{{count, number}}人を選択中",
+    "name": "グループ名",
+    "optionalName": "グループ名（任意）",
+    "nameRequired": "1人だけの場合はグループ名が必要です。名前がなければダイレクトメッセージになります。",
+    "create": "グループを作成",
+    "creating": "作成中",
+    "startOver": "選択をリセット",
+    "error": "グループを作成できませんでした。"
+  },
+  "list": {
+    "title": "メッセージ",
+    "conversations": "会話",
+    "friends": "フレンド",
+    "upgradeToPlus": "Plusにアップグレード",
+    "yourPro": "Pro利用中",
+    "yourPlus": "Plus利用中",
+    "directMessages": "ダイレクトメッセージ",
+    "pinned": "ピン留め",
+    "pinnedOne": "ピン留め中",
+    "empty": "会話を始めると、ここに表示されます。",
+    "people_other": "{{count, number}}人",
+    "unread": "未読"
+  },
+  "rail": {
+    "servers": "サーバー",
+    "directMessages": "ダイレクトメッセージ",
+    "addServer": "サーバーを追加",
+    "download": "アプリをダウンロード",
+    "mentions_other": "メンション{{count, number}}件",
+    "unreadMessages_other": "未読メッセージ{{count, number}}件",
+    "online_other": "{{count, number}}人がオンライン",
+    "members_other": "メンバー{{count, number}}人"
+  },
+  "card": {
+    "yourStatusAndProfile": "ステータスとプロフィール",
+    "status": {
+      "online": "オンライン",
+      "idle": "退席中",
+      "dnd": "取り込み中",
+      "invisible": "オンライン状態を隠す"
+    },
+    "explanation": {
+      "dnd": "通知も着信音も鳴りません。",
+      "invisible": "ほかの人からはオフラインに見えます。"
+    },
+    "editProfile": "プロフィールを編集",
+    "editServerProfile": "サーバープロフィールを編集",
+    "settings": "設定",
+    "setCustomStatus": "カスタムステータスを設定",
+    "editCustomStatus": "カスタムステータスを編集",
+    "clearCustomStatus": "カスタムステータスをクリア"
+  },
+  "profile": {
+    "subscriber": "Klangサブスクライバー",
+    "rolesIn": "{{server}}でのロール",
+    "moreOptions": "その他のオプション",
+    "block": "ブロック",
+    "unblock": "ブロック解除",
+    "report": "通報",
+    "avatarOf": "{{name}}のアバター",
+    "memberSinceDate": "{{date}}からメンバー",
+    "friendsSinceDate": "{{date}}からフレンド",
+    "note": "メモ",
+    "noteHelp": "クリックしてメモを追加",
+    "notePrivate": "メモはあなただけに表示されます。",
+    "noteSaveFailed": "メモを保存できませんでした。もう一度お試しください。",
+    "noteCharactersLeft_other": "残り{{count, number}}文字",
+    "sendMessage": "メッセージを送信",
+    "tabs": {
+      "activity": "アクティビティ",
+      "friends_other": "共通のフレンド {{count, number}}人",
+      "servers_other": "共通のサーバー {{count, number}}件"
+    },
+    "noActivity": "今は何もプレイしておらず、最近のプレイもありません。",
+    "noActivityOwn": "ゲームをプレイすると、ここに表示されます。",
+    "noMutualFriends": "共通のフレンドはいません。",
+    "noMutualServers": "共通のサーバーはありません。",
+    "links": "リンク"
+  },
+  "dmProfilePanel": {
+    "profileOf": "{{name}}のプロフィール",
+    "mutualError": "共通点を読み込めませんでした。",
+    "mutualServers": "共通のサーバー",
+    "mutualFriends": "共通のフレンド",
+    "viewFullProfile": "プロフィール全体を表示"
+  },
+  "friendship": {
+    "add": "フレンドに追加",
+    "sent": "フレンド申請を送信済み",
+    "cancel": "申請を取り消す",
+    "sentYouRequest": "{{name}}さんからフレンド申請が届いています",
+    "accept": "承認",
+    "dmClosed": {
+      "blocked": "{{name}}さんにはメッセージを送れません。",
+      "friendsOnly": "{{name}}さんはフレンドからのダイレクトメッセージのみ受け付けています。メッセージを送るには、フレンド申請を送ってください。",
+      "friendsOnlyPending": "{{name}}さんはフレンドからのダイレクトメッセージのみ受け付けています。申請が承認されると話せるようになります。",
+      "mutualServer": "{{name}}さんは、フレンドと同じサーバーにいる人からのダイレクトメッセージのみ受け付けています。メッセージを送るには、フレンド申請を送ってください。",
+      "mutualServerPending": "{{name}}さんは、フレンドと同じサーバーにいる人からのダイレクトメッセージのみ受け付けています。申請が承認されると話せるようになります。",
+      "alreadyFriends": "フレンドになりました。もう一度送信してください。"
+    }
+  },
+  "connection": {
+    "connecting": "接続中",
+    "recovering": "接続を回復中",
+    "retrying": "オフラインです。再試行中",
+    "offline": "オフライン"
+  },
+  "desktop": {
+    "screenShare": "画面共有",
+    "withAudio": "音声も共有する",
+    "share": "共有",
+    "macPermission": "画面を共有するには、macOSでKlangに画面収録を許可する必要があります。許可しないと画面が真っ黒になります。許可したら、アプリを終了してもう一度開いてください。",
+    "openSystemSettings": "システム設定を開く",
+    "whatToShare": "共有するもの",
+    "screens": "画面",
+    "windows": "ウィンドウ",
+    "nothingToShare": "共有できるものはありません。",
+    "update": "アップデート",
+    "updateReady": "バージョン {{version}} の準備ができました。Klang を再起動するとインストールされます。",
+    "restart": "再起動してアップデート",
+    "startup": "コンピューターの起動時にKlangを開く",
+    "startupExplanation": "メッセージを受け取れるよう、トレイに隠れた状態で起動します。",
+    "closeWindow": "ウィンドウを閉じる",
+    "closeWindowExplanation": "トレイに隠れ、接続したままになります。完全に終了するには、トレイのアイコンから「Klangを終了」を選んでください。",
+    "notifications": "通知",
+    "notificationsExplanation": "システムが何を誰から通知するか、着信時にKlangを前面に出すかを設定します。",
+    "configureNotifications": "設定",
+    "version": "バージョン{{version}} · 自動でアップデートされます。",
+    "updates": "アップデート",
+    "checkForUpdates": "アップデートを確認",
+    "checkingForUpdates": "アップデートを確認しています…",
+    "upToDate": "バージョン{{version}} · 最新です。",
+    "checkFailed": "確認できませんでした。接続を確認して、もう一度お試しください。",
+    "downloading": "バージョン{{version}}をダウンロードしています · {{percent}}%",
+    "ready": "バージョン{{version}}の準備ができました。",
+    "pinnedAMessage": "メッセージをピン留めしました。"
+  },
+  "modifiedClient": {
+    "text": "このKlangは改変されています。安全に最新の状態で使うには、klang.ggから公式アプリをダウンロードしてください。",
+    "download": "Klangをダウンロード",
+    "close": "閉じる"
+  },
+  "forcedUpdate": {
+    "title": "Klangのアップデートが必要です",
+    "explanation": "このバージョンのアプリは古いため、これ以上使えません。アカウントと設定はそのまま残ります。",
+    "checking": "新しいバージョンを探しています…",
+    "downloading": "バージョン{{version}}をダウンロードしています",
+    "percent": "{{percent}}%",
+    "progress": "新しいバージョンのダウンロード",
+    "manual": "自動でアップデートできませんでした。アプリをもう一度ダウンロードして、上書きでインストールしてください。",
+    "versions": "現在のバージョンは{{current}}です。{{minimum}}以降が必要です。"
+  },
+  "confirm": {
+    "typeToConfirm": "確認のため<strong>{{text}}</strong>と入力してください"
+  },
+  "crop": {
+    "framing": "画像の切り抜き範囲。ドラッグか矢印キーで動かし、+と−で拡大・縮小します。",
+    "zoomOut": "縮小",
+    "zoomIn": "拡大",
+    "zoomInMore": "さらに拡大",
+    "cropping": "切り抜き中",
+    "apply": "適用",
+    "failed": "画像を切り抜けませんでした。",
+    "cannotOpen": "この画像は開けません。PNG、JPEG、WebPのいずれかを使ってください。"
+  },
+  "image": {
+    "invalid": "この画像は使えません。PNG、JPEG、WebPのいずれかを使ってください。",
+    "uploadFailed": "画像をアップロードできませんでした。もう一度お試しください。",
+    "bannerTooBig": "バナーは{{size}}までです。",
+    "tooBig": "この画像は {{size}} 以下にしてください。"
+  },
+  "activeNow": {
+    "title": "いまアクティブ",
+    "list": "フレンドの様子",
+    "empty": {
+      "title": "いまは静かです",
+      "text": "フレンドがゲームを始めたり通話に参加したりすると、ここに表示されます。",
+      "noFriends": "フレンドを追加すると、何をプレイしているか、どこで話しているかがここでわかります。"
+    },
+    "game": {
+      "label": "{{name}}：{{game}}をプレイ中"
+    },
+    "call": {
+      "label": "{{place}}で通話中",
+      "dmLabel": "{{name}}との通話",
+      "withYou": "あなたとの通話",
+      "group": "グループ通話",
+      "whoIsIn_other": "通話中 {{count, number}}人",
+      "more_other": "ほか{{count, number}}人",
+      "watchScreen": "画面を見る",
+      "watchScreenOf": "{{name}}の画面を見る",
+      "live": "ライブ",
+      "youAreIn": "参加中",
+      "full": "満員",
+      "noPermission": "参加できません",
+      "join": "参加"
+    }
+  },
+  "streamer": {
+    "banner": "ストリーマーモード",
+    "byProgram": "{{program}} が起動中",
+    "disable": "オフにする",
+    "enableMode": "ストリーマーモードをオンにする",
+    "disableMode": "ストリーマーモードをオフにする"
+  },
+  "bot": {
+    "label": "ボット",
+    "explanation": "人ではなく、アプリが動かしている自動のアカウントです。",
+    "about": "アプリケーションについて",
+    "verified": "認証済み",
+    "verifiedExplanation": "Klangチームが認証したアプリが動かしている自動のアカウントです。"
+  },
+  "customStatus": {
+    "title": "カスタムステータスを設定",
+    "editTitle": "カスタムステータスを編集",
+    "label": "今なにしてる？",
+    "placeholder": "休暇中",
+    "chooseEmoji": "絵文字を選択",
+    "changeEmoji": "絵文字を変更",
+    "clear": "クリア",
+    "clearAfter": "自動でクリア",
+    "remove": "ステータスを削除",
+    "expiry": {
+      "30m": "30分後",
+      "1h": "1時間後",
+      "4h": "4時間後",
+      "today": "今日中",
+      "never": "クリアしない"
+    }
+  },
+  "messageRequests": {
+    "title": "メッセージリクエスト",
+    "explanation": "フレンドではない人からの最初のメッセージは、通知せずにここで待機します。承認するとメッセージ一覧に移ります。どれを選んでも相手には伝わりません。",
+    "waiting": "承認待ち",
+    "emptyTitle": "メッセージリクエストはありません",
+    "emptyText": "フレンドではない人から初めてメッセージが届くと、その会話はここで待機します。",
+    "accept": "承認",
+    "ignore": "無視",
+    "block": "ブロック",
+    "acceptUser": "{{name}}さんのリクエストを承認",
+    "ignoreUser": "{{name}}さんのリクエストを無視",
+    "blockUser": "{{name}}さんをブロック",
+    "barLabel": "メッセージリクエスト",
+    "bar": "{{name}}さんはフレンドではありません。この会話はメッセージリクエストです。承認するか返信するまで通知されません。",
+    "failed": "リクエストを更新できませんでした。もう一度お試しください。"
+  }
+}

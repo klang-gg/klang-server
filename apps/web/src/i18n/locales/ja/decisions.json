@@ -1,0 +1,52 @@
+{
+  "notice": {
+    "from": "Klang チームからの判断",
+    "statement": "チームからのコメント",
+    "close": "閉じる",
+    "failed": "判断を読み込めませんでした。しばらくしてからもう一度お試しください。"
+  },
+  "types": {
+    "warning": "Klang チームからの警告",
+    "content_removal": "コンテンツの削除",
+    "feature_limit": "機能の制限",
+    "suspension": "アカウントの停止",
+    "ban": "アカウントの閉鎖",
+    "guild_suspension": "サーバーの停止",
+    "application_suspension": "アプリケーションの停止"
+  },
+  "limits": {
+    "view": "判断を見る",
+    "direct_messages": {
+      "composer": "{{date}}まで、ダイレクトメッセージやグループに書き込めません。"
+    },
+    "friend_requests": {
+      "add": "{{date}}まで、フレンドリクエストを送れません。届いたリクエストの承認はできます。"
+    },
+    "purchases": {
+      "here": "{{date}}まで、プラン、ティア、Overture Passを購入できません。すでに持っているものはそのままで、キャンセルもできます。"
+    },
+    "reports": {
+      "here": "{{date}}まで通報できません。あなたのアカウントに対する判断への異議申し立てはできます。"
+    }
+  },
+  "settings": {
+    "title": "チームの判断",
+    "description": "Klang チームがあなたのアカウントについて下した判断と、受け取った通知です。それぞれ1回だけ異議を申し立てられます。",
+    "empty": "チームはあなたのアカウントについて何も判断していません。",
+    "inForceUntil": "{{date}}まで",
+    "inForce": "有効",
+    "ended": "終了",
+    "lifted": "取り消し済み",
+    "appealed": "異議申し立て済み",
+    "more": "さらに表示"
+  },
+  "banner": {
+    "close": "お知らせを閉じる",
+    "opens": "{{domain}}を開く"
+  },
+  "inbox": {
+    "decision": "Klang チームがあなたのアカウントについて判断しました",
+    "lifted": "Klang チームがあなたのアカウントに対する判断を取り消しました",
+    "open": "通知を読む"
+  }
+}

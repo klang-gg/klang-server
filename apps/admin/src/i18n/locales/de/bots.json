@@ -1,0 +1,187 @@
+{
+  "tag": "BOT",
+  "developers": {
+    "title": "Entwickler (Beta)",
+    "description": "Die Konten in der Bot-Beta. Nur sie sehen Entwickler in den Einstellungen, erstellen Anwendungen und installieren Bots. Wer entfernt wird, dessen Anwendungen werden sofort gesperrt.",
+    "addTitle": "Konto hinzufügen",
+    "who": "Benutzername oder ID",
+    "whoPlaceholder": "@benutzername",
+    "note": "Notiz",
+    "noteHelp": "Nur das Team sieht sie.",
+    "notePlaceholder": "Warum die Person dabei ist: der Bot, an dem sie baut, wer sie ist …",
+    "add": "Zur Beta hinzufügen",
+    "adding": "Wird hinzugefügt …",
+    "added": "{{name}} ist in der Beta und sieht jetzt Entwickler in den Einstellungen.",
+    "notFound": "Es gibt kein Konto mit diesem Benutzernamen oder dieser ID.",
+    "list": "Konten in der Beta",
+    "empty": "Noch niemand ist in der Beta.",
+    "applications_one": "{{count, number}} Anwendung",
+    "applications_other": "{{count, number}} Anwendungen",
+    "termsAccepted": "Bedingungen akzeptiert",
+    "termsPending": "Bedingungen noch nicht akzeptiert",
+    "noNote": "Keine Notiz",
+    "addedBy": "Hinzugefügt am {{date}} von {{name}}",
+    "addedOn": "Hinzugefügt am {{date}}",
+    "remove": "Entfernen",
+    "removeTitle": "{{name}} aus der Beta entfernen",
+    "removeText_one": "Die Anwendung wird sofort gesperrt: Ihr Token funktioniert nicht mehr und der Bot bleibt stumm auf seinen Servern. Kommt die Person zurück in die Beta, wird sie wieder aktiviert.",
+    "removeText_other": "Die {{count, number}} Anwendungen werden sofort gesperrt: Ihre Tokens funktionieren nicht mehr und die Bots bleiben stumm auf ihren Servern. Kommt die Person zurück in die Beta, werden sie wieder aktiviert.",
+    "removeTextNone": "Die Person sieht Entwickler in den Einstellungen nicht mehr. Sie hat keine Anwendungen.",
+    "removeAction": "Aus der Beta entfernen"
+  },
+  "requests": {
+    "tabsLabel": "Bot-Beta",
+    "tabList": "Konten",
+    "tab": "Anfragen",
+    "intro": "Was Leute unter Entwickler in der App anfragen. Annehmen nimmt das Konto in die Beta auf, mit dem, was es bauen will, als Notiz. Ablehnen lässt es nach 30 Tagen erneut anfragen. In beiden Fällen erfährt die Person es im Posteingang.",
+    "list": "Offene Anfragen",
+    "empty": "Keine offenen Anfragen.",
+    "sentOn": "Gesendet am {{date}}",
+    "approve": "Annehmen",
+    "approving": "Wird angenommen …",
+    "approved": "{{name}} ist in der Beta. Wir haben es im Posteingang mitgeteilt.",
+    "reject": "Ablehnen",
+    "rejectTitle": "Anfrage von {{name}} ablehnen",
+    "rejectText": "In 30 Tagen kann die Person erneut anfragen. Sie bekommt einen Hinweis im Posteingang.",
+    "reason": "Grund (optional)",
+    "reasonHelp": "Die Person liest ihn genau so.",
+    "reasonPlaceholder": "Erzähl uns etwas mehr darüber, was der Bot machen soll …",
+    "rejectAction": "Ablehnen",
+    "rejected": "Anfrage von {{name}} abgelehnt. Wir haben es im Posteingang mitgeteilt."
+  },
+  "application": {
+    "subtitle": "Ihr Bot ist @{{username}}",
+    "states": {
+      "active": "Aktiv",
+      "suspended": "Gesperrt",
+      "betaRemoved": "Gesperrt: Eigentümer nicht mehr in der Beta",
+      "ownerBlocked": "Gesperrt: Konto des Eigentümers gestoppt",
+      "deleted": "Gelöscht"
+    },
+    "suspend": "Sperren",
+    "owner": "Eigentümer",
+    "botAccount": "Bot-Konto",
+    "installs": "Server",
+    "installsOf": "{{n}} von {{limit}}",
+    "created": "Erstellt",
+    "tokenUsed": "Token zuletzt benutzt",
+    "tokenCreated": "Token erstellt",
+    "never": "Nie",
+    "noToken": "Kein Token",
+    "intents": "Privilegierte Intents",
+    "intentNames": {
+      "guildMembers": "Servermitglieder",
+      "messageContent": "Nachrichteninhalt"
+    },
+    "noIntents": "Keine",
+    "compatId": "Anwendungs-ID",
+    "internalId": "Interne ID",
+    "ownerOutOfBeta": "Der Eigentümer ist nicht mehr in der Beta.",
+    "deleted": "Der Eigentümer hat sie am {{date}} gelöscht. Der Bot hat alle Server verlassen.",
+    "betaRemoved": "Gesperrt seit {{date}}: Der Eigentümer hat die Beta verlassen. Kommt er zurück, wird sie wieder aktiviert.",
+    "ownerBlocked": "Gesperrt seit {{date}}: Das Konto des Eigentümers ist ausgeschlossen, gesperrt oder wird gelöscht. Sie funktioniert wieder, sobald das endet.",
+    "suspendedSince": "Gesperrt seit {{date}}",
+    "noReason": "Kein Grund vermerkt",
+    "suspendedEffect": "Ihr Token funktioniert nicht und der Bot bleibt stumm auf seinen Servern. Der Eigentümer hat die Mitteilung erhalten.",
+    "openDecision": "Entscheidung ansehen",
+    "reactivate": "Wieder aktivieren",
+    "reactivateTitle": "{{name}} wieder aktivieren",
+    "reactivateText": "Die Entscheidung wird aufgehoben und der Eigentümer benachrichtigt. Derselbe Token funktioniert wieder.",
+    "reactivatePlaceholder": "Warum: Der Einspruch war berechtigt, es war ein Fehler …",
+    "liftedFromPage": "Auf der Seite der Anwendung aufgehoben",
+    "servers": "Wo sie ist",
+    "noServers": "Sie ist auf keinem Server.",
+    "installedBy": "Am {{date}} von {{name}} installiert",
+    "installedOn": "Am {{date}} installiert"
+  },
+  "account": {
+    "inBeta": "Bot-Beta",
+    "openApplication": "Anwendung öffnen",
+    "botNotice": "Dieses Konto ist der Bot einer Anwendung",
+    "ownedBy": "Gehört",
+    "rowDetail": "Auf {{servers}} Servern · erstellt am {{date}}",
+    "tab": "Anwendungen",
+    "empty": "Dieses Konto hat keine Anwendungen."
+  },
+  "report": {
+    "openApplication": "Anwendung öffnen",
+    "suspend": "Anwendung sperren",
+    "application": "Die Anwendung: {{name}}",
+    "noDescription": "Keine Beschreibung."
+  },
+  "audit": {
+    "actions": {
+      "bot_developer_add": "Hat zur Bot-Beta hinzugefügt",
+      "bot_developer_remove": "Hat aus der Bot-Beta entfernt",
+      "application_view": "Hat eine Anwendung angesehen",
+      "application_suspend": "Hat eine Anwendung gesperrt",
+      "application_unsuspend": "Hat eine Anwendung wieder aktiviert",
+      "bot_beta_request_approve": "Hat eine Bot-Beta-Anfrage angenommen",
+      "bot_beta_request_reject": "Hat eine Bot-Beta-Anfrage abgelehnt",
+      "application_verification_approve": "Hat eine Anwendung verifiziert",
+      "application_verification_reject": "Hat die Verifizierung einer Anwendung abgelehnt"
+    }
+  },
+  "verification": {
+    "tab": "Verifizierungen",
+    "intro": "Bots, die über 100 Server hinaus wollen, beantragt im Tab Verifizierung ihrer App. Prüfe, ob beide Seiten aufgehen und den Bot abdecken und ob jeder privilegierte Intent nötig ist. Annehmen lässt ihn auf bis zu 2.500 Server und gibt seinem Bot-Label ein Häkchen; Ablehnen lässt den Besitzer nachbessern und erneut fragen. In beiden Fällen erfährt er es im Posteingang.",
+    "list": "Offene Verifizierungen",
+    "empty": "Keine offenen Verifizierungen.",
+    "title": "Verifizierung",
+    "states": {
+      "pending": "Offen",
+      "verified": "Verifiziert",
+      "rejected": "Abgelehnt",
+      "none": "Nicht beantragt"
+    },
+    "askedOn": "Beantragt am {{date}}",
+    "verifiedOn": "Verifiziert am {{date}}",
+    "rejectedBy": "{{reason}} · {{date}} · {{name}}",
+    "servers": "Auf {{n}} von {{limit}} Servern",
+    "privacy": "Datenschutzerklärung",
+    "terms": "Nutzungsbedingungen",
+    "why": "Wofür er {{intent}} nutzt",
+    "noIntents": "Sie will keinen privilegierten Intent behalten.",
+    "approve": "Verifizieren",
+    "approving": "Wird verifiziert …",
+    "approved": "{{name}} ist verifiziert. Wir haben es dem Besitzer im Posteingang gesagt.",
+    "reject": "Ablehnen",
+    "rejectTitle": "Verifizierung von {{name}} ablehnen",
+    "rejectText": "Der Besitzer liest den Grund und deine Notiz und kann nach der Korrektur erneut fragen. Der Bot bleibt auf seinen Servern.",
+    "rejected": "Die Verifizierung von {{name}} wurde abgelehnt. Wir haben es dem Besitzer im Posteingang gesagt.",
+    "reason": "Grund",
+    "note": "Notiz für den Besitzer (optional)",
+    "notePlaceholder": "Die Datenschutzseite gibt 404 zurück …",
+    "noteHelp": "Der Besitzer liest sie genau so, wie du sie schreibst.",
+    "adminsOnly": "Nur Admins verifizieren Bots.",
+    "verifiedTag": "Verifiziert",
+    "intentsOnly": "Prüfung der Intents",
+    "intentsOnlyText": "Schon verifiziert. Er beantragt die Prüfung der Intents, die als neu markiert sind.",
+    "newIntent": "Neu",
+    "approveIntents": "Intents freigeben",
+    "approvedIntents": "Die Intents von {{name}} sind geprüft. Wir haben es dem Eigentümer in seinem Posteingang gesagt.",
+    "rejectedIntents": "Die Prüfung der Intents von {{name}} wurde abgelehnt. Wir haben es dem Eigentümer in seinem Posteingang gesagt.",
+    "reasons": {
+      "privacy_policy": {
+        "name": "Datenschutzerklärung",
+        "owner": "Fehlt, geht nicht auf oder deckt den Bot nicht ab."
+      },
+      "terms_of_service": {
+        "name": "Nutzungsbedingungen",
+        "owner": "Fehlen, gehen nicht auf oder decken den Bot nicht ab."
+      },
+      "intents_not_justified": {
+        "name": "Intents nicht begründet",
+        "owner": "Die Gründe erklären nicht, warum er seine privilegierten Intents braucht."
+      },
+      "unclear_purpose": {
+        "name": "Zweck unklar",
+        "owner": "Beschreibung und Antrag sagen nicht, was der Bot macht."
+      },
+      "rules": {
+        "name": "Gegen die Regeln",
+        "owner": "Der Bot oder seine Nutzung verstößt gegen die Regeln (bei Bedarf getrennt sperren)."
+      }
+    }
+  }
+}

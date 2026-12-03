@@ -1,0 +1,457 @@
+{
+  "status": {
+    "creating": "Creating",
+    "joining": "Joining"
+  },
+  "sidebar": {
+    "channels": "{{name}} channels",
+    "voice": {
+      "label": "{{name}}, voice channel",
+      "fullLabel": "{{name}}, voice channel, full",
+      "edit": "Edit {{name}}",
+      "invite": "Invite to {{name}}",
+      "openChat": "Open chat in {{name}}"
+    },
+    "channel": {
+      "unread": "Unread",
+      "mentions_one": "{{count}} mention",
+      "mentions_other": "{{count, number}} mentions",
+      "invite": "Invite to #{{name}}",
+      "edit": "Edit #{{name}}",
+      "ticket": {
+        "closed": "Closed ticket",
+        "handledByYou": "You’re handling it",
+        "handledBy": "Handled by {{name}}",
+        "handledBySomeone": "Handled by someone on the team"
+      }
+    },
+    "category": {
+      "edit": "Edit category {{name}}",
+      "createChannel": "Create channel in {{name}}"
+    },
+    "tier": {
+      "label": "Tier {{tier}}",
+      "labelUntil": "Tier {{tier}} until {{date}}"
+    },
+    "menu": {
+      "invite": "Invite people",
+      "upgrade": "Upgrade server",
+      "settings": "Server settings",
+      "createChannel": "Create channel",
+      "createCategory": "Create category",
+      "logOut": "Leave server",
+      "report": "Report server",
+      "stats": "Insights",
+      "nickname": "Change nickname",
+      "serverProfile": "Edit server profile"
+    },
+    "logOut": {
+      "title": "Leave {{name}}",
+      "text": "To come back, you’ll need someone to invite you again."
+    },
+    "pause": {
+      "paused": "Joins paused",
+      "byAlert": "Raid alert: joins paused",
+      "resume": "Resume"
+    }
+  },
+  "createServer": {
+    "title": "Create your server",
+    "description": "A place for your people. You can change everything later.",
+    "cropTitle": "Crop the icon",
+    "cropDescription": "Drag to frame it and zoom in on what you want to show.",
+    "guest": "To create a server, you need to claim your account: a server belongs to someone, and an unclaimed account only lives in this browser. You can join as many servers as you like without claiming it.",
+    "claim": "Claim my account",
+    "name": "Server name",
+    "nameTooShort": "Use at least two characters.",
+    "defaultName": "{{name}}’s server",
+    "defaultNameAnonymous": "Someone’s server",
+    "create": "Create server",
+    "joinWithInvite": "Join with an invite",
+    "back": "Back",
+    "startWith": "Start with",
+    "comesWith": "Comes with",
+    "channelsCreated": "Channels that will be created",
+    "templates": {
+      "blank": {
+        "title": "From scratch",
+        "text": "Just a #general"
+      },
+      "friends": {
+        "title": "Friends",
+        "text": "Hang out, play, and talk"
+      },
+      "study": {
+        "title": "Study group",
+        "text": "Notes, questions, and a study room"
+      },
+      "community": {
+        "title": "Community",
+        "text": "Announcements and chat"
+      }
+    },
+    "icon": {
+      "change": "Change the icon",
+      "upload": "Upload an icon",
+      "changeShort": "Change",
+      "icon": "Icon",
+      "remove": "Remove the icon",
+      "choose": "Choose the icon image",
+      "invalid": "That image won’t work. Use a PNG, JPEG, WebP, or GIF."
+    }
+  },
+  "join": {
+    "title": "Join a server",
+    "description": "Paste the invite link or code you were given.",
+    "code": "Invite link or code",
+    "hint": "The whole link works, or just the code at the end, like ab3k9xyz.",
+    "invalid": "That invite doesn’t work. It may have expired or run out of uses.",
+    "join": "Join"
+  },
+  "import": {
+    "entry": {
+      "title": "Import from Discord",
+      "text": "Your server’s channels, roles and permissions"
+    },
+    "title": "Bring your Discord server",
+    "description": "Paste the link to a template of your server. A new one is created with its channels, roles and permissions.",
+    "link": "Template link",
+    "hint": "In Discord: Server Settings › Server Template. Create it and copy its link.",
+    "whatComesOver": "Before anything is created, you’ll see what comes over and what doesn’t. Messages and members don’t: a template doesn’t carry them.",
+    "notALink": "That isn’t a Discord template link. It looks like this: discord.new/code.",
+    "seeWhatComesOver": "See what comes over",
+    "reading": "Reading the template",
+    "tooManyAttempts": "Too many tries in a row. Wait a few minutes and try again.",
+    "previewTitle": "Here’s what comes over",
+    "previewDescription": "From the “{{template}}” template. You can change everything later.",
+    "channels": "Channels",
+    "roles": "Roles",
+    "noChannels": "No channels: the server starts empty.",
+    "noRoles": "None besides @everyone, which comes over with its permissions.",
+    "rolesCreated": "Roles that will be created",
+    "private": "Private",
+    "review": "Check its permissions",
+    "administrator": "Administrator",
+    "nsfw": "Age-restricted",
+    "slowmode": "Slow mode",
+    "converted": {
+      "announcement": "was announcements",
+      "stage": "was a stage",
+      "forum": "was a forum",
+      "media": "was media"
+    },
+    "approximated_one": "In {{count}} channel, permissions end up a bit tighter than on Discord, never looser. It’s marked: check it once you’re in.",
+    "approximated_other": "In {{count, number}} channels, permissions end up a bit tighter than on Discord, never looser. They’re marked: check them once you’re in.",
+    "whatDoesNotComeOver": "What doesn’t come over",
+    "alwaysLeftOut": "Messages, members, emojis, stickers and bots: a Discord template doesn’t carry them. You can add the icon afterwards.",
+    "typesLeftOut_one": "{{count}} channel of a type Klang doesn’t have, like threads or directories:",
+    "typesLeftOut_other": "{{count, number}} channels of types Klang doesn’t have, like threads or directories:",
+    "channelsWithoutRoom_one": "{{count}} channel doesn’t fit: a new server has {{max}} at most. The last one on the list is left out:",
+    "channelsWithoutRoom_other": "{{count, number}} channels don’t fit: a new server has {{max}} at most. The last ones on the list are left out:",
+    "rolesWithoutRoom_one": "{{count}} role doesn’t fit: there are {{max}} at most. The lowest one is left out:",
+    "rolesWithoutRoom_other": "{{count, number}} roles don’t fit: there are {{max}} at most. The lowest ones are left out:",
+    "permissions": "Some Discord permissions don’t exist here (reading history, embedding links, threads, events and others), so they don’t come over.",
+    "people_one": "{{count}} permission given to a specific person: there’s nobody in the new server yet.",
+    "people_other": "{{count, number}} permissions given to specific people: there’s nobody in the new server yet.",
+    "andMore_one": "and {{count}} more",
+    "andMore_other": "and {{count, number}} more",
+    "level": "On Discord it required “{{level}}” to send messages. Here it starts with no level, so your community can join and talk as guests while it moves; raise it in Server settings › Safety whenever you like."
+  },
+  "errors": {
+    "create": {
+      "dailyLimitHours_one": "You’ve created five servers in a day, the maximum. You can create another in {{count}} hour.",
+      "dailyLimitHours_other": "You’ve created five servers in a day, the maximum. You can create another in {{count, number}} hours.",
+      "dailyLimitMinutes_one": "You’ve created five servers in a day, the maximum. You can create another in {{count}} minute.",
+      "dailyLimitMinutes_other": "You’ve created five servers in a day, the maximum. You can create another in {{count, number}} minutes.",
+      "tooManyServers": "You’re already in {{max}} servers, the maximum. Leave one to create another.",
+      "other": "Couldn’t create the server. Try again."
+    },
+    "connect": {
+      "tooManyServers": "You’re already in {{max}} servers, the maximum. Leave one to join this one.",
+      "banned": "You can’t join: you’ve been banned from this server.",
+      "tooManyAttempts": "Too many tries in a row. Wait a moment and try again."
+    }
+  },
+  "invite": {
+    "title": "Invite people to {{name}}",
+    "description": "Send it to your friends or share the link.",
+    "noFriends": "Once you have friends, you can invite them from here with one click. Until then, share the link.",
+    "searchLabel": "Search your friends and groups",
+    "searchPlaceholder": "Search friends",
+    "noResults": "No one by that name among your friends or groups.",
+    "friendsAndGroups": "Friends and groups",
+    "row": {
+      "alreadyIn": "Already in the server",
+      "group_one": "Group, {{count}} person",
+      "group_other": "Group, {{count}} people",
+      "sent": "Sent",
+      "inviteUser": "Invite {{name}}",
+      "sending": "Sending",
+      "invite": "Invite"
+    },
+    "sending": {
+      "tooManyInARow": "You’ve sent a lot in a row. Wait a bit.",
+      "noLongerAllowed": "You can no longer invite people to this server.",
+      "error": "Couldn’t send it."
+    },
+    "shareLink": "Or share the link",
+    "overview": {
+      "expiresUnlimited": "Expires in {{duration}}, no limit on uses.",
+      "expiresWithUses_one": "Expires in {{duration}}, good for {{count}} use.",
+      "expiresWithUses_other": "Expires in {{duration}}, good for {{count, number}} uses.",
+      "neverExpiresUnlimited": "Never expires, no limit on uses.",
+      "neverExpiresWithUses_one": "Never expires, good for {{count}} use.",
+      "neverExpiresWithUses_other": "Never expires, good for {{count, number}} uses.",
+      "custom": "It’s the server’s link: never expires, no limit on uses."
+    },
+    "keepAsIs": "Keep it like this",
+    "change": "Change",
+    "createAnother": "Create one that expires or has a limit",
+    "useCustom": "Use the server’s link",
+    "creatingLink": "Creating the link…",
+    "link": "Invite link",
+    "error": "Couldn’t create the link. You might not have permission to invite people here.",
+    "tooManyError": "Too many links have been created in this server just now. Try again in a few minutes.",
+    "expiresAfter": "Expires after",
+    "expiry": {
+      "thirtyMinutes": "30 minutes",
+      "oneHour": "1 hour",
+      "sixHours": "6 hours",
+      "oneDay": "1 day",
+      "sevenDays": "7 days",
+      "never": "Never"
+    },
+    "uses": "Max uses",
+    "unlimited": "No limit",
+    "usesCount_one": "{{count}} use",
+    "usesCount_other": "{{count, number}} uses",
+    "createWithThis": "Create a link with these settings",
+    "titleVoice": "Invite to {{channel}}",
+    "descriptionVoice": "Whoever accepts will join the {{channel}} voice channel in {{name}}.",
+    "pause": "Joins are paused. {{until}} Anyone using an invite won’t be able to join until then."
+  },
+  "card": {
+    "labelMine": "You sent an invite to a server",
+    "labelOthers": "You’ve been invited to join a server",
+    "loading": "Loading the invite",
+    "invalid": "Invalid invite",
+    "notLoaded": "Invite not loaded",
+    "loadFailed": "Couldn’t load it",
+    "expiredMine": "It expired or was revoked. Create a new one.",
+    "expiredOthers": "It expired or was revoked. Ask for another.",
+    "checkConnection": "Check your connection.",
+    "inviteTo": "Invite to {{name}}",
+    "online_one": "{{count, number}} online",
+    "online_other": "{{count, number}} online",
+    "members_one": "{{count, number}} member",
+    "members_other": "{{count, number}} members",
+    "joinedGoTo": "Joined: go to {{name}}",
+    "joined": "Joined",
+    "joining": "Joining",
+    "join": "Join",
+    "labelFrom": "{{name}} invited you to join a server",
+    "voice": {
+      "labelMine": "You sent an invite to a voice channel",
+      "labelOthers": "You’ve been invited to a voice channel",
+      "labelFrom": "{{name}} invited you to a voice channel",
+      "privateChannel": "A voice channel",
+      "inside_one": "{{count, number}} person in",
+      "inside_other": "{{count, number}} people in",
+      "inviteTo": "Invite to {{channel}} in {{name}}",
+      "joinServer": "Join {{channel}}",
+      "youAreIn": "You’re in"
+    }
+  },
+  "createChannel": {
+    "channelTitle": "Create channel",
+    "categoryTitle": "Create category",
+    "type": "Type",
+    "text": "Text",
+    "textDetail": "Messages, photos, files, and mentions",
+    "voice": "Voice",
+    "voiceDetail": "Talk, share your screen, and chat on the side",
+    "categoryName": "Category name",
+    "channelName": "Channel name",
+    "categoryExample": "projects",
+    "channelExample": "new-channel",
+    "nameHint": "No spaces or capital letters. Hyphens are added automatically.",
+    "inCategory": "In",
+    "noCategory": "No category",
+    "error": "Couldn’t create it. Check the name and try again."
+  },
+  "members": {
+    "panel": "Server members",
+    "loading": "Loading members…",
+    "online": "Online",
+    "offline": "Offline",
+    "owner": "Server owner",
+    "options": "Options for {{name}}",
+    "kick": {
+      "action": "Kick",
+      "title": "Kick {{name}}",
+      "error": "Couldn’t kick them. They might have a role equal to or higher than yours.",
+      "text": "They’ll be removed from the server, but they can come back if someone invites them again."
+    },
+    "ban": {
+      "action": "Ban",
+      "title": "Ban {{name}}",
+      "error": "Couldn’t ban them. They might have a role equal to or higher than yours.",
+      "text": "They’ll be removed from the server and won’t be able to come back, not even with a new invite, until someone revokes their ban in the settings."
+    },
+    "timedOut": "Timed out until {{time}}"
+  },
+  "sort": {
+    "name": {
+      "category": "the {{name}} category",
+      "channel": "#{{name}}",
+      "end": "the end",
+      "role": "the role"
+    },
+    "move": "Move {{name}}",
+    "moveCategory": "Move the {{name}} category",
+    "announcement": {
+      "pickedUp": "You picked up {{name}}.",
+      "over": "{{name}} is over {{destination}}.",
+      "overNothing": "{{name}} is no longer over a drop area.",
+      "droppedOver": "You dropped {{name}} over {{destination}}.",
+      "dropped": "You dropped {{name}}.",
+      "canceled": "Canceled. {{name}} went back to where it was."
+    },
+    "instructions": {
+      "list": "To move it, press Space, use the arrow keys to move it into place, and press Space again to drop it. Press Escape to cancel.",
+      "tree": "To move it, press Space. Use the up and down arrow keys to choose a position; at the edge of a category, use the left and right arrow keys to place it outside or inside. Space drops it and Escape cancels."
+    },
+    "target": {
+      "atEnd": "{{name}} will go at the end.",
+      "before": "{{name}} will go before {{destination}}.",
+      "insideAtEnd": "{{name}} will go inside {{category}}, at the end.",
+      "insideBefore": "{{name}} will go inside {{category}}, before {{destination}}.",
+      "outsideAtEnd": "{{name}} will go outside any category, at the end.",
+      "outsideBefore": "{{name}} will go outside any category, before {{destination}}.",
+      "hintLeaveOutside": "Left arrow to leave it outside.",
+      "hintPutInside": "Right arrow to put it in the category."
+    },
+    "chip": {
+      "noCategory": "No category",
+      "in": "In {{category}}"
+    }
+  },
+  "channel": {
+    "back": "Back to channels",
+    "hideMembers": "Hide member list",
+    "showMembers": "Show member list",
+    "messageIn": "Message #{{name}}",
+    "messageInVoice": "Message {{name}}",
+    "searchIn": "Search {{name}}",
+    "joinVoice": "Join voice",
+    "welcome": "Welcome to #{{name}}",
+    "welcomeVoice": "Welcome to {{name}}",
+    "beginning": "This is the beginning of the #{{name}} channel.",
+    "beginningVoice": "This is the beginning of the {{name}} chat. What you write here stays, even when no one’s in voice.",
+    "someone": "Someone",
+    "notifiesEveryone": "Notifies everyone in the server",
+    "nothingToRead": {
+      "title": "There’s nothing here you can read",
+      "text": "This server has no text channels open to you. If you think that’s a mistake, ask whoever runs it."
+    }
+  },
+  "invitePage": {
+    "signedOut": {
+      "description": "Jump in now and you’ll join in the same step. If you want to keep the account later, claim it and you won’t lose a thing.",
+      "haveAccount": "Already have an account? <anchor>Log in</anchor> and you’ll come back to this invite.",
+      "continueAndJoin": "Continue as a guest and join",
+      "logInFailed": "Couldn’t log in. Try again.",
+      "error": "Couldn’t join. The invite may have expired.",
+      "logIn": "Log in with my account"
+    },
+    "checking": "Checking where it leads…",
+    "invalid": {
+      "title": "This invite doesn’t work",
+      "text": "It may have expired, run out of uses, or been revoked. Ask whoever sent it for a new link.",
+      "goToMessages": "Go to my messages",
+      "goToKlang": "Go to Klang"
+    },
+    "youAreInvited": "You’ve been invited to join",
+    "accept": "Accept invite",
+    "invitesYou": "<name>{{name}}</name> invited you to join",
+    "goToServer": "Go to server",
+    "app": {
+      "label": "Open in the desktop app",
+      "question": "Have Klang on your computer?",
+      "opening": "Opening the invite in the app. If nothing happens, carry on here.",
+      "open": "Open in app",
+      "continue": "Continue in browser"
+    },
+    "voice": {
+      "leadsTo": "Takes you to the voice channel",
+      "join": "Join voice channel",
+      "accept": "Accept and join voice"
+    },
+    "raids": {
+      "pause": "This server has paused joins. You can join in {{timeLeft}}.",
+      "pauseIndefinite": "This server has paused joins for now. Try again later.",
+      "accountAge": "This server requires accounts at least {{accountAge}} old, so a new guest account couldn’t join yet. If you already have an account, log in."
+    }
+  },
+  "preview": {
+    "title": "Join {{name}} on Klang",
+    "description": "You’ve been invited to {{name}}: {{members}}, {{online}}.",
+    "online_one": "{{count, number}} online",
+    "online_other": "{{count, number}} online",
+    "members_one": "{{count, number}} member",
+    "members_other": "{{count, number}} members",
+    "titleVoice": "Join {{channel}} in {{name}} on Klang",
+    "descriptionVoice": "You’ve been invited to the {{channel}} voice channel in {{name}}: {{members}}, {{online}}."
+  },
+  "timeout": {
+    "timeout": "Time out",
+    "howLong": "For how long",
+    "remove": "Remove timeout",
+    "done": "You timed out {{name}} for {{duration}}.",
+    "removed": "You removed {{name}}’s timeout.",
+    "error": "Couldn’t time them out. Try again.",
+    "timedOutNotice": "You’ve been timed out in {{server}} for {{duration}}. You can read, but you can’t send messages, react or join voice.",
+    "releasedNotice": "Your timeout in {{server}} has been removed."
+  },
+  "nickname": {
+    "titleOwn": "Change nickname",
+    "titleOther": "Change {{name}}’s nickname",
+    "descriptionOwn": "Only shown in {{server}}. Everywhere else you keep your name.",
+    "descriptionOther": "Only shown in {{server}}. Outside it, their name stays the same.",
+    "label": "Nickname",
+    "helpOwn": "Leave it empty to show up as {{name}}.",
+    "helpOther": "Leave it empty for them to show up as {{name}}.",
+    "preview": "Preview",
+    "remove": "Remove nickname",
+    "tooLong": "{{max}} characters at most.",
+    "oneLine": "A nickname goes on one line and needs something visible.",
+    "locked": "This server doesn’t allow that nickname (rule “{{rule}}”). Try another one.",
+    "noPermission": "You can’t change this nickname anymore: your permission was removed or the hierarchy changed."
+  },
+  "serverProfile": {
+    "title": "Edit server profile",
+    "description": "How you look in {{server}}. Everywhere else, your usual profile.",
+    "avatar": "Avatar",
+    "banner": "Banner",
+    "changeAvatar": "Change avatar",
+    "addBanner": "Add a banner",
+    "changeBanner": "Change banner",
+    "useGlobal": "Use my usual one",
+    "uploading": "Uploading…",
+    "removing": "Removing…",
+    "formats": "PNG, JPEG or WebP, up to {{size}}.",
+    "formatsWithAnimated": "PNG, JPEG, WebP or animated GIF, up to {{size}}.",
+    "animatedIsPaid": "Animated avatars and banners are for Plus and Pro.",
+    "animatedUpsell": "Animated avatars and banners come with Plus or Pro.",
+    "seePlans": "See plans",
+    "guestBanner": "With a registered account you can set a banner here too.",
+    "bio": "Bio",
+    "bioHint": "Leave it empty to show your usual bio.",
+    "preview": "In {{server}}",
+    "elsewhere": "Everywhere else, your usual profile",
+    "saved": "Saved"
+  },
+  "raids": {
+    "notice": "Raid alert in {{server}}: joins paused for {{pause}}."
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "report": {
+    "title": {
+      "message": "Signaler le message",
+      "user": "Signaler cette personne",
+      "guild": "Signaler le serveur",
+      "application": "Signaler ce bot"
+    },
+    "thanks": "Merci. L’équipe va examiner votre signalement et nous vous informerons de la décision. Personne d’autre ne sait que vous l’avez signalé.",
+    "youBlocked": "Vous avez bloqué <strong>{{name}}</strong> : cette personne ne peut plus vous écrire.",
+    "done": "Terminé",
+    "whatsGoingOn": "Que se passe-t-il ?",
+    "anythingElse": "Autre chose (facultatif)",
+    "anythingElsePlaceholder": "Tout ce qui peut aider l’équipe à comprendre.",
+    "alsoBlock": "Bloquer aussi <strong>{{name}}</strong>",
+    "blockExplanation": "Cette personne ne pourra plus vous écrire ni vous envoyer de demandes. Elle n’en sera pas avertie.",
+    "failed": "Impossible d’envoyer le signalement.",
+    "send": "Envoyer le signalement"
+  },
+  "reasons": {
+    "child_safety": "Abus ou exploitation de mineurs",
+    "illegal": "Contenu illégal",
+    "self_harm": "Automutilation ou suicide",
+    "harassment": "Harcèlement ou menaces",
+    "spam": "Spam ou arnaque",
+    "other": "Autre chose"
+  },
+  "sanctions": {
+    "warning": "Avertissement",
+    "suspension": "Suspension temporaire",
+    "ban": "Bannissement de la plateforme",
+    "guild_suspension": "Suspension du serveur"
+  },
+  "sanction": {
+    "banned": "Votre compte a été banni",
+    "suspended": "Votre compte est suspendu",
+    "when": "{{type}} · {{from}}",
+    "whenAndUntil": "{{type}} · {{from}} · jusqu’au {{until}}",
+    "reason": "Le motif",
+    "canComeBack": "Vous pouvez revenir",
+    "noLongerInEffect": "La sanction de votre compte n’est plus en vigueur.",
+    "connect": "Se connecter",
+    "logOut": "Se déconnecter"
+  },
+  "appeal": {
+    "appealed": "Vous avez fait appel de cette décision. L’équipe va l’examiner et nous vous informerons ici.",
+    "form": "Faire appel",
+    "question": "Vous pensez qu’il s’agit d’une erreur ? Vous pouvez faire appel une fois.",
+    "placeholder": "Expliquez-nous pourquoi.",
+    "failed": "Impossible d’envoyer l’appel.",
+    "send": "Envoyer l’appel"
+  },
+  "notice": {
+    "official": "Avertissement officiel de l’équipe",
+    "officialOneOf_one": "Avertissement officiel de l’équipe · 1 sur {{count}}",
+    "officialOneOf_many": "Avertissement officiel de l’équipe · 1 sur {{count}}",
+    "officialOneOf_other": "Avertissement officiel de l’équipe · 1 sur {{count}}",
+    "title": "Vous avez reçu un avertissement",
+    "reason": "Motif",
+    "onRecord": "Il reste inscrit dans l’historique de votre compte.",
+    "ifItHappensAgain": "Si cela se reproduit, votre compte peut être <strong>suspendu ou banni</strong> de la plateforme.",
+    "cannotAppeal": "Les avertissements ne peuvent pas faire l’objet d’un appel.",
+    "read": "J’ai lu l’avertissement et je comprends ce qui se passera en cas de récidive.",
+    "failed": "Impossible de confirmer. Réessayez."
+  }
+}

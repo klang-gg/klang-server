@@ -1,0 +1,114 @@
+{
+  "documentTitle": "Klang · Painel da equipe",
+  "brand": {
+    "title": "Painel da equipe",
+    "subtitle": "Moderação da plataforma"
+  },
+  "nav": {
+    "label": "Seções",
+    "overview": "Visão geral",
+    "reports": "Denúncias",
+    "users": "Usuários",
+    "servers": "Servidores",
+    "administration": "Administração",
+    "business": "Negócio",
+    "subscriptions": "Assinaturas",
+    "overture": "Overture Pass",
+    "games": "Jogos",
+    "staff": "Equipe",
+    "auditLog": "Registro de auditoria da equipe",
+    "beta": "Beta fechado",
+    "developers": "Desenvolvedores (beta)",
+    "conversation": "Conversa",
+    "application": "Aplicativo",
+    "openMenu": "Abrir o menu",
+    "menu": "Menu do painel",
+    "openReports": "Denúncias abertas: {{n}}",
+    "banners": "Banner global"
+  },
+  "roles": {
+    "admin": "Administrador",
+    "moderator": "Moderador"
+  },
+  "plans": {
+    "free": "Grátis",
+    "plus": "Plus",
+    "pro": "Pro"
+  },
+  "tier": "Tier {{n}}",
+  "signOut": "Sair",
+  "language": "Idioma",
+  "notStaff": {
+    "title": "Isto é só para a equipe",
+    "text": "Sua conta não tem nenhum cargo na equipe da plataforma.",
+    "otherAccount": "Entrar com outra conta"
+  },
+  "reauth": {
+    "title": "Entre de novo",
+    "text": "Esta sessão foi aberta sem o seu código de verificação em duas etapas. Entre de novo e digite-o para usar o painel.",
+    "signIn": "Entrar de novo"
+  },
+  "overview": {
+    "description": "Como a plataforma está agora.",
+    "refresh": "Atualizar",
+    "openReports": "Denúncias abertas",
+    "onlineNow": "Online agora",
+    "onlineDetail": "Com o app aberto",
+    "inVoiceNow": "Em voz agora",
+    "inVoiceDetail": "Em canais e chamadas",
+    "activeSanctions": "Sanções em vigor",
+    "usersDetail": "{{registered}} registrados · {{today}} novos hoje",
+    "messages": "Mensagens",
+    "messagesDetail": "Últimas 24 horas",
+    "toHandle": "Para resolver",
+    "openQueue": "Abrir a fila",
+    "nothingPending": "Nada pendente.",
+    "seeAll": "Ver tudo",
+    "nobodyOnline": "Ninguém está online."
+  },
+  "presence": {
+    "online": "Online",
+    "idle": "Ausente",
+    "dnd": "Não perturbe",
+    "invisible": "Online, invisível",
+    "offline": "Offline",
+    "inVoice": "em voz"
+  },
+  "time": {
+    "justNow": "agora mesmo",
+    "hoursLeft_one": "falta {{count, number}} h",
+    "hoursLeft_many": "faltam {{count, number}} h",
+    "hoursLeft_other": "faltam {{count, number}} h",
+    "minutesLeft_one": "falta {{count, number}} min",
+    "minutesLeft_many": "faltam {{count, number}} min",
+    "minutesLeft_other": "faltam {{count, number}} min"
+  },
+  "members_one": "{{count, number}} membro",
+  "members_many": "{{count, number}} membros",
+  "members_other": "{{count, number}} membros",
+  "quoted": "“{{text}}”",
+  "close": "Fechar",
+  "characterCount_one": "{{written}} de {{count, number}} caractere",
+  "characterCount_many": "{{written}} de {{count, number}} caracteres",
+  "characterCount_other": "{{written}} de {{count, number}} caracteres",
+  "loading": "Carregando…",
+  "loadFailed": "Não foi possível carregar isto.",
+  "loadMore": "Carregar mais",
+  "deletedUser": "Usuário excluído",
+  "back": "Voltar",
+  "cancel": "Cancelar",
+  "add": "Adicionar",
+  "remove": "Remover",
+  "lift": "Retirar",
+  "investigate": "Investigar",
+  "empty": "Vazio.",
+  "nothing": "Nada.",
+  "yes": "Sim",
+  "no": "Não",
+  "id": "ID",
+  "renderFailed": {
+    "title": "Não foi possível mostrar esta tela",
+    "text": "Uma parte não pôde ser exibida. Tente de novo e, se continuar acontecendo, recarregue o painel.",
+    "retry": "Tentar de novo"
+  }
+}

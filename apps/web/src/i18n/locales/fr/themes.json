@@ -1,0 +1,189 @@
+{
+  "appearance": {
+    "ours": {
+      "midnight": "Minuit",
+      "oled": "Noir pur",
+      "sakura": "Sakura",
+      "forest": "Forêt",
+      "ember": "Braise",
+      "high-contrast": "Contraste élevé",
+      "sand": "Sable",
+      "mist": "Brume",
+      "overture": "Overture",
+      "overture-dawn": "Overture · Aube",
+      "overture-velvet": "Overture · Velours"
+    },
+    "yours": "Vos thèmes",
+    "browse": "Explorer les thèmes",
+    "create": "Créer un thème",
+    "withPlus": "Avec Plus ou Pro",
+    "published_zero": "Publié",
+    "published_one": "Publié, {{count}} installation",
+    "published_many": "Publié, {{count, number}} installations",
+    "published_other": "Publié, {{count, number}} installations",
+    "private": "Rien qu’à vous",
+    "from": "Par {{name}}",
+    "full_one": "Vous avez {{count}} thème, autant que votre forfait le permet. Supprimez-le pour en créer un autre.",
+    "full_many": "Vous avez {{count, number}} thèmes, autant que votre forfait le permet. Supprimez-en un pour en créer un autre.",
+    "full_other": "Vous avez {{count, number}} thèmes, autant que votre forfait le permet. Supprimez-en un pour en créer un autre.",
+    "noPlan": "Vos thèmes continuent de fonctionner. Pour les modifier ou en créer d’autres, repassez à Plus ou Pro.",
+    "whatIsPaid": "Créer des thèmes avec vos couleurs, un dégradé ou une image de fond fait partie de Plus et Pro. Installer ceux que les gens partagent est gratuit.",
+    "actions": {
+      "menu": "Options de {{name}}",
+      "edit": "Modifier",
+      "duplicate": "Dupliquer",
+      "publish": "Publier",
+      "unpublish": "Retirer la publication",
+      "copyLink": "Copier le lien",
+      "delete": "Supprimer",
+      "remove": "Retirer de vos thèmes"
+    },
+    "accent": {
+      "title": "Couleur d’accent",
+      "hint": "Celle de l’action principale, du focus et de ce qui vous réclame. Elle passe par-dessus n’importe quel thème.",
+      "fromTheme": "Celle du thème",
+      "swatch": "Accent {{color}}",
+      "other": "Autre couleur"
+    },
+    "fontSize": {
+      "title": "Taille du texte",
+      "small": "Plus petit",
+      "tooBig": "Plus grand",
+      "example": "Voici comment se lisent les messages à cette taille."
+    },
+    "corners": {
+      "title": "Coins",
+      "square": "Droits",
+      "round": "Arrondis"
+    },
+    "reset": {
+      "button": "Revenir à l’apparence de Klang",
+      "hint": "Retire le thème, votre accent, la taille du texte et les coins. Si un thème rend l’app illisible, ouvrez Klang avec <code>?theme=default</code> à la fin de l’adresse."
+    },
+    "delete": {
+      "title": "Supprimer « {{name}} »",
+      "confirm": "Supprimer le thème",
+      "text": "Il est supprimé définitivement.",
+      "textPublished_one": "Il est supprimé définitivement et pour tout le monde : la personne qui l’a installé revient au thème de Klang.",
+      "textPublished_many": "Il est supprimé définitivement et pour tout le monde : les {{count, number}} personnes qui l’ont installé reviennent au thème de Klang.",
+      "textPublished_other": "Il est supprimé définitivement et pour tout le monde : les {{count, number}} personnes qui l’ont installé reviennent au thème de Klang."
+    },
+    "overture": "Thèmes Overture",
+    "overtureText": "Réservés aux membres de l’Overture Pass."
+  },
+  "editor": {
+    "defaultName": "Mon thème",
+    "copy": "{{name}} (copie)",
+    "back": "Revenir à Apparence",
+    "createTitle": "Créer un thème",
+    "editTitle": "Modifier « {{name}} »",
+    "name": "Nom",
+    "from": "Partir de",
+    "groups": {
+      "backgrounds": "Fonds",
+      "text": "Texte",
+      "accent": "Accent",
+      "states": "États",
+      "borders": "Bordures"
+    },
+    "derive": "Ajuster le reste automatiquement",
+    "colors": {
+      "surfaceGround": "Cadre",
+      "surfaceBase": "Panneau",
+      "surfaceRaised": "Cartes et zone de saisie",
+      "surfaceOverlay": "Menus et boîtes de dialogue",
+      "surfaceHover": "Au survol",
+      "surfaceSelected": "Sélectionné",
+      "textPrimary": "Texte principal",
+      "textSecondary": "Texte secondaire",
+      "textMuted": "Texte atténué",
+      "accent": "Accent",
+      "accentHover": "Accent au survol",
+      "accentText": "Texte couleur d’accent",
+      "accentSoft": "Mentions",
+      "onAccent": "Texte sur l’accent",
+      "online": "En ligne",
+      "idle": "Absent",
+      "dnd": "Ne pas déranger",
+      "danger": "Danger",
+      "dangerText": "Texte d’erreur",
+      "success": "Réussi",
+      "warning": "Avertissement",
+      "border": "Séparateurs",
+      "borderStrong": "Contour des champs"
+    },
+    "code": "Code de {{color}}",
+    "opacity": "Opacité des séparateurs",
+    "gradient": {
+      "title": "Dégradé",
+      "hint": "Dans le cadre, derrière la barre des serveurs et la liste, à la place de la couleur unie.",
+      "angle": "Angle",
+      "color": "Couleur {{n}}",
+      "remove": "Retirer cette couleur",
+      "add": "Ajouter une couleur"
+    },
+    "background": {
+      "title": "Image de fond",
+      "hint": "Dans le cadre, sous un voile de sa couleur pour que les textes restent lisibles. PNG, JPEG ou WebP jusqu’à {{size}}.",
+      "upload": "Envoyer une image",
+      "change": "Changer",
+      "uploading": "Envoi…",
+      "remove": "Retirer",
+      "visibility": "Visibilité",
+      "blur": "Flou",
+      "tooMuch": "Avec autant d’image, les textes du cadre peuvent être difficiles à lire.",
+      "invalid": "Utilisez une image PNG, JPEG ou WebP.",
+      "tooBig": "L’image dépasse {{size}}.",
+      "uploadFailed": "Impossible d’envoyer l’image. Réessayez."
+    },
+    "preview": "Aperçu",
+    "previewHint": "Toute l’app porte le thème pendant que vous le modifiez. Si vous partez sans enregistrer, le précédent revient.",
+    "contrast": {
+      "title": "Lisibilité",
+      "good": "Tout se lit bien.",
+      "unreadable": "Le texte principal ne se lit pas sur le panneau, le cadre ou le dégradé. Augmentez le contraste pour pouvoir l’enregistrer.",
+      "pair": "{{foreground}} sur {{background}} : {{ratio}}:1, il faut {{min}}:1",
+      "more_one": "Et {{count}} de plus.",
+      "more_many": "Et {{count, number}} de plus.",
+      "more_other": "Et {{count, number}} de plus."
+    },
+    "create": "Créer le thème",
+    "save": "Enregistrer"
+  },
+  "gallery": {
+    "title": "Explorer les thèmes",
+    "description": "Ceux que les gens publient. Essayez-les avant de les installer.",
+    "empty": "Personne n’a encore publié de thème. Le premier pourrait être le vôtre.",
+    "more": "Voir plus",
+    "byAndCount_zero": "Par {{name}}",
+    "byAndCount_one": "Par {{name}}, {{count}} installation",
+    "byAndCount_many": "Par {{name}}, {{count, number}} installations",
+    "byAndCount_other": "Par {{name}}, {{count, number}} installations"
+  },
+  "shared": {
+    "title": "Thème",
+    "notFound": "Ce thème n’existe pas ou n’est plus partagé.",
+    "from": "Par {{name}}",
+    "trying": "Vous l’essayez dans toute l’app. Le vôtre revient quand vous fermez.",
+    "installs_zero": "Personne ne l’a encore installé.",
+    "installs_one": "{{installs}} personne l’a installé.",
+    "installs_many": "{{installs}} personnes l’ont installé.",
+    "installs_other": "{{installs}} personnes l’ont installé.",
+    "test": "Essayer",
+    "stopTrying": "Arrêter l’essai",
+    "copy": "Copier le lien",
+    "copied": "Lien copié",
+    "remove": "Retirer",
+    "inUse": "Utilisé",
+    "use": "Utiliser",
+    "installAndUse": "Installer et utiliser"
+  },
+  "card": {
+    "sharedWithYou": "On vous a partagé un thème",
+    "youShared": "Vous avez partagé un thème",
+    "view": "Voir le thème",
+    "label": "Thème {{name}}",
+    "loading": "Chargement du thème",
+    "unavailable": "Thème indisponible"
+  }
+}

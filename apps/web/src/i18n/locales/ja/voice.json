@@ -1,0 +1,232 @@
+{
+  "room": {
+    "activeFor": "{{duration}}前から通話中",
+    "inChannel": "{{channel}}に参加中"
+  },
+  "volume": {
+    "from": "{{name}}の音量",
+    "percentage": "{{value}}%",
+    "resetTo100": "ダブルクリックで100%に戻す"
+  },
+  "participant": {
+    "encrypting": "暗号化中…：この人の鍵がまだ届いていません",
+    "viewProfileAndOptions": "{{name}}：プロフィールを表示（右クリックでオプション）",
+    "mutedForYou": "自分だけミュート中",
+    "deafenedByModerator": "モデレーターがスピーカーミュート中",
+    "deafened": "スピーカーミュート中",
+    "mutedByModerator": "モデレーターがミュート中",
+    "muted": "ミュート中",
+    "viewProfile": "プロフィールを表示",
+    "unmuteForMe": "ミュートを解除",
+    "muteForMe": "自分だけミュート",
+    "watchScreenOf": "{{name}}の画面を表示",
+    "live": "ライブ"
+  },
+  "moderation": {
+    "title": "モデレーション",
+    "serverUnmute": "サーバーミュートを解除",
+    "mute": "サーバーミュート",
+    "serverUndeafen": "サーバースピーカーミュートを解除",
+    "deafen": "サーバースピーカーミュート",
+    "moveTo": "移動先",
+    "disconnect": "ボイスから切断",
+    "dragHint": "ドラッグして別のボイスチャンネルに移動することもできます。"
+  },
+  "sidebar": {
+    "reload": "再読み込み",
+    "connection": {
+      "connecting": "接続中…",
+      "reconnecting": "再接続中…",
+      "connected": "ボイス接続済み"
+    },
+    "dismiss": "お知らせを閉じる",
+    "audioPaused": "再読み込みしたため、ブラウザが音声を一時停止しました。",
+    "enableAudio": "音声をオンにする",
+    "voiceChannel": "ボイスチャンネル",
+    "callWith": "{{name}}と通話中",
+    "logOut": "ボイスから退出"
+  },
+  "buttons": {
+    "mutedByModerator": "モデレーターにミュートされています",
+    "unmute": "マイクのミュートを解除",
+    "mute": "マイクをミュート",
+    "deafenedByModerator": "モデレーターにスピーカーミュートされています",
+    "unmuteForMe": "スピーカーミュートを解除",
+    "deafen": "スピーカーミュート",
+    "pushToTalkOn": "プッシュトゥトークがオン",
+    "noiseSuppression": {
+      "enabled": "ノイズ抑制オン",
+      "off": "ノイズ抑制オフ"
+    },
+    "cameraOff": "カメラをオフにする",
+    "cameraOn": "カメラをオンにする",
+    "stopSharing": "画面共有を停止",
+    "screenShare": "画面共有"
+  },
+  "quality": {
+    "title": "画面共有の画質",
+    "inUse": "使用中",
+    "needsUpgrade": "アップグレードが必要",
+    "name": "{{height}}p・{{fps}}fps"
+  },
+  "viewer": {
+    "enableAudio": "画面の音声をオンにする",
+    "mute": "画面の音声をミュート",
+    "volume": "画面の音量",
+    "screenOf": "{{name}}の画面",
+    "live": "ライブ",
+    "expand": "拡大",
+    "minimize": "最小化",
+    "openChat": "チャットを開く",
+    "closeChat": "チャットを閉じる",
+    "chatFullView": "チャットを全画面で開く",
+    "chatOf": "{{name}}のチャット",
+    "chatWidth": "チャットの幅を変更",
+    "backToPage": "ページに戻す",
+    "pictureInPicture": "フローティングウィンドウ",
+    "exitFullScreen": "全画面表示を終了",
+    "fullScreen": "全画面表示",
+    "close": "画面を閉じる",
+    "connecting": "画面に接続中…"
+  },
+  "call": {
+    "join": "通話に参加",
+    "call": "通話",
+    "joinWithVideo": "ビデオで参加",
+    "videoCall": "ビデオ通話"
+  },
+  "chip": {
+    "encrypting": "暗号化中…",
+    "you": "{{name}}（自分）",
+    "screenOf": "{{name}}の画面",
+    "calling": "{{name}}、呼び出し中",
+    "nameCalling": "{{name}} · 呼び出し中…",
+    "sharing": "{{name}}が画面を共有しています",
+    "watchScreen": "画面を表示",
+    "loading": "画面を読み込み中…",
+    "expand": "拡大",
+    "expandLabel": "拡大：{{label}}"
+  },
+  "panel": {
+    "title": "通話",
+    "showEveryone": "全員を表示",
+    "exitFullScreen": "全画面表示を終了",
+    "fullScreen": "全画面表示",
+    "callAgain": "もう一度かける",
+    "hangUp": "通話を終了",
+    "join": "参加",
+    "withVideo": "ビデオで参加",
+    "resize": "通話エリアの高さを変更"
+  },
+  "incoming": {
+    "someone": "誰か",
+    "callFrom": "{{name}}からの着信",
+    "callingGroup": "{{name}}がグループに発信しています",
+    "callingYou": "着信中",
+    "decline": "拒否",
+    "acceptWithVideo": "ビデオで応答",
+    "accept": "応答"
+  },
+  "row": {
+    "someone": "誰か",
+    "ongoing": "<who>{{name}}</who>が通話を開始しました。",
+    "noAnswer": "発信しましたが、応答はありませんでした。",
+    "missed": "<who>{{name}}</who>からの不在着信。",
+    "ended": "<who>{{name}}</who>が通話を開始しました（通話時間：{{duration}}）。",
+    "join": "参加"
+  },
+  "duration": {
+    "fewSeconds": "数秒",
+    "minutes_other": "{{count, number}}分",
+    "hours_other": "{{count, number}}時間"
+  },
+  "notices": {
+    "browserWithoutEncryption": "Klang の通話はエンドツーエンドで暗号化されていますが、このブラウザーは対応していません。ブラウザーを更新するか、デスクトップアプリから参加してください。",
+    "micSwitchFailed": "マイクを切り替えられませんでした。",
+    "listenOnly": "マイクにアクセスできません。参加はしていますが、聞くことしかできません。",
+    "disconnected": "ボイスから切断されました。",
+    "connectFailed": "ボイスに接続できませんでした。もう一度お試しください。",
+    "connectionLost": "ボイスの接続が切れました。",
+    "fromAnotherWindow": "別のウィンドウからボイスに参加しました。",
+    "qualityUnchanged": "画面共有の画質を変更できませんでした。これまでの画質のまま続けます。",
+    "noSystemAudio": "ブラウザがシステムの音声をキャプチャできませんでした（{{error}}）。画面は音声なしで共有されます。",
+    "noSystemAudioHandsFree": "ブラウザがシステムの音声をキャプチャできませんでした（{{error}}）。画面は音声なしで共有されます。Bluetoothヘッドセットのマイクを使っているため、Windowsがハンズフリーモードに切り替えています。「設定 › ボイス」で別のマイクを選ぶと、音声も共有できます（音質もよくなります）。",
+    "captureFailed": "画面をキャプチャできませんでした（{{error}}）。",
+    "shareFailed": "画面を共有できませんでした（{{error}}）。",
+    "sharedWithoutAudio": "画面を共有していますが、音声はありません（{{error}}）。",
+    "cameraNoPermission": "ブラウザがカメラの使用を許可していません。サイトの権限を確認してください。",
+    "cameraFailed": "カメラをオンにできませんでした。",
+    "screenLimit_other": "このチャンネルではすでに{{count, number}}人が画面を共有しています。これがサーバーのプランの上限です。",
+    "cannotJoinThatChannel": "この人はそのチャンネルに参加できません。",
+    "noPermissionFromInvite": "{{server}}には参加していますが、そのボイスチャンネルに入る権限がありません。",
+    "screenAbovePlan": "画面共有がプランで許可されている画質（{{quality}}）を超えています。このままだと1分以内に共有が停止されます。",
+    "screenStopped": "プランで許可されている画質（{{quality}}）を超えていたため、画面共有を停止しました。数分後にもう一度共有できます。",
+    "cameraAbovePlan": "カメラの映像がプランで許可されている画質（{{quality}}）を超えています。このままだと1分以内にカメラがオフになります。",
+    "cameraStopped": "プランで許可されている画質（{{quality}}）を超えていたため、カメラをオフにしました。{{time}}にもう一度オンにできます。",
+    "cameraSuspended": "まだカメラをオンにできません。プランで許可されている画質を超えていたため、オフにされました。{{time}}にもう一度オンにできます。"
+  },
+  "network": {
+    "ms": "{{value, number}} ms",
+    "label": "音声接続",
+    "labelWithPing": "音声接続：{{value, number}} ms、{{quality}}",
+    "title": "音声接続",
+    "server": "サーバー",
+    "serverInRegion": "{{server}}（{{region}}）",
+    "media": "平均Ping",
+    "last": "最新のPing",
+    "missed": "送信パケットロス",
+    "percentage": "{{value}}%",
+    "noData": "測定中…",
+    "notice": "声がロボットのように聞こえたり途切れたりする場合は、パケットロスが起きている可能性があります。Wi-Fiではなく有線にするか、ネットワークを使っているものを閉じてみてください。",
+    "chart": "直近数分間のPing。平均：{{average}} ms。",
+    "minutesAgo_other": "{{count, number}}分前",
+    "now": "現在",
+    "copy": "デバッグ情報をコピー",
+    "copied": "コピーしました",
+    "quality": {
+      "good": "接続良好",
+      "fair": "接続やや不安定",
+      "poor": "接続不良",
+      "unknown": "接続を確認中"
+    },
+    "encryption": {
+      "e2eeText": "鍵を持っているのは通話中の人だけです。ボイスサーバーは通話を聞けません。",
+      "title": "通信経路で暗号化。",
+      "text": "お使いの端末と音声サーバーの間はDTLS-SRTPで暗号化されています。",
+      "e2ee": "エンドツーエンドで暗号化。"
+    },
+    "route": "経路",
+    "routes": {
+      "udp": "UDP（直接）",
+      "tcp": "TCP",
+      "relay": "TURN リレー（{{protocol}}）",
+      "relayWithoutProtocol": "TURN リレー"
+    },
+    "yourMicrophone": "自分のマイク",
+    "audio": "{{codec}}（{{kbps, number}} kbps）",
+    "yourScreen": "自分の画面",
+    "yourCamera": "自分のカメラ",
+    "watching": "視聴中の画面",
+    "receiving": "受信中の映像",
+    "codecHardware": "{{codec}}（ハードウェア）",
+    "codecSoftware": "{{codec}}（ソフトウェア）",
+    "video": "{{width}} × {{height}}、{{fps, number}} fps、{{mbps}} Mbps",
+    "limited": {
+      "cpu": "CPU による制限",
+      "bandwidth": "ネットワークによる制限",
+      "other": "制限あり"
+    },
+    "frozen_other": "{{count, number}} 回止まりました（合計 {{seconds}} 秒）",
+    "lowLayer": "低画質：表示が小さいか、回線が足りません"
+  },
+  "channelStatus": {
+    "label": "チャンネルステータス",
+    "placeholder": "通話で何をしていますか？",
+    "add": "ステータスを設定",
+    "change": "ステータスを変更",
+    "remove": "ステータスを削除",
+    "help": "Enterで保存、Escで終了",
+    "locked": "設定されませんでした。このサーバーで禁止されている言葉が含まれています（ルール「{{rule}}」）。",
+    "description": "ステータス：{{status}}"
+  }
+}

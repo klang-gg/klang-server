@@ -1,0 +1,183 @@
+{
+  "appearance": {
+    "ours": {
+      "midnight": "Gece Yarısı",
+      "oled": "Saf Siyah",
+      "sakura": "Sakura",
+      "forest": "Orman",
+      "ember": "Kor",
+      "high-contrast": "Yüksek Kontrast",
+      "sand": "Kum",
+      "mist": "Sis",
+      "overture": "Overture",
+      "overture-dawn": "Overture · Şafak",
+      "overture-velvet": "Overture · Kadife"
+    },
+    "yours": "Temaların",
+    "browse": "Temalara göz at",
+    "create": "Tema oluştur",
+    "withPlus": "Plus veya Pro ile",
+    "published_zero": "Yayında",
+    "published_one": "Yayında, {{count}} yükleme",
+    "published_other": "Yayında, {{count, number}} yükleme",
+    "private": "Yalnızca sen",
+    "from": "{{name}} tarafından",
+    "full_one": "{{count}} temanız var, planının izin verdiği kadar. Yenisini oluşturmak için onu sil.",
+    "full_other": "{{count, number}} temanız var, planının izin verdiği kadar. Yenisini oluşturmak için birini sil.",
+    "noPlan": "Temaların çalışmaya devam ediyor. Onları düzenlemek veya yenilerini oluşturmak için Plus’a ya da Pro’ya geri dön.",
+    "whatIsPaid": "Kendi renklerinle, gradyanla veya arka plan görseliyle tema oluşturmak Plus ve Pro’ya dahildir. Başkalarının paylaştığı temaları yüklemek ücretsizdir.",
+    "actions": {
+      "menu": "{{name}} seçenekleri",
+      "edit": "Düzenle",
+      "duplicate": "Çoğalt",
+      "publish": "Yayınla",
+      "unpublish": "Yayından kaldır",
+      "copyLink": "Bağlantıyı kopyala",
+      "delete": "Sil",
+      "remove": "Temalarından kaldır"
+    },
+    "accent": {
+      "title": "Vurgu rengi",
+      "hint": "Ana eylemin, odağın ve dikkatini isteyen şeylerin rengi. Her temanın üstüne uygulanır.",
+      "fromTheme": "Temanınki",
+      "swatch": "Vurgu {{color}}",
+      "other": "Başka renk"
+    },
+    "fontSize": {
+      "title": "Yazı boyutu",
+      "small": "Daha küçük",
+      "tooBig": "Daha büyük",
+      "example": "Mesajlar bu boyutta böyle okunur."
+    },
+    "corners": {
+      "title": "Köşeler",
+      "square": "Keskin",
+      "round": "Yuvarlak"
+    },
+    "reset": {
+      "button": "Klang görünümüne dön",
+      "hint": "Temayı, vurgu rengini, yazı boyutunu ve köşeleri sıfırlar. Bir tema uygulamayı okunmaz hâle getirirse Klang’ı adresin sonuna <code>?theme=default</code> ekleyerek aç."
+    },
+    "delete": {
+      "title": "“{{name}}” temasını sil",
+      "confirm": "Temayı sil",
+      "text": "Kalıcı olarak silinir.",
+      "textPublished_one": "Kalıcı olarak ve herkes için silinir: onu yükleyen kişi Klang temasına döner.",
+      "textPublished_other": "Kalıcı olarak ve herkes için silinir: onu yükleyen {{count, number}} kişi Klang temasına döner."
+    },
+    "overture": "Overture temaları",
+    "overtureText": "Yalnızca Overture Pass üyeleri için."
+  },
+  "editor": {
+    "defaultName": "Temam",
+    "copy": "{{name}} (kopya)",
+    "back": "Görünüm’e dön",
+    "createTitle": "Tema oluştur",
+    "editTitle": "“{{name}}” temasını düzenle",
+    "name": "Ad",
+    "from": "Şundan başla",
+    "groups": {
+      "backgrounds": "Arka planlar",
+      "text": "Metin",
+      "accent": "Vurgu",
+      "states": "Durumlar",
+      "borders": "Kenarlıklar"
+    },
+    "derive": "Gerisini otomatik ayarla",
+    "colors": {
+      "surfaceGround": "Çerçeve",
+      "surfaceBase": "Panel",
+      "surfaceRaised": "Kartlar ve yazma alanı",
+      "surfaceOverlay": "Menüler ve pencereler",
+      "surfaceHover": "Üzerine gelince",
+      "surfaceSelected": "Seçili",
+      "textPrimary": "Ana metin",
+      "textSecondary": "İkincil metin",
+      "textMuted": "Soluk metin",
+      "accent": "Vurgu",
+      "accentHover": "Üzerine gelince vurgu",
+      "accentText": "Vurgu renginde metin",
+      "accentSoft": "Bahsetmeler",
+      "onAccent": "Vurgu üzerindeki metin",
+      "online": "Çevrimiçi",
+      "idle": "Boşta",
+      "dnd": "Rahatsız etmeyin",
+      "danger": "Tehlike",
+      "dangerText": "Hata metni",
+      "success": "Tamam",
+      "warning": "Uyarı",
+      "border": "Ayraçlar",
+      "borderStrong": "Alan kenarlığı"
+    },
+    "code": "{{color}} kodu",
+    "opacity": "Ayraçların opaklığı",
+    "gradient": {
+      "title": "Gradyan",
+      "hint": "Çerçevede, sunucu çubuğunun ve listenin arkasında, düz renk yerine.",
+      "angle": "Açı",
+      "color": "Renk {{n}}",
+      "remove": "Bu rengi kaldır",
+      "add": "Renk ekle"
+    },
+    "background": {
+      "title": "Arka plan görseli",
+      "hint": "Çerçevede, metinler okunabilsin diye kendi renginde bir tülün altında. En fazla {{size}} PNG, JPEG veya WebP.",
+      "upload": "Görsel yükle",
+      "change": "Değiştir",
+      "uploading": "Yükleniyor…",
+      "remove": "Kaldır",
+      "visibility": "Görünürlük",
+      "blur": "Bulanıklık",
+      "tooMuch": "Görsel bu kadar belirginken çerçevedeki metinler zor okunabilir.",
+      "invalid": "PNG, JPEG veya WebP görseli kullan.",
+      "tooBig": "Görsel {{size}} boyutundan büyük.",
+      "uploadFailed": "Görsel yüklenemedi. Tekrar dene."
+    },
+    "preview": "Önizleme",
+    "previewHint": "Düzenlerken tema tüm uygulamaya uygulanır. Kaydetmeden çıkarsan öncekine dönülür.",
+    "contrast": {
+      "title": "Okunabilirlik",
+      "good": "Her şey rahat okunuyor.",
+      "unreadable": "Ana metin panelde, çerçevede veya gradyanda okunmuyor. Kaydedebilmek için kontrastı artır.",
+      "pair": "{{background}} üzerinde {{foreground}}: {{ratio}}:1, gereken {{min}}:1",
+      "more_one": "ve {{count}} tane daha.",
+      "more_other": "ve {{count, number}} tane daha."
+    },
+    "create": "Tema oluştur",
+    "save": "Değişiklikleri kaydet"
+  },
+  "gallery": {
+    "title": "Temalara göz at",
+    "description": "İnsanların yayınladıkları. Yüklemeden önce dene.",
+    "empty": "Henüz kimse tema yayınlamadı. İlki seninki olabilir.",
+    "more": "Daha fazla göster",
+    "byAndCount_zero": "{{name}} tarafından",
+    "byAndCount_one": "{{name}}, {{count}} yükleme",
+    "byAndCount_other": "{{name}}, {{count, number}} yükleme"
+  },
+  "shared": {
+    "title": "Tema",
+    "notFound": "Bu tema yok ya da artık paylaşılmıyor.",
+    "from": "{{name}} tarafından",
+    "trying": "Tüm uygulamada deniyorsun. Kapatınca seninki geri gelir.",
+    "installs_zero": "Henüz kimse yüklemedi.",
+    "installs_one": "{{installs}} kişi yükledi.",
+    "installs_other": "{{installs}} kişi yükledi.",
+    "test": "Dene",
+    "stopTrying": "Denemeyi bırak",
+    "copy": "Bağlantıyı kopyala",
+    "copied": "Bağlantı kopyalandı",
+    "remove": "Kaldır",
+    "inUse": "Kullanımda",
+    "use": "Kullan",
+    "installAndUse": "Yükle ve kullan"
+  },
+  "card": {
+    "sharedWithYou": "Seninle bir tema paylaşıldı",
+    "youShared": "Bir tema paylaştın",
+    "view": "Temayı gör",
+    "label": "{{name}} teması",
+    "loading": "Tema yükleniyor",
+    "unavailable": "Tema kullanılamıyor"
+  }
+}

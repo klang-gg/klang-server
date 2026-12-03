@@ -1,0 +1,40 @@
+{
+  "name": "@klang/bot-api",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./cdn": {
+      "types": "./dist/cdn.d.ts",
+      "default": "./dist/cdn.js"
+    },
+    "./media-cdn": {
+      "types": "./dist/media-cdn.d.ts",
+      "default": "./dist/media-cdn.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@klang/shared": "workspace:*",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.18.0",
+    "discord-api-types": "0.38.58",
+    "typescript": "^5.9.0",
+    "vitest": "^3.2.0"
+  }
+}

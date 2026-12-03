@@ -1,0 +1,305 @@
+{
+  "loading": "Wczytywanie statystyk",
+  "column": {
+    "title": "Statystyki",
+    "shared": "Wspólne",
+    "yours": "Twoje",
+    "createShared": "Utwórz wspólny panel",
+    "createPersonal": "Utwórz własny panel",
+    "noShared": "Nie ma jeszcze wspólnych paneli.",
+    "noPersonal": "Zbuduj panel pod siebie: zobaczysz go tylko ty."
+  },
+  "header": {
+    "shared": "Wspólny",
+    "onlyYou": "Tylko ty",
+    "compare": "Porównaj z poprzednim",
+    "updated": "Zaktualizowano {{when}}",
+    "refresh": "Odśwież",
+    "edit": "Edytuj",
+    "add": "Dodaj widżet",
+    "save": "Zapisz panel",
+    "saved": "Panel zapisany",
+    "saveFailed": "Nie udało się zapisać panelu. Spróbuj jeszcze raz.",
+    "backfilling": "Liczymy wcześniejszą aktywność…",
+    "backfillingText": "Liczymy aktywność z ostatnich 90 dni. Liczby uzupełnią się same, gdy skończymy."
+  },
+  "range": {
+    "label": "Okres",
+    "7d": "Ostatnie 7 dni",
+    "30d": "Ostatnie 30 dni",
+    "90d": "Ostatnie 90 dni",
+    "365d": "Ostatni rok",
+    "tooShort": {
+      "7d": "7 dni",
+      "30d": "30 dni",
+      "90d": "90 dni",
+      "365d": "1 rok"
+    },
+    "custom": "Własny",
+    "fromTo": "Od {{from}} do {{until}}",
+    "from": "Od",
+    "until": "Do",
+    "inUtc": "Dni liczone są w UTC, a mapa cieplna w twojej strefie czasowej.",
+    "apply": "Pokaż ten okres"
+  },
+  "number": {
+    "vsPrevious": "w porównaniu z poprzednim okresem",
+    "before": "Wcześniej: {{value}}",
+    "same": "Tak samo jak w poprzednim okresie"
+  },
+  "tooltip": {
+    "previous": "Wcześniej: {{value}}",
+    "dayAndHour": "{{day}}, {{time}}"
+  },
+  "legend": {
+    "others": "Inne",
+    "total": "Łącznie",
+    "deleted": "Usunięte konto",
+    "deletedChannel": "Usunięty kanał"
+  },
+  "invites": {
+    "fromWhom": "Od {{name}}, na #{{channel}}",
+    "channelOnly": "Na #{{channel}}",
+    "custom": "Własny link z zaproszeniem serwera",
+    "uses_one": "{{uses}} użycie",
+    "uses_few": "{{uses}} użycia",
+    "uses_many": "{{uses}} użyć",
+    "uses_other": "{{uses}} użycia",
+    "usesOf": "{{uses}} z {{max}}"
+  },
+  "widget": {
+    "options": "Opcje „{{title}}”",
+    "ownPeriod": "Od {{from}} do {{until}}",
+    "edit": "Edytuj widżet",
+    "duplicate": "Duplikuj",
+    "export": "Pobierz jako CSV",
+    "remove": "Usuń z panelu"
+  },
+  "grid": {
+    "announcePosition": "Kolumna {{column}}, wiersz {{row}}",
+    "announceSize": "Rozmiar: {{width}} × {{height}}",
+    "canceled": "Wrócił na swoje miejsce"
+  },
+  "empty": {
+    "noData": "W tym okresie nie ma czego liczyć.",
+    "newServer": "Statystyki liczą się od chwili włączenia: daj im trochę czasu i trochę rozmów, a pojawią się tu liczby.",
+    "emptyDashboard": "Ten panel jest pusty",
+    "emptyDashboardText": "Dodaj widżet z katalogu: wiadomości, członkowie, głos, zaproszenia i więcej.",
+    "emptyDashboardNoPermission": "Osoby zarządzające serwerem mogą dodać tu widżety.",
+    "noDashboards": "Brak paneli",
+    "noDashboardsText": "Utwórz własny w kolumnie po lewej."
+  },
+  "error": {
+    "text": "Nie udało się wczytać statystyk.",
+    "retry": "Spróbuj ponownie"
+  },
+  "noPermission": {
+    "title": "Nie możesz oglądać statystyk tego serwera",
+    "text": "Potrzebne jest uprawnienie „Wyświetlanie statystyk”. Poproś o nie kogoś, kto zarządza serwerem.",
+    "back": "Wróć na serwer"
+  },
+  "editor": {
+    "addTitle": "Dodaj widżet",
+    "editTitle": "Edytuj widżet",
+    "catalog": "Metryki",
+    "chart": "Wykres",
+    "groupBy": "Grupuj według",
+    "stackBy": "Nakładaj według",
+    "period": "Okres",
+    "dashboardPeriod": "Ten z panelu",
+    "rows": "Wiersze",
+    "filters": "Filtry",
+    "channels": "Tylko te kanały",
+    "role": "Tylko osoby z rolą",
+    "anyRole": "Dowolna rola",
+    "people": "Tylko te osoby",
+    "searchPerson": "Szukaj osoby",
+    "removePerson": "Usuń z filtra: {{name}}",
+    "title": "Tytuł",
+    "preview": "Podgląd",
+    "invalid": "Tego połączenia nie da się narysować. Spróbuj innego wykresu.",
+    "cancel": "Anuluj",
+    "add": "Dodaj do panelu",
+    "save": "Zapisz widżet",
+    "help": "Przeciągnij widżet za nagłówek, żeby go przesunąć, a za róg, żeby zmienić rozmiar. Z klawiatury: strzałki go przesuwają, a Shift ze strzałkami zmienia rozmiar. Escape odkłada go na miejsce."
+  },
+  "create": {
+    "title": "Utwórz panel",
+    "name": "Nazwa",
+    "whoCanSee": "Kto go widzi",
+    "shared": "Wspólny",
+    "sharedText": "Widzi go każdy, kto może oglądać statystyki serwera.",
+    "personal": "Tylko ty",
+    "personalText": "Nikt inny go nie widzi, nawet osoba prowadząca serwer.",
+    "template": "Zacznij od",
+    "button": "Utwórz panel",
+    "error": "Nie udało się utworzyć panelu. Spróbuj jeszcze raz."
+  },
+  "templates": {
+    "overview": {
+      "name": "Przegląd",
+      "text": "Najważniejsze w jednym miejscu."
+    },
+    "growth": {
+      "name": "Wzrost",
+      "text": "Dołączenia, odejścia i zaproszenia."
+    },
+    "conversation": {
+      "name": "Rozmowy",
+      "text": "Wiadomości, kanały i kto pisze."
+    },
+    "voice": {
+      "name": "Głos",
+      "text": "Minuty, szczyty i kto mówi."
+    },
+    "activity": {
+      "name": "Aktywność",
+      "text": "Aktywni członkowie, online i gry."
+    },
+    "blank": {
+      "name": "Pusty",
+      "text": "Nic w nim nie ma: zbudujesz go od zera."
+    }
+  },
+  "rename": {
+    "title": "Zmień nazwę panelu",
+    "button": "Zapisz nazwę",
+    "error": "Nie udało się zmienić nazwy. Spróbuj jeszcze raz."
+  },
+  "delete": {
+    "title": "Usunąć „{{name}}”?",
+    "text": "Panel zniknie. Dane nie: zostaną w statystykach serwera.",
+    "sharedText": "Zniknie dla wszystkich, którzy go widzą. Dane nie: zostaną w statystykach serwera.",
+    "button": "Usuń panel",
+    "error": "Nie udało się usunąć panelu. Spróbuj jeszcze raz."
+  },
+  "menu": {
+    "options": "Opcje „{{name}}”",
+    "rename": "Zmień nazwę",
+    "duplicate": "Duplikuj do twoich",
+    "duplicated": "Panel zduplikowany do twoich",
+    "copyOf": "{{name}} (kopia)",
+    "upload": "Przenieś wyżej",
+    "moveDown": "Przenieś niżej",
+    "delete": "Usuń panel"
+  },
+  "groups": {
+    "messages": "Wiadomości",
+    "members": "Członkowie",
+    "voice": "Głos",
+    "invites": "Zaproszenia",
+    "activity": "Aktywność",
+    "games": "Gry"
+  },
+  "types": {
+    "number": "Liczba",
+    "line": "Linia",
+    "area": "Obszar",
+    "bar": "Słupki",
+    "stacked_bar": "Skumulowane",
+    "donut": "Pierścień",
+    "ranking": "Ranking",
+    "heatmap": "Mapa cieplna",
+    "list": "Lista"
+  },
+  "groupings": {
+    "none": "Bez grupowania",
+    "hour": "Godzina",
+    "day": "Dzień",
+    "week": "Tydzień",
+    "month": "Miesiąc",
+    "channel": "Kanał",
+    "member": "Osoba",
+    "game": "Gra",
+    "weekday_hour": "Dzień i godzina"
+  },
+  "title": {
+    "none": "{{metric}}",
+    "hour": "{{metric}} wg godzin",
+    "day": "{{metric}} wg dni",
+    "week": "{{metric}} wg tygodni",
+    "month": "{{metric}} wg miesięcy",
+    "channel": "{{metric}} wg kanałów",
+    "member": "{{metric}} wg osób",
+    "game": "{{metric}} wg gier",
+    "weekday_hour": "{{metric}} wg dni i godzin"
+  },
+  "metrics": {
+    "messages": {
+      "name": "Wiadomości",
+      "description": "Wysłane wiadomości, bez powiadomień w rozmowie."
+    },
+    "attachments": {
+      "name": "Wiadomości z załącznikami",
+      "description": "Wiadomości z obrazem, filmem albo plikiem."
+    },
+    "reactions": {
+      "name": "Reakcje",
+      "description": "Reakcje dodane do wiadomości."
+    },
+    "active_writers": {
+      "name": "Piszący",
+      "description": "Ile różnych osób coś napisało."
+    },
+    "voice_minutes": {
+      "name": "Czas na głosowym",
+      "description": "Łączny czas spędzony na kanałach głosowych."
+    },
+    "voice_users": {
+      "name": "Osoby na głosowym",
+      "description": "Ile różnych osób weszło na kanał głosowy."
+    },
+    "voice_peak": {
+      "name": "Szczyt na głosowym",
+      "description": "Najwięcej osób naraz na kanałach głosowych."
+    },
+    "member_joins": {
+      "name": "Dołączenia",
+      "description": "Kto dołączył do serwera: z zaproszenia, przez Odkrywaj albo tworząc go."
+    },
+    "member_leaves": {
+      "name": "Odejścia",
+      "description": "Kto odszedł sam."
+    },
+    "member_kicks": {
+      "name": "Wyrzucenia",
+      "description": "Wyrzucenia, a według osób: kto ich dokonał."
+    },
+    "member_bans": {
+      "name": "Bany",
+      "description": "Bany, a według osób: kto je nałożył."
+    },
+    "member_net": {
+      "name": "Wzrost netto",
+      "description": "Dołączenia minus odejścia, wyrzucenia i bany."
+    },
+    "member_total": {
+      "name": "Członkowie",
+      "description": "Liczba członków na koniec każdego dnia."
+    },
+    "recent_joins": {
+      "name": "Ostatnio dołączyli",
+      "description": "Kto dołączył najpóźniej i kiedy."
+    },
+    "invite_uses": {
+      "name": "Dołączenia z zaproszeń",
+      "description": "Kto dołączył z zaproszenia, a według osób: kto zaprasza najwięcej."
+    },
+    "top_invites": {
+      "name": "Najczęstsze zaproszenia",
+      "description": "Wciąż ważne zaproszenia, od najczęściej do najrzadziej używanych."
+    },
+    "active_members": {
+      "name": "Aktywni członkowie",
+      "description": "Ile osób pisało albo było na głosowym. Według dni: aktywni dziennie; według tygodni: aktywni tygodniowo."
+    },
+    "online_peak": {
+      "name": "Szczyt online",
+      "description": "Najwięcej osób online naraz. Mierzone od chwili, gdy ktoś pierwszy raz otworzy statystyki."
+    },
+    "game_hours": {
+      "name": "Godziny gry",
+      "description": "W co grają ludzie z serwera, w godzinach łącznie. Tylko osoby, które pokazują, w co grają."
+    }
+  }
+}

@@ -1,0 +1,27 @@
+// The image proxy (Klang 0.0.25, docs/09 and docs/10, its image proxy section): a Worker at
+// img.klangcdn.com through which the app loads the images of other sites (link previews and the
+// embeds of webhooks and bots). Same zone as the attachments (cdn.klangcdn.com, the R2 bucket),
+// another site than the app's: nothing it serves shares cookies with klang.gg.
+//
+// Its only secret, IMAGE_PROXY_KEY, the API's (docs/10): `wrangler secret put IMAGE_PROXY_KEY
+// -c apps/image-proxy/wrangler.jsonc`, once and by hand. Without it, it answers 404 to everything.
+// The account comes from CLOUDFLARE_ACCOUNT_ID; it isn't written here.
+{
+  "$schema": "../../node_modules/wrangler/config-schema.json",
+  "name": "klang-image-proxy",
+  "main": "./src/index.ts",
+  "compatibility_date": "2026-10-01",
+  // Custom domain: Wrangler creates the DNS record and the certificate on deploy (the zone
+  // klangcdn.com is already in the account, for the bucket).
+  "routes": [{ "pattern": "img.klangcdn.com", "custom_domain": true }],
+  // A cheap guard per IP on what isn't in the cache (src/proxy.ts): 300 fetches to the source per
+  // minute and data centre. What's in the cache doesn't count. Cloudflare's rate limiting
+  // binding; the namespace is a number of ours, any one not used by another Worker.
+  "ratelimits": [
+    { "name": "MISSES", "namespace_id": "2101", "simple": { "limit": 300, "period": 60 } },
+  ],
+  // No *.workers.dev and no preview URLs: the Cache API only works on a custom domain, and the
+  // proxy only lives on its own.
+  "workers_dev": false,
+  "preview_urls": false,
+}

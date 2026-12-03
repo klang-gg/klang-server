@@ -1,0 +1,912 @@
+{
+  "sections": {
+    "serverSettings": "サーバー設定",
+    "name": "セクション",
+    "overview": "概要",
+    "roles": "ロール",
+    "members": "メンバー",
+    "invites": "招待",
+    "bans": "BAN",
+    "auditLog": "監査ログ",
+    "emojis": "絵文字",
+    "stickers": "スタンプ",
+    "automod": "AutoMod",
+    "rolePanels": "ロールパネル",
+    "tickets": "チケット",
+    "safety": "安全",
+    "integrations": "連携サービス"
+  },
+  "status": {
+    "loading": "読み込み中…",
+    "loadMore": "さらに読み込む",
+    "saving": "保存中",
+    "saved": "保存しました",
+    "uploading": "アップロード中",
+    "removing": "削除中"
+  },
+  "banner": {
+    "title": "バナー",
+    "noBanner": "バナーなし",
+    "add": "バナーを設定",
+    "change": "バナーを変更",
+    "help": "チャンネルリストの上に表示され、16:9に切り抜かれます。推奨サイズは960×540。PNG、JPEG、WebP、アニメーションGIF（{{size}}まで）。",
+    "noTier": "チャンネルリストの上に、参加する全員に見える画像を表示できます。Tier 1以上のサーバーで使えます。",
+    "savedWithoutTier": "バナーは保存されていますが、表示されていません。サーバーがTier 1以上になると、また表示されます。",
+    "upgrade": "サーバーをアップグレード",
+    "planLimit": "バナーはTier 1以上のサーバーで使えます。"
+  },
+  "overview": {
+    "changeIcon": "アイコンを変更",
+    "animatedIcon": "正方形のPNG、JPEG、WebP、アニメーションGIF。",
+    "staticIcon": "正方形のPNG、JPEG、WebP。アニメーションはTier 1以上で使えます。",
+    "iconError": "アイコンをアップロードできませんでした。",
+    "cropTitle": "アイコンを切り抜く",
+    "cropText": "ドラッグして位置を決め、見せたい部分を拡大してください。",
+    "name": "サーバー名",
+    "welcome": "ウェルカムチャンネル",
+    "none": "なし",
+    "delete": {
+      "title": "サーバーを削除",
+      "text": "チャンネルやメッセージとともに、全員の画面から消えます。元に戻すことはできません。",
+      "button": "サーバーを削除",
+      "confirmTitle": "{{name}}を削除",
+      "confirmAction": "完全に削除",
+      "confirmText": "すべてのチャンネルと、そこでのすべての会話が、全員に対して削除されます。"
+    },
+    "autoWelcome": {
+      "title": "参加した人を歓迎する",
+      "description": "誰かがサーバーに参加するたびに、ウェルカムチャンネルにランダムなメッセージを送ります。",
+      "noChannel": "表示するには、ウェルカムチャンネルを選んでください。"
+    },
+    "transfer": {
+      "title": "所有権を移譲",
+      "text": "サーバーをメンバーのだれかに渡します。あなたのロールはそのままです。",
+      "button": "所有権を移譲"
+    }
+  },
+  "roles": {
+    "newRoleName": "新しいロール",
+    "create": "ロールを作成",
+    "locked": "編集できません",
+    "aboveYou": "このロールは自分と同じか、それより上の位置にあります。編集できるのは、さらに上のロールを持つ人だけです。",
+    "everyone": "ここで付与した権限は、サーバーにいる全員が持ちます。",
+    "name": "ロール名",
+    "color": "色",
+    "noColor": "色なし",
+    "colorHex": "カラー{{hex}}",
+    "customColor": "その他の色",
+    "hoist": "別枠で表示",
+    "hoistHelp": "このロールを持つメンバーを、メンバーリストで別のグループとして表示します。",
+    "mentionable": "メンションを許可",
+    "mentionableHelp": "誰でも@{{name}}と入力して、このロールの全員に通知できます。",
+    "unnamedRole": "ロール",
+    "delete": "ロールを削除",
+    "unsaved": "保存されていない変更があります。",
+    "saveError": "保存できませんでした。自分が持っていない権限を付与しようとしている可能性があります。",
+    "confirmDeleteTitle": "ロール「{{name}}」を削除",
+    "confirmDeleteText": "このロールを持つメンバーは、ロールと、それによって与えられていた権限を失います。",
+    "managed": {
+      "title": "ボットのロールです",
+      "text": "ボットを追加したときに作られました。ボットがサーバーにいる間は、誰にも付与できず削除もできませんが、権限は変更できます。",
+      "locked": "ボットのロール：付与・削除できません"
+    }
+  },
+  "members": {
+    "search_other": "{{count, number}}人のメンバーを検索",
+    "searchMembers": "メンバーを検索",
+    "removeRole": "{{name}}から{{role}}を外す",
+    "giveRoleTo": "{{name}}にロールを付与",
+    "addRole": "ロールを付与",
+    "optionsFor": "{{name}}のオプション",
+    "kick": "キック",
+    "ban": "BAN",
+    "transfer": "所有権を移譲",
+    "kickUser": "{{name}}をキック",
+    "banUser": "{{name}}をBAN",
+    "hierarchyError": "実行できませんでした。相手のロールが自分と同じか、それより上の可能性があります。",
+    "kickText": "サーバーから外れますが、誰かに招待されればまた参加できます。",
+    "banText": "BANが解除されるまで、新しい招待でも参加できなくなります。"
+  },
+  "invites": {
+    "empty": "有効な招待はありません。招待はサーバーメニューの「メンバーを招待」から作成できます。",
+    "deletedChannel": "削除されたチャンネル",
+    "placeAndAuthor": "{{place}} · 作成者：{{author}}",
+    "uses_other": "{{count, number}}/{{max}}回使用",
+    "neverExpires": "無期限",
+    "until": "{{date}}まで",
+    "revoke": "{{code}}を取り消す",
+    "active": "有効な招待"
+  },
+  "customInvite": {
+    "title": "カスタム招待リンク",
+    "placeholder": "your-server",
+    "help": "開いた人はサーバーに参加できます。期限も使用回数の上限もありません。半角の小文字、数字、ハイフンで3〜32文字。",
+    "copy": "リンクをコピー",
+    "uses_zero": "まだこのリンクから参加した人はいません",
+    "uses_other": "{{count, number}}人がこのリンクから参加しました",
+    "noTier": "サーバー独自の名前を付けた、期限のない招待リンクです。Tier 2のサーバーで使えます。",
+    "savedWithoutTier": "リンクは保存されたままで、ほかのサーバーには使えませんが、今はどこにもつながりません。サーバーがTier 2になると、また使えるようになります。",
+    "upgrade": "サーバーをアップグレード",
+    "planLimit": "カスタム招待リンクはTier 2のサーバーで使えます。",
+    "error": {
+      "length": "3〜32文字にしてください。",
+      "characters": "使えるのは半角の小文字（アクセントなし）、数字、ハイフンだけです。",
+      "hyphens": "先頭や末尾のハイフン、連続したハイフンは使えません。",
+      "reserved": "そのリンクは予約されています。別のリンクにしてください。",
+      "looksGenerated": "通常の招待コードに似すぎています。ハイフンを入れるか、長さを変えてください。",
+      "taken": "そのリンクは別のサーバーが使っています。別のリンクにしてください。"
+    }
+  },
+  "bans": {
+    "empty": "BANされている人はいません。",
+    "noReason": "理由なし",
+    "remove": "BANを解除"
+  },
+  "auditLog": {
+    "empty": "まだ記録はありません。",
+    "someone": "誰か",
+    "actions": {
+      "guildUpdate": "<actor>{{actor}}</actor>が<action>サーバー設定を変更しました</action> <target>{{target}}</target>",
+      "channelCreate": "<actor>{{actor}}</actor>が<action>チャンネルを作成しました</action> <target>{{target}}</target>",
+      "channelUpdate": "<actor>{{actor}}</actor>が<action>チャンネルを変更しました</action> <target>{{target}}</target>",
+      "channelDelete": "<actor>{{actor}}</actor>が<action>チャンネルを削除しました</action> <target>{{target}}</target>",
+      "overwriteUpdate": "<actor>{{actor}}</actor>が<action>権限を変更しました</action> <target>{{target}}</target>",
+      "roleCreate": "<actor>{{actor}}</actor>が<action>ロールを作成しました</action> <target>{{target}}</target>",
+      "roleUpdate": "<actor>{{actor}}</actor>が<action>ロールを変更しました</action> <target>{{target}}</target>",
+      "roleDelete": "<actor>{{actor}}</actor>が<action>ロールを削除しました</action> <target>{{target}}</target>",
+      "memberRoleUpdate": "<actor>{{actor}}</actor>が<action>メンバーのロールを変更しました</action> <target>{{target}}</target>",
+      "memberKick": "<actor>{{actor}}</actor>が<action>メンバーをキックしました</action> <target>{{target}}</target>",
+      "memberBan": "<actor>{{actor}}</actor>が<action>メンバーをBANしました</action> <target>{{target}}</target>",
+      "memberUnban": "<actor>{{actor}}</actor>が<action>BANを解除しました</action> <target>{{target}}</target>",
+      "inviteCreate": "<actor>{{actor}}</actor>が<action>招待を作成しました</action> <target>{{target}}</target>",
+      "inviteDelete": "<actor>{{actor}}</actor>が<action>招待を取り消しました</action> <target>{{target}}</target>",
+      "other": "<actor>{{actor}}</actor>：<action>{{action}}</action> <target>{{target}}</target>",
+      "emojiCreate": "<actor>{{actor}}</actor>が<action>絵文字をアップロードしました</action> <target>{{target}}</target>",
+      "emojiUpdate": "<actor>{{actor}}</actor>が<action>絵文字の名前を変更しました</action> <target>{{target}}</target>",
+      "emojiDelete": "<actor>{{actor}}</actor>が<action>絵文字を削除しました</action> <target>{{target}}</target>",
+      "stickerCreate": "<actor>{{actor}}</actor>が<action>スタンプをアップロードしました</action> <target>{{target}}</target>",
+      "stickerUpdate": "<actor>{{actor}}</actor>が<action>スタンプを編集しました</action> <target>{{target}}</target>",
+      "stickerDelete": "<actor>{{actor}}</actor>が<action>スタンプを削除しました</action> <target>{{target}}</target>",
+      "memberTimeout": "<actor>{{actor}}</actor>が<action>タイムアウトしました</action> <target>{{target}}</target>",
+      "memberTimeoutRemove": "<actor>{{actor}}</actor>が<action>タイムアウトを解除しました</action> <target>{{target}}</target>",
+      "memberTimeoutAutomod": "<action>AutoModが</action><target>{{target}}</target><action>をタイムアウトしました（ルール:</action> <rule>{{rule}}</rule><action>）</action>",
+      "automodRuleCreate": "<actor>{{actor}}</actor><action>がAutoModのルールを作成しました:</action> <rule>{{rule}}</rule>",
+      "automodRuleUpdate": "<actor>{{actor}}</actor><action>がAutoModのルールを変更しました:</action> <rule>{{rule}}</rule>",
+      "automodRuleDelete": "<actor>{{actor}}</actor><action>がAutoModのルールを削除しました:</action> <rule>{{rule}}</rule>",
+      "automodBlock": "<action>AutoModが</action><target>{{target}}</target><action>で</action><actor>{{actor}}</actor><action>のメッセージをブロックしました（ルール:</action> <rule>{{rule}}</rule><action>）</action>",
+      "guildImport": "<actor>{{actor}}</actor>が<action>Discordからサーバーをインポートしました</action> <target>{{target}}</target>",
+      "rolePanelCreate": "<actor>{{actor}}</actor><action>がロールパネルを公開しました:</action> <rule>{{rule}}</rule>",
+      "rolePanelUpdate": "<actor>{{actor}}</actor><action>がロールパネルを変更しました:</action> <rule>{{rule}}</rule>",
+      "rolePanelDelete": "<actor>{{actor}}</actor><action>がロールパネルを削除しました:</action> <rule>{{rule}}</rule>",
+      "memberRolePanelAdd": "<actor>{{actor}}</actor><action>がロールパネルで</action> <role>{{role}}</role> <action>を付けました</action>",
+      "memberRolePanelRemove": "<actor>{{actor}}</actor><action>がロールパネルで</action> <role>{{role}}</role> <action>を外しました</action>",
+      "voiceChannelStatusUpdate": "<actor>{{actor}}</actor>が<action>ステータスを変更しました</action> <target>{{target}}</target>",
+      "voiceChannelStatusRemove": "<actor>{{actor}}</actor>が<action>ステータスを削除しました</action> <target>{{target}}</target>",
+      "automodBlockStatus": "<action>AutoModが</action><target>{{target}}</target><action>で</action><actor>{{actor}}</actor><action>のステータスをブロックしました（ルール:</action> <rule>{{rule}}</rule><action>）</action>",
+      "ticketPanelCreate": "<actor>{{actor}}</actor><action>がチケットパネルを公開しました:</action> <rule>{{rule}}</rule>",
+      "ticketPanelUpdate": "<actor>{{actor}}</actor><action>がチケットパネルを変更しました:</action> <rule>{{rule}}</rule>",
+      "ticketPanelDelete": "<actor>{{actor}}</actor><action>がチケットパネルを削除しました:</action> <rule>{{rule}}</rule>",
+      "ticketOpen": "<actor>{{actor}}</actor><action>がチケットを開きました:</action> <target>{{target}}</target>",
+      "ticketClaim": "<actor>{{actor}}</actor><action>がチケットを担当しました:</action> <target>{{target}}</target>",
+      "ticketClose": "<actor>{{actor}}</actor><action>がチケットを閉じました:</action> <target>{{target}}</target>",
+      "ticketCloseOpenerLeft": "<actor>{{actor}}</actor><action>さんがサーバーにいないため、チケットが閉じられました:</action> <target>{{target}}</target>",
+      "ticketReopen": "<actor>{{actor}}</actor><action>がチケットを再開しました:</action> <target>{{target}}</target>",
+      "ticketDelete": "<actor>{{actor}}</actor><action>がチケットを削除しました:</action> <target>{{target}}</target>",
+      "ticketMemberAdd": "<actor>{{actor}}</actor><action>が</action> <person>{{person}}</person> <action>をチケットに追加しました:</action> <target>{{target}}</target>",
+      "ticketMemberRemove": "<actor>{{actor}}</actor><action>が</action> <person>{{person}}</person> <action>をチケットから外しました:</action> <target>{{target}}</target>",
+      "ticketTransfer": "<actor>{{actor}}</actor><action>が</action> <target>{{target}}</target> <action>を</action> <person>{{person}}</person> <action>に引き継ぎました</action>",
+      "memberUpdate": "<actor>{{actor}}</actor><action>が</action><target>{{target}}</target><action>のニックネームを</action><nickname>{{nickname}}</nickname><action>に変更しました</action>",
+      "memberUpdateRemove": "<actor>{{actor}}</actor><action>が</action><target>{{target}}</target><action>のニックネームを削除しました</action>",
+      "memberUpdateSelf": "<actor>{{actor}}</actor><action>が自分のニックネームを</action><nickname>{{nickname}}</nickname><action>にしました</action>",
+      "memberUpdateSelfRemove": "<actor>{{actor}}</actor><action>が自分のニックネームを削除しました</action>",
+      "automodBlockNickname": "<action>AutoModが</action><actor>{{actor}}</actor><action>による</action><target>{{target}}</target><action>へのニックネームをブロックしました（ルール:</action> <rule>{{rule}}</rule><action>）</action>",
+      "automodBlockNicknameSelf": "<action>AutoModが</action><actor>{{actor}}</actor><action>のニックネームをブロックしました（ルール:</action> <rule>{{rule}}</rule><action>）</action>",
+      "guildSafetyUpdate": "<actor>{{actor}}</actor><action>がサーバーの安全設定を変更しました</action>",
+      "guildJoinsPause": "<actor>{{actor}}</actor><action>が参加を</action><until>{{until}}</until><action>まで一時停止しました</action>",
+      "guildJoinsPauseIndefinite": "<actor>{{actor}}</actor><action>が参加を再開するまで一時停止しました</action>",
+      "guildJoinsResume": "<actor>{{actor}}</actor><action>が参加を再開しました</action>",
+      "guildRaidAlert": "<action>レイド警報が参加を</action><until>{{until}}</until><action>まで一時停止しました（{{window}}以内に{{joins}}人が参加）</action>",
+      "guildOwnerTransfer": "<actor>{{actor}}</actor>が<action>サーバーの所有権を移譲しました</action> <target>{{target}}</target>",
+      "webhookCreate": "<actor>{{actor}}</actor>が<target>{{target}}</target><action>にWebhookを作成しました</action> <webhook>{{webhook}}</webhook>",
+      "webhookUpdate": "<actor>{{actor}}</actor>が<action>Webhookを編集しました</action> <webhook>{{webhook}}</webhook>",
+      "webhookToken": "<actor>{{actor}}</actor>が<action>WebhookのURLを再生成しました</action> <webhook>{{webhook}}</webhook>",
+      "webhookDelete": "<actor>{{actor}}</actor>が<action>Webhookを削除しました</action> <webhook>{{webhook}}</webhook>",
+      "automodBlockWebhook": "<action>AutoModが</action><target>{{target}}</target><action>でWebhook</action><webhook>{{webhook}}</webhook><action>のメッセージをブロックしました（ルール:</action> <rule>{{rule}}</rule><action>）</action>",
+      "threadRename": "<actor>{{actor}}</actor><action>さんがスレッド</action><thread>{{before}}</thread><action>の名前を</action><thread>{{thread}}</thread><action>に変更しました</action>",
+      "threadLock": "<actor>{{actor}}</actor><action>さんがスレッド</action><thread>{{thread}}</thread><action>をロックしました</action>",
+      "threadUnlock": "<actor>{{actor}}</actor><action>さんがスレッド</action><thread>{{thread}}</thread><action>のロックを解除しました</action>",
+      "threadDelete": "<actor>{{actor}}</actor><action>さんがスレッド</action><thread>{{thread}}</thread><action>を削除しました</action>",
+      "botAdd": "<actor>{{actor}}</actor>が<action>ボットを追加しました</action> <target>{{target}}</target>",
+      "botRemove": "<actor>{{actor}}</actor>が<action>ボットを削除しました</action> <target>{{target}}</target>",
+      "commandPermissionsUpdate": "<actor>{{actor}}</actor>が<target>{{target}}</target><action>の</action><command>{{command}}</command><action>を使える人を変更しました</action>",
+      "commandPermissionsUpdateAll": "<actor>{{actor}}</actor>が<target>{{target}}</target><action>のコマンドを使える人を変更しました</action>"
+    },
+    "unknown": "（削除済み）",
+    "webhook": {
+      "renamed": "名前を {{before}} から {{after}} に変更",
+      "moved": "{{channel}} に移動",
+      "everyoneOn": "@everyone をメンションできるようになりました",
+      "everyoneOff": "@everyone をメンションできなくなりました",
+      "avatarSet": "新しいアバター",
+      "avatarRemoved": "アバターを削除"
+    },
+    "safety": {
+      "level": "認証レベル：{{level}}",
+      "accountAge": "参加に必要なアカウントの経過時間：{{accountAge}}",
+      "alertOn": "レイド警報：オン",
+      "alertOff": "レイド警報：オフ"
+    }
+  },
+  "channel": {
+    "category": "カテゴリー",
+    "channel": "チャンネル",
+    "overview": "概要",
+    "permissions": "権限",
+    "permissionsHelp": "ここでの設定は、このチャンネルに限り、ロールの設定より優先されます。プライベートチャンネルにするには、@everyoneの「{{permission}}」を拒否し、見せたいロールに許可してください。",
+    "inheritsFromCategory": "このチャンネルはカテゴリー「{{category}}」の権限を引き継ぎます。ここでの設定は引き継いだ権限より優先されます。",
+    "permissionsHelpCategory": "このカテゴリーのチャンネルは、ここでの設定を引き継ぎます。チャンネル側で別の設定がある場合はそちらが優先されます。",
+    "categoryName": "カテゴリー名",
+    "channelName": "チャンネル名",
+    "topic": "トピック",
+    "topicPlaceholder": "このチャンネルの内容。チャンネル名の横に表示されます。",
+    "parentCategory": "カテゴリー",
+    "none": "なし",
+    "deleteCategory": "カテゴリーを削除",
+    "deleteChannel": "チャンネルを削除",
+    "deleteCategoryText": "中のチャンネルは残り、カテゴリーの外のいちばん上に移動します。",
+    "deleteChannelText": "すべてのメッセージとともに削除されます。元に戻すことはできません。",
+    "confirmCategoryTitle": "{{name}}を削除",
+    "confirmChannelTitle": "#{{name}}を削除",
+    "confirmCategoryText": "カテゴリーは削除され、中のチャンネルはカテゴリーなしで残ります。引き継いでいた権限はそのまま保たれます。",
+    "confirmChannelText": "チャンネルと、そこでのすべての会話が、全員に対して削除されます。",
+    "rolesAndMembers": "ロールとメンバー",
+    "addRole": "ロールを追加",
+    "someone": "誰か",
+    "removeRole": "このロールをチャンネルから外す",
+    "saveError": "保存できませんでした。自分が持っていない権限を変更しようとしている可能性があります。",
+    "triState": {
+      "deny": "拒否",
+      "neutral": "ロールに従う",
+      "allow": "許可"
+    },
+    "slowmode": "低速モード",
+    "slowmodeOff": "オフ",
+    "slowmodeHelp": "各メンバーがメッセージを送ってから次を送れるまでの待ち時間です。メッセージやチャンネルを管理する人は待ちません。",
+    "integrations": "連携サービス"
+  },
+  "permissions": {
+    "groups": {
+      "general": "一般",
+      "moderation": "モデレーション",
+      "text": "テキスト",
+      "voice": "ボイス",
+      "advanced": "高度な設定"
+    },
+    "viewChannels": {
+      "name": "チャンネルを見る",
+      "explanation": "これがないと、そのチャンネルは表示されず、何も受け取れません。"
+    },
+    "manageChannels": {
+      "name": "チャンネルの管理",
+      "explanation": "チャンネルとカテゴリーの作成、編集、並べ替え、削除。"
+    },
+    "manageRoles": {
+      "name": "ロールの管理",
+      "explanation": "自分より下のロールの作成と編集、チャンネルの権限の変更。"
+    },
+    "manageServer": {
+      "name": "サーバーの管理",
+      "explanation": "サーバーの名前、アイコン、招待の変更。"
+    },
+    "viewAuditLog": {
+      "name": "監査ログを表示",
+      "explanation": "サーバーで誰が何を変更したかを確認できます。"
+    },
+    "createInvites": {
+      "name": "招待を作成",
+      "explanation": "招待リンクを作成できます。"
+    },
+    "kickMembers": {
+      "name": "メンバーをキック",
+      "explanation": "メンバーをサーバーから外します。招待があれば戻れます。"
+    },
+    "banMembers": {
+      "name": "メンバーをBAN",
+      "explanation": "メンバーをサーバーから外し、招待があっても戻れないようにします。"
+    },
+    "manageMessages": {
+      "name": "メッセージの管理",
+      "explanation": "ほかの人のメッセージを削除できます。"
+    },
+    "manageThreads": {
+      "name": "スレッドの管理",
+      "explanation": "誰のスレッドでも名前の変更・ロック・削除ができ、ロック中のスレッドにも書き込めます。"
+    },
+    "sendMessages": {
+      "name": "メッセージを送信",
+      "explanation": "テキストチャンネルでメッセージを送信できます。"
+    },
+    "createThreads": {
+      "name": "スレッドの作成",
+      "explanation": "メッセージから、または単独でスレッドを作成できます。"
+    },
+    "sendMessagesInThreads": {
+      "name": "スレッドでメッセージを送信",
+      "explanation": "チャンネル自体への書き込みが閉じられていても、スレッドには書き込めます。"
+    },
+    "attachFiles": {
+      "name": "ファイルを添付",
+      "explanation": "画像、動画、ファイルをアップロードできます。"
+    },
+    "addReactions": {
+      "name": "リアクションの追加",
+      "explanation": "メッセージにリアクションをつけられます。"
+    },
+    "pinMessages": {
+      "name": "メッセージのピン留め",
+      "explanation": "チャンネルのメッセージをピン留めしたり外したりできます。ほかの人のメッセージは削除できません。"
+    },
+    "mentionEveryone": {
+      "name": "全員へのメンション",
+      "explanation": "@everyoneや、メンションが許可されていないロールへのメンションを使えます。"
+    },
+    "useApplicationCommands": {
+      "name": "アプリコマンドを使用",
+      "explanation": "ボットのコマンドを使えます。/ で入力するものと、ユーザーやメッセージのメニューにあるものです。"
+    },
+    "connect": {
+      "name": "接続",
+      "explanation": "ボイスチャンネルに参加できます。"
+    },
+    "speak": {
+      "name": "発言",
+      "explanation": "ほかの人に声が聞こえるようになります。"
+    },
+    "video": {
+      "name": "ビデオ",
+      "explanation": "カメラをオンにできます。"
+    },
+    "screenShare": {
+      "name": "画面共有",
+      "explanation": "画面やウィンドウを配信できます。"
+    },
+    "muteMembers": {
+      "name": "メンバーをミュート",
+      "explanation": "話している人のマイクをミュートできます。"
+    },
+    "moveMembers": {
+      "name": "メンバーを移動",
+      "explanation": "メンバーを別のボイスチャンネルに移動できます。"
+    },
+    "administrator": {
+      "name": "管理者",
+      "explanation": "すべてのチャンネルで、どんな制限よりも優先してすべての権限を持ちます。完全に信頼できる人にだけ付与してください。"
+    },
+    "manageEmojis": {
+      "name": "絵文字の管理",
+      "explanation": "サーバーの絵文字のアップロード、名前の変更、削除。"
+    },
+    "manageWebhooks": {
+      "name": "Webhook の管理",
+      "explanation": "Webhook の作成・編集・削除と URL のコピーができます。Webhook の URL があれば、サービスがそのチャンネルに投稿できます。"
+    },
+    "viewStats": {
+      "name": "統計の閲覧",
+      "explanation": "サーバーの統計を開き、自分用のダッシュボードを作成できます。共有ダッシュボードを変更できるのは、サーバーの管理もできる人だけです。"
+    },
+    "timeoutMembers": {
+      "name": "メンバーをタイムアウト",
+      "explanation": "自分より下のメンバーを一定時間、読むだけにします。メッセージ、リアクション、ボイス、招待はできません。"
+    },
+    "changeNickname": {
+      "name": "ニックネームの変更",
+      "explanation": "このサーバーで自分のニックネームを付けたり外したりできます。"
+    },
+    "manageNicknames": {
+      "name": "ニックネームの管理",
+      "explanation": "自分より下のロールのメンバーのニックネームを変更・削除できます。"
+    }
+  },
+  "emojis": {
+    "explanation": "サーバーのメンバーは、ほかのサーバーやダイレクトメッセージなど、どこでも使えます。アニメーション絵文字もOKです。",
+    "drag": "ここに画像をドラッグ",
+    "drop": "ドロップしてアップロード",
+    "uploading": "{{total}}件中{{done}}件目をアップロード中…",
+    "formats": "PNG、JPEG、WebP、GIF（{{size}}まで）。128 × 128の正方形がおすすめです。名前はファイル名から付き、一覧で変更できます。",
+    "upload": "絵文字をアップロード",
+    "notUploaded": "<file>{{file}}</file>：{{reason}}",
+    "list": "サーバーの絵文字",
+    "counter": "{{used}} / {{max}}",
+    "full": "サーバーのティアで使える絵文字の上限に達しました。追加するには、どれかを削除するかサーバーをアップグレードしてください。",
+    "aboveYou": "現在のティアの上限（{{max}}）より多くの絵文字があります。すべて引き続き使えますが、追加するにはいくつか削除するかサーバーをアップグレードしてください。",
+    "hardLimit": "上限の100個に達しています。追加するには、どれかを削除してください。",
+    "upgrade": "サーバーをアップグレード",
+    "empty": "このサーバーにはまだ絵文字がありません。最初の1つをアップロードしましょう。",
+    "nameOf": "{{name}}の名前",
+    "nameRule": "半角英数字とアンダースコアで2〜32文字。",
+    "delete": "{{name}}を削除",
+    "deleteTitle": ":{{name}}:を削除しますか？",
+    "deleteAction": "絵文字を削除",
+    "deleteExplanation": "すでに使われている場所では、画像の代わりに名前が表示されます。元に戻せません。",
+    "errors": {
+      "format": "対応していないファイルです。PNG、JPEG、WebP、GIFを試してください。",
+      "tooBig": "ファイルが大きすぎます。絵文字は{{size}}までです。",
+      "upload": "アップロードできませんでした。接続を確認して、もう一度お試しください。"
+    },
+    "columns": {
+      "image": "画像",
+      "name": "名前",
+      "author": "アップロードした人"
+    }
+  },
+  "stickers": {
+    "explanation": "サーバーのメンバーは、ほかのサーバーやダイレクトメッセージなど、どこでも送信できます。アニメーションスタンプもOKです。",
+    "drag": "ここに画像をドラッグ",
+    "drop": "ドロップして準備",
+    "preparing": "画像を準備中…",
+    "formats": "PNG、APNG、WebP、GIF（{{size}}まで、最大{{side}} × {{side}}）。これより大きい静止画は自動で縮小されます。アニメーション画像は、あらかじめこのサイズにしてください。",
+    "choose": "画像を選択",
+    "new": {
+      "title": "新しいスタンプ",
+      "name": "名前",
+      "emoji": "関連する絵文字",
+      "chooseEmoji": "関連する絵文字を選択",
+      "emojiHelp": "ピッカーで検索したときに、この絵文字でスタンプが見つかります。",
+      "description": "説明",
+      "descriptionPlaceholder": "画像に写っているもの",
+      "descriptionHelp": "任意。画像が見えない人がスクリーンリーダーで聞く内容です。",
+      "scaledDown": "収まるように{{width}} × {{height}}に縮小しました。",
+      "missingEmoji": "スタンプの絵文字を選んでください。",
+      "upload": "スタンプをアップロード",
+      "uploading": "アップロード中…",
+      "cancel": "キャンセル"
+    },
+    "list": "サーバーのスタンプ",
+    "counter": "{{used}} / {{max}}",
+    "full": "サーバーのティアで使えるスタンプの上限に達しました。追加するには、どれかを削除するかサーバーをアップグレードしてください。",
+    "aboveYou": "現在のティアの上限（{{max}}）より多くのスタンプがあります。すべて引き続き送信できますが、追加するにはいくつか削除するかサーバーをアップグレードしてください。",
+    "hardLimit": "上限の30個に達しています。追加するには、どれかを削除してください。",
+    "upgrade": "サーバーをアップグレード",
+    "empty": "このサーバーにはまだスタンプがありません。最初の1つをアップロードしましょう。",
+    "nameOf": "{{name}}の名前",
+    "emojiOf": "{{name}}の絵文字を変更",
+    "descriptionOf": "{{name}}の説明",
+    "noDescription": "説明なし",
+    "nameRule": "2〜30文字。",
+    "delete": "{{name}}を削除",
+    "deleteTitle": "「{{name}}」を削除しますか？",
+    "deleteAction": "スタンプを削除",
+    "deleteExplanation": "すでに送信された場所では、代わりに「削除されたスタンプ」と表示されます。元に戻せません。",
+    "errors": {
+      "format": "このファイルはスタンプに使えません。PNG、APNG、WebP、GIFを試してください。",
+      "tooBig": "ファイルが大きすぎます。スタンプは{{size}}までです。",
+      "animatedTooBig": "アニメーションスタンプは最大{{side}} × {{side}}です。この画像は動きを保ったまま縮小できません。アップロードする前に縮小してください。",
+      "scaleDown": "画像を縮小できませんでした。別の画像を試してください。",
+      "upload": "アップロードできませんでした。接続を確認して、もう一度お試しください。"
+    },
+    "columns": {
+      "image": "画像",
+      "name": "名前と説明",
+      "emoji": "絵文字",
+      "author": "アップロードした人"
+    }
+  },
+  "automod": {
+    "explanation": "投稿前にすべてのメッセージを確認するルールです。単語、リンク、招待、多すぎるメンションを対象にします。オーナーと管理者には適用されません。",
+    "list_other": "{{count, number}}件のルール",
+    "counter": "{{used}} / {{max}}",
+    "empty": "まだルールはありません。下から最初のルールを追加しましょう。",
+    "add": "ルールを追加",
+    "full": "ルールはすでに上限の{{max}}件です。追加するにはどれかを削除してください。",
+    "edit": "{{name}}を編集",
+    "enabled": "{{name}}（オン）",
+    "deletedChannel": "削除されたチャンネル",
+    "deleted": "（もうありません）",
+    "overview": {
+      "keyword_other": "{{count, number}}件の単語・フレーズ。",
+      "linksAll": "すべてのリンク。",
+      "linksExcept_other": "{{count, number}}件のドメイン以外のすべてのリンク。",
+      "invites": "他のサーバーへの招待。",
+      "mention_spam_other": "1つのメッセージで{{count, number}}件を超えるメンション。",
+      "blocks": "メッセージをブロックします。",
+      "blocksAndAlerts": "メッセージをブロックし、{{channel}}に通知します。",
+      "alerts": "{{channel}}に通知します。",
+      "timesOut": "{{duration}}タイムアウトします。"
+    },
+    "types": {
+      "keyword": {
+        "name": "禁止ワード",
+        "description": "単語やフレーズ。完全一致またはワイルドカードで、大文字小文字やアクセントは区別しません。"
+      },
+      "links": {
+        "name": "リンク",
+        "description": "すべて、または一部のドメイン以外のすべて。"
+      },
+      "invites": {
+        "name": "招待",
+        "description": "Klangの他のサーバーとDiscordのすべてのサーバーへの招待。"
+      },
+      "mention_spam": {
+        "name": "メンションスパム",
+        "description": "1つのメッセージでメンションする人やロールが多すぎる場合。"
+      }
+    },
+    "back": "ルールに戻る",
+    "new": "新しいルール",
+    "name": "ルール名",
+    "whatItChecks": "確認する内容",
+    "words": "単語・フレーズ",
+    "wordsHint_other": "1行に1つ、またはカンマ区切り。先頭か末尾に*を付けると、「ねこ*」は「ねこじゃらし」にも一致します。大文字小文字やアクセントは区別しません。スペースのない言語では「*ことば*」のように書いてください。{{count, number}} / {{max}}",
+    "wordsExample": "悪口\n禁止フレーズ\n*ばか*",
+    "exceptions": "例外",
+    "exceptionsHint": "一致しても通すもの。「*ばか*」に例外「ばかり」を入れると、「ばかり」は通ります。",
+    "allowSomeDomains": "一部のドメインを許可する",
+    "allowSomeDomainsHint": "オフにすると、すべてのリンクをブロックします。",
+    "domains": "許可するドメイン",
+    "domainsHint": "1行に1つ。サブドメインも含まれます。「youtube.com」は「m.youtube.com」も許可します。",
+    "invitesText": "Klangの他のサーバーとDiscordのすべてのサーバーへの招待をブロックします。このサーバーへの招待は通ります。",
+    "maxMentions": "メンションの上限",
+    "maxMentionsHint": "1つのメッセージ内の異なる人とロール。@everyoneも数えます。1〜{{max}}。",
+    "whatItDoes": "実行すること",
+    "block": "メッセージをブロック",
+    "blockHint": "投稿されず、送信者には理由が表示されます。",
+    "alert": "チャンネルに通知",
+    "alertHint": "誰が、どこで、どのルールで、本文を、モデレーター向けに。",
+    "alertChannel": "通知チャンネル",
+    "timeout": "送信者をタイムアウト",
+    "timeoutHint": "その間、閲覧はできますが、送信・リアクション・ボイスでの発言はできません。",
+    "timeoutDuration": "期間",
+    "chooseChannel": "チャンネルを選択",
+    "atLeastOneAction": "少なくとも1つを選んでください。",
+    "exemptions": "対象外",
+    "exemptionsHint": "オーナーと管理者にはAutoModは適用されません。",
+    "exemptRoles": "対象外のロール",
+    "addRole": "ロールを追加",
+    "exemptChannels": "対象外のチャンネル",
+    "addChannel": "チャンネルまたはカテゴリーを追加",
+    "removeExempt": "{{name}}を外す",
+    "save": "ルールを保存",
+    "delete": "ルールを削除",
+    "deleteTitle": "{{name}}を削除",
+    "deleteText": "削除するとすぐにメッセージの確認をやめます。すでにブロックしたものは記録に残ります。"
+  },
+  "rolePanels": {
+    "explanation": "ボタン付きのメッセージで、各自がロールを自分で付けたり外したりできます。ボットは不要です。入れられるのは、あなたとモデレーション用のロールより下で、管理やモデレーションの権限がないロールだけです。",
+    "list_other": "{{count, number}}件のパネル",
+    "counter": "{{used}} / {{max}}",
+    "empty": "まだありません。作成すると、みんながワンクリックでロールを選べます。",
+    "create": "パネルを作成",
+    "full": "パネルはすでに上限の{{max}}件です。新しく作るには、どれかを削除してください。",
+    "noChannels": "パネルを公開するには、あなたが書き込めるテキストチャンネルが必要です。",
+    "overview": {
+      "channel": "{{channel}}に公開。",
+      "roles_other": "ロール{{count, number}}件。",
+      "one": "1つだけ選べます。",
+      "multiple": "いくつでも選べます。"
+    },
+    "disabled_other": "{{count, number}}個のボタンがロールを付与できなくなっています。",
+    "deletedChannel": "削除されたチャンネル",
+    "edit": "パネル「{{title}}」を編集",
+    "locked": "あなたと同じかそれより上のロールを含むため、変更できません",
+    "back": "パネルの一覧に戻る",
+    "new": "新しいパネル",
+    "channel": "チャンネル",
+    "fixedChannel": "公開したパネルのチャンネルは変えられません。別のチャンネルには、新しいパネルを作成してください。",
+    "title": "タイトル",
+    "titleExample": "プラットフォーム",
+    "description": "説明",
+    "descriptionHint": "任意。メッセージと同じ書式が使えます。",
+    "mode": "選び方",
+    "modeMultiple": "複数",
+    "modeMultipleHint": "ボタンはそれぞれ独立していて、複数のロールを取れます。",
+    "modeOne": "1つ",
+    "modeOneHint": "1つ選ぶと、このパネルの他のロールが外れます。地域のように使えます。",
+    "buttons": "ボタン",
+    "buttonsHint": "ロールごとに1つのボタン。テキストがなければロール名を表示します。",
+    "emojiOf": "{{role}}のボタンの絵文字",
+    "removeEmoji": "絵文字を外す",
+    "labelFor": "{{role}}のボタンのテキスト",
+    "removeRole": "{{role}}をパネルから外す",
+    "addRole": "ロールを追加",
+    "noRoles": "パネルに入れられるロールがありません。「ロール」で、あなたとモデレーション用のロールより下に、管理やモデレーションの権限のないロールを作成してください。",
+    "preview": "プレビュー",
+    "previewEmpty": "タイトルとロールを入れると、見た目を確認できます。",
+    "publish": "パネルを公開",
+    "save": "変更を保存",
+    "delete": "パネルを削除",
+    "deleteTitle": "{{title}}を削除",
+    "deleteText": "メッセージがチャンネルから削除され、ボタンはロールを付与しなくなります。すでにロールを持っている人はそのままです。",
+    "notAllowed": {
+      "dangerous": "{{role}}には管理やモデレーションの権限があるため、パネルでは付与できません。",
+      "aboveYou": "{{role}}はあなたと同じかそれより上です。パネルに入れられるのは、あなたより下のロールだけです。",
+      "everyone": "@everyoneは全員が持っているため、パネルには入れられません。",
+      "noPermission": "{{role}}をパネルに入れるには、ロールの管理権限が必要です。",
+      "roleDeleted": "このロールはもうありません。パネルから外してください。",
+      "aboveModeration": "{{role}}はモデレーション用のロールと同じかそれより上にあります。受け取った人はモデレーションの対象外になってしまいます。「ロール」で下に移動してください。"
+    }
+  },
+  "tickets": {
+    "explanation": "ボタンのついたメッセージで、誰でもサポートチームとの非公開チャンネルを開けます。Botは不要です。ボタンごとにチケットの種類があり、それぞれにチームと質問を設定できます。",
+    "list_other": "{{count, number}}件のパネル",
+    "counter": "{{used}} / {{max}}",
+    "empty": "まだありません。チームに助けを求められるよう、作成しましょう。",
+    "create": "パネルを作成",
+    "full": "このサーバーは、プランで作れるチケットパネル数の上限に達しています。どれかを削除するか、サーバーをアップグレードしてください。",
+    "hardLimit": "パネルはすでに上限の{{max}}件あります。新しく作るには、どれかを削除してください。",
+    "aboveYou": "このサーバーには、今のプランの上限（{{max}}件）を超えるパネルがあります。チケットは引き続き開けます。新しく作るには、どれかを削除するかサーバーをアップグレードしてください。",
+    "upgrade": "サーバーをアップグレード",
+    "noChannels": "パネルを公開するには、書き込めるテキストチャンネルが必要です。",
+    "overview": {
+      "channel": "{{channel}} に公開。",
+      "types_other": "チケットの種類{{count, number}}件。"
+    },
+    "disabled_other": "{{count, number}}個のボタンで今はチケットを開けません。",
+    "deletedChannel": "削除されたチャンネル",
+    "edit": "パネル「{{title}}」を編集",
+    "back": "パネル一覧に戻る",
+    "new": "新しいパネル",
+    "channel": "チャンネル",
+    "fixedChannel": "公開したパネルのチャンネルは変えられません。別のチャンネルには、新しいパネルを作成してください。",
+    "title": "タイトル",
+    "titleExample": "サポート",
+    "description": "説明",
+    "descriptionHint": "任意。メッセージと同じ書式が使えます。",
+    "types": "チケットの種類",
+    "typesHint": "種類ごとにパネルのボタンになり、それぞれにチームと質問があります。",
+    "label": "ボタンのテキスト",
+    "labelExample": "ヘルプを依頼",
+    "emojiOf": "ボタン「{{type}}」の絵文字",
+    "removeEmoji": "絵文字を外す",
+    "removeType": "種類「{{type}}」を削除",
+    "addType": "種類を追加",
+    "category": "チケットのカテゴリー",
+    "noCategory": "カテゴリーなし",
+    "deletedCategory": "削除されたカテゴリー",
+    "max": "1人あたり同時に開ける数",
+    "maxOption_other": "同時に{{count, number}}件",
+    "team": "サポートチーム",
+    "teamHint": "この種類のチケットを見て、担当・クローズ・再開・削除ができます。チャンネルを管理できる人も同じです。",
+    "deletedRole": "削除されたロール",
+    "removeRole": "{{role}} をチームから外す",
+    "addRole": "ロールを追加",
+    "problems": {
+      "category": "このカテゴリーはもうありません。別のカテゴリーを選んでください。",
+      "role": "チームのロールのどれかがもうありません。外してください。"
+    },
+    "questions": "開くときの質問",
+    "questionsHint": "任意。チケットを開く人が先に答え、その回答はチケットの最初のメッセージに表示されます。",
+    "question": "質問",
+    "questionExample": "何がありましたか？",
+    "removeQuestion": "質問「{{question}}」を削除",
+    "hint": "入力例",
+    "hintHelp": "任意。何か入力されるまで、欄の中に薄く表示されます。",
+    "answerStyle": "回答の形式",
+    "short": "短い回答",
+    "long": "長い回答",
+    "required": "必須",
+    "addQuestion": "質問を追加",
+    "preview": "プレビュー",
+    "previewEmpty": "タイトルとボタンを入れると、見え方を確認できます。",
+    "publish": "パネルを公開",
+    "save": "変更を保存",
+    "delete": "パネルを削除",
+    "deleteTitle": "{{title}} を削除",
+    "deleteText": "メッセージはチャンネルから削除され、チケットを開けなくなります。今あるチケットはそのまま残ります。"
+  },
+  "safety": {
+    "explanation": "サーバーをレイドから守る設定です。大量の参加と作成したばかりのアカウントに備えます。どのサーバーでも無料です。",
+    "pause": {
+      "title": "参加",
+      "explanation": "レイドの最中は参加を一時停止できます。新しい人は参加できなくなり、招待はあとで使えるよう残ります。",
+      "pause": "参加を一時停止",
+      "forDuration": "{{duration}}",
+      "untilResumed": "再開するまで",
+      "paused": "参加を一時停止しています",
+      "byAlert": "レイド警報が参加を一時停止しました",
+      "resume": "参加を再開",
+      "invitesRemain": "招待はそのままです。それまでは新しい人は参加できません。",
+      "indefinite": "誰かが再開するまで。",
+      "untilTime": "{{time}}まで。",
+      "untilDate": "{{date}}まで。"
+    },
+    "alert": {
+      "title": "レイド警報",
+      "description": "{{window}}以内に{{min}}人以上（またはメンバーの{{percent}}、最大{{max}}人）が参加すると、参加を{{pause}}一時停止し、サーバーを管理するメンバーに通知します。サーバーの作成から{{grace}}未満のあいだは作動しません。コミュニティが引っ越してきて一度に参加する時期だからです。"
+    },
+    "level": {
+      "title": "認証レベル",
+      "description": "メッセージの送信、リアクション、チケットの作成に必要な条件です。参加や閲覧は妨げません。各レベルはそれより前のレベルの条件を含みます。",
+      "exempt": "オーナー、管理者、ロールを持つメンバーには適用されません。",
+      "options": {
+        "none": {
+          "title": "なし",
+          "description": "参加した人は誰でも書き込めます。"
+        },
+        "registered": {
+          "title": "登録済みアカウント",
+          "description": "アカウントのないゲストは閲覧のみで、書き込めません。"
+        },
+        "email": {
+          "title": "メール認証済み",
+          "description": "登録済みアカウントで、メールアドレスを認証していること。"
+        },
+        "account_age": {
+          "title": "作成から10分以上のアカウント",
+          "description": "さらに、アカウントの作成から10分以上経っていること。"
+        },
+        "member_age": {
+          "title": "参加から10分以上のメンバー",
+          "description": "さらに、サーバーに参加してから10分以上経っていること。"
+        }
+      }
+    },
+    "accountAge": {
+      "title": "参加に必要なアカウントの経過時間",
+      "description": "これより新しいアカウントは、招待からも「見つける」からも参加できず、いつ参加できるかが表示されます。",
+      "label": "最低限の経過時間",
+      "noMinimum": "制限なし",
+      "atLeast": "{{duration}}以上"
+    }
+  },
+  "transfer": {
+    "title": "{{server}}の所有権を移譲",
+    "pick": "移譲する相手を選んでください。サーバーにいて、アカウントを登録している人が対象です。",
+    "search": "メンバーを検索",
+    "candidates": "移譲する相手",
+    "nobody": "サーバーには、アカウントを登録しているほかのメンバーがいません。",
+    "nobodyHint": "任せたい人を招待しましょう。登録済みのアカウントで参加すると、移譲できるようになります。",
+    "noMatch": "その名前の人はいません。",
+    "consequences": {
+      "owner": "サーバーは{{name}}さんのものになり、削除やほかの人への移譲ができるようになります。",
+      "you": "あなたは今のロールのままサーバーに残ります。",
+      "tier": "ティアは変わりません。支払っている人が、引き続き自分のサブスクリプションから支払います。",
+      "undo": "取り戻すには、{{name}}さんに移譲し直してもらう必要があります。"
+    },
+    "button": "所有権を移譲",
+    "transferring": "移譲しています…",
+    "done": "{{server}}を{{name}}さんに移譲しました。",
+    "refused": {
+      "self": "このサーバーはすでにあなたのものです。",
+      "not_member": "{{name}}さんはもうサーバーにいません。",
+      "anonymous": "{{name}}さんはゲストアカウントです。先にアカウントを登録してもらう必要があります。",
+      "bot": "ボットはサーバーを所有できません。",
+      "unavailable": "{{name}}さんのアカウントは、今はサーバーを所有できません。"
+    }
+  },
+  "integrations": {
+    "title": "連携サービス",
+    "explanation": "Webhook を使うと、サービスがアカウントなしでチャンネルに投稿できます。GitHub、CI、ゲームサーバーなど、Discord の Webhook に投稿できるものなら何でも使えます。Webhook を作成し、その URL をサービスに貼り付けてください。",
+    "learnMore": "Webhook について詳しく",
+    "create": {
+      "title": "Webhook を作成",
+      "action": "Webhook を作成",
+      "creating": "作成中…"
+    },
+    "created": "Webhook を作成しました。URL をサービスにコピーしてください。",
+    "name": {
+      "label": "名前",
+      "placeholder": "例: GitHub",
+      "hint": "80 文字まで。「Klang」は使えません（Webhook がチームになりすまさないため）。",
+      "errors": {
+        "empty": "名前を付けてください。",
+        "too_long": "名前は 80 文字までです。",
+        "reserved": "Webhook の名前を「everyone」や「here」にすることはできません。",
+        "impersonation": "Webhook の名前に「Klang」を含めることはできません。"
+      }
+    },
+    "channel": {
+      "label": "チャンネル"
+    },
+    "list": "Webhook",
+    "counter": "{{used}} / {{max}}",
+    "full": {
+      "guild": "このサーバーの Webhook は上限の 50 個に達しています。新しく作るには、どれかを削除してください。",
+      "channel": "このチャンネルの Webhook は上限の 15 個に達しています。新しく作るには、どれかを削除してください。"
+    },
+    "empty": {
+      "guild": "まだ Webhook はありません。上で作成し、ここに投稿させたいサービスに URL を貼り付けてください。",
+      "channel": "このチャンネルにはまだ Webhook がありません。上で作成し、ここに投稿させたいサービスに URL を貼り付けてください。"
+    },
+    "createdBy": "{{name}} が {{date}} に作成",
+    "createdOn": "{{date}} に作成",
+    "copyUrl": "URL をコピー",
+    "urlCopied": "Webhook の URL をコピーしました",
+    "secret": "URL を知っている人は誰でもこの Webhook として投稿できます。他人に教えず、漏れた場合は再生成してください。",
+    "edit": {
+      "label": "{{name}} を編集",
+      "title": "Webhook を編集"
+    },
+    "avatar": {
+      "change": "アバターを変更",
+      "remove": "アバターを削除",
+      "hint": "PNG、JPEG、WebP。メッセージ側で別のアバターを指定しない限り、これが表示されます。",
+      "failed": "アバターをアップロードできませんでした。もう一度お試しください。"
+    },
+    "everyone": {
+      "title": "@everyone をメンションできる",
+      "description": "@everyone でチャンネル全員に通知されます。オフの場合はテキストとして表示され、誰にも通知されません。",
+      "noPermission": "オンにするには、このチャンネルで「{{permission}}」の権限が必要です。"
+    },
+    "regenerate": {
+      "action": "URL を再生成",
+      "title": "URL を再生成しますか？",
+      "text": "今の URL はすぐに使えなくなります。使っているすべてのサービスに新しい URL を貼り付けてください。",
+      "done": "新しい URL ができました。サービスにコピーしてください。"
+    },
+    "delete": {
+      "action": "Webhook を削除",
+      "title": "{{name}} を削除しますか？",
+      "text": "URL は使えなくなります。すでに投稿されたメッセージは残ります。"
+    },
+    "github": "GitHub の場合は、URL の末尾に <code>/github</code> を付け、Content type で <code>application/json</code> を選んでください。",
+    "githubLink": "GitHub を接続",
+    "failed": "実行できませんでした。もう一度お試しください。",
+    "webhooksTitle": "Webhook"
+  },
+  "bots": {
+    "title": "ボット",
+    "explanation": "このサーバーのボット、追加した人、ロールで許されていること。ボットを外すと、ロールごとサーバーからいなくなります。",
+    "learnMore": "ボットについて",
+    "list": "サーバーのボット",
+    "addedBy": "{{date}}に{{name}}さんが追加",
+    "addedOn": "{{date}}に追加",
+    "suspended": "Klangのチームが停止中：サーバーには残りますが、何もしません。",
+    "permissionsOf": "{{name}}ができること",
+    "noPermissions": "独自の権限はありません。",
+    "morePermissions_other": "ほか{{count, number}}件",
+    "empty": "このサーバーにボットはいません。ボットはインストール用リンクから追加します。",
+    "failed": "ボットを読み込めませんでした。もう一度お試しください。",
+    "remove": {
+      "action": "外す",
+      "label": "{{name}}を外す",
+      "title": "{{name}}を外す",
+      "confirm": "ボットを外す",
+      "text": "{{name}}はサーバーから退出し、そのロールは削除されます。インストール用リンクからまた追加できます。"
+    },
+    "commands": {
+      "open": "コマンド",
+      "openLabel": "{{name}}のコマンド",
+      "title": "コマンド",
+      "back": "連携サービスに戻る",
+      "backToList": "{{name}}のコマンドに戻る",
+      "explanation": "このサーバーで{{name}}のコマンドを誰がどこで使えるかを決めます。変更しないものは、各コマンドが求める条件に従います。",
+      "all": "すべてのコマンド",
+      "allDescription": "独自の設定がないコマンドに適用されます。",
+      "allExplanation": "ここでの設定は、独自の設定があるもの以外、このボットのすべてのコマンドに適用されます。",
+      "empty": "{{name}}にはこのサーバーでのコマンドがまだありません。",
+      "failed": "コマンドを読み込めませんでした。もう一度お試しください。",
+      "saveFailed": "保存できませんでした。もう一度お試しください。",
+      "custom": "変更済み",
+      "locked": "変更するには、自分がこのコマンドを使える必要があります。",
+      "edit": "{{command}}を使える人",
+      "kinds": {
+        "user": "メンバーの右クリックメニューの「アプリ」",
+        "message": "メッセージの右クリックメニューの「アプリ」"
+      },
+      "default": {
+        "everyone": "デフォルト：全員",
+        "admins": "デフォルト：管理者のみ",
+        "permissions": "デフォルト：「{{permissions}}」ができる人",
+        "special": "デフォルト：必要な権限を持つ人"
+      },
+      "editor": {
+        "explanation": "ここでの設定が優先されます。",
+        "roles": "ロール",
+        "rolesHint": "使える人。複数のロールがある場合、1つでも許可していれば使えます。管理者はいつでも使えます。",
+        "channels": "チャンネル",
+        "channelsHint": "使える場所。スレッドでは親チャンネルの設定が適用されます。",
+        "addRole": "ロールを追加",
+        "addChannel": "チャンネルを追加",
+        "allChannels": "すべてのチャンネル",
+        "noRoles": "変更なし：デフォルトが適用されます。",
+        "noChannels": "変更なし：すべてのチャンネルで使えます。",
+        "allow": "許可",
+        "deny": "拒否",
+        "remove": "{{name}}を外す",
+        "unknownChannel": "表示できないチャンネル",
+        "save": "変更を保存",
+        "reset": "デフォルトに戻す"
+      }
+    }
+  }
+}

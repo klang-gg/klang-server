@@ -1,0 +1,41 @@
+{
+  "name": "klang",
+  "version": "0.0.31",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.20.0",
+  "engines": {
+    "node": ">=22 <23"
+  },
+  "scripts": {
+    "build": "node scripts/check-node.mjs && turbo run build",
+    "dev": "node scripts/check-node.mjs && turbo run dev --filter=@klang/api --filter=@klang/gateway --filter=@klang/bot-gateway --filter=@klang/web --filter=@klang/admin --filter=@klang/image-proxy --filter=@klang/media-cdn",
+    "typecheck": "turbo run typecheck",
+    "test": "turbo run test",
+    "lint": "node --max-old-space-size=6144 node_modules/eslint/bin/eslint.js . --max-warnings=0",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "db:generate": "pnpm --filter @klang/db run generate",
+    "db:migrate": "pnpm --filter @klang/db run migrate",
+    "db:seed": "pnpm --filter @klang/db run seed",
+    "db:backup": "node scripts/backup-postgres.mjs",
+    "db:restore-test": "node scripts/restore-postgres.mjs",
+    "livekit": "node scripts/livekit.mjs",
+    "prepare": "husky"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.0",
+    "@types/node": "^22.18.0",
+    "eslint": "^9.39.0",
+    "eslint-config-prettier": "^10.1.0",
+    "eslint-plugin-import-x": "^4.16.0",
+    "husky": "^9.1.7",
+    "lint-staged": "^16.2.0",
+    "prettier": "^3.6.0",
+    "turbo": "^2.5.0",
+    "typescript": "^5.9.0",
+    "typescript-eslint": "^8.46.0",
+    "wrangler": "^4.149.0"
+  }
+}

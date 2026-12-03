@@ -1,0 +1,110 @@
+{
+  "documentTitle": "Klang · Team-Panel",
+  "brand": {
+    "title": "Team-Panel",
+    "subtitle": "Moderation der Plattform"
+  },
+  "nav": {
+    "label": "Bereiche",
+    "overview": "Übersicht",
+    "reports": "Meldungen",
+    "users": "Nutzer",
+    "servers": "Server",
+    "administration": "Verwaltung",
+    "business": "Geschäft",
+    "subscriptions": "Abos",
+    "overture": "Overture Pass",
+    "games": "Spiele",
+    "staff": "Team",
+    "auditLog": "Team-Protokoll",
+    "beta": "Geschlossene Beta",
+    "developers": "Entwickler (Beta)",
+    "conversation": "Unterhaltung",
+    "application": "Anwendung",
+    "openMenu": "Menü öffnen",
+    "menu": "Panel-Menü",
+    "openReports": "Offene Meldungen: {{n}}",
+    "banners": "Globales Banner"
+  },
+  "roles": {
+    "admin": "Admin",
+    "moderator": "Moderator"
+  },
+  "plans": {
+    "free": "Kostenlos",
+    "plus": "Plus",
+    "pro": "Pro"
+  },
+  "tier": "Tier {{n}}",
+  "signOut": "Abmelden",
+  "language": "Sprache",
+  "notStaff": {
+    "title": "Das ist nur für das Team",
+    "text": "Dein Konto hat keine Rolle im Team der Plattform.",
+    "otherAccount": "Mit einem anderen Konto anmelden"
+  },
+  "reauth": {
+    "title": "Melde dich erneut an",
+    "text": "Diese Sitzung wurde ohne deinen Zwei-Faktor-Code geöffnet. Melde dich erneut an und gib ihn ein, um das Panel zu nutzen.",
+    "signIn": "Erneut anmelden"
+  },
+  "overview": {
+    "description": "Wie es der Plattform gerade geht.",
+    "refresh": "Aktualisieren",
+    "openReports": "Offene Meldungen",
+    "onlineNow": "Jetzt online",
+    "onlineDetail": "Mit geöffneter App",
+    "inVoiceNow": "Jetzt im Sprachkanal",
+    "inVoiceDetail": "In Kanälen und Anrufen",
+    "activeSanctions": "Geltende Sanktionen",
+    "usersDetail": "{{registered}} registriert · {{today}} neu heute",
+    "messages": "Nachrichten",
+    "messagesDetail": "Letzte 24 Stunden",
+    "toHandle": "Zu bearbeiten",
+    "openQueue": "Warteschlange öffnen",
+    "nothingPending": "Nichts offen.",
+    "seeAll": "Alle ansehen",
+    "nobodyOnline": "Niemand ist online."
+  },
+  "presence": {
+    "online": "Online",
+    "idle": "Abwesend",
+    "dnd": "Bitte nicht stören",
+    "invisible": "Online, unsichtbar",
+    "offline": "Offline",
+    "inVoice": "im Sprachkanal"
+  },
+  "time": {
+    "justNow": "gerade eben",
+    "hoursLeft_one": "noch {{count, number}} h",
+    "hoursLeft_other": "noch {{count, number}} h",
+    "minutesLeft_one": "noch {{count, number}} min",
+    "minutesLeft_other": "noch {{count, number}} min"
+  },
+  "members_one": "{{count, number}} Mitglied",
+  "members_other": "{{count, number}} Mitglieder",
+  "quoted": "„{{text}}“",
+  "close": "Schließen",
+  "characterCount_one": "{{written}} von {{count, number}} Zeichen",
+  "characterCount_other": "{{written}} von {{count, number}} Zeichen",
+  "loading": "Wird geladen…",
+  "loadFailed": "Konnte nicht geladen werden.",
+  "loadMore": "Mehr laden",
+  "deletedUser": "Gelöschter Nutzer",
+  "back": "Zurück",
+  "cancel": "Abbrechen",
+  "add": "Hinzufügen",
+  "remove": "Entfernen",
+  "lift": "Aufheben",
+  "investigate": "Untersuchen",
+  "empty": "Leer.",
+  "nothing": "Nichts.",
+  "yes": "Ja",
+  "no": "Nein",
+  "id": "ID",
+  "renderFailed": {
+    "title": "Diese Ansicht konnte nicht angezeigt werden",
+    "text": "Ein Teil davon ließ sich nicht darstellen. Versuch es noch einmal und lade das Panel neu, wenn es wieder passiert.",
+    "retry": "Erneut versuchen"
+  }
+}

@@ -1,0 +1,308 @@
+{
+  "friends": {
+    "title": "Freunde",
+    "tabs": {
+      "whatToShow": "Anzeige",
+      "everyone": "Alle",
+      "requests": "Anfragen",
+      "newGroup": "Neue Gruppe",
+      "blocked": "Blockiert",
+      "addFriend": "Freund hinzufügen"
+    },
+    "allFriends": "Alle deine Freunde",
+    "messageTo": "{{name}} schreiben",
+    "empty": {
+      "title": "Du schreibst noch mit niemandem",
+      "text": "Frag nach dem Benutzernamen und schick eine Anfrage."
+    },
+    "requests": {
+      "emptyTitle": "Nichts ausstehend",
+      "emptyText": "Hier erscheinen die Anfragen, die du bekommst und die du geschickt hast.",
+      "incoming": "Hat dich hinzugefügt",
+      "outgoing": "Wartet auf Antwort",
+      "pending": "Ausstehend",
+      "acceptUser": "{{name}} annehmen",
+      "declineUser": "{{name}} ablehnen"
+    },
+    "groupWithoutFriends": {
+      "title": "Für eine Gruppe brauchst du Freunde",
+      "text": "Füg mindestens eine Person hinzu, dann könnt ihr eine Gruppe aufmachen."
+    },
+    "blocked": {
+      "emptyTitle": "Du hast niemanden blockiert",
+      "emptyText": "Im Profil einer Person kannst du sie blockieren: Sie kann dir dann weder schreiben noch Anfragen schicken und wird nicht benachrichtigt.",
+      "unblock": "Entblocken"
+    }
+  },
+  "add": {
+    "title": "Freund hinzufügen",
+    "explanation": "Gib den Benutzernamen genau so ein, ohne Leerzeichen. Deine Anfrage kommt sofort an.",
+    "label": "Benutzername",
+    "placeholder": "benutzer.name",
+    "send": "Anfrage senden",
+    "sending": "Wird gesendet",
+    "sent": "Anfrage an {{username}} gesendet",
+    "error": "Die Anfrage konnte nicht gesendet werden. Versuch es noch mal."
+  },
+  "newGroup": {
+    "title": "Neue Gruppe",
+    "explanation": "Wähl aus, wen du zusammenbringen willst. Weitere Leute kannst du später hinzufügen.",
+    "whoIsIn": "Wer ist dabei",
+    "selected_one": "{{count}} ausgewählt",
+    "selected_other": "{{count}} ausgewählt",
+    "name": "Gruppenname",
+    "optionalName": "Gruppenname (optional)",
+    "nameRequired": "Mit nur einer Person braucht die Gruppe einen Namen, sonst ist es eine Direktnachricht.",
+    "create": "Gruppe erstellen",
+    "creating": "Wird erstellt",
+    "startOver": "Neu anfangen",
+    "error": "Die Gruppe konnte nicht erstellt werden."
+  },
+  "list": {
+    "title": "Nachrichten",
+    "conversations": "Unterhaltungen",
+    "friends": "Freunde",
+    "upgradeToPlus": "Upgrade auf Plus",
+    "yourPro": "Dein Pro",
+    "yourPlus": "Dein Plus",
+    "directMessages": "Direktnachrichten",
+    "pinned": "Angeheftet",
+    "pinnedOne": "Angeheftet",
+    "empty": "Hier erscheinen deine Unterhaltungen, sobald du eine beginnst.",
+    "people_one": "{{count}} Person",
+    "people_other": "{{count}} Personen",
+    "unread": "Ungelesen"
+  },
+  "rail": {
+    "servers": "Server",
+    "directMessages": "Direktnachrichten",
+    "addServer": "Server hinzufügen",
+    "download": "App herunterladen",
+    "mentions_one": "{{count}} Erwähnung",
+    "mentions_other": "{{count, number}} Erwähnungen",
+    "unreadMessages_one": "{{count}} ungelesene Nachricht",
+    "unreadMessages_other": "{{count, number}} ungelesene Nachrichten",
+    "online_one": "{{count, number}} online",
+    "online_other": "{{count, number}} online",
+    "members_one": "{{count, number}} Mitglied",
+    "members_other": "{{count, number}} Mitglieder"
+  },
+  "card": {
+    "yourStatusAndProfile": "Dein Status und dein Profil",
+    "status": {
+      "online": "Online",
+      "idle": "Abwesend",
+      "dnd": "Bitte nicht stören",
+      "invisible": "Unsichtbar"
+    },
+    "explanation": {
+      "dnd": "Keine Benachrichtigungen und kein Klingelton.",
+      "invisible": "Andere sehen dich als offline."
+    },
+    "editProfile": "Profil bearbeiten",
+    "editServerProfile": "Serverprofil bearbeiten",
+    "settings": "Einstellungen",
+    "setCustomStatus": "Eigenen Status festlegen",
+    "editCustomStatus": "Eigenen Status bearbeiten",
+    "clearCustomStatus": "Eigenen Status löschen"
+  },
+  "profile": {
+    "subscriber": "Klang-Abonnent",
+    "rolesIn": "Rollen auf {{server}}",
+    "moreOptions": "Weitere Optionen",
+    "block": "Blockieren",
+    "unblock": "Entblocken",
+    "report": "Melden",
+    "avatarOf": "Avatar von {{name}}",
+    "memberSinceDate": "Mitglied seit dem {{date}}",
+    "friendsSinceDate": "Befreundet seit dem {{date}}",
+    "note": "Notiz",
+    "noteHelp": "Klicke, um eine Notiz hinzuzufügen",
+    "notePrivate": "Nur du kannst sie sehen.",
+    "noteSaveFailed": "Die Notiz konnte nicht gespeichert werden. Versuch es noch einmal.",
+    "noteCharactersLeft_one": "Noch {{count}} Zeichen.",
+    "noteCharactersLeft_other": "Noch {{count, number}} Zeichen.",
+    "sendMessage": "Nachricht senden",
+    "tabs": {
+      "activity": "Aktivität",
+      "friends_one": "{{count}} gemeinsamer Freund",
+      "friends_other": "{{count, number}} gemeinsame Freunde",
+      "servers_one": "{{count}} gemeinsamer Server",
+      "servers_other": "{{count, number}} gemeinsame Server"
+    },
+    "noActivity": "Spielt gerade nichts und hat zuletzt nichts gespielt.",
+    "noActivityOwn": "Wenn du etwas spielst, steht es hier.",
+    "noMutualFriends": "Ihr habt keine gemeinsamen Freunde.",
+    "noMutualServers": "Ihr habt keine gemeinsamen Server.",
+    "links": "Links"
+  },
+  "dmProfilePanel": {
+    "profileOf": "Profil von {{name}}",
+    "mutualError": "Eure Gemeinsamkeiten konnten nicht geladen werden.",
+    "mutualServers": "Gemeinsame Server",
+    "mutualFriends": "Gemeinsame Freunde",
+    "viewFullProfile": "Ganzes Profil ansehen"
+  },
+  "friendship": {
+    "add": "Als Freund hinzufügen",
+    "sent": "Freundschaftsanfrage gesendet",
+    "cancel": "Anfrage zurückziehen",
+    "sentYouRequest": "{{name}} hat dir eine Freundschaftsanfrage geschickt",
+    "accept": "Annehmen",
+    "dmClosed": {
+      "blocked": "Du kannst {{name}} nicht schreiben.",
+      "friendsOnly": "{{name}} nimmt Direktnachrichten nur von Freunden an. Schick eine Freundschaftsanfrage, um zu schreiben.",
+      "friendsOnlyPending": "{{name}} nimmt Direktnachrichten nur von Freunden an. Ihr könnt schreiben, sobald deine Anfrage angenommen ist.",
+      "mutualServer": "{{name}} nimmt Direktnachrichten nur von Freunden und von Leuten an, mit denen sie einen Server teilt. Schick eine Freundschaftsanfrage, um zu schreiben.",
+      "mutualServerPending": "{{name}} nimmt Direktnachrichten nur von Freunden und von Leuten an, mit denen sie einen Server teilt. Ihr könnt schreiben, sobald deine Anfrage angenommen ist.",
+      "alreadyFriends": "Ihr seid jetzt Freunde. Schick es noch mal."
+    }
+  },
+  "connection": {
+    "connecting": "Verbindung wird hergestellt",
+    "recovering": "Verbindung wird wiederhergestellt",
+    "retrying": "Keine Verbindung. Neuer Versuch läuft",
+    "offline": "Keine Verbindung"
+  },
+  "desktop": {
+    "screenShare": "Bildschirm teilen",
+    "withAudio": "Ton auch teilen",
+    "share": "Teilen",
+    "macPermission": "Damit du deinen Bildschirm teilen kannst, muss macOS Klang die Bildschirmaufnahme erlauben. Ohne die Erlaubnis bleibt das Bild schwarz. Schließ die App danach und öffne sie erneut.",
+    "openSystemSettings": "Systemeinstellungen öffnen",
+    "whatToShare": "Was teilen",
+    "screens": "Bildschirme",
+    "windows": "Fenster",
+    "nothingToShare": "Hier gibt es nichts zu teilen.",
+    "update": "Aktualisieren",
+    "updateReady": "Version {{version}} ist bereit. Starte Klang neu, um sie zu installieren.",
+    "restart": "Neu starten und aktualisieren",
+    "startup": "Klang beim Systemstart öffnen",
+    "startupExplanation": "Startet versteckt im Infobereich, damit deine Nachrichten ankommen.",
+    "closeWindow": "Fenster schließen",
+    "closeWindowExplanation": "Versteckt das Fenster im Infobereich und du bleibst verbunden. Zum vollständigen Beenden wähl „Klang beenden“ im Symbol im Infobereich.",
+    "notifications": "Benachrichtigungen",
+    "notificationsExplanation": "Worüber dein System dich benachrichtigt, von wem und ob Anrufe Klang in den Vordergrund holen.",
+    "configureNotifications": "Einrichten",
+    "version": "Version {{version}} · aktualisiert sich selbst.",
+    "updates": "Updates",
+    "checkForUpdates": "Nach Updates suchen",
+    "checkingForUpdates": "Suche nach Updates…",
+    "upToDate": "Version {{version}} · auf dem neuesten Stand.",
+    "checkFailed": "Prüfung fehlgeschlagen. Prüfe deine Verbindung und versuche es erneut.",
+    "downloading": "Version {{version}} wird heruntergeladen · {{percent}} %",
+    "ready": "Version {{version}} ist bereit.",
+    "pinnedAMessage": "Hat eine Nachricht angeheftet."
+  },
+  "modifiedClient": {
+    "text": "Diese Kopie von Klang wurde verändert. Lade die offizielle App von klang.gg herunter, damit sie sicher und aktuell bleibt.",
+    "download": "Klang herunterladen",
+    "close": "Schließen"
+  },
+  "forcedUpdate": {
+    "title": "Klang muss aktualisiert werden",
+    "explanation": "Diese Version der App ist zu alt, um weiter zu funktionieren. Dein Konto und deine Einstellungen bleiben, wie sie sind.",
+    "checking": "Suche nach der neuen Version…",
+    "downloading": "Version {{version}} wird heruntergeladen",
+    "percent": "{{percent}} %",
+    "progress": "Download der neuen Version",
+    "manual": "Die App konnte sich nicht selbst aktualisieren. Lade sie erneut herunter und installiere sie über diese.",
+    "versions": "Du hast Version {{current}}, benötigt wird {{minimum}} oder neuer."
+  },
+  "confirm": {
+    "typeToConfirm": "Gib zur Bestätigung <strong>{{text}}</strong> ein"
+  },
+  "crop": {
+    "framing": "Bildausschnitt. Zum Verschieben ziehen oder die Pfeiltasten nutzen, mit + und − zoomen.",
+    "zoomOut": "Verkleinern",
+    "zoomIn": "Vergrößern",
+    "zoomInMore": "Weiter vergrößern",
+    "cropping": "Wird zugeschnitten",
+    "apply": "Übernehmen",
+    "failed": "Das Bild konnte nicht zugeschnitten werden.",
+    "cannotOpen": "Dieses Bild lässt sich nicht öffnen. Versuch es mit PNG, JPEG oder WebP."
+  },
+  "image": {
+    "invalid": "Dieses Bild funktioniert nicht. Verwende PNG, JPEG oder WebP.",
+    "uploadFailed": "Das Bild konnte nicht hochgeladen werden. Versuch es noch mal.",
+    "bannerTooBig": "Das Banner darf höchstens {{size}} groß sein.",
+    "tooBig": "Dieses Bild darf höchstens {{size}} groß sein."
+  },
+  "activeNow": {
+    "title": "Gerade aktiv",
+    "list": "Was deine Freunde machen",
+    "empty": {
+      "title": "Gerade ist es ruhig",
+      "text": "Wenn ein Freund ein Spiel startet oder einem Anruf beitritt, siehst du es hier.",
+      "noFriends": "Füge deine Freunde hinzu, um zu sehen, was sie spielen und wo sie sich unterhalten."
+    },
+    "game": {
+      "label": "{{name}}, spielt {{game}}"
+    },
+    "call": {
+      "label": "Anruf in {{place}}",
+      "dmLabel": "Anruf mit {{name}}",
+      "withYou": "Anruf mit dir",
+      "group": "Gruppenanruf",
+      "whoIsIn_one": "{{count}} Person im Anruf",
+      "whoIsIn_other": "{{count}} Personen im Anruf",
+      "more_one": "Und {{count}} weitere Person",
+      "more_other": "Und {{count}} weitere Personen",
+      "watchScreen": "Bildschirm ansehen",
+      "watchScreenOf": "Bildschirm von {{name}} ansehen",
+      "live": "Live",
+      "youAreIn": "Du bist dabei",
+      "full": "Voll",
+      "noPermission": "Kein Zutritt",
+      "join": "Beitreten"
+    }
+  },
+  "streamer": {
+    "banner": "Streamer-Modus",
+    "byProgram": "{{program}} ist geöffnet",
+    "disable": "Ausschalten",
+    "enableMode": "Streamer-Modus einschalten",
+    "disableMode": "Streamer-Modus ausschalten"
+  },
+  "bot": {
+    "label": "Bot",
+    "explanation": "Ein automatisiertes Konto, das eine App steuert – keine Person.",
+    "about": "Über die Anwendung",
+    "verified": "Verifiziert",
+    "verifiedExplanation": "Ein automatisiertes Konto, das eine vom Klang-Team verifizierte App steuert."
+  },
+  "customStatus": {
+    "title": "Eigenen Status festlegen",
+    "editTitle": "Eigenen Status bearbeiten",
+    "label": "Was machst du gerade?",
+    "placeholder": "Im Urlaub",
+    "chooseEmoji": "Emoji auswählen",
+    "changeEmoji": "Emoji ändern",
+    "clear": "Leeren",
+    "clearAfter": "Löschen nach",
+    "remove": "Status entfernen",
+    "expiry": {
+      "30m": "30 Minuten",
+      "1h": "1 Stunde",
+      "4h": "4 Stunden",
+      "today": "Heute",
+      "never": "Nie"
+    }
+  },
+  "messageRequests": {
+    "title": "Nachrichtenanfragen",
+    "explanation": "Die ersten Nachrichten von Leuten, die nicht mit dir befreundet sind, warten hier, ohne dich zu benachrichtigen. Nimm eine an, um sie zu deinen Nachrichten zu verschieben. Niemand erfährt, was du wählst.",
+    "waiting": "Warten auf dich",
+    "emptyTitle": "Keine Nachrichtenanfragen",
+    "emptyText": "Wenn dir jemand, der nicht mit dir befreundet ist, zum ersten Mal schreibt, wartet die Unterhaltung hier.",
+    "accept": "Annehmen",
+    "ignore": "Ignorieren",
+    "block": "Blockieren",
+    "acceptUser": "Anfrage von {{name}} annehmen",
+    "ignoreUser": "Anfrage von {{name}} ignorieren",
+    "blockUser": "{{name}} blockieren",
+    "barLabel": "Nachrichtenanfrage",
+    "bar": "{{name}} ist nicht mit dir befreundet. Diese Unterhaltung ist eine Nachrichtenanfrage: Sie benachrichtigt dich erst, wenn du sie annimmst oder antwortest.",
+    "failed": "Die Anfrage konnte nicht aktualisiert werden. Versuch es noch einmal."
+  }
+}

@@ -1,0 +1,609 @@
+{
+  "reasons": {
+    "child_sexual_content": {
+      "name": "Reşit olmayanları içeren cinsel içerik"
+    },
+    "child_sexualization": {
+      "name": "Reşit olmayanları cinselleştirme ya da grooming"
+    },
+    "terrorist_content": {
+      "name": "Terör içeriği"
+    },
+    "illegal_goods": {
+      "name": "Yasa dışı ürün satma ya da edinme"
+    },
+    "illegal_other": {
+      "name": "Diğer yasa dışı içerik veya faaliyetler"
+    },
+    "harassment": {
+      "name": "Taciz"
+    },
+    "threats": {
+      "name": "Tehdit"
+    },
+    "coordinated_harassment": {
+      "name": "Toplu taciz ya da baskın"
+    },
+    "hate_speech": {
+      "name": "Nefret söylemi"
+    },
+    "violence_incitement": {
+      "name": "Şiddete kışkırtma"
+    },
+    "doxxing": {
+      "name": "Başkasının kişisel verilerini paylaşma"
+    },
+    "intimate_imagery": {
+      "name": "Rıza olmadan paylaşılan mahrem görüntüler"
+    },
+    "self_harm_promotion": {
+      "name": "Kendine zarar vermeyi ya da intiharı teşvik etme"
+    },
+    "spam": {
+      "name": "Spam"
+    },
+    "scam": {
+      "name": "Dolandırıcılık ya da kimlik avı"
+    },
+    "impersonation": {
+      "name": "Kimliğe bürünme"
+    },
+    "malware": {
+      "name": "Kötü amaçlı yazılım bağlantıları"
+    },
+    "payment_abuse": {
+      "name": "Ödemeleri kötüye kullanma"
+    },
+    "covert_recording": {
+      "name": "İnsanları haberleri olmadan kaydetme"
+    },
+    "intellectual_property": {
+      "name": "Telif hakkı ya da marka ihlali"
+    },
+    "service_attack": {
+      "name": "Hizmete saldırma"
+    },
+    "limit_circumvention": {
+      "name": "Hizmetin sınırlarını aşmaya çalışma"
+    },
+    "automation": {
+      "name": "Hesapları otomatikleştirme ya da veri kazıma"
+    },
+    "offensive_name": {
+      "name": "Rahatsız edici ya da başkasını taklit eden bir ad"
+    },
+    "underage": {
+      "name": "Asgari yaşın altında"
+    },
+    "report_abuse": {
+      "name": "Şikâyetleri kötüye kullanma"
+    },
+    "sanction_evasion": {
+      "name": "Bir ekip kararını atlatmaya çalışma"
+    },
+    "sexual_content_public": {
+      "name": "Herkesin görebileceği yerlerde açık cinsel içerik"
+    },
+    "graphic_violence": {
+      "name": "Açık şiddet"
+    }
+  },
+  "rules": {
+    "rules-child-safety": "Çocukların güvenliği",
+    "rules-illegal": "Yasa dışı içerik veya faaliyet",
+    "rules-harassment": "Taciz, tehdit, nefret veya şiddet",
+    "rules-privacy": "Başkasının kişisel verileri veya mahrem görüntüleri",
+    "rules-self-harm": "Kendine zarar vermeyi veya intiharı teşvik etmek",
+    "rules-spam": "Spam, dolandırıcılık, kimliğe bürünme ve kötü amaçlı yazılım",
+    "rules-recording": "İnsanları haberleri olmadan kaydetmek",
+    "rules-ip": "Telif hakları, markalar ve diğer haklar",
+    "rules-platform": "Hizmete saldırmak veya sınırlarını aşmaya çalışmak",
+    "account-names": "Başkasını taklit eden veya rahatsız edici adlar",
+    "edad": "Asgari yaş",
+    "rules-report-abuse": "Bildirimleri kötüye kullanmak",
+    "rules-sanction-evasion": "Bir ekip kararını atlatmaya çalışmak",
+    "rules-sexual-content": "Herkesin görebileceği yerlerde açık cinsel içerik",
+    "rules-graphic-violence": "Açık şiddet"
+  },
+  "treatments": {
+    "standard": "Standart",
+    "protected": "Korumalı",
+    "restricted": "Kısıtlı"
+  },
+  "treatmentHelp": {
+    "standard": "Bildirim, nerede ve ne zaman olduğunu söyler.",
+    "protected": "Korumalı: kimse hedef gösterilmesin diye bildirimde kanal ve gün yer almaz. Notunda kimsenin adını verme.",
+    "restricted": "Kısıtlı: kişi ayrıntı ve not içermeyen tarafsız bir bildirim alır. Karar vermeden önce kanıtın saklandığını ve yetkili makama bildirildiğini onayla."
+  },
+  "types": {
+    "warning": "Uyarı",
+    "content_removal": "İçeriği kaldır",
+    "feature_limit": "Özellikleri kısıtla",
+    "suspension": "Askıya al",
+    "ban": "Uzaklaştır",
+    "guild_suspension": "Sunucuyu askıya al",
+    "application_suspension": "Uygulamayı askıya al"
+  },
+  "limits": {
+    "direct_messages": {
+      "name": "Özel mesajlar",
+      "effect": "Özel mesaj açamaz; özel mesajlarda ve gruplarda yazamaz ya da arama yapamaz."
+    },
+    "friend_requests": {
+      "name": "Arkadaşlık istekleri",
+      "effect": "İstek gönderemez. Gelenleri kabul edebilir."
+    },
+    "reports": {
+      "name": "Şikâyet",
+      "effect": "Şikâyette bulunamaz. Bu karara itiraz edebilir."
+    },
+    "purchases": {
+      "name": "Satın almalar",
+      "effect": "Plan, tier ya da Overture Pass satın alamaz. Zaten sahip oldukları kalır."
+    }
+  },
+  "durations": {
+    "h1": "1 saat",
+    "h12": "12 saat",
+    "d1": "1 gün",
+    "d3": "3 gün",
+    "w1": "1 hafta",
+    "d30": "30 gün",
+    "d90": "90 gün",
+    "d365": "1 yıl"
+  },
+  "outcomes": {
+    "content_removed": "İşlem yapıldı: içerik kaldırıldı",
+    "warning": "İşlem yapıldı: uyarı",
+    "restriction": "İşlem yapıldı: kısıtlama",
+    "other_action": "İşlem yapıldı: başka bir önlem",
+    "no_violation": "İhlal yok",
+    "duplicate": "Mükerrer",
+    "decision_upheld": "İtiraz: karar korundu",
+    "decision_reversed": "İtiraz: karar geri alındı"
+  },
+  "notice": {
+    "statement": "Ekipten not"
+  },
+  "dialog": {
+    "title": "Karar ver: {{name}}",
+    "removeTitle_one": "Mesajı kaldır: {{name}}",
+    "removeTitle_other": "Mesajları kaldır: {{name}}",
+    "fromReport": "Şikâyet: {{id}}",
+    "staffReview": "Ekibin kendi incelemesi: şikâyet yok",
+    "serverReview": "Sunucunun tamamıyla ilgili. Bildirim sunucu sahibine gider.",
+    "applicationReview": "Bir botun uygulamasıyla ilgili. Bildirim sahibine gider.",
+    "reason": "Sebep",
+    "searchReasons": "Sebeplerde ara",
+    "searchKeys": "↑ ↓ Enter",
+    "noReasons": "“{{q}}” ile eşleşen sebep yok. Bir durum hiçbirine uymuyorsa yeni bir kod eklenir: “diğer” diye bir seçenek yok.",
+    "suggested": "{{rule}}. Şikâyetin önerisi: kontrol et.",
+    "change": "Değiştir",
+    "what": "Ne",
+    "notAllowed": "Bu sebep buna izin vermiyor",
+    "signupBlockBan": "30 gün boyunca cihazlarından hesap oluşturulamaz, IP’lerinden açılan yeni hesaplar incelenmek üzere işaretlenir.",
+    "signupBlockSuspension": "Sürdüğü boyunca cihazlarından hesap oluşturulamaz, IP’lerinden açılan yeni hesaplar incelenmek üzere işaretlenir.",
+    "howLong": "Ne kadar süre",
+    "until": "Bitiş: {{date}}",
+    "whichLimits": "Neleri yapamayacak",
+    "basedOn": "Dayanağı",
+    "toRemove": "Kaldırılacak mesajlar",
+    "pickedOf": "{{picked}} / {{total}}",
+    "reported": "Şikâyet edilen",
+    "basedOnHelp": "Bildirim nerede ve ne zaman olduğunu söyler, ne yazdığını asla söylemez.",
+    "restrictedNoFacts": "Kısıtlı bir bildirim ayrıntı vermez. Mesajlar şikâyetin kopyasında kalır.",
+    "automated": "Önce otomatik bir sistem fark etti",
+    "automatedHelp": "AutoMod, baskın uyarısı ya da değiştirilmiş istemci sinyalleri. Kararı yine bir insan verir ve bildirim bunu söyler.",
+    "statement": "{{name}} için not",
+    "statementOwner": "Sahibi için not",
+    "statementPlaceholder": "İsteğe bağlı. Bilmesini istediğin şey.",
+    "statementHelp": "Tam yazdığın gibi okuyacak.",
+    "statementProtected": "Tam yazdığın gibi okuyacak. Şikâyet edenin ya da başka birinin adını verme: bu durum korumalı.",
+    "statementRestricted": "Kısıtlı kararlarda not olmaz.",
+    "internalNote": "İç not",
+    "internalPlaceholder": "Ne gördün ve neden bu kararı veriyorsun.",
+    "internalHelp": "Yalnızca ekip görür. Düzenlenemez ve bir yıl sonra silinir; sebep denetim kaydında kalır.",
+    "restricted": {
+      "title": "Karar vermeden önce",
+      "evidence": "Kanıt saklandı",
+      "evidenceHelp": "Şikâyetin kopyası ve görsel varsa özel kopya. Kimse bunu kendi bilgisayarında tutmaz.",
+      "authority": "Yetkili makama bildirim",
+      "sent": "Gönderildi",
+      "sentHelp": "Yetkili makama ya da ihbar hattına bildirildi.",
+      "not_required": "Gerekmiyor",
+      "not_requiredHelp": "Nedenini iç notta yaz.",
+      "reference": "Verdilerse referans numaraları"
+    },
+    "preview": {
+      "label": "Bildirim önizlemesi",
+      "title": "{{name}} ne görecek",
+      "titleOwner": "Sahibinin göreceği",
+      "language": "Önizleme dili",
+      "theirs": "Onun dili",
+      "yours": "Senin dilin",
+      "empty": "Bir sebep seç, bildirimi tam ulaşacağı haliyle gör.",
+      "appealBox": "Buradan bir kez itiraz edebilecek."
+    },
+    "missing": {
+      "reason": "Bir sebep seç.",
+      "limits": "En az bir kısıtlama seç.",
+      "messages": "En az bir mesaj seç.",
+      "evidence": "Kanıtın saklandığını onayla.",
+      "authority": "Yetkili makama bildirilip bildirilmediğini belirt.",
+      "internalNote": "İç notu yaz: en az 10 karakter."
+    },
+    "shortcut": "Ctrl+Enter kararı verir.",
+    "actions": {
+      "warning": "Uyarıyı gönder",
+      "feature_limit": "Özellikleri kısıtla",
+      "suspension": "{{duration}} askıya al",
+      "ban": "Uzaklaştır: {{name}}",
+      "guild_suspension": "Sunucuyu askıya al",
+      "application_suspension": "Uygulamayı askıya al",
+      "content_removal_one": "{{count, number}} mesajı kaldır",
+      "content_removal_other": "{{count, number}} mesajı kaldır"
+    },
+    "toRemovePiece": "Kaldırılacak olan"
+  },
+  "notes": {
+    "title": "İç notlar",
+    "empty": "Henüz not yok. Sonraki kişinin bilmesi gereken her şey buraya.",
+    "formerStaff": "Eski ekip üyesi",
+    "label": "Yeni iç not",
+    "placeholder": "Ekip için bir not yaz",
+    "help": "Yalnızca ekip görür. Düzenlenemez ve bir yıl sonra silinir.",
+    "add": "Notu ekle"
+  },
+  "close": {
+    "title": "Şikâyeti kapat",
+    "subtitle": "Şikâyet edene sonuç bildirilir.",
+    "outcome": "Sonuç",
+    "endings": {
+      "actioned": "İşlem yapıldı",
+      "no_violation": "İhlal yok",
+      "duplicate": "Mükerrer",
+      "decision_upheld": "Korundu",
+      "decision_reversed": "Geri alındı"
+    },
+    "whatWasDone": "Ne yapıldı",
+    "actions": {
+      "content_removed": "İçerik kaldırıldı",
+      "warning": "Uyarı",
+      "restriction": "Kısıtlama",
+      "other_action": "Başka bir önlem"
+    },
+    "duplicateOf": "Mükerrer olduğu şikâyet",
+    "duplicatePlaceholder": "Asıl şikâyetin ID’si",
+    "duplicateHelp": "Asıl şikâyetin sonucunu alır, şimdi ya da o kapatıldığında.",
+    "duplicateNotFound": "Bu ID ile bir şikâyet yok.",
+    "comment": "{{name}} için yorum",
+    "theReporter": "şikâyet eden",
+    "commentPlaceholder": "İsteğe bağlı",
+    "commentHelp": "“Şikâyetlerim” bölümünde okur. Diğer kişi hakkında hiçbir şey yazma.",
+    "commentDuplicate": "Asıl şikâyetin yorumunu alır.",
+    "note": "İç not",
+    "notePlaceholder": "Ne yapıldı ve neden.",
+    "noteHelp": "Yalnızca ekip görür.",
+    "missing": {
+      "outcome": "Nasıl sonuçlandığını seç.",
+      "action": "Ne yapıldığını seç.",
+      "duplicate": "Asıl şikâyetin ID’sini yaz.",
+      "note": "İç notu yaz."
+    },
+    "shortcut": "Ctrl+Enter kapatır.",
+    "closeAndNext": "Kapat ve sonrakine geç",
+    "closedDuplicate": "{{id}} numaralı şikâyetin mükerreri",
+    "commentSent": "Yorum şikâyet edene gönderildi"
+  },
+  "hold": {
+    "title": "Yasal saklama",
+    "none": "Saklama yok. Diğerleri gibi kapatıldıktan iki yıl sonra silinir.",
+    "hold": "Sakla",
+    "until": "{{date}} tarihine kadar saklanıyor",
+    "by": "Saklamaya alan: {{name}}",
+    "extend": "Uzat",
+    "lift": "Kaldır",
+    "holdTitle": "Şikâyeti saklamaya al",
+    "holdText": "Şikâyet, kararları ve özel kanıtlar, silinmeleri gerekse bile o tarihe kadar saklanır.",
+    "liftTitle": "Saklamayı kaldır",
+    "liftText": "Bundan sonra, diğerleri gibi zamanı gelince silinir.",
+    "untilLabel": "Bitiş",
+    "untilHelp": "En fazla beş yıl.",
+    "reason": "Sebep",
+    "reasonPlaceholder": "Talep, referansı ve talebi yapan.",
+    "holdAction": "Şikâyeti saklamaya al",
+    "liftAction": "Saklamayı kaldır",
+    "logged": "Ekip denetim kaydına geçer."
+  },
+  "report": {
+    "decide": "Karar ver: {{name}}",
+    "removeMessages_one": "Mesajı kaldır",
+    "removeMessages_other": "Mesajları kaldır",
+    "close": "Şikâyeti kapat"
+  },
+  "peek": {
+    "label": "Hesaba hızlı bir bakış",
+    "about": "Hakkında",
+    "joined": "Katılma: {{date}}",
+    "inForceUntil": "{{what}}, bitiş: {{date}}",
+    "reportsAbout": "Şikâyetler",
+    "decisions": "Kararlar",
+    "blockedBy": "Engelleyenler",
+    "lastDecisions": "Son kararlar",
+    "noDecisions": "Karar yok.",
+    "openPage": "Sayfasını aç"
+  },
+  "page": {
+    "decide": "Karar ver",
+    "more": "Diğer",
+    "investigate": "Hesabı incele",
+    "deleteAll": "Tüm mesajlarını sil",
+    "investigateTitle": "İncele: {{name}}",
+    "investigateText": "24 saat boyunca ilişkilerini adlarıyla göreceksin. Yalnızca sen görürsün ve her sayfa kaydedilir. Sohbetleri için yine ayrı bir inceleme gerekir.",
+    "investigateAction": "İncelemeyi aç",
+    "investigatePlaceholder": "Neden: şikâyet, gördüğün örüntü.",
+    "decisions": "Kararlar",
+    "noDecisions": "Karar yok.",
+    "tabs": {
+      "relationships": "İlişkiler",
+      "audit": "Ekip denetim kaydı"
+    }
+  },
+  "decisions": {
+    "appealed": "İtiraz edildi",
+    "fromUntil": "{{from}} – {{to}}",
+    "by": "karar veren: {{name}}",
+    "detailDescription": "{{reason}}. Karar tarihi: {{date}}.",
+    "legacyDescription": "Karar tarihi: {{date}}, 0.0.22 sürümünden önce: serbest metin.",
+    "asSent": "Gönderildiği haliyle bildirim ({{language}})",
+    "legacy": "Ona söylenen",
+    "lift": "Kararı kaldır"
+  },
+  "relationships": {
+    "types": {
+      "friend": "Arkadaşlar",
+      "pending_incoming": "Gelen istekler",
+      "pending_outgoing": "Gönderilen istekler",
+      "blocked": "Engelledikleri"
+    },
+    "blockedBy": "Engelleyenler",
+    "blockedByNote": "Kimin engellediği asla gösterilmez: yalnızca kaç kişi olduğu.",
+    "moreThan": "10.000+",
+    "since": "Başlangıç: {{date}}",
+    "cantRemoveBlocks": "Engelleri asla kaldırılmaz",
+    "removeOne": "Kaldır: {{name}}",
+    "locked": {
+      "title": "Adlarıyla liste bir sebep gerektirir",
+      "text": "Bu hesap hakkında açık bir şikâyet ya da senin açtığın bir inceleme varsa açılır. Yukarıdaki sayıları tüm ekip görür.",
+      "investigate": "Hesabı incele"
+    },
+    "basis": {
+      "report": "Açılma sebebi:",
+      "reportLink": "açık bir şikâyet",
+      "investigation": "Açılma sebebi: incelemen, {{left}}.",
+      "logged": "Gördüğün her sayfa kaydedilir."
+    },
+    "empty": {
+      "friend": "{{name}} adlı kişinin burada arkadaşı yok.",
+      "pending_incoming": "{{name}} adlı kişinin bekleyen isteği yok.",
+      "pending_outgoing": "{{name}} hiç istek göndermemiş.",
+      "blocked": "{{name}} kimseyi engellememiş."
+    },
+    "removeAll": {
+      "pending_incoming_one": "Gelen isteği kaldır",
+      "pending_incoming_other": "Gelen {{count, number}} isteği kaldır",
+      "pending_outgoing_one": "Gönderilen isteği kaldır",
+      "pending_outgoing_other": "Gönderilen {{count, number}} isteği kaldır"
+    },
+    "removeTitle": {
+      "friend": "Arkadaşlığı kaldır",
+      "pending_incoming": "İsteği kaldır",
+      "pending_outgoing": "İsteği kaldır"
+    },
+    "removeText": "{{name}} adlı kişiye bildirilmez: denetim kaydına geçer ve bir kararın parçasıysa kararın ayrıntılarında yer alır.",
+    "removeAction": "Kaldır",
+    "removeAllAction_one": "{{count, number}} tanesini kaldır",
+    "removeAllAction_other": "{{count, number}} tanesini kaldır",
+    "reason": "Sebep",
+    "reasonPlaceholder": "Neden: spam, yığınla istek…"
+  },
+  "sessions": {
+    "count_one": "{{count, number}} açık oturum",
+    "count_other": "{{count, number}} açık oturum",
+    "closeAll": "Tüm oturumları kapat",
+    "desktopApp": "{{os}} için Klang masaüstü",
+    "browserOn": "{{browser}}, {{os}}",
+    "sameIp_one": "bu IP’de başka hesap",
+    "sameIp_other": "bu IP’de başka hesap",
+    "sameDevice_one": "bu cihazda başka hesap",
+    "sameDevice_other": "bu cihazda başka hesap",
+    "signupBlocks_one": "kayıt engeli",
+    "signupBlocks_other": "kayıt engeli",
+    "noteModerator": "Canlı oturumlar ve kayıt engelleri üzerinden sayılır, bunun için hiçbir şey saklanmaz. IPv6’da yalnızca tam adres sayılır, bu yüzden eksik sayabilir. Hangi hesaplar olduğunu yalnızca yöneticiler görür.",
+    "noteAdmin": "Canlı oturumlar ve kayıt engelleri üzerinden sayılır, bunun için hiçbir şey saklanmaz. IPv6’da yalnızca tam adres sayılır, bu yüzden eksik sayabilir. Bir sayıya basınca hangi hesaplar olduğunu görürsün; sebep denetim kaydına geçer.",
+    "closeTitle": "Oturumlarını kapat: {{name}}",
+    "closeText_one": "Tek oturumu kapatılır: yeniden giriş yapması gerekir.",
+    "closeText_other": "{{count, number}} oturumun tamamı kapatılır: her yerde yeniden giriş yapması gerekir.",
+    "closeAction_one": "Oturumu kapat",
+    "closeAction_other": "{{count, number}} oturumu kapat",
+    "reason": "Sebep",
+    "reasonPlaceholder": "Neden: çalınmış bir hesap, paylaşılan bir parola…",
+    "lookIpTitle": "Bu IP’deki hesaplar",
+    "lookDeviceTitle": "Bu cihazdaki hesaplar",
+    "lookText": "Hesapları birbirine bağlar: nedenini söyle. Denetim kaydına geçer.",
+    "lookFound_one": "Şu an {{count, number}} hesap",
+    "lookFound_other": "Şu an {{count, number}} hesap",
+    "lookReason": "Sebep",
+    "lookReasonPlaceholder": "Neden: yaptırımı atlatma, bir baskın…",
+    "lookAction": "Hesapları gör",
+    "noneShared": "Başka hiçbir hesap bunu paylaşmıyor"
+  },
+  "deleteAll": {
+    "title": "Tüm mesajlarını sil: {{name}}",
+    "description": "Sunucularda, özel mesajlarda ve gruplarda yazdığı her mesaj. Geri alınamaz.",
+    "messages_one": "{{n}} mesaj",
+    "messages_other": "{{n}} mesaj",
+    "where": "{{servers}} içindeki {{channels}} kanalda ve {{conversations}} içinde.",
+    "servers_one": "{{count, number}} sunucu",
+    "servers_other": "{{count, number}} sunucu",
+    "conversations_one": "{{count, number}} özel sohbet",
+    "conversations_other": "{{count, number}} özel sohbet",
+    "capped": "Daha fazlası olabilir: en fazla 50.000 mesaj ve 500 kanal sayılır.",
+    "noRestricted": "Kısıtlı sebeplerde kullanılamaz: orada kanıt mesaj mesaj saklanır.",
+    "confirmLabel": "Onaylamak için {{n}} yaz",
+    "howItRuns": "Arka planda, parça parça çalışır. Bittiğinde gerçek sayıyla tek bir bildirim alır.",
+    "missingConfirm": "Onaylamak için mesaj sayısını yaz.",
+    "action_one": "{{n}} mesajı sil",
+    "action_other": "{{n}} mesajı sil",
+    "started_one": "{{n}} mesaj siliniyor. Bittiğinde {{name}} bildirimi alacak.",
+    "started_other": "{{n}} mesaj siliniyor. Bittiğinde {{name}} bildirimi alacak."
+  },
+  "joins": {
+    "title": "Katılımlar",
+    "open": "Daveti olan herkes katılabilir.",
+    "pause": "Katılımları duraklat",
+    "pauseAsStaff": "Ekip olarak duraklat",
+    "durations": {
+      "hour": "1 saatliğine",
+      "sixHours": "6 saatliğine",
+      "day": "24 saatliğine",
+      "untilResumed": "Biz devam ettirene kadar"
+    },
+    "pausedByStaff": "Klang ekibi tarafından duraklatıldı",
+    "pausedByOwner": "Sunucu tarafından duraklatıldı",
+    "pausedByAlert": "Baskın uyarısıyla duraklatıldı",
+    "until": "Bitiş: {{date}}",
+    "untilResumed": "Ekip devam ettirene kadar",
+    "ownerCant": "Sunucuyu yöneten bunu görür ama devam ettiremez.",
+    "resume": "Katılımları devam ettir",
+    "pauseTitle": "Katılımları duraklat: {{name}}",
+    "pauseText": "Kimse ne davetle ne de Keşfet’ten katılabilir. Sunucuyu yöneten “Klang ekibi tarafından duraklatıldı” yazısını görür; bu bir karar değildir ve ona bildirilmez.",
+    "resumeTitle": "Katılımları devam ettir",
+    "resumeText": "Davetler hemen yeniden çalışır.",
+    "pauseAction": "Katılımları duraklat",
+    "reason": "Sebep",
+    "reasonPlaceholder": "Neden: süren bir baskın, bir şikâyet…"
+  },
+  "serverPage": {
+    "staffLog": "Ekip denetim kaydı"
+  },
+  "audit": {
+    "actions": {
+      "report_legal_hold": "Yasal saklama koydu",
+      "report_legal_hold_lift": "Yasal saklamayı kaldırdı",
+      "staff_note_create": "İç not yazdı",
+      "relationships_view": "İlişkileri görüntüledi",
+      "relationships_remove": "İlişkileri kaldırdı",
+      "messages_delete_all": "Tüm mesajları sildi",
+      "sessions_revoke": "Oturumları kapattı",
+      "shared_accounts_view": "IP ya da cihaz paylaşan hesapları görüntüledi",
+      "guild_joins_pause": "Katılımları duraklattı",
+      "guild_joins_resume": "Katılımları devam ettirdi",
+      "platform_banner_create": "Bir duyuru oluşturdu",
+      "platform_banner_cancel": "Bir duyuruyu iptal etti",
+      "signup_block_lift": "Bir kayıt engelini kaldırdı",
+      "webhook_remove": "Bir webhook’u kaldırdı",
+      "signup_flag_clear": "İşaretli bir kaydı incelendi olarak işaretledi",
+      "signup_attempts_search": "Reddedilen kayıtlarda arama yaptı"
+    },
+    "targets": {
+      "user": "hesap",
+      "guild": "sunucu",
+      "report": "şikâyet",
+      "sanction": "karar",
+      "channel": "sohbet",
+      "webhook": "webhook",
+      "application": "uygulama"
+    },
+    "count_one": "{{count, number}}",
+    "count_other": "{{count, number}}",
+    "groups": {
+      "decisions": "Kararlar ve içerik",
+      "reports": "Şikâyetler",
+      "reading": "Görüntüleme",
+      "accounts": "Hesaplar",
+      "servers": "Sunucular",
+      "platform": "Platform",
+      "billing": "Faturalandırma",
+      "games": "Oyunlar",
+      "bots": "Botlar"
+    },
+    "filters": {
+      "text": "Sebeplerde ara",
+      "textNote": "Metin son 90 günde aranır.",
+      "staff": "Kim",
+      "anyone": "Herkes",
+      "action": "Ne",
+      "anyAction": "Her işlem",
+      "targetType": "Neyle ilgili",
+      "anyTarget": "Her şey",
+      "targetId": "ID",
+      "clear": "Temizle"
+    },
+    "noMatch": "Bu filtrelerle eşleşen bir şey yok.",
+    "emptyAccount": "Ekip bu hesapla ilgili henüz bir şey yapmadı.",
+    "emptyServer": "Ekip bu sunucuyla ilgili henüz bir şey yapmadı.",
+    "accountLabel": "Hesabın ekip denetim kaydı",
+    "pieces": {
+      "pronouns": "Zamirleri kaldırdı",
+      "links": "Bir profilin bağlantılarını kaldırdı"
+    },
+    "inServer": {
+      "avatar_remove": "{{server}} sunucusunda bir avatarı kaldırdı",
+      "banner_remove": "{{server}} sunucusunda bir bannerı kaldırdı",
+      "bio_remove": "{{server}} sunucusunda bir Hakkımda metnini kaldırdı"
+    }
+  },
+  "banners": {
+    "title": "Genel duyuru",
+    "description": "Uygulamanın üstünde herkese gösterilen bir duyuru: bir bakım, bir arıza. Aynı anda bir tane, en fazla 14 gün; kapatan kişi o tarayıcıda bir daha görmez.",
+    "new": "Yeni duyuru",
+    "oneAtATime": "Zaten yayında ya da planlanmış bir duyuru var: başkasını yayınlamak için önce onu iptal et.",
+    "empty": "Henüz duyuru yok.",
+    "status": {
+      "live": "Yayında",
+      "scheduled": "Planlandı",
+      "ended": "Bitti",
+      "cancelled": "İptal edildi"
+    },
+    "languages_one": "{{count, number}} dil",
+    "languages_other": "{{count, number}} dil",
+    "window": "{{from}} – {{to}}",
+    "by": "oluşturan: {{name}}",
+    "takeDown": "Yayından kaldır",
+    "cancel": "İptal et",
+    "editor": {
+      "title": "Yeni duyuru",
+      "description": "Yayınlandıktan sonra düzenlenemez: değiştirmek için iptal edilir ve yenisi oluşturulur.",
+      "text": "Metin",
+      "textPlaceholder": "Klang, bakım nedeniyle 02:00–03:00 UTC arasında kullanılamayacak.",
+      "englishRequired": "zorunlu",
+      "addLanguage": "Dil ekle",
+      "removeLanguage": "Kaldır: {{language}}",
+      "fallback": "Kendi dilinde metin olmayan kişi İngilizcesini görür. Her biri en fazla 280 karakter, Markdown yok.",
+      "link": "Bağlantı (isteğe bağlı)",
+      "linkHelp": "Yalnızca https. Uygulama alan adını gösterir.",
+      "linkBad": "Bir https adresi olmalı.",
+      "when": "Ne zaman",
+      "starts": "Başlangıç",
+      "now": "Şimdi",
+      "later": "Daha sonra",
+      "ends": "Bitiş",
+      "lasts_one": "{{count, number}} saat boyunca gösterilecek.",
+      "lasts_other": "{{count, number}} saat boyunca gösterilecek.",
+      "windowBad": "Başladıktan sonra bitmeli ve en fazla 14 gün sürmeli.",
+      "preview": "Nasıl görünüyor",
+      "previewLanguage": "Önizleme dili",
+      "previewHelp": "Uygulamanın üstünde, üst çubuğun altında; web’de ve masaüstünde. Mobilde gerekirse iki satır kaplar.",
+      "missing": {
+        "english": "Metni İngilizce yaz.",
+        "empty": "Eklediğin bir dilin metni yok.",
+        "tooLong": "Bir metin 280 karakteri aşıyor.",
+        "link": "Bağlantıyı düzelt.",
+        "window": "Başlangıç ve bitişi düzelt."
+      },
+      "publish": "Duyuruyu yayınla",
+      "schedule": "Duyuruyu planla"
+    }
+  }
+}

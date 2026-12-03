@@ -1,0 +1,69 @@
+{
+  "inbox": {
+    "title": "Skrzynka odbiorcza",
+    "open": "Skrzynka odbiorcza ({{shortcut}})",
+    "new_one": "{{count}} nowe powiadomienie",
+    "new_few": "{{count, number}} nowe powiadomienia",
+    "new_many": "{{count, number}} nowych powiadomień",
+    "new_other": "{{count, number}} nowego powiadomienia",
+    "tabs": {
+      "notifications": "Powiadomienia",
+      "saved": "Zapisane"
+    }
+  },
+  "panel": {
+    "markAllRead": "Oznacz wszystko jako przeczytane",
+    "settings": "Ustawienia powiadomień",
+    "emptyTitle": "Nic tu nie ma",
+    "emptyText": "Gdy ktoś cię wzmiankuje, odpowie ci albo doda cię do znajomych, zobaczysz to tutaj.",
+    "showMore": "Pokaż więcej"
+  },
+  "row": {
+    "someone": "Ktoś",
+    "now": "teraz",
+    "new": "Nowe",
+    "mentionInServer": "<strong>{{name}}</strong> wzmiankuje cię <place>na {{channel}} · {{server}}</place>",
+    "mentionInDm": "<strong>{{name}}</strong> wzmiankuje cię <place>w wiadomości prywatnej</place>",
+    "replyInServer": "<strong>{{name}}</strong> odpowiada na twoją wiadomość <place>na {{channel}} · {{server}}</place>",
+    "replyInDm": "<strong>{{name}}</strong> odpowiada na twoją wiadomość <place>w wiadomości prywatnej</place>",
+    "request": "<strong>{{name}}</strong> chce dodać cię do znajomych",
+    "requestAccepted": "Zaproszenie do znajomych przyjęte: <strong>{{name}}</strong>",
+    "decline": "Odrzuć",
+    "staffNotice": "Ostrzeżenie od zespołu",
+    "appealAccepted": "Rozpatrzyliśmy twoje odwołanie i je uwzględniliśmy.",
+    "appealUpheld": "Rozpatrzyliśmy twoje odwołanie: decyzja zostaje utrzymana.",
+    "reportActioned": "Sprawdziliśmy twoje zgłoszenie i podjęliśmy działania. Dziękujemy za sygnał.",
+    "reportNoViolation": "Sprawdziliśmy twoje zgłoszenie: nie narusza ono zasad. Mimo to dziękujemy za sygnał.",
+    "betaApproved": "Jesteś w becie botów",
+    "betaApprovedText": "Możesz już utworzyć swoją pierwszą aplikację.",
+    "betaRejected": "Twoja prośba o dostęp do bety botów nie została przyjęta",
+    "tokenLeaked": "Token aplikacji „{{application}}” został znaleziony publicznie",
+    "tokenLeakedText": "Unieważniliśmy go, a twój bot został rozłączony. Zresetuj go, aby dostać nowy.",
+    "verificationApproved": "{{name}} jest zweryfikowany",
+    "verificationApprovedText": "Może teraz dołączać do większej liczby serwerów, a obok etykiety Bot ma znaczek.",
+    "verificationRejected": "Nie udało się zweryfikować {{name}}",
+    "intentsOff": "{{name}} jest na ponad 100 serwerach",
+    "intentsOffText_one": "{{intents}} jest wyłączony, dopóki zespół Klang go nie sprawdzi. Poproś o sprawdzenie w zakładce Weryfikacja.",
+    "intentsOffText_few": "{{intents}} są wyłączone, dopóki zespół Klang ich nie sprawdzi. Poproś o sprawdzenie w zakładce Weryfikacja.",
+    "intentsOffText_many": "{{intents}} są wyłączone, dopóki zespół Klang ich nie sprawdzi. Poproś o sprawdzenie w zakładce Weryfikacja.",
+    "intentsOffText_other": "{{intents}} są wyłączone, dopóki zespół Klang ich nie sprawdzi. Poproś o sprawdzenie w zakładce Weryfikacja.",
+    "intentsReviewApproved": "Intenty bota {{name}} są sprawdzone",
+    "intentsReviewApprovedText": "Działają na wszystkich jego serwerach.",
+    "intentsReviewRejected": "Nie udało się zatwierdzić intentów bota {{name}}"
+  },
+  "system": {
+    "titleInServer": "{{author}} na {{channel}} · {{server}}",
+    "someone": "Ktoś",
+    "request": "Chce zostać twoim znajomym.",
+    "file": "Wysłano plik.",
+    "someoneMention": "@ktoś",
+    "roleMention": "@rola",
+    "channel": "#kanał",
+    "hiddenMessage": "Nowa wiadomość"
+  },
+  "invite": {
+    "text": "Masz nową wiadomość z czasu, gdy Klang był w tle. Włącz powiadomienia przeglądarki, żeby niczego nie przegapić.",
+    "enable": "Włącz powiadomienia",
+    "notNow": "Nie teraz"
+  }
+}

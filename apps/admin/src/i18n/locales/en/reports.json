@@ -1,0 +1,299 @@
+{
+  "reasons": {
+    "child_safety": "Child abuse or exploitation",
+    "illegal": "Illegal content",
+    "self_harm": "Self-harm or suicide",
+    "harassment": "Harassment or threats",
+    "spam": "Spam or scam",
+    "other": "Something else",
+    "appeal": "Appeal against a sanction"
+  },
+  "sanctions": {
+    "warning": "Warning",
+    "suspension": "Temporary suspension",
+    "ban": "Platform ban",
+    "guild_suspension": "Server suspension",
+    "application_suspension": "Application suspension",
+    "content_removal": "Content removal",
+    "feature_limit": "Feature limit"
+  },
+  "status": {
+    "open": "Open",
+    "resolved": "Resolved",
+    "dismissed": "Dismissed"
+  },
+  "subject": {
+    "message": "Message from {{name}}",
+    "user": "{{name}}’s profile",
+    "guild": "{{name}}’s server",
+    "appeal": "{{name}}’s appeal",
+    "application": "Application {{name}}",
+    "someone": "someone"
+  },
+  "until": "until {{date}}",
+  "issuedBy": "issued by {{name}}",
+  "queue": {
+    "title": "Reports",
+    "label": "Report queue",
+    "statusLabel": "Status",
+    "tabs": {
+      "open": "Open",
+      "resolved": "Resolved",
+      "dismissed": "Dismissed"
+    },
+    "reportedBy": "Reported by {{name}}",
+    "nothingPending": "Nothing pending.",
+    "nothingHere": "Nothing here.",
+    "capped": "These are the {{shown}} most urgent of {{total}}. As you handle them, the next ones come in.",
+    "allDone": "All caught up",
+    "nothingHereTitle": "Nothing here",
+    "allDoneText": "When someone reports something, it’ll show up here."
+  },
+  "report": {
+    "label": "Report",
+    "backToQueue": "Back to the queue",
+    "position": "{{position}} of {{total}} · <j>J</j> <k>K</k> to move",
+    "reportedBy": "Reported by",
+    "reported": "Reported",
+    "deletedOrEmpty": "(deleted or empty)",
+    "components": "The bot’s buttons, menus and text",
+    "snapshotNote": "Copy from when it was reported: it doesn’t change even if they change it later.",
+    "snapshotMessageNote": "Copy from when it was reported: it doesn’t change even if it’s edited or deleted.",
+    "bannerGone": "The banner is no longer there.",
+    "bannerAlt": "Their banner",
+    "appealedSanction": "The sanction being appealed",
+    "messageIn": "The message, in {{server}} › #{{channel}}",
+    "messageInThread": "The message, in {{server}} › #{{channel}} › thread “{{thread}}”",
+    "messageInPrivate": "The message, in a private conversation",
+    "seeMore": "See more of the conversation",
+    "profileWhenReported": "The profile, when it was reported",
+    "noBio": "No bio.",
+    "serverWhenReported": "The server, when it was reported",
+    "inDiscovery": "In Discovery",
+    "openPage": "Open its page",
+    "whatTheySay": "What they say",
+    "whatAppealSays": "What they say in their appeal",
+    "whoAppeals": "Who’s appealing",
+    "whoIsAffected": "Who it affects",
+    "moreReports_one": "{{count, number}} more report",
+    "moreReports_other": "{{count, number}} more reports",
+    "noSanctions": "No sanctions",
+    "sanctionCount_one": "{{count, number}} sanction",
+    "sanctionCount_other": "{{count, number}} sanctions",
+    "page": "Page",
+    "howResolved": "How it was resolved",
+    "whyDismissed": "Why it was dismissed",
+    "resolveTitle": "Resolve the report",
+    "dismissTitle": "Dismiss the report",
+    "closingNote": "it stays in the log and the reporter is told",
+    "quick": {
+      "sanctioned": "Sanctioned",
+      "messageRemoved": "Message removed",
+      "warned": "Warned",
+      "notABreach": "Doesn’t break the rules",
+      "duplicate": "Duplicate",
+      "lacksContext": "Not enough context"
+    },
+    "resolutionPlaceholder": "What was done and why.",
+    "resolutionLabel": "Resolution",
+    "resolveAndNext": "Resolve and go to the next",
+    "dismissAndNext": "Dismiss and go to the next",
+    "acceptAppeal": "Accept the appeal and lift the sanction",
+    "sanction": "Sanction {{name}}",
+    "removeMessage": "Remove the message",
+    "messageRemoved": "Message removed",
+    "dismiss": "Dismiss",
+    "resolve": "Resolve",
+    "removeMessageReason": "Reported content",
+    "messageRemovedResolution": "Message removed.",
+    "appealAccepted": "Appeal accepted",
+    "appealAcceptedResolution": "Appeal accepted: sanction lifted.",
+    "issued": "Sanctions issued from this report",
+    "webhook": {
+      "tag": "Webhook",
+      "heading": "Posted by a webhook",
+      "where": "#{{channel}} in {{server}}",
+      "gone": "Removed since. The name is the one the message was posted with.",
+      "createdBy": "Created by",
+      "noticeToCreator": "Removing its messages tells the person who created it.",
+      "noticeToOwner": "Whoever created it is gone: removing its messages tells {{name}}, the server’s owner.",
+      "unknownCreator": "Account deleted",
+      "remove": "Remove webhook",
+      "removeTitle": "Remove the webhook {{name}}?",
+      "removeText": "Its URL stops working right away, for whatever service posts with it. What it already posted stays: remove those messages on their own.",
+      "reason": "Internal note",
+      "reasonPlaceholder": "Why it goes: spam, scams, impersonation…",
+      "removeAction": "Remove webhook"
+    }
+  },
+  "sanctionDialog": {
+    "title": "Sanction {{name}}",
+    "description": "The sanctioned person will see the reason exactly as you write it, and can appeal once.",
+    "what": "What",
+    "howLong": "How long",
+    "actions": {
+      "warning": "Send the warning",
+      "suspension": "Suspend the account",
+      "ban": "Ban from the platform",
+      "guild_suspension": "Suspend the server"
+    },
+    "durations": {
+      "day": "1 day",
+      "threeDays": "3 days",
+      "week": "1 week",
+      "thirtyDays": "30 days"
+    },
+    "signupBlockBan": "No new accounts can be created from their devices for 30 days, and new ones from their IPs are flagged for review. Signing in to existing ones still works.",
+    "signupBlockSuspension": "No new accounts can be created from their devices while it lasts, 30 days at most, and new ones from their IPs are flagged for review. Signing in to existing ones still works.",
+    "reasonLabel": "Reason (they’ll see it)",
+    "reasonPlaceholder": "For example: “You’ve sent harassing messages to several people.”"
+  },
+  "remove": {
+    "pieces": {
+      "avatar": {
+        "item": "The avatar",
+        "action": "Remove the avatar",
+        "title": "Remove {{name}}’s avatar",
+        "done": "Avatar removed.",
+        "after": "In its place, the initial of their name."
+      },
+      "banner": {
+        "item": "The banner",
+        "action": "Remove the banner",
+        "title": "Remove {{name}}’s banner",
+        "done": "Banner removed.",
+        "after": "In its place, the strip in their color."
+      },
+      "bio": {
+        "item": "The bio",
+        "action": "Remove the bio",
+        "title": "Remove {{name}}’s bio",
+        "done": "Bio removed.",
+        "after": "Their profile is left without a bio."
+      },
+      "name": {
+        "item": "The display name",
+        "action": "Reset the name",
+        "title": "Reset {{name}}’s name",
+        "done": "Name reset.",
+        "after": "They’ll be called {{username}}, their username."
+      },
+      "icon": {
+        "item": "The icon",
+        "action": "Remove the icon",
+        "title": "Remove {{name}}’s icon",
+        "done": "Icon removed.",
+        "after": "In its place, the server’s initial."
+      },
+      "serverBanner": {
+        "item": "The banner",
+        "action": "Remove the banner",
+        "title": "Remove {{name}}’s banner",
+        "done": "Banner removed.",
+        "after": "Above the channels, only the name shows again."
+      },
+      "pronouns": {
+        "item": "The pronouns",
+        "action": "Remove the pronouns",
+        "title": "Remove {{name}}’s pronouns",
+        "done": "Pronouns removed.",
+        "after": "Their profile is left without pronouns."
+      },
+      "links": {
+        "item": "The links",
+        "action": "Remove the links",
+        "title": "Remove {{name}}’s links",
+        "done": "Links removed.",
+        "after": "Their profile is left without links."
+      },
+      "memberAvatar": {
+        "item": "The avatar in this server",
+        "action": "Remove the avatar",
+        "title": "Remove {{name}}’s avatar in {{server}}",
+        "done": "Avatar removed in the server."
+      },
+      "memberBanner": {
+        "item": "The banner in this server",
+        "action": "Remove the banner",
+        "title": "Remove {{name}}’s banner in {{server}}",
+        "done": "Banner removed in the server."
+      },
+      "memberBio": {
+        "item": "The bio in this server",
+        "action": "Remove the bio",
+        "title": "Remove {{name}}’s bio in {{server}}",
+        "done": "Bio removed in the server."
+      },
+      "memberAfter": "In {{server}} their global profile shows instead."
+    },
+    "reasons": {
+      "sexual": "Sexual content",
+      "violence": "Violence or gore",
+      "hateSymbols": "Hate symbols",
+      "impersonation": "Impersonates someone",
+      "insults": "Insults or harassment",
+      "hateSpeech": "Hate speech",
+      "spam": "Spam or scam"
+    },
+    "descriptionImage": "It stops being visible to everyone right away and the image is deleted. It stays in the staff audit log with the reason; the person isn’t notified.",
+    "descriptionText": "It stops being visible to everyone right away. It stays in the staff audit log with the reason; the person isn’t notified.",
+    "bannerAlt": "The banner",
+    "reasonLegend": "Reason (only the staff sees it)",
+    "reasonLabel": "Reason",
+    "reasonPlaceholder": "Or write it: what it has and why it doesn’t belong.",
+    "menu": {
+      "button": "Remove",
+      "fromProfile": "Remove from the profile…",
+      "fromServer": "Remove from the server…",
+      "fromServerProfile": "Remove from the profile in {{server}}…"
+    },
+    "guildProfiles": "Profiles in servers",
+    "onlyAvatar": "Its own avatar",
+    "onlyBanner": "Its own banner"
+  },
+  "conversation": {
+    "types": {
+      "dm": "Direct message",
+      "group": "Group",
+      "server": "Server channel"
+    },
+    "channelFallback": "channel",
+    "lastMessage": "Last message {{when}}",
+    "noMessages": "No messages",
+    "inServer": "In the server",
+    "participants": "Participants",
+    "openAttachment": "Open {{name}}",
+    "nobodyWrote": "Nobody has written anything in this conversation.",
+    "loadOlder": "Load earlier",
+    "start": "This is the start of the conversation.",
+    "messages": "Messages",
+    "deletedMessage": "Message deleted",
+    "attachments": "Attachments",
+    "pollEnded": "The poll “{{question}}” has ended.",
+    "pollEndedWithoutVotes": "The poll “{{question}}” has ended with no votes.",
+    "pollWinner_one": "Winner: {{answers}} ({{count}} vote, {{percent}}).",
+    "pollWinner_other": "Winner: {{answers}} ({{count, number}} votes, {{percent}}).",
+    "pollTie_one": "Tie between {{answers}} ({{count}} vote each, {{percent}}).",
+    "pollTie_other": "Tie between {{answers}} ({{count, number}} votes each, {{percent}})."
+  },
+  "investigation": {
+    "neededTitle": "An investigation is needed",
+    "neededText_one": "The content of conversations isn’t shown without a reason. Opening one gives you access for {{count, number}} hour, and the reason and every read stay in the staff audit log.",
+    "neededText_other": "The content of conversations isn’t shown without a reason. Opening one gives you access for {{count, number}} hours, and the reason and every read stay in the staff audit log.",
+    "placeholder": "Why you need to read it (at least 10 characters).",
+    "reasonLabel": "Reason for the investigation",
+    "open": "Open the investigation",
+    "label": "Investigation",
+    "active": "Investigation open",
+    "until": "Until {{date}}",
+    "close": "Close investigation",
+    "closeTitle": "Close the investigation",
+    "closeText": "You’ll stop seeing this conversation. To read it again you’ll have to open another one, with its reason."
+  },
+  "messageText": {
+    "user": "User {{id}}",
+    "role": "Role {{id}}",
+    "rolePill": "@role {{id}}",
+    "spoiler": "Spoiler: it was hidden in the app"
+  }
+}

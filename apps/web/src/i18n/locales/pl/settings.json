@@ -1,0 +1,781 @@
+{
+  "language": {
+    "title": "Język",
+    "explanation": "Zapisuje się na twoim koncie i od razu zmienia się na wszystkich twoich urządzeniach.",
+    "legend": "Język interfejsu"
+  },
+  "dialog": {
+    "title": "Ustawienia",
+    "navigation": "Sekcje",
+    "logOut": "Wyloguj się",
+    "version": "Klang {{version}}",
+    "loggingOut": "Wylogowywanie",
+    "search": {
+      "label": "Szukaj w ustawieniach",
+      "placeholder": "Szukaj",
+      "clear": "Wyczyść wyszukiwanie",
+      "matches": "Znalezione ustawienia",
+      "nothing": "Nic dla „{{query}}”. Spróbuj innego słowa."
+    }
+  },
+  "groups": {
+    "yourAccount": "Twoje konto",
+    "app": "Aplikacja"
+  },
+  "sections": {
+    "profile": "Profil",
+    "account": "Konto",
+    "security": "Bezpieczeństwo",
+    "privacy": "Prywatność",
+    "subscription": "Subskrypcja",
+    "appearance": "Wygląd",
+    "messages": "Wiadomości",
+    "notifications": "Powiadomienia",
+    "voice": "Głos",
+    "games": "Gry",
+    "desktop": "Komputer",
+    "language": "Język",
+    "streamer": "Tryb streamera",
+    "developers": "Dla deweloperów"
+  },
+  "index": {
+    "avatar": {
+      "title": "Awatar",
+      "words": "zdjęcie obraz obrazek gif animowany avatar"
+    },
+    "banner": {
+      "title": "Baner",
+      "words": "banner okładka obraz tło pasek nagłówek"
+    },
+    "name": {
+      "title": "Wyświetlana nazwa",
+      "words": "nick pseudonim ksywka imię"
+    },
+    "bio": {
+      "title": "Biogram",
+      "words": "o mnie bio opis przedstawienie"
+    },
+    "color": {
+      "title": "Kolor akcentu",
+      "words": "barwa odcień pasek"
+    },
+    "username": {
+      "title": "Nazwa użytkownika",
+      "words": "username login @ małpa"
+    },
+    "email": {
+      "title": "E-mail",
+      "words": "email mail poczta adres"
+    },
+    "password": {
+      "title": "Hasło",
+      "words": "password zmień zmiana sesje urządzenia"
+    },
+    "twoFactor": {
+      "title": "Uwierzytelnianie dwuskładnikowe",
+      "words": "2fa weryfikacja dwuetapowa uwierzytelnianie aplikacja kod kody zapasowe totp telefon"
+    },
+    "sessions": {
+      "title": "Aktywne sesje",
+      "words": "urządzenia wyloguj zalogowany przeglądarka telefon komputer ip chrome firefox"
+    },
+    "directMessages": {
+      "title": "Kto może wysyłać ci wiadomości prywatne",
+      "words": "wiadomości prywatne dm nieznajomi znajomi serwer spam"
+    },
+    "messageRequests": {
+      "title": "Prośby o wiadomość",
+      "words": "prośby o wiadomość wiadomości prywatne dm nieznajomi spam"
+    },
+    "friendRequests": {
+      "title": "Kto może wysyłać ci zaproszenia do znajomych",
+      "words": "zaproszenia do znajomych dodaj znajomych nieznajomi spam nikt"
+    },
+    "presenceAudience": {
+      "title": "Kto widzi twój status",
+      "words": "status online offline obecność niewidoczny znajomi serwery ukryj prywatność"
+    },
+    "showGame": {
+      "title": "Pokazuj, w co grasz",
+      "words": "gra granie aktywność ukryj schowaj prywatne"
+    },
+    "showRecent": {
+      "title": "Pokazuj historię gier",
+      "words": "historia ostatnie grane gry aktywność profil ukryj wyczyść"
+    },
+    "download": {
+      "title": "Pobierz swoje dane",
+      "words": "eksport eksportuj kopia rodo gdpr json"
+    },
+    "delete": {
+      "title": "Usuń konto",
+      "words": "usunięcie skasuj likwidacja zamknij"
+    },
+    "plan": {
+      "title": "Twój plan",
+      "words": "plus pro darmowy płatność cena faktura rozliczenia anuluj zarządzaj ulepsz"
+    },
+    "tier": {
+      "title": "Ulepszane serwery",
+      "words": "tier w pakiecie ulepsz ulepszenie serwer boost"
+    },
+    "theme": {
+      "title": "Motyw",
+      "words": "ciemny jasny systemowy tryb nocny kolory"
+    },
+    "ownThemes": {
+      "title": "Twoje motywy",
+      "words": "utwórz własny motyw zainstaluj udostępnij galeria opublikuj kolory gradient obraz tła"
+    },
+    "accent": {
+      "title": "Kolor akcentu",
+      "words": "akcent kolor przyciski fokus fioletowy"
+    },
+    "fontSize": {
+      "title": "Rozmiar tekstu",
+      "words": "tekst czcionka rozmiar większy mniejszy powiększenie"
+    },
+    "corners": {
+      "title": "Narożniki",
+      "words": "narożniki zaokrąglone proste promień obramowanie"
+    },
+    "density": {
+      "title": "Gęstość",
+      "words": "kompaktowy wygodny awatary odstępy"
+    },
+    "callsToFront": {
+      "title": "Wyciągaj Klang na wierzch przy połączeniu",
+      "words": "połączenie przychodzące zminimalizowane zasobnik okno wierzch"
+    },
+    "notifyFrom": {
+      "title": "Wiadomości prywatne od",
+      "words": "znajomi wszyscy dm wiadomości prywatne alerty"
+    },
+    "messageSound": {
+      "title": "Dźwięk nowych wiadomości",
+      "words": "dźwięk wiadomości powiadomienie"
+    },
+    "desktopNotifications": {
+      "title": "Powiadomienia na pulpicie",
+      "words": "alerty system pulpit dźwięk wiadomości prywatne grupy wzmianki everyone here role połączenia przeglądarka zgoda karta"
+    },
+    "bell": {
+      "title": "Co trafia do skrzynki odbiorczej",
+      "words": "skrzynka odbiorcza dzwonek powiadomienia wzmianki odpowiedzi zaproszenia znajomi alerty"
+    },
+    "devices": {
+      "title": "Mikrofon i wyjście",
+      "words": "mikro głośnik głośniki słuchawki zestaw urządzenia wejście"
+    },
+    "micTest": {
+      "title": "Testuj mikrofon",
+      "words": "test sprawdź słyszę odsłuch poziom"
+    },
+    "volume": {
+      "title": "Głośność tego, co słyszysz",
+      "words": "dźwięk głośność"
+    },
+    "noiseSuppression": {
+      "title": "Tłumienie szumów",
+      "words": "rnnoise szum hałas tło klawiatura wentylator"
+    },
+    "echoCancellation": {
+      "title": "Usuwanie echa",
+      "words": "echo głośniki"
+    },
+    "autoGain": {
+      "title": "Automatyczna regulacja wzmocnienia",
+      "words": "głośność agc wzmocnienie"
+    },
+    "sounds": {
+      "title": "Dźwięki głosowe",
+      "words": "powiadomienia dołączanie wyjście wyciszenie ogłuszenie"
+    },
+    "screenSounds": {
+      "title": "Dźwięki udostępniania ekranu",
+      "words": "udostępnianie ekranu stream transmisja powiadomienia"
+    },
+    "ringtones": {
+      "title": "Dzwonki połączeń",
+      "words": "połączenie dzwonienie dzwonek sygnał ringtone przychodzące wychodzące"
+    },
+    "ptt": {
+      "title": "Naciśnij i mów",
+      "words": "klawisz skrót ptt push to talk mysz przycisk boczny"
+    },
+    "currentGame": {
+      "title": "Bieżąca gra",
+      "words": "granie wykryta wykrywanie aktywność otwarta nazwa zmień nazwę"
+    },
+    "ownGames": {
+      "title": "Twoje gry",
+      "words": "dodaj zarejestruj program proces zmień nazwę usuń pad kontroler"
+    },
+    "startup": {
+      "title": "Otwieraj Klang przy uruchamianiu komputera",
+      "words": "autostart start uruchamianie system windows zasobnik"
+    },
+    "close": {
+      "title": "Zamykanie okna",
+      "words": "zasobnik minimalizuj wyjdź"
+    },
+    "language": {
+      "title": "Język interfejsu",
+      "words": "język polski angielski english language"
+    },
+    "showInStats": {
+      "title": "Pokazuj mnie w statystykach serwerów",
+      "words": "statystyki ranking serwer administratorzy nazwa anonimowo ukryj"
+    },
+    "showMutuals": {
+      "title": "Pokazuj wspólne serwery i znajomych",
+      "words": "wspólne serwery znajomi profil ukryj prywatność"
+    },
+    "keybinds": {
+      "title": "Skróty mikrofonu i dźwięku",
+      "words": "skrót klawisz kombinacja globalny wycisz mikrofon dźwięk mysz przycisk"
+    },
+    "streamerMode": {
+      "title": "Tryb streamera",
+      "words": "stream transmisja na żywo twitch youtube ukryj prywatność"
+    },
+    "streamerAuto": {
+      "title": "Włączaj tryb streamera automatycznie",
+      "words": "automatycznie obs streamlabs xsplit program"
+    },
+    "streamerHides": {
+      "title": "Co ukrywa tryb streamera",
+      "words": "e-mail użytkownik zaproszenie link powiadomienie dźwięk dane osobowe"
+    },
+    "pronouns": {
+      "title": "Zaimki",
+      "words": "zaimki ona on oni"
+    },
+    "customStatus": {
+      "title": "Własny status",
+      "words": "status wiadomość zaraz wracam nastrój emoji"
+    },
+    "profileTheme": {
+      "title": "Motyw profilu",
+      "words": "motyw kolory gradient dwa kolory tło karta"
+    },
+    "links": {
+      "title": "Linki",
+      "words": "linki strona url media społecznościowe"
+    }
+  },
+  "appearance": {
+    "theme": "Motyw",
+    "themes": {
+      "dark": "Ciemny",
+      "light": "Jasny",
+      "system": "Systemowy"
+    }
+  },
+  "messages": {
+    "density": "Gęstość",
+    "densities": {
+      "cozy": "Wygodny",
+      "compact": "Kompaktowy"
+    },
+    "explanation": "W trybie kompaktowym wszystko jest w jednej linii i bez awatara: na ekranie mieści się dwa razy więcej."
+  },
+  "notifications": {
+    "inKlang": {
+      "title": "W Klang",
+      "description": "Co trafia do powiadomień w twojej skrzynce odbiorczej. To, co tu wyłączysz, nie jest zapisywane ani liczone.",
+      "mentions": "Wzmianki",
+      "replies": "Odpowiedzi na twoje wiadomości",
+      "requests": "Zaproszenia do znajomych",
+      "accepted": "Przyjęte zaproszenia do znajomych",
+      "always": "Ostrzeżenia od zespołu i wyniki twoich zgłoszeń przychodzą zawsze."
+    },
+    "notices": {
+      "title": "Dźwięk i powiadomienia",
+      "description": "Gdy ktoś do ciebie pisze, a ty nie patrzysz. W trybie „Nie przeszkadzać” nic nie dzwoni ani się nie pojawia.",
+      "sound": "Dźwięk nowych wiadomości",
+      "soundDescription": "Dźwięk Klang, także przy otwartej aplikacji, jeśli jesteś w innej rozmowie. Gdy jest wyłączony, powiadomienia systemowe też są ciche.",
+      "enabled": "Powiadomienia na pulpicie",
+      "enabledDesktop": "Gdy Klang jest zminimalizowany, w zasobniku lub za innym oknem.",
+      "enabledBrowser": "Gdy Klang jest w innej karcie lub za innym oknem.",
+      "browser": "Powiadomienia przeglądarki",
+      "browserEnabled": "Włączone w tej przeglądarce.",
+      "browserNotAsked": "Niewłączone: przeglądarka poprosi cię o zgodę.",
+      "enable": "Włącz",
+      "browserBlocked": "Zablokowane przez przeglądarkę. Aby je odblokować, kliknij kłódkę obok adresu i zezwól na powiadomienia.",
+      "browserUnsupported": "Ta przeglądarka nie obsługuje powiadomień systemowych.",
+      "notifyAbout": "Powiadamiaj o",
+      "dm": "Wiadomościach prywatnych",
+      "groups": "Grupach",
+      "mentions": "Wzmiankach na serwerach",
+      "general": "@everyone i rolach",
+      "requests": "Zaproszeniach do znajomych",
+      "calls": "Połączeniach przychodzących",
+      "from": "Wiadomości prywatne od",
+      "anyone": "Wszystkich",
+      "friends": "Tylko znajomych",
+      "toFront": "Wyciągaj Klang na wierzch przy połączeniu",
+      "toFrontDescription": "Jeśli ktoś dzwoni, gdy okno jest zminimalizowane lub w zasobniku, otwiera się na wierzchu. Jeśli system na to nie pozwala, miga na pasku zadań lub w Docku."
+    }
+  },
+  "common": {
+    "change": "Zmień",
+    "changing": "Zmienianie",
+    "claimAccount": "Zarejestruj to konto",
+    "yourPassword": "Twoje hasło",
+    "verificationCode": "Kod weryfikacyjny",
+    "verificationCodeHint": "6 cyfr, które pokazuje teraz twoja aplikacja uwierzytelniająca.",
+    "wrongPassword": "To nie jest twoje hasło.",
+    "tooManyAttempts": "Zbyt wiele prób z rzędu. Odczekaj chwilę i spróbuj ponownie."
+  },
+  "change": {
+    "errors": {
+      "couldNotSave": "Nie udało się zapisać. Spróbuj ponownie.",
+      "samePassword": "Nowe hasło jest takie samo jak obecne.",
+      "alreadyYourEmail": "To już jest twój adres e-mail."
+    }
+  },
+  "profile": {
+    "uploading": "Przesyłanie",
+    "saving": "Zapisywanie",
+    "saved": "Zapisano",
+    "unsaved": "Masz niezapisane zmiany.",
+    "preview": "Podgląd",
+    "images": {
+      "formatsWithAnimated": "PNG, JPEG, WebP lub animowany GIF. Awatar do {{avatarSize}}; baner do {{bannerSize}}, przycinany do 5:2 (najlepiej 1500 × 600).",
+      "formats": "PNG, JPEG lub WebP; animowane w planie Plus lub Pro. Awatar do {{avatarSize}}; baner do {{bannerSize}}, przycinany do 5:2 (najlepiej 1500 × 600)."
+    },
+    "avatar": {
+      "alt": "Twój awatar",
+      "change": "Zmień awatar",
+      "animatedIsPaid": "Animowane awatary są dostępne w planach Plus i Pro."
+    },
+    "banner": {
+      "title": "Baner",
+      "guest": "Z zarejestrowanym kontem możesz ustawić obraz zamiast kolorowego paska.",
+      "add": "Ustaw baner",
+      "change": "Zmień baner",
+      "removing": "Usuwanie",
+      "animatedIsPaid": "Animowane banery są dostępne w planach Plus i Pro."
+    },
+    "name": "Wyświetlana nazwa",
+    "bio": {
+      "title": "Biogram"
+    },
+    "color": {
+      "title": "Kolor akcentu",
+      "swatch": "Kolor {{color}}",
+      "other": "Inny kolor"
+    },
+    "guest": {
+      "text": "To konto istnieje tylko w tej przeglądarce. Zarejestruj je, a zachowasz je na każdym urządzeniu i nic nie stracisz.",
+      "claim": "Zarejestruj konto"
+    },
+    "pronouns": {
+      "title": "Zaimki",
+      "placeholder": "ona/jej"
+    },
+    "customStatus": {
+      "title": "Własny status",
+      "none": "Brak własnego statusu.",
+      "set": "Ustaw status",
+      "edit": "Edytuj",
+      "clears": "Zniknie {{when}}."
+    },
+    "theme": {
+      "title": "Motyw profilu",
+      "top": "Góra",
+      "bottom": "Dół",
+      "add": "Dodaj motyw",
+      "remove": "Usuń motyw",
+      "locked": "Dwukolorowy motyw profilu jest w planach Plus i Pro.",
+      "keeps": "Twój motyw zostaje, ale do jego zmiany potrzebujesz Plus lub Pro. Usunąć go możesz zawsze.",
+      "upgrade": "Zobacz plany",
+      "isPaid": "Dwukolorowy motyw profilu jest dostępny w planach Plus i Pro."
+    },
+    "links": {
+      "title": "Linki",
+      "hint": "Maksymalnie trzy, każdy zaczyna się od https://. Wszyscy widzą, dokąd prowadzą.",
+      "url": "Link {{number}}",
+      "label": "Etykieta linku {{number}}",
+      "labelPlaceholder": "Etykieta",
+      "add": "Dodaj link",
+      "remove": "Usuń link {{number}}",
+      "invalid": "Wpisz pełny link zaczynający się od https://."
+    }
+  },
+  "account": {
+    "guest": {
+      "title": "Twoje konto nie jest zarejestrowane",
+      "text": "Istnieje w tej przeglądarce i nie ma adresu e-mail ani hasła. Zarejestruj je, żeby wybrać nazwę użytkownika i logować się z dowolnego urządzenia, nic nie tracąc."
+    },
+    "username": {
+      "title": "Nazwa użytkownika",
+      "changeTitle": "Zmień nazwę użytkownika",
+      "explanation": "Po niej inni cię znajdują, żeby wysłać ci zaproszenie do znajomych. Obecna nazwa zwolni się dla każdego.",
+      "action": "Zmień nazwę użytkownika",
+      "hint": "Litery, cyfry, kropki, myślniki i podkreślenia. Bez wielkich liter.",
+      "done": "Teraz jesteś @{{username}}.",
+      "errors": {
+        "tooShort_one": "Nazwa użytkownika musi mieć co najmniej {{count}} znak.",
+        "tooShort_few": "Nazwa użytkownika musi mieć co najmniej {{count, number}} znaki.",
+        "tooShort_many": "Nazwa użytkownika musi mieć co najmniej {{count, number}} znaków.",
+        "tooShort_other": "Nazwa użytkownika musi mieć co najmniej {{count, number}} znaku.",
+        "tooLong_one": "Nazwa użytkownika może mieć najwyżej {{count}} znak.",
+        "tooLong_few": "Nazwa użytkownika może mieć najwyżej {{count, number}} znaki.",
+        "tooLong_many": "Nazwa użytkownika może mieć najwyżej {{count, number}} znaków.",
+        "tooLong_other": "Nazwa użytkownika może mieć najwyżej {{count, number}} znaku.",
+        "characters": "Używaj tylko liter, cyfr, kropek, myślników i podkreśleń."
+      }
+    },
+    "email": {
+      "title": "E-mail",
+      "changeTitle": "Zmień adres e-mail",
+      "explanation": "Wyślemy link na nowy adres. Dopóki go nie otworzysz, obowiązuje obecny.",
+      "sending": "Wysyłanie",
+      "action": "Wyślij link",
+      "new": "Nowy adres e-mail",
+      "unverified": "(niezweryfikowany)",
+      "resend": "Wyślij link ponownie",
+      "resent": "Wysłaliśmy nowy link na adres {{email}}. Jest ważny przez godzinę.",
+      "resendFailed": "Nie udało się wysłać linku. Spróbuj ponownie za chwilę.",
+      "done": "Wysłaliśmy link na adres {{email}}. Twój adres e-mail zmieni się, gdy go otworzysz."
+    }
+  },
+  "security": {
+    "invalidCode": "Ten kod jest nieprawidłowy. Wpisz ten, który pokazuje teraz twoja aplikacja.",
+    "guest": {
+      "title": "Twoje konto nie ma hasła",
+      "text": "Niezarejestrowane konto istnieje w tej przeglądarce. Zarejestruj je, żeby ustawić hasło i, jeśli chcesz, przy każdym logowaniu podawać też kod z telefonu."
+    },
+    "password": {
+      "title": "Hasło",
+      "description": "Zmień je, jeśli podejrzewasz, że ktoś jeszcze je zna.",
+      "changeTitle": "Zmień hasło",
+      "explanation": "Nowym hasłem logujesz się od razu na wszystkich swoich urządzeniach.",
+      "action": "Zmień hasło",
+      "current": "Obecne hasło",
+      "new": "Nowe hasło",
+      "hint_one": "Co najmniej {{count}} znak.",
+      "hint_few": "Co najmniej {{count, number}} znaki.",
+      "hint_many": "Co najmniej {{count, number}} znaków.",
+      "hint_other": "Co najmniej {{count, number}} znaku.",
+      "logOutOthers": "Wyloguj na pozostałych urządzeniach",
+      "logOutOthersHint": "Trzeba się na nich będzie zalogować nowym hasłem. Na tym urządzeniu sesja pozostaje aktywna.",
+      "done": "Hasło zostało zmienione.",
+      "doneAndLoggedOut": "Hasło zostało zmienione. Wylogowaliśmy cię na pozostałych urządzeniach.",
+      "errors": {
+        "short_one": "Hasło musi mieć co najmniej {{count}} znak.",
+        "short_few": "Hasło musi mieć co najmniej {{count, number}} znaki.",
+        "short_many": "Hasło musi mieć co najmniej {{count, number}} znaków.",
+        "short_other": "Hasło musi mieć co najmniej {{count, number}} znaku.",
+        "long_one": "Hasło może mieć najwyżej {{count}} znak.",
+        "long_few": "Hasło może mieć najwyżej {{count, number}} znaki.",
+        "long_many": "Hasło może mieć najwyżej {{count, number}} znaków.",
+        "long_other": "Hasło może mieć najwyżej {{count, number}} znaku."
+      }
+    },
+    "twoFactor": {
+      "title": "Uwierzytelnianie dwuskładnikowe",
+      "description": "Przy logowaniu oprócz hasła trzeba podać kod z telefonu. Jeśli ktoś zdobędzie twoje hasło, to mu nie wystarczy.",
+      "enabled": "Włączone",
+      "enable": "Włącz"
+    },
+    "scan": {
+      "title": "Zeskanuj ten kod aplikacją uwierzytelniającą",
+      "apps": "Google Authenticator, 1Password, Authy lub inna, której używasz. Jeśli nie możesz go zeskanować, wpisz klucz ręcznie.",
+      "qr": "Kod QR dla twojej aplikacji uwierzytelniającej",
+      "key": "Klucz",
+      "copyKey": "Kopiuj klucz",
+      "open": "Otwórz w aplikacji",
+      "code": "Kod z aplikacji",
+      "codeHint": "6 cyfr, które pokazuje teraz.",
+      "checking": "Sprawdzanie",
+      "enable": "Włącz uwierzytelnianie"
+    },
+    "backupCodes": {
+      "title": "Kody zapasowe",
+      "explanation": "Zapisz je w bezpiecznym miejscu. Jeśli kiedyś nie będziesz mieć telefonu, każdy z nich pozwoli ci zalogować się jeden raz.",
+      "copy": "Kopiuj kody",
+      "justEnabled": "Włączone. Teraz twoje kody zapasowe",
+      "new": "Twoje nowe kody zapasowe",
+      "oldOnesInvalid": "Poprzednie przestały działać.",
+      "saved": "Mam je zapisane",
+      "description": "Jeśli je zgubisz albo zużyjesz któryś z nich, wygeneruj nowe.",
+      "regenerate": "Wygeneruj nowe kody",
+      "dialogTitle": "Wygeneruj nowe kody zapasowe",
+      "dialogExplanation": "Obecne kody przestaną działać."
+    },
+    "enable": {
+      "dialogTitle": "Włącz uwierzytelnianie dwuskładnikowe",
+      "dialogExplanation": "Potwierdź, że to ty.",
+      "failed": "Nie udało się włączyć. Spróbuj ponownie."
+    },
+    "remove": {
+      "title": "Wyłącz uwierzytelnianie",
+      "description": "Do logowania znów wystarczy samo hasło.",
+      "dialogTitle": "Wyłącz uwierzytelnianie dwuskładnikowe",
+      "dialogExplanation": "Do logowania znów wystarczy samo hasło, a twoje kody zapasowe przestaną działać."
+    },
+    "sessions": {
+      "title": "Aktywne sesje",
+      "description": "Gdzie Twoje konto jest teraz zalogowane. Jeśli którejś nie rozpoznajesz, wyloguj ją i zmień hasło.",
+      "logOutOthers": "Wyloguj wszystkie pozostałe",
+      "thisDevice": "To urządzenie",
+      "browserOn": "{{browser}} w systemie {{os}}",
+      "appOn": "Aplikacja na komputer w systemie {{os}}",
+      "app": "Aplikacja na komputer",
+      "unknownBrowserOn": "Przeglądarka w systemie {{os}}",
+      "unknown": "Nieznane urządzenie",
+      "activeToday": "Ostatnia aktywność: dzisiaj",
+      "activeAgo": "Ostatnia aktywność: {{when}}",
+      "openedAt": "Zalogowano {{date}}",
+      "ip": "IP {{ip}}",
+      "close": "Wyloguj tę sesję",
+      "closeTitle": "Wyloguj sesję: {{device}}",
+      "closeText": "To urządzenie od razu zostanie wylogowane z Klang i trzeba będzie zalogować się ponownie.",
+      "logOutTitle": "Wyloguj na tym urządzeniu",
+      "logOutText": "Wylogujesz się z Klang tutaj i wrócisz do ekranu logowania.",
+      "logOut": "Wyloguj",
+      "othersTitle": "Wyloguj wszystkie pozostałe sesje",
+      "othersText": "Twoje pozostałe urządzenia od razu zostaną wylogowane z Klang i trzeba będzie zalogować się ponownie. Na tym urządzeniu sesja pozostaje otwarta.",
+      "error": "Nie udało się wczytać Twoich sesji. Spróbuj ponownie."
+    }
+  },
+  "privacy": {
+    "directMessages": {
+      "title": "Kto może wysyłać ci wiadomości prywatne",
+      "description": "Znajomi mogą zawsze do ciebie pisać, podobnie jak osoby, do których już piszesz.",
+      "options": {
+        "everyone": "Wszyscy",
+        "servers": "Osoby, z którymi masz wspólny serwer",
+        "friends": "Tylko znajomi"
+      }
+    },
+    "messageRequests": {
+      "title": "Prośby o wiadomość",
+      "description": "Pierwsza wiadomość od kogoś, kto nie jest twoim znajomym, czeka w Prośbach, bez powiadomień. Dotyczy tylko nowych rozmów."
+    },
+    "friendRequests": {
+      "title": "Kto może wysyłać ci zaproszenia do znajomych",
+      "description": "Zaproszenia, które już na ciebie czekają, zostają.",
+      "options": {
+        "everyone": "Wszyscy",
+        "friendsOfFriends": "Znajomi znajomych",
+        "servers": "Osoby, z którymi dzielisz serwer",
+        "nobody": "Nikt"
+      }
+    },
+    "presenceAudience": {
+      "title": "Kto widzi twój status",
+      "description": "Kto go nie widzi, widzi cię jako offline, bez gry i bez własnego statusu. Twoje wiadomości, obecność na kanale głosowym i „pisze” nadal są widoczne tam, gdzie jesteś.",
+      "options": {
+        "everyone": "Wszyscy",
+        "friends": "Tylko znajomi",
+        "servers": "Osoby, z którymi masz wspólny serwer"
+      }
+    },
+    "showGame": {
+      "title": "Pokazuj, w co grasz",
+      "description": "Inni widzą otwartą grę pod twoją nazwą i w twoim profilu. Po wyłączeniu nikomu tego nie pokazujemy, a aplikacja na komputer przestaje to sprawdzać."
+    },
+    "showRecent": {
+      "title": "Pokazuj historię gier",
+      "description": "Twój profil pokazuje ostatnie gry i kiedy w nie grano, nigdy jak długo. Po wyłączeniu nie zapisujemy tego ani nikomu nie pokazujemy."
+    },
+    "clearHistory": {
+      "button": "Wyczyść moją historię gier",
+      "title": "Wyczyścić historię gier?",
+      "text": "Wszystkie gry znikną z Twojego profilu. Tego nie można cofnąć.",
+      "confirm": "Wyczyść historię",
+      "done": "Historia wyczyszczona.",
+      "error": "Nie udało się wyczyścić. Spróbuj ponownie."
+    },
+    "download": {
+      "title": "Pobierz swoje dane",
+      "button": "Pobierz",
+      "preparing": "Przygotowywanie",
+      "description": "Kopia wszystkiego, co przechowujemy o twoim koncie: profil, wiadomości, znajomi, serwery, powiadomienia i subskrypcje, w pliku JSON. Twoje pliki są w nim jako linki.",
+      "done": "Pobrano. Znajdziesz plik w folderze pobranych.",
+      "limit": "Dziś dane zostały już pobrane dwa razy. Spróbuj ponownie jutro.",
+      "error": "Nie udało się przygotować pliku do pobrania. Spróbuj ponownie."
+    },
+    "delete": {
+      "title": "Usuń konto",
+      "button": "Usuń konto",
+      "guest": "Zostanie usunięte od razu: bez rejestracji nie da się do niego wrócić.",
+      "gracePeriod_one": "Masz {{count}} dzień na zmianę zdania: jeśli zalogujesz się wcześniej, odzyskasz konto.",
+      "gracePeriod_few": "Masz {{count, number}} dni na zmianę zdania: jeśli zalogujesz się wcześniej, odzyskasz konto.",
+      "gracePeriod_many": "Masz {{count, number}} dni na zmianę zdania: jeśli zalogujesz się wcześniej, odzyskasz konto.",
+      "gracePeriod_other": "Masz {{count, number}} dnia na zmianę zdania: jeśli zalogujesz się wcześniej, odzyskasz konto."
+    },
+    "legal": "Jak przetwarzamy twoje dane, opisujemy w <privacy>polityce prywatności</privacy>. A co akceptujesz, korzystając z Klang, w <terms>warunkach korzystania z usługi</terms>.",
+    "showInStats": {
+      "title": "Pokazuj mnie w statystykach serwerów",
+      "description": "Osoby prowadzące serwer widzą w jego statystykach, kto pisze najwięcej albo najdłużej siedzi na kanałach głosowych. Gdy to wyłączysz, twoja nazwa nie pojawi się w żadnych; nadal liczysz się w sumach, tylko bez nazwy."
+    },
+    "showMutuals": {
+      "title": "Pokazuj wspólne serwery i znajomych w moim profilu",
+      "description": "Gdy to jest wyłączone, nikt poza tobą nie widzi, jakie serwery i znajomych macie wspólnych."
+    }
+  },
+  "deleted": {
+    "deleting": "Usuwanie",
+    "guest": "Twoje konto nie jest zarejestrowane, więc zostanie usunięte od razu i nie da się go odzyskać.",
+    "scheduled": "Zostanie usunięte {{date}}. Do tego czasu możesz je odzyskać, logując się ponownie.",
+    "consequences": {
+      "messages": "Twoje wiadomości zostaną w rozmowach, podpisane jako „Usunięty użytkownik”.",
+      "files": "Twoje pliki, profil i lista znajomych zostaną usunięte.",
+      "subscription": "Twoja subskrypcja {{plan}} i opłacane przez ciebie ulepszenia serwerów zostaną anulowane w chwili usunięcia, bez czekania na koniec okresu rozliczeniowego.",
+      "servers": "Opuścisz swoje serwery i grupy. Serwery, na których nie ma nikogo poza tobą, zostaną usunięte razem z kontem."
+    },
+    "ownsServers_one": "Należy do ciebie serwer, na którym są inne osoby. Przekaż go komuś albo usuń, zanim usuniesz konto:",
+    "ownsServers_few": "Należą do ciebie serwery, na których są inne osoby. Przekaż je komuś albo usuń, zanim usuniesz konto:",
+    "ownsServers_many": "Należą do ciebie serwery, na których są inne osoby. Przekaż je komuś albo usuń, zanim usuniesz konto:",
+    "ownsServers_other": "Należą do ciebie serwery, na których są inne osoby. Przekaż je komuś albo usuń, zanim usuniesz konto:",
+    "people_one": "{{count}} osoba",
+    "people_few": "{{count, number}} osoby",
+    "people_many": "{{count, number}} osób",
+    "people_other": "{{count, number}} osoby",
+    "transfer": "Przekaż",
+    "transferServer": "Przekaż własność serwera {{server}}",
+    "confirmUsername": "Aby potwierdzić, wpisz swoją nazwę użytkownika: {{username}}",
+    "error": "Nie udało się usunąć konta. Spróbuj ponownie.",
+    "done": {
+      "titleScheduled": "Twoje konto zostanie usunięte",
+      "titleImmediate": "Twoje konto zostało usunięte",
+      "textScheduled": "{{date}} zostanie usunięte na zawsze. Wylogowaliśmy cię na wszystkich urządzeniach. Jeśli zmienisz zdanie, zaloguj się przed tą datą i odzyskaj je.",
+      "textImmediate": "Nic po nim nie zostało. Dziękujemy za wspólny czas.",
+      "gotIt": "Rozumiem"
+    },
+    "screen": {
+      "title": "Twoje konto zostanie usunięte",
+      "withDate": "{{date}} zostanie usunięte na zawsze, razem ze wszystkim, co zawiera. Jeśli chcesz je zachować, odzyskaj je teraz, a wszystko zostanie tak, jak było.",
+      "withoutDate": "Konto jest w trakcie usuwania i zniknie na zawsze, gdy minie termin. Jeśli chcesz je zachować, odzyskaj je teraz, a wszystko zostanie tak, jak było.",
+      "error": "Nie udało się odzyskać konta. Spróbuj ponownie.",
+      "recover": "Odzyskaj konto",
+      "recovering": "Odzyskiwanie"
+    }
+  },
+  "voice": {
+    "keys": {
+      "noKey": "Brak klawisza",
+      "space": "Spacja",
+      "backquote": "`",
+      "capsLock": "Caps Lock",
+      "shiftLeft": "Lewy Shift",
+      "shiftRight": "Prawy Shift",
+      "controlLeft": "Lewy Ctrl",
+      "controlRight": "Prawy Ctrl",
+      "alt": "Alt",
+      "altGr": "Alt Gr",
+      "middleButton": "Środkowy przycisk myszy",
+      "mouseButton": "Przycisk myszy {{number}}",
+      "ctrl": "Ctrl",
+      "shift": "Shift",
+      "windows": "Win"
+    },
+    "permission": {
+      "text": "Żeby pokazać twoje urządzenia z nazwy, przeglądarka potrzebuje dostępu do mikrofonu.",
+      "button": "Zezwól"
+    },
+    "devices": {
+      "microphone": "Mikrofon",
+      "default": "Domyślny",
+      "output": "Wyjście",
+      "defaultOutput": "Domyślne",
+      "speaker": "Głośnik"
+    },
+    "handsFree": "Ten mikrofon należy do słuchawek Bluetooth. Gdy go używasz, Windows przełącza je w tryb zestawu głośnomówiącego: wszystko, co słyszysz, spada do jakości rozmowy telefonicznej, a dźwięku z całego ekranu nie da się udostępnić. Jeśli masz inny mikrofon (w laptopie lub kamerze internetowej), wybierz go tutaj, a słuchawek używaj tylko do słuchania.",
+    "micTest": {
+      "test": "Testuj mikrofon",
+      "stop": "Zatrzymaj",
+      "hearMyself": "Odsłuch",
+      "hearingYourself": "Słyszysz siebie",
+      "couldNotOpen": "Nie udało się włączyć mikrofonu.",
+      "hearingYourselfHint": "Używaj słuchawek: przy głośnikach pojawi się sprzężenie. Słyszysz to samo, co słyszą inni.",
+      "explanation": "Mów i patrz na wskaźnik. Żeby porównać ustawienia, włączaj je i wyłączaj w trakcie testu."
+    },
+    "volume": {
+      "title": "Głośność tego, co słyszysz",
+      "value": "{{value}}%"
+    },
+    "noiseSuppression": {
+      "title": "Tłumienie szumów",
+      "rnnoise": "Z AI (RNNoise), na twoim komputerze: usuwa klawiaturę, wentylator i prawie wszystko, co nie jest głosem."
+    },
+    "echoCancellation": {
+      "title": "Usuwanie echa",
+      "description": "Potrzebne przy głośnikach. Ze słuchawkami możesz je wyłączyć: brzmi bardziej naturalnie."
+    },
+    "autoGain": {
+      "title": "Automatyczna regulacja wzmocnienia",
+      "description": "Sama podnosi i obniża twoją głośność. Z dobrym mikrofonem zwykle lepiej brzmi bez niej."
+    },
+    "sounds": {
+      "title": "Dźwięki głosowe",
+      "description": "Gdy dołączasz do kanału lub z niego wychodzisz, gdy ktoś dołącza lub wychodzi, gdy wyciszasz mikrofon lub dźwięk oraz gdy naciskasz i puszczasz klawisz do mówienia."
+    },
+    "screenSounds": {
+      "title": "Dźwięki udostępniania ekranu",
+      "description": "Gdy ty lub ktoś na twoim kanale albo w twojej rozmowie zaczyna lub kończy udostępniać ekran."
+    },
+    "ringtones": {
+      "title": "Dzwonki połączeń",
+      "description": "Dzwonek, gdy ktoś do ciebie dzwoni, i sygnał, który słyszysz, czekając na odebranie. W trybie „Nie przeszkadzać” połączenia widać, ale nie dzwonią."
+    },
+    "ptt": {
+      "title": "Naciśnij i mów",
+      "descriptionGlobal": "Mikrofon włącza się tylko, gdy trzymasz klawisz. Działa nawet wtedy, gdy Klang jest w tle lub zminimalizowany.",
+      "descriptionBrowser": "Mikrofon włącza się tylko, gdy trzymasz klawisz. W przeglądarce działa, gdy okno jest na wierzchu; w aplikacji na komputer zawsze.",
+      "key": "Klawisz do mówienia",
+      "pressKey": "Naciśnij klawisz lub przycisk myszy…"
+    },
+    "keybinds": {
+      "title": "Skróty",
+      "descriptionGlobal": "Kombinacja klawiszy lub przycisk myszy. Działają nawet wtedy, gdy Klang jest w tle lub zminimalizowany.",
+      "descriptionBrowser": "Kombinacja klawiszy lub przycisk myszy. W przeglądarce działają, gdy karta jest na wierzchu; w aplikacji na komputer zawsze.",
+      "mute": "Wycisz lub włącz mikrofon",
+      "deafen": "Wyłącz lub włącz dźwięk",
+      "noKeybind": "Brak skrótu",
+      "pressCombination": "Naciśnij kombinację klawiszy…",
+      "removeMute": "Usuń skrót mikrofonu",
+      "removeDeafen": "Usuń skrót dźwięku",
+      "clashesWithMute": "Koliduje ze skrótem mikrofonu. Wybierz inny.",
+      "clashesWithDeafen": "Koliduje ze skrótem dźwięku. Wybierz inny.",
+      "clashesWithPushToTalk": "Koliduje z klawiszem do mówienia. Wybierz inny.",
+      "clashesWithSwitcher": "To skrót szybkiego przełączania. Wybierz inny.",
+      "clashesWithInbox": "To skrót skrzynki odbiorczej. Wybierz inny."
+    }
+  },
+  "streamer": {
+    "explanation": "Ukrywa to, czego nie chcesz pokazywać podczas streamu. Działa na tym urządzeniu: na innym ustawia się go osobno.",
+    "enable": {
+      "title": "Tryb streamera",
+      "description": "Włącz go sam przed rozpoczęciem streamu.",
+      "byProgram": "Włączony automatycznie: {{program}} jest otwarty."
+    },
+    "auto": {
+      "title": "Włączaj automatycznie",
+      "description": "Po otwarciu OBS Studio, Streamlabs, XSplit, Twitch Studio lub innego programu do streamowania. Wyłącza się po jego zamknięciu.",
+      "browser": "Automatyczne włączanie po otwarciu OBS lub innego programu do streamowania działa tylko w aplikacji na komputer."
+    },
+    "whatItHides": "Gdy jest włączony",
+    "data": {
+      "title": "Ukrywaj dane osobowe",
+      "description": "Twój e-mail i nazwa użytkownika w profilu."
+    },
+    "invites": {
+      "title": "Ukrywaj linki z zaproszeniami",
+      "description": "Nadal można je skopiować."
+    },
+    "notices": {
+      "title": "Ukrywaj treść powiadomień",
+      "description": "Powiadomienia systemowe pokazują, kto pisze, ale nie co."
+    },
+    "sounds": {
+      "title": "Wyłącz dźwięki powiadomień",
+      "description": "Dźwięki powiadomień systemowych i dzwonek połączeń przychodzących."
+    }
+  }
+}

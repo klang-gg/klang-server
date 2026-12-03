@@ -1,0 +1,308 @@
+{
+  "friends": {
+    "title": "Arkadaşlar",
+    "tabs": {
+      "whatToShow": "Görünüm",
+      "everyone": "Tümü",
+      "requests": "İstekler",
+      "newGroup": "Yeni grup",
+      "blocked": "Engellenenler",
+      "addFriend": "Arkadaş ekle"
+    },
+    "allFriends": "Tüm arkadaşların",
+    "messageTo": "Mesaj gönder: {{name}}",
+    "empty": {
+      "title": "Henüz kimseyle konuşmuyorsun",
+      "text": "İstediğin kişiden kullanıcı adını iste ve ona bir arkadaşlık isteği gönder."
+    },
+    "requests": {
+      "emptyTitle": "Bekleyen bir şey yok",
+      "emptyText": "Gelen ve gönderdiğin arkadaşlık istekleri burada görünür.",
+      "incoming": "Seni ekledi",
+      "outgoing": "Yanıt bekleniyor",
+      "pending": "Beklemede",
+      "acceptUser": "Kabul et: {{name}}",
+      "declineUser": "Reddet: {{name}}"
+    },
+    "groupWithoutFriends": {
+      "title": "Grup için arkadaş gerekiyor",
+      "text": "En az bir kişiyi ekle, sonra bir grupta bir araya gelebilirsiniz."
+    },
+    "blocked": {
+      "emptyTitle": "Kimseyi engellemedin",
+      "emptyText": "Birini profilinden engelleyebilirsin: sana mesaj ya da istek gönderemez ve ona haber verilmez.",
+      "unblock": "Engeli kaldır"
+    }
+  },
+  "add": {
+    "title": "Arkadaş ekle",
+    "explanation": "Kullanıcı adını boşluksuz, olduğu gibi yaz. İsteğin ona anında ulaşır.",
+    "label": "Kullanıcı adı",
+    "placeholder": "kullanici.adi",
+    "send": "Arkadaşlık isteği gönder",
+    "sending": "Gönderiliyor",
+    "sent": "İstek gönderildi: {{username}}",
+    "error": "İstek gönderilemedi. Tekrar dene."
+  },
+  "newGroup": {
+    "title": "Yeni grup",
+    "explanation": "Kimleri bir araya getirmek istediğini seç. Sonra başkalarını da ekleyebilirsin.",
+    "whoIsIn": "Kimler katılıyor",
+    "selected_one": "{{count}} kişi seçildi",
+    "selected_other": "{{count}} kişi seçildi",
+    "name": "Grup adı",
+    "optionalName": "Grup adı (isteğe bağlı)",
+    "nameRequired": "Tek kişiyle bir ad gerekiyor; yoksa bu bir özel mesaj olur.",
+    "create": "Grup oluştur",
+    "creating": "Oluşturuluyor",
+    "startOver": "Baştan başla",
+    "error": "Grup oluşturulamadı."
+  },
+  "list": {
+    "title": "Mesajlar",
+    "conversations": "Sohbetler",
+    "friends": "Arkadaşlar",
+    "upgradeToPlus": "Plus’a geç",
+    "yourPro": "Pro’n",
+    "yourPlus": "Plus’ın",
+    "directMessages": "Özel mesajlar",
+    "pinned": "Sabitlenenler",
+    "pinnedOne": "Sabitlendi",
+    "empty": "Bir sohbet başlattığında burada görünecek.",
+    "people_one": "{{count}} kişi",
+    "people_other": "{{count}} kişi",
+    "unread": "Okunmamış"
+  },
+  "rail": {
+    "servers": "Sunucular",
+    "directMessages": "Özel mesajlar",
+    "addServer": "Sunucu ekle",
+    "download": "Uygulamayı indir",
+    "mentions_one": "{{count}} bahsetme",
+    "mentions_other": "{{count, number}} bahsetme",
+    "unreadMessages_one": "{{count}} okunmamış mesaj",
+    "unreadMessages_other": "{{count, number}} okunmamış mesaj",
+    "online_one": "{{count, number}} çevrimiçi",
+    "online_other": "{{count, number}} çevrimiçi",
+    "members_one": "{{count, number}} üye",
+    "members_other": "{{count, number}} üye"
+  },
+  "card": {
+    "yourStatusAndProfile": "Durumun ve profilin",
+    "status": {
+      "online": "Çevrimiçi",
+      "idle": "Boşta",
+      "dnd": "Rahatsız etmeyin",
+      "invisible": "Görünmez"
+    },
+    "explanation": {
+      "dnd": "Bildirim ve arama sesi yok.",
+      "invisible": "Diğerleri seni çevrimdışı görür."
+    },
+    "editProfile": "Profilini düzenle",
+    "editServerProfile": "Sunucu profilini düzenle",
+    "settings": "Ayarlar",
+    "setCustomStatus": "Özel durum ayarla",
+    "editCustomStatus": "Özel durumu düzenle",
+    "clearCustomStatus": "Özel durumu temizle"
+  },
+  "profile": {
+    "subscriber": "Klang abonesi",
+    "rolesIn": "Roller: {{server}}",
+    "moreOptions": "Diğer seçenekler",
+    "block": "Engelle",
+    "unblock": "Engeli kaldır",
+    "report": "Şikâyet et",
+    "avatarOf": "Avatar: {{name}}",
+    "memberSinceDate": "{{date}} tarihinden beri üye",
+    "friendsSinceDate": "{{date}} tarihinden beri arkadaş",
+    "note": "Not",
+    "noteHelp": "Not eklemek için tıkla",
+    "notePrivate": "Bunu yalnızca sen görebilirsin.",
+    "noteSaveFailed": "Not kaydedilemedi. Tekrar dene.",
+    "noteCharactersLeft_one": "{{count}} karakter kaldı.",
+    "noteCharactersLeft_other": "{{count, number}} karakter kaldı.",
+    "sendMessage": "Mesaj gönder",
+    "tabs": {
+      "activity": "Etkinlik",
+      "friends_one": "{{count}} ortak arkadaş",
+      "friends_other": "{{count, number}} ortak arkadaş",
+      "servers_one": "{{count}} ortak sunucu",
+      "servers_other": "{{count, number}} ortak sunucu"
+    },
+    "noActivity": "Şu an bir şey oynamıyor ve son zamanlarda da oynamadı.",
+    "noActivityOwn": "Bir şey oynadığında burada görünecek.",
+    "noMutualFriends": "Ortak arkadaşınız yok.",
+    "noMutualServers": "Ortak sunucunuz yok.",
+    "links": "Bağlantılar"
+  },
+  "dmProfilePanel": {
+    "profileOf": "Profil: {{name}}",
+    "mutualError": "Ortak noktalarınız gösterilemedi.",
+    "mutualServers": "Ortak sunucular",
+    "mutualFriends": "Ortak arkadaşlar",
+    "viewFullProfile": "Tüm profili gör"
+  },
+  "friendship": {
+    "add": "Arkadaş ekle",
+    "sent": "Arkadaşlık isteği gönderildi",
+    "cancel": "İsteği iptal et",
+    "sentYouRequest": "{{name}} sana arkadaşlık isteği gönderdi",
+    "accept": "Kabul et",
+    "dmClosed": {
+      "blocked": "{{name}} adlı kişiye mesaj gönderemezsin.",
+      "friendsOnly": "{{name}} yalnızca arkadaşlarından doğrudan mesaj kabul ediyor. Yazmak için arkadaşlık isteği gönder.",
+      "friendsOnlyPending": "{{name}} yalnızca arkadaşlarından doğrudan mesaj kabul ediyor. İsteğin kabul edildiğinde konuşabileceksiniz.",
+      "mutualServer": "{{name}} yalnızca arkadaşlarından ve ortak sunucusu olan kişilerden doğrudan mesaj kabul ediyor. Yazmak için arkadaşlık isteği gönder.",
+      "mutualServerPending": "{{name}} yalnızca arkadaşlarından ve ortak sunucusu olan kişilerden doğrudan mesaj kabul ediyor. İsteğin kabul edildiğinde konuşabileceksiniz.",
+      "alreadyFriends": "Artık arkadaşsınız. Yeniden gönder."
+    }
+  },
+  "connection": {
+    "connecting": "Bağlanılıyor",
+    "recovering": "Bağlantı yeniden kuruluyor",
+    "retrying": "Bağlantı yok. Yeniden deneniyor",
+    "offline": "Bağlantı yok"
+  },
+  "desktop": {
+    "screenShare": "Ekran paylaş",
+    "withAudio": "Sesi de paylaş",
+    "share": "Paylaş",
+    "macPermission": "Ekranını paylaşmak için macOS’in Klang’a ekran kaydı izni vermesi gerekiyor. Bu izin olmadan ekran siyah görünür. İzni verdikten sonra uygulamayı kapatıp yeniden aç.",
+    "openSystemSettings": "Sistem Ayarları’nı aç",
+    "whatToShare": "Ne paylaşılacak",
+    "screens": "Ekranlar",
+    "windows": "Pencereler",
+    "nothingToShare": "Burada paylaşılacak bir şey yok.",
+    "update": "Güncelle",
+    "updateReady": "{{version}} sürümü hazır. Yüklemek için Klang’ı yeniden başlat.",
+    "restart": "Yeniden başlat ve güncelle",
+    "startup": "Bilgisayar açılınca Klang’ı başlat",
+    "startupExplanation": "Mesajların sana ulaşması için sistem tepsisinde gizli olarak başlar.",
+    "closeWindow": "Pencereyi kapatınca",
+    "closeWindowExplanation": "Pencere sistem tepsisine gizlenir ve bağlı kalırsın. Tamamen çıkmak için tepsideki simgeden “Klang’dan çık” seçeneğini kullan.",
+    "notifications": "Bildirimler",
+    "notificationsExplanation": "Sistemin seni neyle ve kimden uyaracağı, aramaların Klang’i öne getirip getirmeyeceği.",
+    "configureNotifications": "Ayarla",
+    "version": "Sürüm {{version}} · kendiliğinden güncellenir.",
+    "updates": "Güncellemeler",
+    "checkForUpdates": "Güncellemeleri denetle",
+    "checkingForUpdates": "Güncellemeler denetleniyor…",
+    "upToDate": "Sürüm {{version}} · güncelsin.",
+    "checkFailed": "Denetlenemedi. Bağlantını kontrol edip yeniden dene.",
+    "downloading": "{{version}} sürümü indiriliyor · %{{percent}}",
+    "ready": "{{version}} sürümü hazır.",
+    "pinnedAMessage": "Bir mesaj sabitledi."
+  },
+  "modifiedClient": {
+    "text": "Klang’ın bu kopyası değiştirilmiş. Güvende kalmak ve güncel sürümü kullanmak için resmi uygulamayı klang.gg’den indir.",
+    "download": "Klang’ı indir",
+    "close": "Kapat"
+  },
+  "forcedUpdate": {
+    "title": "Klang’ın güncellenmesi gerekiyor",
+    "explanation": "Uygulamanın bu sürümü artık çalışamayacak kadar eski. Hesabın ve ayarların olduğu gibi kalır.",
+    "checking": "Yeni sürüm aranıyor…",
+    "downloading": "{{version}} sürümü indiriliyor",
+    "percent": "%{{percent}}",
+    "progress": "Yeni sürümün indirilmesi",
+    "manual": "Kendiliğinden güncellenemedi. Uygulamayı yeniden indirip bunun üzerine kur.",
+    "versions": "Sende {{current}} sürümü var; {{minimum}} veya daha yeni bir sürüm gerekiyor."
+  },
+  "confirm": {
+    "typeToConfirm": "Onaylamak için <strong>{{text}}</strong> yaz"
+  },
+  "crop": {
+    "framing": "Görselin çerçevesi. Taşımak için sürükle ya da ok tuşlarını kullan; yakınlaştırmak için + ve −.",
+    "zoomOut": "Uzaklaştır",
+    "zoomIn": "Yakınlaştır",
+    "zoomInMore": "Daha fazla yakınlaştır",
+    "cropping": "Kırpılıyor",
+    "apply": "Uygula",
+    "failed": "Görsel kırpılamadı.",
+    "cannotOpen": "Bu görsel açılamıyor. PNG, JPEG ya da WebP dene."
+  },
+  "image": {
+    "invalid": "Bu görsel kullanılamıyor. PNG, JPEG ya da WebP kullan.",
+    "uploadFailed": "Görsel yüklenemedi. Tekrar dene.",
+    "bannerTooBig": "Banner en fazla {{size}} olabilir.",
+    "tooBig": "Bu görsel en fazla {{size}} olabilir."
+  },
+  "activeNow": {
+    "title": "Şu an aktif",
+    "list": "Arkadaşların ne yapıyor",
+    "empty": {
+      "title": "Şimdilik her şey sakin",
+      "text": "Bir arkadaşın oyun oynamaya başladığında ya da bir aramaya katıldığında burada görürsün.",
+      "noFriends": "Arkadaşlarını ekle, neler oynadıklarını ve nerede konuştuklarını burada gör."
+    },
+    "game": {
+      "label": "{{name}}, {{game}} oynuyor"
+    },
+    "call": {
+      "label": "Arama: {{place}}",
+      "dmLabel": "{{name}} ile arama",
+      "withYou": "Seninle arama",
+      "group": "Grup araması",
+      "whoIsIn_one": "Aramada {{count}} kişi",
+      "whoIsIn_other": "Aramada {{count}} kişi",
+      "more_one": "Ve {{count}} kişi daha",
+      "more_other": "Ve {{count}} kişi daha",
+      "watchScreen": "Ekranı izle",
+      "watchScreenOf": "{{name}} adlı kişinin ekranını izle",
+      "live": "Canlı",
+      "youAreIn": "Buradasın",
+      "full": "Dolu",
+      "noPermission": "Katılamazsın",
+      "join": "Katıl"
+    }
+  },
+  "streamer": {
+    "banner": "Yayıncı modu",
+    "byProgram": "{{program}} açık",
+    "disable": "Kapat",
+    "enableMode": "Yayıncı modunu aç",
+    "disableMode": "Yayıncı modunu kapat"
+  },
+  "bot": {
+    "label": "Bot",
+    "explanation": "Bir kişi değil, bir uygulamanın yönettiği otomatik bir hesap.",
+    "about": "Uygulama hakkında",
+    "verified": "Doğrulanmış",
+    "verifiedExplanation": "Klang ekibinin doğruladığı bir uygulamanın yönettiği otomatik bir hesap."
+  },
+  "customStatus": {
+    "title": "Özel durum ayarla",
+    "editTitle": "Özel durumunu düzenle",
+    "label": "Ne yapıyorsun?",
+    "placeholder": "Tatildeyim",
+    "chooseEmoji": "Emoji seç",
+    "changeEmoji": "Emojiyi değiştir",
+    "clear": "Temizle",
+    "clearAfter": "Şu kadar sonra temizle",
+    "remove": "Durumu kaldır",
+    "expiry": {
+      "30m": "30 dakika",
+      "1h": "1 saat",
+      "4h": "4 saat",
+      "today": "Bugün",
+      "never": "Temizleme"
+    }
+  },
+  "messageRequests": {
+    "title": "Mesaj istekleri",
+    "explanation": "Arkadaşın olmayan kişilerden gelen ilk mesajlar seni bildirimle rahatsız etmeden burada bekler. Birini mesajlarına taşımak için kabul et. Ne seçtiğini kimse öğrenmez.",
+    "waiting": "Seni bekliyor",
+    "emptyTitle": "Mesaj isteği yok",
+    "emptyText": "Arkadaşın olmayan biri sana ilk kez yazdığında konuşma burada bekler.",
+    "accept": "Kabul et",
+    "ignore": "Yok say",
+    "block": "Engelle",
+    "acceptUser": "{{name}} adlı kişinin isteğini kabul et",
+    "ignoreUser": "{{name}} adlı kişinin isteğini yok say",
+    "blockUser": "{{name}} adlı kişiyi engelle",
+    "barLabel": "Mesaj isteği",
+    "bar": "{{name}} arkadaşın değil. Bu konuşma bir mesaj isteği: kabul edene ya da yanıtlayana kadar sana bildirim göndermez.",
+    "failed": "İstek güncellenemedi. Tekrar dene."
+  }
+}

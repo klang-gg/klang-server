@@ -1,0 +1,19 @@
+@import 'tailwindcss';
+@import '@klang/ui/theme.css';
+
+/* By default Tailwind doesn't scan the files of another package in the monorepo. */
+@source '../../../packages/ui/src';
+
+/*
+ * On mobile (the panel is used a lot from there), what's tapped with a finger is 40 px at
+ * least (docs/08, quality floor): buttons, tabs and fields, also those in dialogs.
+ * Without specificity (`:where`), so a screen's class wins over this. On the computer, the
+ * usual density.
+ */
+@media (width < 48rem) {
+  :where(main, [role='dialog'])
+    :where(button, [role='tab'], select, input:not([type='checkbox'], [type='radio'])) {
+    min-height: 2.5rem;
+    min-width: 2.5rem;
+  }
+}

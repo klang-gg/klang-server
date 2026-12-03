@@ -1,0 +1,308 @@
+{
+  "plans": {
+    "free": "無料",
+    "plus": "Plus",
+    "pro": "Pro",
+    "tier1": "Tier 1",
+    "tier2": "Tier 2"
+  },
+  "perks": {
+    "filesUpTo": "{{size}}までのファイル",
+    "storage": "ファイルの保存容量は合計{{size}}",
+    "yourScreen1080p60": "1080p・60fpsの画面共有",
+    "yourVoice128": "あなたの声を128kbpsで",
+    "yourScreen1440p60": "1440p・60fpsの画面共有",
+    "yourVoice256": "あなたの声を256kbpsで",
+    "animatedAvatarAndBanner": "アニメーションアバターとバナー",
+    "profileTheme": "2色のプロフィールテーマ",
+    "ownThemes": "自分のテーマを最大{{count}}個（グラデーションと背景画像つき）、公開も可能",
+    "badge": "プロフィールにバッジを表示",
+    "everythingInPlus": "Plusのすべての特典",
+    "aTier1": "好きなサーバー1つにTier 1",
+    "screen1080p60ForEveryone": "全員が1080p・60fpsで画面共有",
+    "screen1440p60ForEveryone": "全員が1440p・60fpsで画面共有",
+    "voice128": "128kbpsの音声",
+    "voice256": "256kbpsの音声",
+    "fiveScreens": "1チャンネルで同時に5画面まで共有",
+    "tenScreens": "1チャンネルで同時に10画面まで共有",
+    "animatedIconAndBanner": "アニメーションアイコンとバナー",
+    "upTo500Channels": "最大500チャンネル",
+    "customInvite": "カスタム招待リンク",
+    "emojis": "サーバー絵文字を最大{{count}}個、アニメーションも可",
+    "stickers": "サーバースタンプを最大{{count}}個、アニメーションも可",
+    "ticketPanels_other": "チケットパネルを最大{{count}}個",
+    "support": "Klangの開発者とアプリの運営を応援"
+  },
+  "gift": {
+    "indefinite": "Klangチームからのギフトとして{{plan}}を無期限で利用中です。",
+    "until": "Klangチームからのギフトとして{{plan}}を{{date}}まで利用中です。"
+  },
+  "interval": {
+    "legend": "支払いの間隔",
+    "monthly": "月払い",
+    "yearly": "年払い（2か月分無料）"
+  },
+  "price": {
+    "perMonth": "/月",
+    "perMonthYearly": "/月（年額{{price}}）"
+  },
+  "card": {
+    "yourPlan": "現在のプラン",
+    "upgradeTo": "{{plan}}にアップグレード"
+  },
+  "status": {
+    "pastDueWithGift": "{{plan}}の料金を請求できませんでした。{{date}}までに支払い方法を更新してください。",
+    "pastDue": "{{plan}}の料金を請求できませんでした。{{date}}までに支払い方法を更新しないと、無料プランに戻ります。",
+    "ended": "{{plan}}は終了しました。",
+    "ends": "{{plan}}は{{date}}に終了します。それまではすべての特典を使えます。",
+    "renews": "{{date}}に更新されます。",
+    "renewsYearly": "{{date}}に更新されます（年1回）。"
+  },
+  "section": {
+    "opening": "開いています",
+    "yourPlan": "現在のプラン：<strong>{{plan}}</strong>",
+    "guest": "サブスクリプションを始めるには、アカウントの登録が必要です。未登録のアカウントはこのブラウザにしか保存されませんが、支払ったものはどこでも使えるべきだからです。名前、フレンド、会話はそのまま残ります。",
+    "claimMyAccount": "アカウントを登録",
+    "plansForYou": "プラン",
+    "changePlan": "アップグレードは今日請求され、すぐに使えます。ダウングレードや月払いへの変更は、更新時に切り替わります。",
+    "whatIsFree": "無料プランでは、メッセージ、フレンド、テキストチャンネル、無制限の履歴、{{size}}までのファイル、720pの画面共有を使えます。",
+    "whenGiftEnds": "サブスクリプションを始めると、ギフトの終了後は支払ったプランが続きます。",
+    "paymentsDisabled": "この環境では決済が有効になっていません。",
+    "paymentComplete": "支払いが完了しました。まもなくプランが有効になります。",
+    "serversYouUpgrade": "アップグレード中のサーバー",
+    "server": "サーバー",
+    "tierPaymentPending": "{{date}}まで支払い待ち",
+    "tierEnds": "{{date}}に終了",
+    "tierRenews": "{{date}}に更新"
+  },
+  "includedTier": {
+    "title": "Proに含まれるTier 1",
+    "noServers": "Tier 1を使うには、サーバーに参加してください。",
+    "none": "なし"
+  },
+  "upgradeServer": {
+    "title": "サーバーをアップグレード",
+    "free": "{{server}}は無料プランです。アップグレードは1人が支払うだけで、サーバーの全員が使えます。",
+    "has": "{{server}}は{{tier}}です。",
+    "hasUntil": "{{server}}は{{date}}まで{{tier}}です。",
+    "guest": "サーバーをアップグレードするには、アカウントの登録が必要です。",
+    "claimMyAccount": "アカウントを登録",
+    "withPro": "Proには、好きなサーバー1つに使えるTier 1が含まれています。",
+    "giveIt": "このサーバーに使う",
+    "yourTierHere": "このサーバーには、Proに含まれるTier 1が使われています。",
+    "alreadyUpgrading": "このアップグレードはあなたが支払っています。ここで変更できます。",
+    "paymentsDisabled": "この環境では決済が有効になっていません。",
+    "paymentComplete": "支払いが完了しました。まもなくアップグレードが有効になります。"
+  },
+  "pastDue": {
+    "update": "支払い方法を更新"
+  },
+  "paymentDone": {
+    "complete": "支払いが完了しました",
+    "activating": "アップグレードを有効にしています",
+    "youNowHave": "{{plan}}が有効になりました。このタブは閉じても、このまま使っても大丈夫です。",
+    "serverNowHas": "{{server}}は{{tier}}になりました。このタブは閉じても、このまま使っても大丈夫です。",
+    "theServerNowHas": "サーバーは{{tier}}になりました。このタブは閉じても、このまま使っても大丈夫です。",
+    "waiting": "支払いは完了しています。数秒で自動的に有効になるので、何もする必要はありません。",
+    "backToKlang": "Klangに戻る",
+    "backToServer": "サーバーに戻る",
+    "yourPass": "Overture Passが届きました。あなたの番号は{{number}}です。",
+    "slow": "まだ反映されませんか？支払いが完了していなければ、請求は発生していません。設定の「サブスクリプション」からもう一度お試しください。"
+  },
+  "checkout": {
+    "titleServer": "{{server}}を{{tier}}にアップグレード",
+    "description": "支払いはStripeが処理します。カード情報がKlangを経由することはありません。",
+    "loading": "支払いフォームを読み込んでいます",
+    "passName": "Overture Pass",
+    "renews": {
+      "month": "解約するまで毎月更新されます。",
+      "year": "解約するまで毎年更新されます。"
+    },
+    "renewsFor": {
+      "month": "{{server}}向け。解約するまで毎月更新されます。",
+      "year": "{{server}}向け。解約するまで毎年更新されます。"
+    },
+    "taxesIncluded": "税込み。",
+    "taxIncluded": "うち税額{{amount}}。",
+    "per": {
+      "month": "月額",
+      "year": "年額"
+    },
+    "once": "1回払い",
+    "subscribe": "登録する",
+    "pay": "{{price}}を支払う",
+    "orCard": "またはカードで支払う",
+    "testMode": "テストモード",
+    "processing": "支払いを確認しています",
+    "code": {
+      "open": "コードをお持ちですか？",
+      "label": "割引コード",
+      "apply": "適用",
+      "checking": "コードを確認しています",
+      "applied": "コード「{{code}}」を適用しました。",
+      "removed": "コードを削除しました。",
+      "remove": "コードを削除",
+      "errors": {
+        "invalid": "このコードは存在しないか、有効期限が切れています。入力内容を確認してください。",
+        "minimum": "このコードは、より高額な購入でのみ使えます。",
+        "notApplicable": "このコードはこの購入には使えません。",
+        "failed": "コードを確認できませんでした。接続を確認して、もう一度お試しください。",
+        "removeFailed": "コードを削除できませんでした。もう一度お試しください。"
+      }
+    },
+    "discount": {
+      "label": "割引",
+      "once": "初回の支払いのみ。",
+      "forever": "更新のたびに適用されます。",
+      "months_other": "{{count}}か月間。",
+      "before": "割引前："
+    },
+    "then": {
+      "month": "その後は月額{{price}}。",
+      "year": "その後は年額{{price}}。"
+    },
+    "today": "今回"
+  },
+  "quality": {
+    "title": "画面共有をもっと高画質に",
+    "name": "{{height}}p・{{fps}}fps",
+    "comesWithOrServer": "{{quality}}での画面共有は、{{plan}}か、Tier {{tier}}のサーバーにいる全員が使えます。",
+    "comesWith": "{{quality}}での画面共有は{{plan}}で使えます。",
+    "view": "{{plan}}を見る",
+    "upgradeServer": "サーバーをアップグレード"
+  },
+  "errors": {
+    "unclaimedAccount": "サブスクリプションを始めるには、アカウントを登録してください。未登録のアカウントはこのブラウザにしか保存されません。",
+    "alreadySubscribed": "このサブスクリプションはすでに利用中です。変更は設定の「サブスクリプション」から行えます。",
+    "unavailable": "現在、決済を利用できません。しばらくしてからもう一度お試しください。",
+    "couldNotOpen": "決済画面を開けませんでした。接続を確認して、もう一度お試しください。"
+  },
+  "overture": {
+    "badge": "Overture {{number}}",
+    "planWithPass": "Overture Passで利用中です。",
+    "purchase": {
+      "text": "Overture Pass：{{price}}の買い切り。Pro、番号入りのバッジ、そして大切なサーバーへのTier 1。残り{{left, number}}／{{total, number}}。",
+      "textWithoutNumbers": "Overture Pass：{{price}}の買い切り。Pro、番号入りのバッジ、そして大切なサーバーへのTier 1。",
+      "button": "パスを手に入れる",
+      "learnMore": "詳しく見る",
+      "hint": "あなたは{{number}}になります。確定の番号は支払い完了時に割り当てられます。",
+      "activating": "支払いを受け付けました。パスを準備しています。"
+    },
+    "mine": {
+      "title": "あなたはOverture {{number}}です",
+      "text": "最初からいてくれて、ありがとう。",
+      "badge": {
+        "title": "プロフィールに番号を表示",
+        "description": "名前の横にOverture {{number}}のバッジを表示します。"
+      },
+      "founders": {
+        "title": "創設メンバーのページに載る",
+        "description": "klang.gg/overtureに番号と名前を表示します。オンにするまでは表示されません。"
+      },
+      "server": {
+        "title": "大切なサーバーへのTier 1",
+        "description": "30日に1回、別のサーバーに移せます。",
+        "next": "次に移せるのは{{date}}です。",
+        "none": "サーバーなし",
+        "noServers": "Tier 1を付けるには、サーバーに参加するか作成してください。",
+        "failed": "サーバーを変更できませんでした。少ししてからもう一度お試しください。",
+        "alreadyHas": "すでにTier {{tier}}",
+        "confirm": {
+          "giveTitle": "{{server}}にTier 1を付けますか？",
+          "giveText": "{{date}}までは別のサーバーに移せません。",
+          "moveText": "{{previous}}からは外れ、{{date}}までは再び移せません。",
+          "give": "Tier 1を付ける",
+          "removeTitle": "{{server}}からTier 1を外しますか？",
+          "removeText": "すぐに外れます。{{date}}から別のサーバーに付けられます。",
+          "removeTextNow": "すぐに外れます。別のサーバーにはいつでも付けられます。",
+          "remove": "Tier 1を外す"
+        }
+      },
+      "codes": {
+        "title": "贈れるPlus 3か月分",
+        "description": "各コードはPlusもProも持っていないアカウント向けのPlus 1か月分で、1回だけ使えます。",
+        "unused": "未使用",
+        "usedBy": "{{name}}さんが使用",
+        "copyLink": "リンクをコピー",
+        "copyLinkOf": "{{code}}のリンクをコピー",
+        "copied": "コピーしました"
+      },
+      "privateServer": {
+        "title": "Overtureサーバー",
+        "description": "チームとのプライベートな場所：ロードマップに投票し、新機能を誰よりも先に試せます。",
+        "connect": "参加",
+        "joining": "参加しています",
+        "inside": "参加済み"
+      }
+    },
+    "server": {
+      "givesTier": "{{name}}さんがこのサーバーにTier 1を付けています（Overture {{number}}）。",
+      "anonymous": "OvertureメンバーがこのサーバーにTier 1を付けています（Overture {{number}}）。"
+    }
+  },
+  "giftCode": {
+    "title": "ギフトコードをお持ちですか？",
+    "field": "ギフトコード",
+    "redeem": "使う",
+    "redeeming": "確認しています",
+    "done": "完了しました。{{date}}までPlusが使えます。",
+    "failed": "コードを使えませんでした。少ししてからもう一度お試しください。"
+  },
+  "manage": {
+    "term": {
+      "month": "{{plan}}（月払い）",
+      "year": "{{plan}}（年払い）"
+    },
+    "pricePerPeriod": {
+      "month": "月{{price}}",
+      "year": "年{{price}}"
+    },
+    "switchTo": "{{plan}}に変更",
+    "switchToYearly": "年払いに変更",
+    "switchToMonthly": "月払いに変更",
+    "keep": "{{plan}}のままにする",
+    "from": "{{date}}から",
+    "pending": "{{date}}に{{plan}}に切り替わります。",
+    "pendingServer": "{{date}}に{{plan}}に切り替わります。",
+    "undo": "変更を取り消す",
+    "cancel": "更新をキャンセル",
+    "resume": "更新を再開",
+    "paymentAndInvoices": "支払いと請求書",
+    "manageTier": "管理",
+    "serverTitle": "{{server}}のアップグレード",
+    "upgradeOnYearly": "年払いの場合、アップグレードも年払いになります。",
+    "resumeToChange": "プランを変更するには、更新を再開してください。",
+    "payToChange": "プランを変更するには、支払いを更新してください。",
+    "confirm": {
+      "nowTitle": "{{plan}}に変更しますか？",
+      "nowText": "今すぐ使えます。{{date}}までの差額として、今日約{{amount}}が請求されます。その後は{{price}}です。",
+      "yearlyText": "今日から{{plan}}の1年が始まります。{{price}}から、今の支払いのうち使っていない分が差し引かれ、合計で約{{amount}}です。{{date}}に更新されます。",
+      "exactAmount": "これがStripeの請求額です（税込み、端数処理で1円程度の差が出ることがあります）。",
+      "nowAction": "{{plan}}に変更",
+      "renewalTitle": "更新時に{{plan}}に変更しますか？",
+      "renewalText": "{{date}}までは{{current}}のままです。支払った分はすべて使え、返金はありません。その日に{{plan}}に切り替わり、{{price}}が請求されます。それまでは取り消せます。",
+      "renewalTextServer": "{{server}}は{{date}}まで{{current}}のままです。支払った分はすべて使え、返金はありません。その日に{{plan}}に切り替わり、{{price}}が請求されます。それまでは取り消せます。",
+      "replaces": "予定していた変更はこれに置き換わります。",
+      "losesIncludedTier": "その日に、{{server}}はProに含まれるTier 1を失います。",
+      "renewalAction": "変更を予約",
+      "cancelTitle": "更新をキャンセルしますか？",
+      "cancelText": "{{date}}まで{{plan}}が使え、それ以降は請求されません。その日までなら再開できます。",
+      "cancelTextServer": "{{server}}は{{date}}まで{{plan}}のままで、それ以降は請求されません。その日までなら再開できます。",
+      "keepPlan": "{{plan}}を続ける",
+      "alreadyHasOtherWay": "{{server}}はすでに別の方法で{{tier}}を持っています（Overture Pass、ProのTier 1、チームからのギフト、または他の人の支払い）。あなたが支払っても何も増えません。更新をキャンセルするほうがよいかもしれません。",
+      "keepsOtherWay": "その後も、{{server}}は別の方法で{{tier}}のままです。",
+      "withDiscount": "割引と税金を含めた、Stripeが請求する金額です。"
+    },
+    "errors": {
+      "canceled": "キャンセル済みです。変更するには更新を再開してください。",
+      "unpaid": "支払いができませんでした。変更する前に支払いを更新してください。",
+      "upgradeAndShorten": "年払いの場合、アップグレードも年払いになります。",
+      "otherFamily": "あなたのプランをサーバーのTierに変えることはできません。",
+      "withPass": "Overture Passで、すでにProを利用中です。",
+      "previousProvider": "このサブスクリプションは以前の決済サービスのものなので、ここでは変更できません。終了後にもう一度登録できます。",
+      "paymentFailed": "請求できなかったため、何も変更されていません。「支払いと請求書」でカードを確認してください。",
+      "billing": "決済サービスに接続できませんでした。少ししてからもう一度お試しください。",
+      "other": "変更できませんでした。少ししてからもう一度お試しください。"
+    }
+  }
+}

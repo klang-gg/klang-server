@@ -1,0 +1,62 @@
+{
+  "elapsed": {
+    "justNow": "Just started",
+    "minutes_one": "For {{count}} min",
+    "minutes_other": "For {{count, number}} min",
+    "hours_one": "For {{count}} h",
+    "hours_other": "For {{count, number}} h",
+    "hoursAndMinutes": "For {{hours, number}} h {{minutes}} min"
+  },
+  "activity": {
+    "playingGame": "<hidden>Playing </hidden>{{name}}",
+    "playing": "Playing",
+    "playingNow": "Playing now",
+    "shareInCall": "Share {{name}} in the call"
+  },
+  "settings": {
+    "saving": "Saving",
+    "name": {
+      "nameLabel": "Name",
+      "hint": "Others see it while you play. It’s recognized by {{executable}}."
+    },
+    "add": {
+      "title": "Add a game",
+      "description": "Pick the game from what you have open. If it’s not there, open it and check again.",
+      "checkAgain": "Check again",
+      "searchLabel": "Search what’s open",
+      "searchPlaceholder": "Search",
+      "nothingOpen": "Nothing with a window is open. Open the game and check again.",
+      "nothingMatches": "Nothing matches “{{query}}”.",
+      "openPrograms": "Open programs",
+      "alreadyAdded": "Already in your games",
+      "error": "Couldn’t add it."
+    },
+    "now": {
+      "title": "Now",
+      "download": "Download the app",
+      "browser": "The browser can’t tell what you’re playing. The desktop app detects it on its own and shows it to others.",
+      "goToPrivacy": "Go to Privacy",
+      "off": "Game detection is off: “Show what you’re playing” is turned off in Privacy.",
+      "nothing": "Nothing open. Open a game and it’ll show up here; if it isn’t recognized, add it to your games."
+    },
+    "rename": "Rename",
+    "renameGame": "Rename {{name}}",
+    "couldNotSave": "Couldn’t save it.",
+    "remove": {
+      "label": "Remove {{name}}",
+      "error": "Couldn’t remove it. Try again.",
+      "own": "It won’t be recognized when you open it anymore. You can add it again anytime.",
+      "fromCatalog": "It’ll go back to its name from the catalog."
+    },
+    "yourGames": {
+      "title": "Your games",
+      "description": "The ones you’ve added or renamed. They’re saved to your account.",
+      "emptyDesktop": "If a game isn’t detected on its own, open it and add it from here.",
+      "emptyBrowser": "You haven’t added any yet. You can add them from the desktop app."
+    },
+    "attribution": "Game data: <anchor>IGDB.com</anchor>"
+  },
+  "recent": {
+    "title": "Recently played"
+  }
+}

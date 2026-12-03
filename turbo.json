@@ -1,0 +1,41 @@
+{
+  "$schema": "https://turbo.build/schema.json",
+  "ui": "stream",
+  "globalDependencies": ["tsconfig.base.json", ".env"],
+  "globalEnv": ["NODE_ENV"],
+  "tasks": {
+    "build": {
+      "dependsOn": ["^build"],
+      "outputs": ["dist/**", "out/**"]
+    },
+    "@klang/web#build": {
+      "dependsOn": ["^build"],
+      "outputs": ["dist/**"],
+      "env": [
+        "LIVEKIT_URL",
+        "R2_PUBLIC_BASE_URL",
+        "R2_ENDPOINT",
+        "IMAGE_PROXY_URL",
+        "KLANG_EDITION"
+      ]
+    },
+    "@klang/admin#build": {
+      "dependsOn": ["^build"],
+      "outputs": ["dist/**"],
+      "env": ["R2_PUBLIC_BASE_URL", "KLANG_EDITION"]
+    },
+    "typecheck": {
+      "dependsOn": ["^build"],
+      "outputs": []
+    },
+    "test": {
+      "dependsOn": ["^build"],
+      "outputs": []
+    },
+    "dev": {
+      "dependsOn": ["^build"],
+      "cache": false,
+      "persistent": true
+    }
+  }
+}

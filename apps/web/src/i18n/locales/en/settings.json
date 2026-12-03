@@ -1,0 +1,765 @@
+{
+  "language": {
+    "title": "Language",
+    "explanation": "It’s saved to your account and changes right away on all your devices.",
+    "legend": "Interface language"
+  },
+  "dialog": {
+    "title": "Settings",
+    "navigation": "Sections",
+    "logOut": "Log out",
+    "version": "Klang {{version}}",
+    "loggingOut": "Logging out",
+    "search": {
+      "label": "Search settings",
+      "placeholder": "Search",
+      "clear": "Clear search",
+      "matches": "Matching settings",
+      "nothing": "Nothing matches “{{query}}”. Try another word."
+    }
+  },
+  "groups": {
+    "yourAccount": "Your account",
+    "app": "App"
+  },
+  "sections": {
+    "profile": "Profile",
+    "account": "Account",
+    "security": "Security",
+    "privacy": "Privacy",
+    "subscription": "Subscription",
+    "appearance": "Appearance",
+    "messages": "Messages",
+    "notifications": "Notifications",
+    "voice": "Voice",
+    "games": "Games",
+    "desktop": "Desktop",
+    "language": "Language",
+    "streamer": "Streamer mode",
+    "developers": "Developers"
+  },
+  "index": {
+    "avatar": {
+      "title": "Avatar",
+      "words": "photo picture image profile pic pfp gif animated"
+    },
+    "banner": {
+      "title": "Banner",
+      "words": "cover header image background strip"
+    },
+    "name": {
+      "title": "Display name",
+      "words": "nickname nick name"
+    },
+    "bio": {
+      "title": "Bio",
+      "words": "about me bio description intro biography"
+    },
+    "color": {
+      "title": "Accent color",
+      "words": "colour tint hue strip"
+    },
+    "username": {
+      "title": "Username",
+      "words": "username handle user name @ at"
+    },
+    "email": {
+      "title": "Email",
+      "words": "email e-mail mail address"
+    },
+    "password": {
+      "title": "Password",
+      "words": "password passcode change sessions devices log out"
+    },
+    "twoFactor": {
+      "title": "Two-factor authentication",
+      "words": "2fa mfa two factor authentication authenticator code codes backup recovery totp phone"
+    },
+    "sessions": {
+      "title": "Active sessions",
+      "words": "devices log out sign out logged in browser phone computer ip chrome firefox"
+    },
+    "directMessages": {
+      "title": "Who can send you direct messages",
+      "words": "direct messages dm private message strangers friends server spam"
+    },
+    "messageRequests": {
+      "title": "Message requests",
+      "words": "message requests dm strangers spam unknown"
+    },
+    "friendRequests": {
+      "title": "Who can send you friend requests",
+      "words": "friend requests add friends strangers spam nobody"
+    },
+    "presenceAudience": {
+      "title": "Who can see your status",
+      "words": "status online offline presence invisible friends servers hide private"
+    },
+    "showGame": {
+      "title": "Show what you’re playing",
+      "words": "game playing activity status hide private"
+    },
+    "showRecent": {
+      "title": "Show what you’ve played",
+      "words": "history recent played games activity profile hide clear"
+    },
+    "download": {
+      "title": "Download your data",
+      "words": "export copy backup gdpr json data request"
+    },
+    "delete": {
+      "title": "Delete your account",
+      "words": "delete remove close deactivate erase"
+    },
+    "plan": {
+      "title": "Your plan",
+      "words": "plus pro free pay payment price invoice billing cancel manage upgrade subscription"
+    },
+    "tier": {
+      "title": "Servers you upgrade",
+      "words": "tier included upgrade server boost"
+    },
+    "theme": {
+      "title": "Theme",
+      "words": "dark light system mode night colors"
+    },
+    "ownThemes": {
+      "title": "Your themes",
+      "words": "create custom theme install share gallery publish colors gradient background image"
+    },
+    "accent": {
+      "title": "Accent color",
+      "words": "accent color buttons focus purple"
+    },
+    "fontSize": {
+      "title": "Text size",
+      "words": "text font size larger smaller zoom"
+    },
+    "corners": {
+      "title": "Corners",
+      "words": "corners rounded square radius borders"
+    },
+    "density": {
+      "title": "Density",
+      "words": "compact cozy avatars spacing"
+    },
+    "callsToFront": {
+      "title": "Bring Klang to the front for calls",
+      "words": "incoming call minimized tray window front"
+    },
+    "notifyFrom": {
+      "title": "Direct messages from",
+      "words": "friends anyone dm direct messages alerts"
+    },
+    "messageSound": {
+      "title": "Sound for new messages",
+      "words": "sound messages notification ping tone chime"
+    },
+    "desktopNotifications": {
+      "title": "Desktop notifications",
+      "words": "alerts system desktop sound direct messages groups mentions everyone here roles calls browser permission tab"
+    },
+    "bell": {
+      "title": "What shows up in the inbox",
+      "words": "inbox bell notifications mentions replies friend requests alerts"
+    },
+    "devices": {
+      "title": "Microphone and output",
+      "words": "mic speaker speakers headphones headset devices input"
+    },
+    "micTest": {
+      "title": "Test your mic",
+      "words": "test hear myself listen level check"
+    },
+    "volume": {
+      "title": "Output volume",
+      "words": "sound loudness"
+    },
+    "noiseSuppression": {
+      "title": "Noise suppression",
+      "words": "rnnoise background keyboard fan noise"
+    },
+    "echoCancellation": {
+      "title": "Echo cancellation",
+      "words": "speakers echo"
+    },
+    "autoGain": {
+      "title": "Automatic gain control",
+      "words": "volume agc gain"
+    },
+    "sounds": {
+      "title": "Voice sounds",
+      "words": "alerts join leave mute deafen sounds"
+    },
+    "screenSounds": {
+      "title": "Screen share sounds",
+      "words": "screen share stream go live alerts sounds"
+    },
+    "ringtones": {
+      "title": "Ringtones",
+      "words": "call calling ring ringing ringtone incoming outgoing"
+    },
+    "ptt": {
+      "title": "Push to talk",
+      "words": "key shortcut keybind hotkey ptt push talk mouse button side"
+    },
+    "currentGame": {
+      "title": "Current game",
+      "words": "playing detected detect activity open name rename"
+    },
+    "ownGames": {
+      "title": "Your games",
+      "words": "add register program process rename remove controller"
+    },
+    "startup": {
+      "title": "Open Klang when your computer starts",
+      "words": "startup launch boot login system windows tray"
+    },
+    "close": {
+      "title": "Closing the window",
+      "words": "tray minimize quit exit close"
+    },
+    "language": {
+      "title": "Interface language",
+      "words": "language english spanish espanol locale translation"
+    },
+    "showInStats": {
+      "title": "Show me in server insights",
+      "words": "insights statistics stats ranking server admins name anonymous hide"
+    },
+    "showMutuals": {
+      "title": "Show mutual servers and friends",
+      "words": "mutual common servers friends profile hide private"
+    },
+    "keybinds": {
+      "title": "Mute and deafen keybinds",
+      "words": "shortcut hotkey keybind global mute deafen microphone mouse button"
+    },
+    "streamerMode": {
+      "title": "Streamer mode",
+      "words": "stream live broadcast twitch youtube hide privacy"
+    },
+    "streamerAuto": {
+      "title": "Turn on streamer mode automatically",
+      "words": "automatic obs streamlabs xsplit software"
+    },
+    "streamerHides": {
+      "title": "What streamer mode hides",
+      "words": "email username invite link notification sound personal information"
+    },
+    "pronouns": {
+      "title": "Pronouns",
+      "words": "pronouns she her he him they them"
+    },
+    "customStatus": {
+      "title": "Custom status",
+      "words": "status mood away message emoji"
+    },
+    "profileTheme": {
+      "title": "Profile theme",
+      "words": "theme colors gradient two colors background card"
+    },
+    "links": {
+      "title": "Links",
+      "words": "links website url social"
+    }
+  },
+  "appearance": {
+    "theme": "Theme",
+    "themes": {
+      "dark": "Dark",
+      "light": "Light",
+      "system": "Same as system"
+    }
+  },
+  "messages": {
+    "density": "Density",
+    "densities": {
+      "cozy": "Cozy",
+      "compact": "Compact"
+    },
+    "explanation": "Compact puts everything on one line with no avatar, so twice as much fits on screen."
+  },
+  "notifications": {
+    "inKlang": {
+      "title": "In Klang",
+      "description": "What goes into the notifications in your inbox. Anything you turn off here isn’t saved or counted.",
+      "mentions": "Mentions",
+      "replies": "Replies to your messages",
+      "requests": "Friend requests",
+      "accepted": "Accepted friend requests",
+      "always": "Notices from the team and updates on your reports always come through."
+    },
+    "notices": {
+      "title": "Sound and notifications",
+      "description": "When someone writes to you and you’re not looking. With Do Not Disturb on, nothing plays or shows up.",
+      "sound": "Sound for new messages",
+      "soundDescription": "Klang’s own, even with the app open if you’re in another conversation. When it’s off, system notifications are silent too.",
+      "enabled": "Desktop notifications",
+      "enabledDesktop": "When Klang is minimized, in the tray or behind another window.",
+      "enabledBrowser": "When Klang is in another tab or behind another window.",
+      "browser": "Browser notifications",
+      "browserEnabled": "On in this browser.",
+      "browserNotAsked": "Not on yet: your browser will ask for permission.",
+      "enable": "Turn on",
+      "browserBlocked": "Blocked by your browser. To unblock them, click the lock next to the address and allow notifications.",
+      "browserUnsupported": "This browser doesn’t support system notifications.",
+      "notifyAbout": "Notify me about",
+      "dm": "Direct messages",
+      "groups": "Group chats",
+      "mentions": "Mentions in servers",
+      "general": "@everyone and roles",
+      "requests": "Friend requests",
+      "calls": "Incoming calls",
+      "from": "Direct messages from",
+      "anyone": "Anyone",
+      "friends": "Friends only",
+      "toFront": "Bring Klang to the front for calls",
+      "toFrontDescription": "If someone calls while the window is minimized or in the tray, it opens in front. If your system won’t allow that, it flashes in the taskbar or the Dock."
+    }
+  },
+  "common": {
+    "change": "Change",
+    "changing": "Changing",
+    "claimAccount": "Claim this account",
+    "yourPassword": "Your password",
+    "verificationCode": "Verification code",
+    "verificationCodeHint": "The 6-digit code your authenticator app is showing now.",
+    "wrongPassword": "That’s not your password.",
+    "tooManyAttempts": "Too many attempts in a row. Wait a while and try again."
+  },
+  "change": {
+    "errors": {
+      "couldNotSave": "Couldn’t save. Try again.",
+      "samePassword": "The new password is the same as your current one.",
+      "alreadyYourEmail": "That’s already your email."
+    }
+  },
+  "profile": {
+    "uploading": "Uploading",
+    "saving": "Saving",
+    "saved": "Saved",
+    "unsaved": "You have unsaved changes.",
+    "preview": "Preview",
+    "images": {
+      "formatsWithAnimated": "PNG, JPEG, WebP, or animated GIF. Avatar up to {{avatarSize}}; banner up to {{bannerSize}}, cropped to 5:2 (works best at 1500 × 600).",
+      "formats": "PNG, JPEG, or WebP; animated ones need Plus or Pro. Avatar up to {{avatarSize}}; banner up to {{bannerSize}}, cropped to 5:2 (works best at 1500 × 600)."
+    },
+    "avatar": {
+      "alt": "Your avatar",
+      "change": "Change avatar",
+      "animatedIsPaid": "Animated avatars are for Plus and Pro."
+    },
+    "banner": {
+      "title": "Banner",
+      "guest": "Once you claim your account, you can use an image instead of the color strip.",
+      "add": "Add a banner",
+      "change": "Change banner",
+      "removing": "Removing",
+      "animatedIsPaid": "Animated banners are for Plus and Pro."
+    },
+    "name": "Display name",
+    "bio": {
+      "title": "Bio"
+    },
+    "color": {
+      "title": "Accent color",
+      "swatch": "Color {{color}}",
+      "other": "Custom color"
+    },
+    "guest": {
+      "text": "This account only lives in this browser. Claim it to keep it on any device, without losing a thing.",
+      "claim": "Claim my account"
+    },
+    "pronouns": {
+      "title": "Pronouns",
+      "placeholder": "they/them"
+    },
+    "customStatus": {
+      "title": "Custom status",
+      "none": "No custom status.",
+      "set": "Set a status",
+      "edit": "Edit",
+      "clears": "Clears {{when}}."
+    },
+    "theme": {
+      "title": "Profile theme",
+      "top": "Top",
+      "bottom": "Bottom",
+      "add": "Add a theme",
+      "remove": "Remove theme",
+      "locked": "A two-color profile theme comes with Plus and Pro.",
+      "keeps": "Your theme stays, but changing it needs Plus or Pro. You can always remove it.",
+      "upgrade": "See plans",
+      "isPaid": "The two-color profile theme is for Plus and Pro."
+    },
+    "links": {
+      "title": "Links",
+      "hint": "Up to three, each starting with https://. Everyone sees where they go.",
+      "url": "Link {{number}}",
+      "label": "Label for link {{number}}",
+      "labelPlaceholder": "Label",
+      "add": "Add a link",
+      "remove": "Remove link {{number}}",
+      "invalid": "Use a full link that starts with https://."
+    }
+  },
+  "account": {
+    "guest": {
+      "title": "Your account isn’t claimed yet",
+      "text": "It lives in this browser and has no email or password. Claim it to pick your username and log in from any device, without losing a thing."
+    },
+    "username": {
+      "title": "Username",
+      "changeTitle": "Change your username",
+      "explanation": "It’s how people find you to send you a friend request. Your current one will be up for grabs.",
+      "action": "Change username",
+      "hint": "Letters, numbers, periods, hyphens, and underscores. No capital letters.",
+      "done": "You’re now @{{username}}.",
+      "errors": {
+        "tooShort_one": "Your username needs at least {{count}} character.",
+        "tooShort_other": "Your username needs at least {{count, number}} characters.",
+        "tooLong_one": "Your username can’t be longer than {{count}} character.",
+        "tooLong_other": "Your username can’t be longer than {{count, number}} characters.",
+        "characters": "Use only letters, numbers, periods, hyphens, and underscores."
+      }
+    },
+    "email": {
+      "title": "Email",
+      "changeTitle": "Change your email",
+      "explanation": "We’ll send a link to your new email. Until you open it, your current one stays in use.",
+      "sending": "Sending",
+      "action": "Send the link",
+      "new": "New email",
+      "unverified": "(unverified)",
+      "resend": "Resend link",
+      "resent": "We sent a new link to {{email}}. It works for one hour.",
+      "resendFailed": "Couldn’t send the link. Try again in a moment.",
+      "done": "We’ve sent a link to {{email}}. Your email changes once you open it."
+    }
+  },
+  "security": {
+    "invalidCode": "That code doesn’t work. Enter the one your app is showing now.",
+    "guest": {
+      "title": "Your account has no password",
+      "text": "An unclaimed account lives in this browser. Claim it to set a password and, if you want, also require a code from your phone every time you log in."
+    },
+    "password": {
+      "title": "Password",
+      "description": "Change it if you think someone else knows it.",
+      "changeTitle": "Change your password",
+      "explanation": "The new one works right away for logging in on all your devices.",
+      "action": "Change password",
+      "current": "Current password",
+      "new": "New password",
+      "hint_one": "At least {{count}} character.",
+      "hint_other": "At least {{count, number}} characters.",
+      "logOutOthers": "Log out of all other devices",
+      "logOutOthersHint": "They’ll need to log in with the new password. You’ll stay logged in here.",
+      "done": "Password changed.",
+      "doneAndLoggedOut": "Password changed. We’ve logged you out of all your other devices.",
+      "errors": {
+        "short_one": "Your password needs at least {{count}} character.",
+        "short_other": "Your password needs at least {{count, number}} characters.",
+        "long_one": "Your password can’t be longer than {{count}} character.",
+        "long_other": "Your password can’t be longer than {{count, number}} characters."
+      }
+    },
+    "twoFactor": {
+      "title": "Two-factor authentication",
+      "description": "Along with your password, you’ll be asked for a code from your phone when you log in. If someone gets hold of your password, that won’t be enough.",
+      "enabled": "On",
+      "enable": "Turn on"
+    },
+    "scan": {
+      "title": "Scan this code with your authenticator app",
+      "apps": "Google Authenticator, 1Password, Authy, or whichever one you use. If you can’t scan it, enter the key manually.",
+      "qr": "QR code for your authenticator app",
+      "key": "Key",
+      "copyKey": "Copy key",
+      "open": "Open in app",
+      "code": "App code",
+      "codeHint": "The 6 digits it’s showing now.",
+      "checking": "Checking",
+      "enable": "Turn on two-factor"
+    },
+    "backupCodes": {
+      "title": "Backup codes",
+      "explanation": "Keep them somewhere safe. If you ever don’t have your phone, each one lets you log in once.",
+      "copy": "Copy codes",
+      "justEnabled": "It’s on. Now, your backup codes",
+      "new": "Your new backup codes",
+      "oldOnesInvalid": "Your old ones no longer work.",
+      "saved": "I’ve saved them",
+      "description": "If you’ve lost them or used some up, generate new ones.",
+      "regenerate": "Generate new codes",
+      "dialogTitle": "Generate new backup codes",
+      "dialogExplanation": "The ones you have now will stop working."
+    },
+    "enable": {
+      "dialogTitle": "Turn on two-factor authentication",
+      "dialogExplanation": "Confirm it’s you.",
+      "failed": "Couldn’t turn it on. Try again."
+    },
+    "remove": {
+      "title": "Turn off two-factor",
+      "description": "You’ll only need your password to log in again.",
+      "dialogTitle": "Turn off two-factor authentication",
+      "dialogExplanation": "You’ll only need your password to log in, and your backup codes will stop working."
+    },
+    "sessions": {
+      "title": "Active sessions",
+      "description": "Where your account is logged in right now. If you don’t recognize one, log it out and change your password.",
+      "logOutOthers": "Log out all others",
+      "thisDevice": "This device",
+      "browserOn": "{{browser}} on {{os}}",
+      "appOn": "Desktop app on {{os}}",
+      "app": "Desktop app",
+      "unknownBrowserOn": "Browser on {{os}}",
+      "unknown": "Unknown device",
+      "activeToday": "Active today",
+      "activeAgo": "Active {{when}}",
+      "openedAt": "Logged in on {{date}}",
+      "ip": "IP {{ip}}",
+      "close": "Log out this session",
+      "closeTitle": "Log out {{device}}",
+      "closeText": "That device is logged out of Klang right away and will need to log in again.",
+      "logOutTitle": "Log out of this device",
+      "logOutText": "You’ll leave Klang here and go back to the login screen.",
+      "logOut": "Log out",
+      "othersTitle": "Log out all other sessions",
+      "othersText": "Your other devices are logged out of Klang right away and will need to log in again. You’ll stay logged in here.",
+      "error": "Couldn’t load your sessions. Try again."
+    }
+  },
+  "privacy": {
+    "directMessages": {
+      "title": "Who can send you direct messages",
+      "description": "Your friends can always message you, and so can people you’ve already messaged.",
+      "options": {
+        "everyone": "Everyone",
+        "servers": "People you share a server with",
+        "friends": "Friends only"
+      }
+    },
+    "messageRequests": {
+      "title": "Message requests",
+      "description": "The first message from someone who isn’t your friend waits in Requests, without notifying you. It only applies to new conversations."
+    },
+    "friendRequests": {
+      "title": "Who can send you friend requests",
+      "description": "Requests that are already waiting for you stay.",
+      "options": {
+        "everyone": "Everyone",
+        "friendsOfFriends": "Friends of friends",
+        "servers": "People you share a server with",
+        "nobody": "Nobody"
+      }
+    },
+    "presenceAudience": {
+      "title": "Who can see your status",
+      "description": "Anyone who can’t see it sees you as offline, with no game and no custom status. Your messages, being in a voice channel and “is typing” still show where you are.",
+      "options": {
+        "everyone": "Everyone",
+        "friends": "Friends only",
+        "servers": "People you share a server with"
+      }
+    },
+    "showGame": {
+      "title": "Show what you’re playing",
+      "description": "Others see the game you have open under your name and on your profile. When it’s off, we don’t tell anyone and the desktop app stops checking."
+    },
+    "showRecent": {
+      "title": "Show what you’ve played",
+      "description": "Your profile shows the last games you’ve played and when, never for how long. When it’s off, we don’t save it or show it to anyone."
+    },
+    "clearHistory": {
+      "button": "Clear my game history",
+      "title": "Clear your game history?",
+      "text": "Every game you’ve played will disappear from your profile. This can’t be undone.",
+      "confirm": "Clear history",
+      "done": "History cleared.",
+      "error": "Couldn’t clear it. Try again."
+    },
+    "download": {
+      "title": "Download your data",
+      "button": "Download",
+      "preparing": "Preparing",
+      "description": "A copy of everything we store about your account (profile, messages, friends, servers, notifications, and subscriptions) in a JSON file. Your files are included as links.",
+      "done": "Downloaded. Check your downloads folder.",
+      "limit": "You’ve already downloaded your data twice today. Try again tomorrow.",
+      "error": "Couldn’t prepare the download. Try again."
+    },
+    "delete": {
+      "title": "Delete your account",
+      "button": "Delete my account",
+      "guest": "It’s deleted immediately. Without claiming it, there’s no way to get it back.",
+      "gracePeriod_one": "You have {{count}} day to change your mind. If you log back in before then, you get it back.",
+      "gracePeriod_other": "You have {{count, number}} days to change your mind. If you log back in before then, you get it back."
+    },
+    "legal": "How we handle your data is in the <privacy>Privacy Policy</privacy>. What you agree to by using Klang is in the <terms>Terms of Service</terms>.",
+    "showInStats": {
+      "title": "Show me in server insights",
+      "description": "People who run a server can see who sends the most messages or spends the most time in voice. Turned off, your name doesn’t show up in any server’s insights; you still count toward the totals, without your name."
+    },
+    "showMutuals": {
+      "title": "Show mutual servers and friends on my profile",
+      "description": "When it’s off, nobody else sees which servers and friends you have in common with them."
+    }
+  },
+  "deleted": {
+    "deleting": "Deleting",
+    "guest": "Your account isn’t claimed, so it’s deleted immediately and can’t be recovered.",
+    "scheduled": "It will be deleted on {{date}}. Until then, you can log back in to recover it.",
+    "consequences": {
+      "messages": "Your messages stay in conversations, signed as “Deleted user”.",
+      "files": "Your files, profile, and friends are deleted.",
+      "subscription": "Your {{plan}} subscription and any server upgrades you pay for are canceled when it’s deleted, without waiting for the end of the billing period.",
+      "servers": "You leave your servers and groups. Servers where you’re the only member are deleted with you."
+    },
+    "ownsServers_one": "You own a server with other people in it. Transfer it to someone or delete it before deleting your account:",
+    "ownsServers_other": "You own servers with other people in them. Transfer them to someone or delete them before deleting your account:",
+    "people_one": "{{count}} person",
+    "people_other": "{{count, number}} people",
+    "transfer": "Transfer",
+    "transferServer": "Transfer ownership of {{server}}",
+    "confirmUsername": "Type your username, {{username}}, to confirm",
+    "error": "Couldn’t delete the account. Try again.",
+    "done": {
+      "titleScheduled": "Your account will be deleted",
+      "titleImmediate": "Your account has been deleted",
+      "textScheduled": "It will be deleted forever on {{date}}. We’ve logged you out on all your devices. If you change your mind, log in before then to recover it.",
+      "textImmediate": "Nothing of it is left. Thanks for stopping by.",
+      "gotIt": "Got it"
+    },
+    "screen": {
+      "title": "Your account is going to be deleted",
+      "withDate": "On {{date}}, it will be deleted forever, along with everything in it. If you want to keep it, recover it now and everything will be just as you left it.",
+      "withoutDate": "You asked to delete it, and it will be deleted forever when the grace period ends. If you want to keep it, recover it now and everything will be just as you left it.",
+      "error": "Couldn’t recover it. Try again.",
+      "recover": "Recover my account",
+      "recovering": "Recovering"
+    }
+  },
+  "voice": {
+    "keys": {
+      "noKey": "No key",
+      "space": "Space",
+      "backquote": "`",
+      "capsLock": "Caps Lock",
+      "shiftLeft": "Left Shift",
+      "shiftRight": "Right Shift",
+      "controlLeft": "Left Ctrl",
+      "controlRight": "Right Ctrl",
+      "alt": "Alt",
+      "altGr": "AltGr",
+      "middleButton": "Middle mouse button",
+      "mouseButton": "Mouse button {{number}}",
+      "ctrl": "Ctrl",
+      "shift": "Shift",
+      "windows": "Win"
+    },
+    "permission": {
+      "text": "To show your devices by name, your browser needs permission to use your microphone.",
+      "button": "Allow access"
+    },
+    "devices": {
+      "microphone": "Microphone",
+      "default": "Default",
+      "output": "Output",
+      "defaultOutput": "Default",
+      "speaker": "Speaker"
+    },
+    "handsFree": "That microphone belongs to a pair of Bluetooth headphones. When you use it, Windows switches them to hands-free mode: everything you hear drops to phone quality, and you can’t share audio from your whole screen. If you have another mic (your laptop’s or your webcam’s), pick it here and keep the headphones just for listening.",
+    "micTest": {
+      "test": "Test your mic",
+      "stop": "Stop",
+      "hearMyself": "Hear myself",
+      "hearingYourself": "You’re hearing yourself",
+      "couldNotOpen": "Couldn’t open the microphone.",
+      "hearingYourselfHint": "Use headphones: speakers cause feedback. What you hear is what others hear.",
+      "explanation": "Talk and watch the meter. To compare settings, toggle them on and off while you test."
+    },
+    "volume": {
+      "title": "Output volume",
+      "value": "{{value}}%"
+    },
+    "noiseSuppression": {
+      "title": "Noise suppression",
+      "rnnoise": "AI-powered (RNNoise), running on your computer: removes typing, fans, and almost everything that isn’t voice."
+    },
+    "echoCancellation": {
+      "title": "Echo cancellation",
+      "description": "You need it with speakers. With headphones, you can turn it off for a more natural sound."
+    },
+    "autoGain": {
+      "title": "Automatic gain control",
+      "description": "Raises and lowers your volume automatically. With a good mic, you’ll usually sound better without it."
+    },
+    "sounds": {
+      "title": "Voice sounds",
+      "description": "When you join or leave a channel, when someone else joins or leaves, when you mute or deafen yourself, and when you press and release your push-to-talk key."
+    },
+    "screenSounds": {
+      "title": "Screen share sounds",
+      "description": "When you or someone in your channel or call starts or stops sharing their screen."
+    },
+    "ringtones": {
+      "title": "Ringtones",
+      "description": "The one that plays when someone calls you and the one you hear while you wait for them to answer. With “Do not disturb” on, calls show up but don’t ring."
+    },
+    "ptt": {
+      "title": "Push to talk",
+      "descriptionGlobal": "Your mic only opens while you hold the key. It works even when Klang is in the background or minimized.",
+      "descriptionBrowser": "Your mic only opens while you hold the key. In the browser, it works while the window is in front; in the desktop app, always.",
+      "key": "Push-to-talk key",
+      "pressKey": "Press a key or mouse button…"
+    },
+    "keybinds": {
+      "title": "Keybinds",
+      "descriptionGlobal": "A key combination or a mouse button. They work even when Klang is in the background or minimized.",
+      "descriptionBrowser": "A key combination or a mouse button. In the browser, they work while the tab is in front; in the desktop app, always.",
+      "mute": "Mute or unmute",
+      "deafen": "Deafen or undeafen",
+      "noKeybind": "No keybind",
+      "pressCombination": "Press a key combination…",
+      "removeMute": "Remove the mute keybind",
+      "removeDeafen": "Remove the deafen keybind",
+      "clashesWithMute": "It clashes with your mute keybind. Pick another one.",
+      "clashesWithDeafen": "It clashes with your deafen keybind. Pick another one.",
+      "clashesWithPushToTalk": "It clashes with your push-to-talk key. Pick another one.",
+      "clashesWithSwitcher": "That’s the quick switcher’s keybind. Pick another one.",
+      "clashesWithInbox": "That’s the inbox’s keybind. Pick another one."
+    }
+  },
+  "streamer": {
+    "explanation": "Hides what you don’t want to show while you stream. It’s set per device: on another one, you set it up separately.",
+    "enable": {
+      "title": "Streamer mode",
+      "description": "Turn it on yourself before you start streaming.",
+      "byProgram": "Turned on automatically: {{program}} is open."
+    },
+    "auto": {
+      "title": "Turn on automatically",
+      "description": "When you open OBS Studio, Streamlabs, XSplit, Twitch Studio or other streaming software. It turns off when you close it.",
+      "browser": "Turning it on automatically when OBS or other streaming software opens is a desktop app feature."
+    },
+    "whatItHides": "While it’s on",
+    "data": {
+      "title": "Hide personal information",
+      "description": "Your email and the username on your profile."
+    },
+    "invites": {
+      "title": "Hide invite links",
+      "description": "You can still copy them."
+    },
+    "notices": {
+      "title": "Hide notification content",
+      "description": "System notifications say who wrote, not what."
+    },
+    "sounds": {
+      "title": "Disable notification sounds",
+      "description": "System notification sounds and the ringtone of incoming calls."
+    }
+  }
+}

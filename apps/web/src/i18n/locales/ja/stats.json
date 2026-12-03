@@ -1,0 +1,302 @@
+{
+  "loading": "統計を読み込んでいます",
+  "column": {
+    "title": "統計",
+    "shared": "共有",
+    "yours": "自分用",
+    "createShared": "共有ダッシュボードを作成",
+    "createPersonal": "自分用のダッシュボードを作成",
+    "noShared": "共有ダッシュボードはまだありません。",
+    "noPersonal": "好きなように作れます。見えるのはあなただけです。"
+  },
+  "header": {
+    "shared": "共有",
+    "onlyYou": "自分だけ",
+    "compare": "前の期間と比較",
+    "updated": "{{when}}に更新",
+    "refresh": "今すぐ更新",
+    "edit": "編集",
+    "add": "ウィジェットを追加",
+    "save": "保存",
+    "saved": "ダッシュボードを保存しました",
+    "saveFailed": "ダッシュボードを保存できませんでした。もう一度お試しください。",
+    "backfilling": "これまでのデータを計算中…",
+    "backfillingText": "過去90日間のアクティビティを集計しています。終わりしだい数字が自動で更新されます。"
+  },
+  "range": {
+    "label": "期間",
+    "7d": "過去7日間",
+    "30d": "過去30日間",
+    "90d": "過去90日間",
+    "365d": "過去1年間",
+    "tooShort": {
+      "7d": "7日",
+      "30d": "30日",
+      "90d": "90日",
+      "365d": "1年"
+    },
+    "custom": "カスタム",
+    "fromTo": "{{from}}〜{{until}}",
+    "from": "開始",
+    "until": "終了",
+    "inUtc": "日付はUTC、ヒートマップはあなたのタイムゾーンで表示します。",
+    "apply": "この期間を表示"
+  },
+  "number": {
+    "vsPrevious": "前の期間との比較",
+    "before": "前：{{value}}",
+    "same": "前の期間と同じ"
+  },
+  "tooltip": {
+    "previous": "前：{{value}}",
+    "dayAndHour": "{{day}}、{{time}}"
+  },
+  "legend": {
+    "others": "その他",
+    "total": "合計",
+    "deleted": "削除されたアカウント",
+    "deletedChannel": "削除されたチャンネル"
+  },
+  "invites": {
+    "fromWhom": "{{name}}から#{{channel}}へ",
+    "channelOnly": "#{{channel}}へ",
+    "custom": "サーバーのカスタム招待リンク",
+    "uses_other": "{{uses}}回使用",
+    "usesOf": "{{uses}} / {{max}}"
+  },
+  "widget": {
+    "options": "「{{title}}」のオプション",
+    "ownPeriod": "{{from}}〜{{until}}",
+    "edit": "ウィジェットを編集",
+    "duplicate": "複製",
+    "export": "CSVでダウンロード",
+    "remove": "ダッシュボードから削除"
+  },
+  "grid": {
+    "announcePosition": "{{column}}列目、{{row}}行目",
+    "announceSize": "{{width}}列×{{height}}行",
+    "canceled": "元の位置に戻しました"
+  },
+  "empty": {
+    "noData": "この期間には数えるものがありません。",
+    "newServer": "統計は有効になった時点から集計されます。しばらく会話が続けば、ここに数字が表示されます。",
+    "emptyDashboard": "このダッシュボードは空です",
+    "emptyDashboardText": "カタログからウィジェットを追加しましょう：メッセージ、メンバー、ボイス、招待など。",
+    "emptyDashboardNoPermission": "サーバーを管理している人がウィジェットを追加できます。",
+    "noDashboards": "ダッシュボードがありません",
+    "noDashboardsText": "左の列から自分用のダッシュボードを作成できます。"
+  },
+  "error": {
+    "text": "統計を読み込めませんでした。",
+    "retry": "再試行"
+  },
+  "noPermission": {
+    "title": "このサーバーの統計を見ることはできません",
+    "text": "「統計の閲覧」の権限が必要です。サーバーを管理している人に頼んでください。",
+    "back": "サーバーに戻る"
+  },
+  "editor": {
+    "addTitle": "ウィジェットを追加",
+    "editTitle": "ウィジェットを編集",
+    "catalog": "指標",
+    "chart": "グラフ",
+    "groupBy": "グループ化",
+    "stackBy": "積み上げ",
+    "period": "期間",
+    "dashboardPeriod": "ダッシュボードと同じ",
+    "rows": "行数",
+    "filters": "フィルター",
+    "channels": "これらのチャンネルのみ",
+    "role": "このロールを持つ人のみ",
+    "anyRole": "すべてのロール",
+    "people": "これらの人のみ",
+    "searchPerson": "人を検索",
+    "removePerson": "{{name}}をフィルターから外す",
+    "title": "タイトル",
+    "preview": "プレビュー",
+    "invalid": "この組み合わせは表示できません。別のグラフを試してください。",
+    "cancel": "キャンセル",
+    "add": "ダッシュボードに追加",
+    "save": "ウィジェットを保存",
+    "help": "ウィジェットはヘッダーをドラッグすると移動、角をドラッグするとサイズを変更できます。キーボードでは矢印キーで移動、Shift＋矢印キーでサイズを変更します。Escキーで元の位置に戻せます。"
+  },
+  "create": {
+    "title": "ダッシュボードを作成",
+    "name": "名前",
+    "whoCanSee": "表示できる人",
+    "shared": "共有",
+    "sharedText": "サーバーの統計を見られる人全員に表示されます。",
+    "personal": "自分だけ",
+    "personalText": "ほかの人には表示されません。サーバーの管理者にも見えません。",
+    "template": "テンプレート",
+    "button": "ダッシュボードを作成",
+    "error": "ダッシュボードを作成できませんでした。もう一度お試しください。"
+  },
+  "templates": {
+    "overview": {
+      "name": "概要",
+      "text": "大事なことをひと目で。"
+    },
+    "growth": {
+      "name": "成長",
+      "text": "参加、退出、招待。"
+    },
+    "conversation": {
+      "name": "会話",
+      "text": "メッセージ、チャンネル、書いている人。"
+    },
+    "voice": {
+      "name": "ボイス",
+      "text": "時間、ピーク、話している人。"
+    },
+    "activity": {
+      "name": "アクティビティ",
+      "text": "アクティブなメンバー、オンライン、ゲーム。"
+    },
+    "blank": {
+      "name": "空白",
+      "text": "何もない状態から自分で作ります。"
+    }
+  },
+  "rename": {
+    "title": "ダッシュボードの名前を変更",
+    "button": "名前を保存",
+    "error": "名前を変更できませんでした。もう一度お試しください。"
+  },
+  "delete": {
+    "title": "「{{name}}」を削除しますか？",
+    "text": "ダッシュボードは消えますが、データは消えません。サーバーの統計に残ります。",
+    "sharedText": "見ている全員から消えますが、データは消えません。サーバーの統計に残ります。",
+    "button": "ダッシュボードを削除",
+    "error": "ダッシュボードを削除できませんでした。もう一度お試しください。"
+  },
+  "menu": {
+    "options": "「{{name}}」のオプション",
+    "rename": "名前を変更",
+    "duplicate": "自分用に複製",
+    "duplicated": "自分用に複製しました",
+    "copyOf": "{{name}}（コピー）",
+    "upload": "上へ",
+    "moveDown": "下へ",
+    "delete": "ダッシュボードを削除"
+  },
+  "groups": {
+    "messages": "メッセージ",
+    "members": "メンバー",
+    "voice": "ボイス",
+    "invites": "招待",
+    "activity": "アクティビティ",
+    "games": "ゲーム"
+  },
+  "types": {
+    "number": "数値",
+    "line": "折れ線",
+    "area": "面",
+    "bar": "棒",
+    "stacked_bar": "積み上げ",
+    "donut": "ドーナツ",
+    "ranking": "ランキング",
+    "heatmap": "ヒートマップ",
+    "list": "リスト"
+  },
+  "groupings": {
+    "none": "なし",
+    "hour": "時間",
+    "day": "日",
+    "week": "週",
+    "month": "月",
+    "channel": "チャンネル",
+    "member": "人",
+    "game": "ゲーム",
+    "weekday_hour": "曜日と時間"
+  },
+  "title": {
+    "none": "{{metric}}",
+    "hour": "時間別の{{metric}}",
+    "day": "日別の{{metric}}",
+    "week": "週別の{{metric}}",
+    "month": "月別の{{metric}}",
+    "channel": "チャンネル別の{{metric}}",
+    "member": "人別の{{metric}}",
+    "game": "ゲーム別の{{metric}}",
+    "weekday_hour": "曜日・時間別の{{metric}}"
+  },
+  "metrics": {
+    "messages": {
+      "name": "メッセージ",
+      "description": "送信されたメッセージ。会話内のお知らせは含みません。"
+    },
+    "attachments": {
+      "name": "添付付きメッセージ",
+      "description": "画像、動画、ファイルが付いたメッセージ。"
+    },
+    "reactions": {
+      "name": "リアクション",
+      "description": "メッセージに付けられたリアクション。"
+    },
+    "active_writers": {
+      "name": "書いた人",
+      "description": "何か書いた人の数（重複なし）。"
+    },
+    "voice_minutes": {
+      "name": "ボイスの時間",
+      "description": "みんながボイスチャンネルで過ごした時間の合計。"
+    },
+    "voice_users": {
+      "name": "ボイスの人数",
+      "description": "ボイスに参加した人の数（重複なし）。"
+    },
+    "voice_peak": {
+      "name": "ボイスのピーク",
+      "description": "ボイスチャンネルに同時にいた人数の最大値。"
+    },
+    "member_joins": {
+      "name": "参加",
+      "description": "サーバーに参加した人：招待、「見つける」、またはサーバーの作成から。"
+    },
+    "member_leaves": {
+      "name": "退出",
+      "description": "自分から抜けた人。"
+    },
+    "member_kicks": {
+      "name": "キック",
+      "description": "キックの数と、人別では誰がキックしたか。"
+    },
+    "member_bans": {
+      "name": "BAN",
+      "description": "BANの数と、人別では誰がBANしたか。"
+    },
+    "member_net": {
+      "name": "純増",
+      "description": "参加から退出、キック、BANを引いた数。"
+    },
+    "member_total": {
+      "name": "メンバー",
+      "description": "各日の終わりの時点のメンバー数。"
+    },
+    "recent_joins": {
+      "name": "最近の参加",
+      "description": "最近参加した人とその日時。"
+    },
+    "invite_uses": {
+      "name": "招待からの参加",
+      "description": "招待で参加した人と、人別では誰が一番招待しているか。"
+    },
+    "top_invites": {
+      "name": "よく使われる招待",
+      "description": "まだ有効な招待を、使われた回数の多い順に。"
+    },
+    "active_members": {
+      "name": "アクティブなメンバー",
+      "description": "書き込んだか、ボイスにいた人の数。日別ならデイリー、週別ならウィークリーのアクティブ数です。"
+    },
+    "online_peak": {
+      "name": "オンラインのピーク",
+      "description": "同時にオンラインだった人数の最大値。誰かが初めて統計を開いた時点から計測します。"
+    },
+    "game_hours": {
+      "name": "プレイ時間",
+      "description": "サーバーの人たちが何をプレイしているか、全員の合計時間で。プレイ中のゲームを表示している人の分だけです。"
+    }
+  }
+}

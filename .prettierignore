@@ -1,0 +1,9 @@
+node_modules/
+dist/
+out/
+.turbo/
+.astro/
+coverage/
+release/
+pnpm-lock.yaml
+packages/db/drizzle/

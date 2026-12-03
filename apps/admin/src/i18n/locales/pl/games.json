@@ -1,0 +1,206 @@
+{
+  "hidden": "Ukryta",
+  "platform": "System operacyjny",
+  "igdbId": "ID w IGDB",
+  "list": {
+    "title": "Gry",
+    "description": "Katalog, który wykrywa aplikacja na komputer, z okładkami z IGDB.",
+    "filtersLabel": "Które",
+    "filters": {
+      "all": {
+        "label": "Wszystkie",
+        "empty": "Katalog jest pusty. Zsynchronizuj go z Discordem."
+      },
+      "withCover": {
+        "label": "Z okładką",
+        "empty": "Żadna gra nie ma jeszcze okładki."
+      },
+      "withoutCover": {
+        "label": "Bez okładki",
+        "empty": "Wszystkie sprawdzone w IGDB mają okładkę."
+      },
+      "unchecked": {
+        "label": "Niesprawdzone",
+        "empty": "Wszystkie zostały sprawdzone w IGDB."
+      },
+      "discord": {
+        "label": "Z Discorda",
+        "empty": "Nie ma żadnej z listy Discorda."
+      },
+      "staff": {
+        "label": "Od zespołu",
+        "empty": "Zespół nie dodał żadnej."
+      },
+      "hidden": {
+        "label": "Ukryte",
+        "empty": "Żadna nie jest ukryta."
+      }
+    },
+    "search": "Szukaj po nazwie, pliku wykonywalnym lub ID",
+    "noMatch": "Nic nie pasuje.",
+    "andMore_one": "i jeszcze {{count, number}}",
+    "andMore_few": "i jeszcze {{count, number}}",
+    "andMore_many": "i jeszcze {{count, number}}",
+    "andMore_other": "i jeszcze {{count, number}}",
+    "byStaff": "Od zespołu",
+    "edited": "Edytowana",
+    "coverSetByStaff": "Ustawiona przez zespół",
+    "checkedInIgdb": "Sprawdzona w IGDB",
+    "notChecked": "Niesprawdzona"
+  },
+  "stats": {
+    "inCatalog": "W katalogu",
+    "inCatalogDetail": "Od zespołu: {{byStaff}}, {{hidden}}",
+    "hidden_one": "{{count, number}} ukryta",
+    "hidden_few": "{{count, number}} ukryte",
+    "hidden_many": "{{count, number}} ukrytych",
+    "hidden_other": "{{count, number}} ukrytej",
+    "games_one": "{{count, number}} gra",
+    "games_few": "{{count, number}} gry",
+    "games_many": "{{count, number}} gier",
+    "games_other": "{{count, number}} gry",
+    "withoutCoverDetail": "Sprawdzone w IGDB, nie znaleziono",
+    "uncheckedDetail": "Czekają na wyszukanie w IGDB"
+  },
+  "tasks": {
+    "names": {
+      "sync": "Synchronizacja z Discordem",
+      "missingCovers": "Szukanie brakujących okładek",
+      "renewCovers": "Odnowienie wszystkich okładek",
+      "sweep": "Automatyczny przegląd"
+    },
+    "phases": {
+      "catalog": "Pobieranie listy Discorda",
+      "covers": "Szukanie okładek w IGDB"
+    },
+    "running": "W toku",
+    "savingList": "Zapisywanie listy Discorda",
+    "starting": "Uruchamianie",
+    "progress": "{{phase}}: {{done}} z {{total}}.",
+    "phaseOnly": "{{phase}}…",
+    "startedByAgo": "Uruchomione przez {{name}} {{when}}.",
+    "progressLabel": "Postęp",
+    "noneYet": "Żadne zadanie jeszcze się nie zakończyło. Automatyczny przegląd co sześć godzin sprawdza, czy już pora, a listę Discorda pobiera raz w tygodniu.",
+    "last": "Ostatnie: {{task}}",
+    "failed": "Niepowodzenie",
+    "done": "Gotowe",
+    "finished": "Zakończone {{when}}, trwało {{duration}}.",
+    "finishedNoDate": "Zakończone.",
+    "startedBy": "Uruchomione przez {{name}}.",
+    "failures": {
+      "steps": {
+        "catalog": "Lista Discorda",
+        "covers": "IGDB"
+      },
+      "inStep": "{{step}}: {{text}}",
+      "cutOff": "Przerwane w połowie: API zatrzymało się w trakcie działania. To, co zrobiono, zostaje; uruchom zadanie ponownie, aby je dokończyć.",
+      "unreachable": "Nie udało się połączyć: brak odpowiedzi albo trwa to za długo.",
+      "noIgdbKeys": "Bez kluczy IGDB (IGDB_CLIENT_ID i IGDB_CLIENT_SECRET) nie ma okładek.",
+      "failed": "Nie powiodło się."
+    },
+    "result": {
+      "discordList": "Lista Discorda",
+      "games": "Gry",
+      "unchanged": "Bez zmian",
+      "added": "Nowe",
+      "removed": "Usunięte",
+      "igdbCovers": "Okładki z IGDB",
+      "checked": "Sprawdzone",
+      "found": "Znalezione",
+      "renewed": "Odnowione",
+      "notFound": "Nieznalezione",
+      "fromPeople": "Od ludzi"
+    }
+  },
+  "maintenance": {
+    "title": "Konserwacja",
+    "sync": "Synchronizuj teraz",
+    "syncText": "To samo co cotygodniowy przegląd: pobiera listę Discorda, dodaje nowe gry i szuka okładek, na które przyszła pora.",
+    "missingCovers": "Szukaj brakujących okładek",
+    "missingCoversText": "Szuka w IGDB okładek gier, które ich nie mają, nawet jeśli niedawno je sprawdzano. Pomija te, które zespół zostawił bez okładki.",
+    "noIgdb": "Bez kluczy IGDB w tym środowisku nie da się ich wyszukać.",
+    "renewCovers": "Odnów wszystkie okładki",
+    "renewCoversText": "Ponownie pobiera z IGDB okładki całego katalogu. Trwa to około minuty.",
+    "renewConfirmText": "IGDB zostanie ponownie zapytane o okładkę każdej gry, także tych sprawdzonych niedawno. To około 90 zapytań i trwa około minuty; w tym czasie nie da się uruchomić innego zadania.",
+    "renewAll": "Odnów wszystkie",
+    "renewConfirmNote": "Okładki wybrane ręcznie przez zespół są odnawiane po ID w IGDB: gra się nie zmienia."
+  },
+  "newGame": {
+    "title": "Dodaj grę",
+    "description": "Taką, której nie ma na liście Discorda. Przegląd jej nie zmienia ani nie usuwa.",
+    "add": "Dodaj grę",
+    "adding": "Dodawanie…",
+    "name": "Nazwa",
+    "namePlaceholder": "Tak, jak znają ją ludzie",
+    "executable": "Plik wykonywalny",
+    "executablePlaceholder": "game.exe",
+    "executableHelp": "Nazwa procesu albo końcówka jego ścieżki. Resztę ustawisz na stronie gry."
+  },
+  "cover": {
+    "title": "Okładka",
+    "removedByStaff": "Zespół ją usunął {{when}}. Przegląd jej nie szuka.",
+    "chosenByStaff": "Wybrana przez zespół {{when}}. Przegląd tylko ją odnawia.",
+    "notChecked": "Jeszcze niesprawdzona w IGDB.",
+    "foundBySweep": "Znaleziona przez przegląd {{when}}.",
+    "notFoundBySweep": "Przegląd jej nie znalazł {{when}}.",
+    "noYearOrPlatforms": "Bez roku i platform",
+    "current": "Obecna",
+    "noCoverInIgdb": "Nie ma okładki w IGDB.",
+    "useThis": "Użyj tej",
+    "remove": "Usuń okładkę",
+    "automatic": "Wróć do automatycznej",
+    "set": "Ustaw",
+    "search": "Szukaj w IGDB",
+    "searchPlaceholder": "Nazwa w IGDB",
+    "searching": "Szukanie…",
+    "nothingFound": "W IGDB nie ma niczego o nazwie „{{name}}”. Spróbuj nazwy angielskiej albo bez edycji.",
+    "candidates": "Kandydaci z IGDB"
+  },
+  "page": {
+    "nameAndAliases": "Nazwa i aliasy",
+    "aliases": "Aliasy",
+    "removeAlias": "Usuń alias {{alias}}",
+    "aliasPlaceholder": "Inna nazwa, pod którą jest znana",
+    "aliasesHelp": "Pomagają znaleźć okładkę w IGDB. Nie służą do wykrywania gry.",
+    "undo": "Cofnij",
+    "saving": "Zapisywanie…",
+    "save": "Zapisz zmiany",
+    "executables": "Pliki wykonywalne ({{n}})",
+    "removeExecutable": "Usuń {{name}}",
+    "onlyExecutable": "To jedyny plik: dodaj inny, zanim go usuniesz.",
+    "newExecutable": "Nowy plik wykonywalny",
+    "newExecutablePlaceholder": "game.exe lub win64/game.exe",
+    "executablesHelp": "Nazwa procesu albo końcówka jego ścieżki. Zapisuje się małymi literami.",
+    "fromDiscord": "Z listy Discorda",
+    "addedByStaff": "Dodana przez zespół",
+    "editedByHand": "Edytowana ręcznie",
+    "coverSet": "Okładka ustawiona",
+    "backToDiscordHint": "Następna synchronizacja przywróci nazwę, aliasy i pliki wykonywalne z Discorda.",
+    "backToDiscord": "Wróć do wersji z Discorda",
+    "hide": "Ukryj",
+    "unhide": "Pokaż ponownie",
+    "hiddenNote": "Ukryta {{when}}: nie ma jej w katalogu aplikacji na komputer, więc nie jest wykrywana ani pokazywana w statusie.",
+    "data": "Dane",
+    "discordId": "ID w Discordzie",
+    "steamId": "ID w Steam",
+    "seenInList": "Widziana na liście",
+    "added": "Dodana",
+    "staffLog": "Co zrobił z nią zespół",
+    "staffLogEmpty": "Nic: jest taka, jaką przyniósł przegląd.",
+    "someone": "Ktoś",
+    "log": {
+      "game_create": "Dodanie gry",
+      "game_update": "Zmiana gry",
+      "changedWhat": "Zmiana: {{what}}"
+    },
+    "changed": {
+      "name": "nazwa",
+      "aliases": "aliasy",
+      "executables": "pliki wykonywalne",
+      "cover": "okładka",
+      "hid": "ukrycie",
+      "unhid": "ponowne pokazanie",
+      "backToDiscord": "powrót do wersji z Discorda"
+    }
+  }
+}

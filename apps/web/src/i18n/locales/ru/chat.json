@@ -1,0 +1,787 @@
+{
+  "message": {
+    "deleted": "Это сообщение удалено",
+    "removeTombstone": "Убрать",
+    "edited": "(изменено)",
+    "spoiler": "Спойлер: нажмите, чтобы показать",
+    "deletedUser": "Удалённый пользователь",
+    "viewProfileOf": "Открыть профиль пользователя {{name}}",
+    "pinned": "Закреплено",
+    "optionsFor": "Действия с сообщением пользователя {{name}}",
+    "markUnreadFailed": "Не удалось отметить как непрочитанное. Попробуйте ещё раз.",
+    "editing": {
+      "label": "Изменить сообщение",
+      "keybinds": "<key>Enter</key> — сохранить, <key>Shift+Enter</key> — новая строка, <key>Esc</key> — отмена.",
+      "noFiles": "При редактировании сообщения нельзя добавлять файлы"
+    },
+    "actions": {
+      "removeReaction": "Убрать {{emoji}}",
+      "reactWith": "Поставить {{emoji}}",
+      "reactWithOther": "Выбрать другой эмодзи",
+      "reply": "Ответить",
+      "more": "Ещё",
+      "edit": "Изменить сообщение",
+      "removeEmbeds": "Убрать превью ссылок",
+      "pin": "Закрепить сообщение",
+      "unpin": "Открепить сообщение",
+      "copyText": "Копировать текст",
+      "delete": "Удалить сообщение",
+      "report": "Пожаловаться на сообщение"
+    },
+    "reaction": {
+      "label_one": "{{emoji}} {{count, number}}",
+      "label_few": "{{emoji}} {{count, number}}",
+      "label_many": "{{emoji}} {{count, number}}",
+      "label_other": "{{emoji}} {{count, number}}",
+      "labelWithYours_one": "{{emoji}} {{count, number}}, включая вашу",
+      "labelWithYours_few": "{{emoji}} {{count, number}}, включая вашу",
+      "labelWithYours_many": "{{emoji}} {{count, number}}, включая вашу",
+      "labelWithYours_other": "{{emoji}} {{count, number}}, включая вашу",
+      "who": {
+        "you": "вы",
+        "more_one": "ещё {{count, number}}",
+        "more_few": "ещё {{count, number}}",
+        "more_many": "ещё {{count, number}}",
+        "more_other": "ещё {{count, number}}",
+        "people_one": "Реакция {{emoji}}: {{names}}",
+        "people_few": "Реакция {{emoji}}: {{names}}",
+        "people_many": "Реакция {{emoji}}: {{names}}",
+        "people_other": "Реакция {{emoji}}: {{names}}",
+        "withYou_one": "Реакция {{emoji}}: {{names}}",
+        "withYou_few": "Реакция {{emoji}}: {{names}}",
+        "withYou_many": "Реакция {{emoji}}: {{names}}",
+        "withYou_other": "Реакция {{emoji}}: {{names}}",
+        "loading": "Загружаем реакции…"
+      },
+      "failed": "Не удалось сохранить реакцию. Попробуйте ещё раз.",
+      "view": {
+        "title": "Реакции",
+        "emojis": "Эмодзи",
+        "error": "Не удалось загрузить реакции. Попробуйте ещё раз.",
+        "nobody": "Этой реакции больше ни у кого нет."
+      },
+      "remove": {
+        "one": "Убрать",
+        "fromSomeone": "Убрать реакцию пользователя {{name}}",
+        "overview_one": "{{count}} реакция {{emoji}}",
+        "overview_few": "{{count}} реакции {{emoji}}",
+        "overview_many": "{{count, number}} реакций {{emoji}}",
+        "overview_other": "{{count, number}} реакции {{emoji}}",
+        "all": "Убрать все",
+        "ofEmoji": {
+          "title": "Убрать реакции {{emoji}}",
+          "text_one": "{{count}} реакция {{emoji}} будет убрана с этого сообщения. Это нельзя отменить.",
+          "text_few": "{{count}} реакции {{emoji}} будут убраны с этого сообщения. Это нельзя отменить.",
+          "text_many": "{{count, number}} реакций {{emoji}} будут убраны с этого сообщения. Это нельзя отменить.",
+          "text_other": "{{count, number}} реакции {{emoji}} будут убраны с этого сообщения. Это нельзя отменить.",
+          "action": "Убрать все"
+        },
+        "ofMessage": {
+          "title": "Убрать все реакции",
+          "text_one": "{{count}} реакция будет убрана с этого сообщения, со всеми эмодзи. Это нельзя отменить.",
+          "text_few": "{{count}} реакции будут убраны с этого сообщения, со всеми эмодзи. Это нельзя отменить.",
+          "text_many": "{{count, number}} реакций будут убраны с этого сообщения, со всеми эмодзи. Это нельзя отменить.",
+          "text_other": "{{count, number}} реакции будут убраны с этого сообщения, со всеми эмодзи. Это нельзя отменить.",
+          "action": "Убрать все"
+        },
+        "failed": "Не удалось убрать реакцию. Попробуйте ещё раз.",
+        "failedMany": "Не удалось убрать реакции. Попробуйте ещё раз."
+      }
+    }
+  },
+  "poll": {
+    "inline": "Опрос: {{question}}",
+    "chooseOne": "Выберите один ответ",
+    "chooseMany": "Выберите один или несколько ответов",
+    "vote": "Проголосовать",
+    "showResults": "Показать результаты",
+    "backToVoting": "Вернуться к голосованию",
+    "keepVote": "Отмена",
+    "changeVote": "Изменить голос",
+    "removeVote": "Отозвать голос",
+    "viewVotes": "Посмотреть голоса",
+    "close": "Завершить сейчас",
+    "ended": "Завершён",
+    "votes_one": "{{count}} голос",
+    "votes_few": "{{count}} голоса",
+    "votes_many": "{{count, number}} голосов",
+    "votes_other": "{{count, number}} голоса",
+    "daysLeft_one": "Остался {{count}} день",
+    "daysLeft_few": "Осталось {{count}} дня",
+    "daysLeft_many": "Осталось {{count}} дней",
+    "daysLeft_other": "Осталось {{count}} дня",
+    "hoursLeft_one": "Остался {{count}} час",
+    "hoursLeft_few": "Осталось {{count}} часа",
+    "hoursLeft_many": "Осталось {{count}} часов",
+    "hoursLeft_other": "Осталось {{count}} часа",
+    "minutesLeft_one": "Осталась {{count}} минута",
+    "minutesLeft_few": "Осталось {{count}} минуты",
+    "minutesLeft_many": "Осталось {{count}} минут",
+    "minutesLeft_other": "Осталось {{count}} минуты",
+    "lessThanAMinuteLeft": "Осталось меньше минуты",
+    "result_one": "{{answer}}: {{count}} голос, {{percent}}.",
+    "result_few": "{{answer}}: {{count}} голоса, {{percent}}.",
+    "result_many": "{{answer}}: {{count, number}} голосов, {{percent}}.",
+    "result_other": "{{answer}}: {{count, number}} голоса, {{percent}}.",
+    "isYourVote": "Это ваш голос.",
+    "isWinner": "Это победивший ответ.",
+    "voteFailed": "Не удалось проголосовать. Попробуйте ещё раз.",
+    "endFailed": "Не удалось завершить опрос. Попробуйте ещё раз.",
+    "end": {
+      "title": "Завершить опрос",
+      "text": "Он завершится сейчас для всех, с теми голосами, что есть. Открыть его снова будет нельзя.",
+      "action": "Завершить опрос"
+    },
+    "votesOf": {
+      "title": "Голоса",
+      "replies": "Ответы",
+      "loading": "Загружаем, кто проголосовал…",
+      "error": "Не удалось загрузить, кто проголосовал. Попробуйте ещё раз.",
+      "nobody": "За этот ответ пока никто не голосовал."
+    },
+    "create": {
+      "open": "Создать опрос",
+      "title": "Создать опрос",
+      "question": "Вопрос",
+      "questionPlaceholder": "О чём хотите спросить?",
+      "charactersLeft_one": "Остался {{count}} символ",
+      "charactersLeft_few": "Осталось {{count}} символа",
+      "charactersLeft_many": "Осталось {{count}} символов",
+      "charactersLeft_other": "Осталось {{count}} символа",
+      "replies": "Ответы",
+      "answerPlaceholder": "Введите ответ",
+      "answerN": "Ответ {{number}}",
+      "emojiOf": "Выбрать эмодзи для ответа {{number}}",
+      "removeEmoji": "Убрать эмодзи",
+      "removeAnswer": "Убрать ответ {{number}}",
+      "add": "Добавить ещё ответ",
+      "duration": "Длительность",
+      "durations": {
+        "h1": "1 час",
+        "h4": "4 часа",
+        "h8": "8 часов",
+        "h24": "24 часа",
+        "h72": "3 дня",
+        "h168": "1 неделя"
+      },
+      "multiple": "Разрешить несколько ответов",
+      "multipleHelp": "Каждый сможет выбрать больше одного.",
+      "publish": "Опубликовать"
+    }
+  },
+  "pollResult": {
+    "ended": "Опрос <question>{{question}}</question> завершён.",
+    "endedWithoutVotes": "Опрос <question>{{question}}</question> завершён без голосов.",
+    "winner_one": "Победил ответ <answers>{{answers}}</answers> ({{count}} голос, {{percent}}).",
+    "winner_few": "Победил ответ <answers>{{answers}}</answers> ({{count}} голоса, {{percent}}).",
+    "winner_many": "Победил ответ <answers>{{answers}}</answers> ({{count, number}} голосов, {{percent}}).",
+    "winner_other": "Победил ответ <answers>{{answers}}</answers> ({{count, number}} голоса, {{percent}}).",
+    "tie_one": "Ничья: <answers>{{answers}}</answers> (по {{count}} голосу, {{percent}}).",
+    "tie_few": "Ничья: <answers>{{answers}}</answers> (по {{count}} голоса, {{percent}}).",
+    "tie_many": "Ничья: <answers>{{answers}}</answers> (по {{count, number}} голосов, {{percent}}).",
+    "tie_other": "Ничья: <answers>{{answers}}</answers> (по {{count, number}} голоса, {{percent}}).",
+    "unknown": "Опрос завершён.",
+    "viewPoll": "Открыть опрос",
+    "pollDeleted": "Опрос удалён.",
+    "delete": "Удалить уведомление"
+  },
+  "mention": {
+    "deletedRole": "удалённая роль",
+    "someone": "кто-то",
+    "unknownChannel": "неизвестный-канал"
+  },
+  "quote": {
+    "viewOriginal": "Открыть исходное сообщение",
+    "originalDeleted": "Исходное сообщение удалено",
+    "someone": "Кто-то",
+    "viewAttachment": "Открыть вложение",
+    "gif": "GIF",
+    "jumpToOriginal": "Перейти к сообщению, на которое это ответ",
+    "jumpToOriginalOf": "Перейти к сообщению, на которое это ответ (автор: {{author}})"
+  },
+  "day": {
+    "today": "Сегодня",
+    "yesterday": "Вчера"
+  },
+  "shortDate": {
+    "today": "Сегодня, {{time}}",
+    "yesterday": "Вчера, {{time}}",
+    "otherDay": "{{day}}, {{time}}"
+  },
+  "typing": {
+    "people_one": "<strong>{{names}}</strong> печатает",
+    "people_few": "<strong>{{names}}</strong> печатают",
+    "people_many": "<strong>{{names}}</strong> печатают",
+    "people_other": "<strong>{{names}}</strong> печатают",
+    "multiple": "Несколько человек печатают"
+  },
+  "conversation": {
+    "dropToAttach": "Отпустите, чтобы прикрепить файлы: {{title}}",
+    "cannotAttach": "Здесь нельзя прикреплять файлы: {{title}}",
+    "addedToMessage": "Файлы добавятся к сообщению: перед отправкой можно что-нибудь написать.",
+    "messagesIn": "Сообщения: {{title}}",
+    "loadingEarlier": "Загрузка предыдущих сообщений",
+    "empty": "Здесь пока тихо. Напишите что-нибудь.",
+    "emptyReadOnly": "Здесь пока тихо.",
+    "jumpToPresent": "К новым сообщениям",
+    "newMessages": "Новые",
+    "noSendPermission": "У вас нет прав писать в этом канале.",
+    "someone": "кто-то",
+    "timedOut": "Вы в тайм-ауте: читать можно, но писать, ставить реакции и заходить в голосовые каналы нельзя. Осталось {{timeLeft}}.",
+    "timedOutInTicket": "Вы в тайм-ауте, но в своём тикете можете писать команде. В остальных каналах сервера можно только читать. Осталось {{timeLeft}}.",
+    "verification": {
+      "registered": "Чтобы писать на этом сервере, нужен зарегистрированный аккаунт. Читать можно всё.",
+      "email": "Чтобы писать на этом сервере, нужна подтверждённая почта. Откройте ссылку из нашего письма.",
+      "account_age": "Чтобы писать на этом сервере, аккаунту должно быть больше 10 минут. Осталось {{timeLeft}}.",
+      "member_age": "Чтобы писать на этом сервере, нужно пробыть на нём 10 минут. Осталось {{timeLeft}}.",
+      "verifyEmail": "Подтвердить почту"
+    }
+  },
+  "composer": {
+    "whoToMention": "Кого упомянуть",
+    "replyingTo": "Ответ пользователю <strong>{{name}}</strong>",
+    "cancelReply": "Отменить ответ",
+    "seePlans": "Посмотреть планы",
+    "attach": "Прикрепить файл",
+    "add": "Прикрепить файл или создать опрос",
+    "addWithThread": "Прикрепить файл, создать опрос или ветку",
+    "uploadFile": "Загрузить файл",
+    "label": "Напишите сообщение",
+    "gifs": "GIF",
+    "gif": "GIF",
+    "stickers": "Стикеры",
+    "emojis": "Эмодзи",
+    "whichEmoji": "Какой эмодзи вставить",
+    "cannotAttach": "Здесь нельзя прикреплять файлы",
+    "tooLong_one": "На {{count}} символ больше, чем можно: в сообщении может быть не больше {{max, number}} символов. Сократите его, чтобы отправить.",
+    "tooLong_few": "На {{count, number}} символа больше, чем можно: в сообщении может быть не больше {{max, number}} символов. Сократите его, чтобы отправить.",
+    "tooLong_many": "На {{count, number}} символов больше, чем можно: в сообщении может быть не больше {{max, number}} символов. Сократите его, чтобы отправить.",
+    "tooLong_other": "На {{count, number}} символа больше, чем можно: в сообщении может быть не больше {{max, number}} символов. Сократите его, чтобы отправить.",
+    "tooLongSent": "В сообщении может быть не больше {{max, number}} символов. Сократите его и попробуйте ещё раз.",
+    "slowmode": {
+      "enabled": "Медленный режим включён",
+      "every": "Каждый может отправлять одно сообщение раз в {{duration}}.",
+      "waitToSend": "Следующее сообщение можно будет отправить через"
+    }
+  },
+  "attachments": {
+    "gif": "GIF",
+    "view": "Открыть {{name}}",
+    "expandVideo": "Развернуть видео",
+    "remove": "Убрать {{name}}",
+    "error": {
+      "size": "Ваш план позволяет файлы до {{size}}.",
+      "storage": "Ваши вложения уже заняли все {{size}} вашего плана.",
+      "sizeHere": "Здесь можно отправлять файлы до {{size}}.",
+      "storageHere": "Ваши вложения уже заняли все {{size}}, доступные вам здесь.",
+      "uploadFailed": "Не удалось загрузить файл.",
+      "uploadFailedRetry": "Не удалось загрузить файл. Попробуйте ещё раз."
+    }
+  },
+  "viewer": {
+    "couldNotOpen": "Не удалось открыть файл.",
+    "opening": "Открытие…",
+    "cannotPreview": "Этот файл нельзя просмотреть здесь.",
+    "download": "Скачать",
+    "position": "{{current}} из {{total}}",
+    "openInNewTab": "Открыть в новой вкладке",
+    "previous": "Назад",
+    "next": "Далее"
+  },
+  "emojis": {
+    "loading": "Загрузка эмодзи…",
+    "search": "Найти эмодзи",
+    "skinTone": "Сменить оттенок кожи",
+    "empty": "Таких эмодзи нет.",
+    "hint": "Shift + клик, чтобы добавить несколько подряд",
+    "servers": "Эмодзи по серверам",
+    "standard": "Эмодзи",
+    "searchIn": "Поиск в «{{server}}»",
+    "fromYourServers": "С ваших серверов"
+  },
+  "gifs": {
+    "placeholder": "Поиск в KLIPY",
+    "search": "Найти GIF",
+    "unavailable": "GIF сейчас недоступны.",
+    "error": "Не удалось загрузить GIF. Попробуйте ещё раз чуть позже.",
+    "empty": "Таких GIF нет.",
+    "list": "GIF",
+    "sendThis": "Отправить этот GIF",
+    "sendTitle": "Отправить «{{title}}»",
+    "poweredByKlipy": "При поддержке KLIPY",
+    "saved": "Сохранённые GIF",
+    "removeFromSaved": "Убрать из сохранённых",
+    "noLongerLoads": "Этот GIF больше не загружается",
+    "savedError": "Не удалось загрузить сохранённые GIF. Попробуйте ещё раз чуть позже.",
+    "savedEmpty": "Сохраняйте GIF, которыми пользуетесь чаще всего: нажмите на сердечко, которое появляется при наведении.",
+    "savedFull_one": "У вас уже {{count, number}} сохранённый GIF. Уберите какой-нибудь, чтобы сохранить этот.",
+    "savedFull_few": "У вас уже {{count, number}} сохранённых GIF. Уберите какой-нибудь, чтобы сохранить этот.",
+    "savedFull_many": "У вас уже {{count, number}} сохранённых GIF. Уберите какой-нибудь, чтобы сохранить этот.",
+    "savedFull_other": "У вас уже {{count, number}} сохранённого GIF. Уберите какой-нибудь, чтобы сохранить этот."
+  },
+  "stickers": {
+    "deleted": "Стикер удалён",
+    "inline": "Стикер: {{name}}",
+    "search": "Найти стикер",
+    "searchIn": "Поиск в «{{server}}»",
+    "servers": "Стикеры по серверам",
+    "everyone": "Все ваши стикеры",
+    "empty": "Таких стикеров нет.",
+    "none": "На ваших серверах пока нет стикеров",
+    "noneHint": "Их загружают те, кто управляет сервером: в настройках сервера, в разделе «Стикеры».",
+    "send": "Отправить {{name}}",
+    "hint": "Выберите стикер, чтобы отправить его"
+  },
+  "embeds": {
+    "label": "Превью",
+    "videoFrom": "Видео с {{site}}",
+    "webVideo": "Видео с сайта",
+    "play": "Воспроизвести «{{name}}»",
+    "openImage": "Открыть изображение",
+    "linkedImage": "Изображение по ссылке",
+    "remove": {
+      "title": "Убрать превью ссылок",
+      "action": "Убрать превью",
+      "text": "Превью пропадут у всех и не вернутся, даже если вы измените сообщение. Ссылки останутся."
+    }
+  },
+  "private": {
+    "avatarOf": "Аватар: {{title}}",
+    "groupBeginning_one": "Это начало группы <strong>{{title}}</strong>. В ней {{count, number}} человек.",
+    "groupBeginning_few": "Это начало группы <strong>{{title}}</strong>. В ней {{count, number}} человека.",
+    "groupBeginning_many": "Это начало группы <strong>{{title}}</strong>. В ней {{count, number}} человек.",
+    "groupBeginning_other": "Это начало группы <strong>{{title}}</strong>. В ней {{count, number}} человека.",
+    "dmBeginning": "Это начало вашей переписки. Собеседник: <strong>{{name}}</strong>.",
+    "thisPerson": "этот человек",
+    "viewProfile": "Открыть профиль",
+    "viewProfileOf": "Открыть профиль пользователя {{name}}",
+    "groupOptions": "Настройки группы",
+    "group": "Группа",
+    "nameGroup": "Дать название",
+    "rename": "Изменить название",
+    "changeIcon": "Сменить значок",
+    "leaveGroup": "Покинуть группу",
+    "closeDm": "Закрыть беседу",
+    "logOut": {
+      "title": "Покинуть группу «{{name}}»?",
+      "text": "Вы перестанете видеть сообщения группы. Чтобы вернуться, кто-то из группы должен будет добавить вас снова.",
+      "passesTo": "Владельцем станет {{name}}: дольше всех состоит в группе.",
+      "leftEmpty": "Больше в группе никого нет: она останется пустой.",
+      "error": "Не удалось покинуть группу. Попробуйте ещё раз."
+    },
+    "close": {
+      "title": "Закрыть беседу? Собеседник: {{name}}.",
+      "text": "Она исчезнет из вашего списка. Сообщения останутся, а беседа вернётся, как только кто-нибудь напишет.",
+      "error": "Не удалось закрыть беседу. Попробуйте ещё раз."
+    },
+    "owner": "Создатель",
+    "removeFromGroup": "Удалить участника {{name}} из группы",
+    "peopleInConversation": "Участники беседы",
+    "online": "В сети",
+    "offline": "Не в сети",
+    "groupFull_one": "Группа заполнена: {{count, number}} человек.",
+    "groupFull_few": "Группа заполнена: {{count, number}} человека.",
+    "groupFull_many": "Группа заполнена: {{count, number}} человек.",
+    "groupFull_other": "Группа заполнена: {{count, number}} человека.",
+    "allInside": "Все ваши друзья уже в группе.",
+    "addSomeone": "Добавить участника",
+    "yourFriends": "Ваши друзья",
+    "addFailed": "Не удалось добавить этого человека.",
+    "backToList": "Назад к списку",
+    "groupName": "Название группы",
+    "emptyRemovesName": "Оставьте пустым, чтобы убрать название",
+    "showMembers": "Показать участников",
+    "hideMembers": "Скрыть участников",
+    "showProfile": "Показать профиль",
+    "hideProfile": "Скрыть профиль",
+    "people_one": "{{count, number}} человек",
+    "people_few": "{{count, number}} человека",
+    "people_many": "{{count, number}} человек",
+    "people_other": "{{count, number}} человека",
+    "messageTo": "Написать: {{title}}",
+    "messageConversation": "Написать в беседу",
+    "someone": "Кто-то"
+  },
+  "automod": {
+    "locked": "AutoMod заблокировал сообщение от <author>{{name}}</author> в <channel>{{channel}}</channel>",
+    "flagged": "AutoMod отметил сообщение от <author>{{name}}</author> в <channel>{{channel}}</channel>",
+    "rule": "Правило: <rule>{{rule}}</rule>",
+    "match": {
+      "keyword": "Слово: {{match}}",
+      "links": "Ссылка: {{match}}",
+      "invites": "Приглашение: {{match}}",
+      "mention_spam": "Упоминаний: {{match}}"
+    },
+    "someone": "кто-то",
+    "hiddenChannel": "канал, которого вы не видите",
+    "delete": "Удалить оповещение",
+    "blockedStatus": "AutoMod заблокировал статус канала от <author>{{name}}</author> в <channel>{{channel}}</channel>",
+    "flaggedStatus": "AutoMod отметил статус канала от <author>{{name}}</author> в <channel>{{channel}}</channel>"
+  },
+  "welcome": {
+    "phrases": {
+      "0": "<name>{{name}}</name> уже здесь! Освободите место на диване.",
+      "1": "<name>{{name}}</name> только что приземляется у нас!",
+      "2": "<name>{{name}}</name> с нами! Пусть начнётся игра.",
+      "3": "<name>{{name}}</name> теперь здесь! Все, ведите себя естественно.",
+      "4": "Привет, <name>{{name}}</name>! Надеемся, с собой есть вкусняшки.",
+      "5": "Аплодисменты: к нам заходит <name>{{name}}</name>!",
+      "6": "Появляется <name>{{name}}</name>! Кто-нибудь, включите музыку.",
+      "7": "Внимание: <name>{{name}}</name> на сервере!",
+      "8": "<name>{{name}}</name> присоединяется к вечеринке!",
+      "9": "Добро пожаловать, <name>{{name}}</name>!",
+      "10": "<name>{{name}}</name> заглядывает поболтать!",
+      "11": "Смотрите, кто к нам пришёл: <name>{{name}}</name>!"
+    },
+    "someone": "Кто-то",
+    "delete": "Удалить приветствие"
+  },
+  "rolePanel": {
+    "inline": "Панель ролей: {{title}}",
+    "chooseMany": "Выберите любые роли",
+    "chooseOne": "Выберите одну",
+    "deletedRole": "Удалённая роль",
+    "noLongerCan": "Эта панель больше не может выдавать эту роль.",
+    "someCannot": "Кнопки с замком больше не могут выдавать свою роль.",
+    "failed": "Не удалось изменить роль. Попробуйте ещё раз.",
+    "reasons": {
+      "roleDeleted": "Эта панель больше не может выдавать эту роль: её удалили.",
+      "everyone": "Эта панель не может выдавать @everyone: она уже есть у всех.",
+      "dangerous": "Эта панель больше не может выдавать эту роль: она даёт права управления или модерации.",
+      "aboveModeration": "Эта панель больше не может выдавать эту роль: она на уровне роли модерации или выше, и тот, кто её возьмёт, окажется вне досягаемости модерации.",
+      "noOwner": "Эта панель больше не может выдавать эту роль: того, кто её опубликовал, больше нет на сервере.",
+      "noPermission": "Эта панель больше не может выдавать эту роль: тот, кто её опубликовал, больше не может управлять ролями.",
+      "aboveYou": "Эта панель больше не может выдавать эту роль: она на уровне роли того, кто её опубликовал, или выше."
+    }
+  },
+  "ticketPanel": {
+    "inline": "Панель тикетов: {{title}}",
+    "cannotOpen": "Эта кнопка сейчас не открывает тикеты.",
+    "someCannotOpen": "Кнопки с замком сейчас не открывают тикеты.",
+    "failed": "Не удалось открыть тикет. Попробуйте ещё раз.",
+    "reasons": {
+      "categoryDeleted": "Эта кнопка сейчас не открывает тикеты: её категорию удалили.",
+      "noOwner": "Эта кнопка сейчас не открывает тикеты: того, кто опубликовал панель, больше нет на сервере.",
+      "noPermission": "Эта кнопка сейчас не открывает тикеты: тот, кто опубликовал панель, больше не может управлять сервером."
+    },
+    "form": {
+      "description": "Команда увидит ваши ответы в вашем тикете.",
+      "optional": "Необязательно",
+      "open": "Открыть тикет"
+    }
+  },
+  "ticket": {
+    "someone": "Кто-то",
+    "number": "Тикет {{number}}",
+    "open": "Открыт",
+    "closed": "Закрыт",
+    "openedBy": "Открыл(а)",
+    "handledBy": "Занимается",
+    "nobody": "Пока никто",
+    "lines": {
+      "opened": "<name>{{name}}</name> открывает тикет",
+      "claimed": "<name>{{name}}</name> берёт тикет",
+      "closed": "<name>{{name}}</name> закрывает тикет",
+      "reopened": "<name>{{name}}</name> снова открывает тикет",
+      "added": "<name>{{name}}</name> добавляет <person>{{person}}</person> в тикет",
+      "removed": "<name>{{name}}</name> убирает <person>{{person}}</person> из тикета",
+      "transferred": "<name>{{name}}</name> передаёт тикет участнику <person>{{person}}</person>",
+      "opener_left": "Тикет закрыт: <name>{{name}}</name> больше нет на сервере"
+    },
+    "actions": {
+      "claim": "Взять",
+      "close": "Закрыть тикет",
+      "reopen": "Открыть снова",
+      "delete": "Удалить тикет",
+      "people": "Добавить участника",
+      "transfer": "Передать…"
+    },
+    "closeTitle": "Закрыть тикет {{number}}",
+    "closeTextStaff": "Тот, кто его открыл, и добавленные участники перестанут его видеть. Команда сможет открыть его снова или удалить.",
+    "closeTextOwn": "Вы перестанете видеть этот канал. Если понадобится что-то ещё, откройте новый тикет.",
+    "deleteTitle": "Удалить тикет {{number}}",
+    "deleteText": "Канал удаляется вместе со всеми сообщениями. Это нельзя отменить.",
+    "deleteLine": "Удалить уведомление",
+    "failed": "Не получилось. Попробуйте ещё раз.",
+    "people": {
+      "title": "Участники тикета {{number}}",
+      "description": "Добавленные участники увидят тикет и смогут в нём писать, как и тот, кто его открыл.",
+      "added": "Добавлены",
+      "noneAdded": "Пока никого не добавили.",
+      "remove": "Убрать: {{name}}",
+      "search": "Найдите участника сервера",
+      "noResults": "На сервере нет никого с таким именем.",
+      "add": "Добавить: {{name}}",
+      "canSee": "Уже видит"
+    },
+    "transfer": {
+      "title": "Передать тикет {{number}}",
+      "description": "Выберите участника команды: теперь тикетом займётся он, и ему придёт уведомление.",
+      "search": "Найдите участника команды",
+      "noResults": "В команде нет никого с таким именем.",
+      "nobody": "В команде больше некому его передать.",
+      "to": "Передать: {{name}}",
+      "reasons": {
+        "alreadyHandling": "Этот участник уже занимается тикетом.",
+        "isYou": "Чтобы взять тикет себе, нажмите «Взять».",
+        "notInServer": "Этого участника больше нет на сервере.",
+        "notInTeam": "Этот участник не входит в команду этого тикета.",
+        "timedOut": "Этот участник в тайм-ауте и сейчас не может заниматься тикетом."
+      }
+    }
+  },
+  "webhook": {
+    "label": "Вебхук",
+    "explanation": "Опубликовано сервисом через вебхук, а не человеком."
+  },
+  "richEmbeds": {
+    "label": "Встроенное содержимое"
+  },
+  "threads": {
+    "create": "Создать ветку",
+    "open": "Открыть ветку",
+    "locked": "Заблокирована",
+    "chip": {
+      "open": "Открыть ветку",
+      "replies_one": "{{count, number}} ответ",
+      "replies_few": "{{count, number}} ответа",
+      "replies_many": "{{count, number}} ответов",
+      "replies_other": "{{count, number}} ответа",
+      "last": "Последний ответ {{time}}"
+    },
+    "notice": {
+      "yours": "Вы открыли ветку: <thread>{{thread}}</thread>",
+      "fromOther": "<author>{{name}}</author> открывает ветку: <thread>{{thread}}</thread>",
+      "someone": "Кто-то",
+      "delete": "Удалить уведомление"
+    },
+    "dialog": {
+      "titleFromMessage": "Создать ветку",
+      "titleStandalone": "Новая ветка",
+      "description": "Её может читать и отслеживать любой, кто видит #{{channel}}.",
+      "name": "Название ветки",
+      "namePlaceholder": "О чём она?",
+      "firstMessage": "Первое сообщение",
+      "firstMessageHint": "Необязательно. Его можно написать и в самой ветке.",
+      "create": "Создать ветку",
+      "failed": "Не удалось создать ветку. Попробуйте ещё раз."
+    },
+    "list": {
+      "title": "Ветки",
+      "active": "Активные",
+      "inactive": "Неактивные",
+      "new": "Новая ветка",
+      "loadError": "Не удалось загрузить ветки. Закройте список и попробуйте ещё раз.",
+      "emptyActive": "Активных веток нет. Начните ветку из сообщения или кнопкой «Новая ветка».",
+      "emptyInactive": "Ветки без сообщений за 7 дней ждут здесь, пока кто-нибудь не напишет.",
+      "more": "Показать ещё",
+      "following": "Отслеживается"
+    },
+    "panel": {
+      "label": "Ветка {{name}}",
+      "back": "Назад к каналу",
+      "close": "Закрыть ветку",
+      "more": "Параметры ветки",
+      "follow": "Отслеживать",
+      "unfollow": "Не отслеживать",
+      "rename": "Переименовать ветку",
+      "lock": "Заблокировать ветку",
+      "unlock": "Разблокировать ветку",
+      "delete": "Удалить ветку",
+      "copyId": "Копировать ID ветки",
+      "deleteTitle": "Удалить «{{name}}»?",
+      "deleteText": "Её ответы удаляются для всех. Сообщение, с которого она началась, остаётся в канале.",
+      "beginning": "Здесь начинается ветка.",
+      "originalDeleted": "Исходное сообщение удалено",
+      "placeholder": "Написать в {{name}}",
+      "renamed": "Ветка переименована",
+      "lockedDone": "Ветка заблокирована",
+      "unlocked": "Ветка разблокирована",
+      "deleted": "Ветка удалена",
+      "failed": "Не получилось. Попробуйте ещё раз."
+    },
+    "sidebar": {
+      "label": "Ветка {{name}}",
+      "unread": "Не прочитано",
+      "mentions_one": "{{count, number}} упоминание",
+      "mentions_few": "{{count, number}} упоминания",
+      "mentions_many": "{{count, number}} упоминаний",
+      "mentions_other": "{{count, number}} упоминания"
+    },
+    "search": {
+      "inThread": "ветка {{thread}}"
+    }
+  },
+  "commands": {
+    "picker": {
+      "label": "Команды",
+      "empty": "Здесь пока нет команд. Они появляются вместе с ботами, добавленными на сервер.",
+      "nothing": "Нет команд по запросу «{{query}}».",
+      "failed": "Не удалось загрузить команды. Проверьте подключение и введите / ещё раз.",
+      "needsFile": "Нужен файл, а команды пока не могут отправлять файлы.",
+      "keys": {
+        "choose": "выбрать",
+        "use": "использовать",
+        "enterKey": "Enter"
+      }
+    },
+    "editor": {
+      "label": "Команда /{{command}}",
+      "remove": "Убрать команду",
+      "add": "Добавить {{name}}",
+      "removeOption": "Убрать {{name}}",
+      "required": "Обязательно",
+      "optional": "Необязательно",
+      "fieldRequired": "{{name}} (обязательно)",
+      "fieldOptional": "{{name}} (необязательно)",
+      "yes": "Да",
+      "no": "Нет",
+      "searching": "Ищем подсказки…",
+      "noSuggestions": "Подсказок нет. Можно ввести своё.",
+      "nothing": "Ничего по запросу «{{query}}».",
+      "nothingHere": "Здесь нечего выбрать.",
+      "suggestions": "Варианты для {{name}}",
+      "keys": {
+        "tab": "Tab",
+        "next": "следующий параметр",
+        "enterKey": "Enter",
+        "send": "отправить"
+      }
+    },
+    "hint": {
+      "text": "Текст",
+      "textMax_one": "Текст, не больше {{count, number}} символа",
+      "textMax_few": "Текст, не больше {{count, number}} символов",
+      "textMax_many": "Текст, не больше {{count, number}} символов",
+      "textMax_other": "Текст, не больше {{count, number}} символа",
+      "textMin_one": "Текст, не меньше {{count, number}} символа",
+      "textMin_few": "Текст, не меньше {{count, number}} символов",
+      "textMin_many": "Текст, не меньше {{count, number}} символов",
+      "textMin_other": "Текст, не меньше {{count, number}} символа",
+      "textRange": "Текст, от {{min}} до {{max}} символов",
+      "integer": "Целое число",
+      "integerRange": "Целое число от {{min}} до {{max}}",
+      "integerMin": "Целое число, не меньше {{min}}",
+      "integerMax": "Целое число, не больше {{max}}",
+      "number": "Число",
+      "numberRange": "Число от {{min}} до {{max}}",
+      "numberMin": "Число, не меньше {{min}}",
+      "numberMax": "Число, не больше {{max}}",
+      "boolean": "Да или нет",
+      "user": "Пользователь",
+      "channel": "Канал",
+      "role": "Роль",
+      "mentionable": "Пользователь или роль",
+      "choice": "Вариант из списка"
+    },
+    "problem": {
+      "missing": "Не указан параметр «{{name}}».",
+      "integer": "Значение «{{name}}» должно быть целым числом.",
+      "number": "Значение «{{name}}» должно быть числом.",
+      "range": "Значение «{{name}}» должно быть от {{min}} до {{max}}.",
+      "min": "Значение «{{name}}» должно быть не меньше {{min}}.",
+      "max": "Значение «{{name}}» должно быть не больше {{max}}.",
+      "tooShort_one": "В «{{name}}» нужно не меньше {{count, number}} символа.",
+      "tooShort_few": "В «{{name}}» нужно не меньше {{count, number}} символов.",
+      "tooShort_many": "В «{{name}}» нужно не меньше {{count, number}} символов.",
+      "tooShort_other": "В «{{name}}» нужно не меньше {{count, number}} символа.",
+      "tooLong_one": "В «{{name}}» можно не больше {{count, number}} символа.",
+      "tooLong_few": "В «{{name}}» можно не больше {{count, number}} символов.",
+      "tooLong_many": "В «{{name}}» можно не больше {{count, number}} символов.",
+      "tooLong_other": "В «{{name}}» можно не больше {{count, number}} символа.",
+      "pick": "Выберите «{{name}}» из списка.",
+      "unknownReference": "То, что указано в «{{name}}», здесь больше недоступно. Выберите заново.",
+      "other": "Проверьте «{{name}}».",
+      "command": "Эту команду нельзя использовать так. Выберите её заново."
+    },
+    "row": {
+      "sending": "Отправляем /{{command}}…",
+      "thinking": "{{name}} думает…",
+      "failed": "Приложение не ответило.",
+      "dismiss": "Скрыть",
+      "sendingContextMenu": "Отправляем «{{command}}»…"
+    },
+    "ephemeral": {
+      "onlyYou": "Это видите только вы.",
+      "dismiss": "Скрыть",
+      "dismissLabel": "Скрыть это сообщение"
+    },
+    "used": {
+      "slash": "<user>{{name}}</user> использует <command>/{{command}}</command>",
+      "contextMenu": "<user>{{name}}</user> использует <command>«{{command}}»</command>"
+    },
+    "apps": {
+      "failed": "Не удалось использовать «{{name}}». Попробуйте ещё раз."
+    }
+  },
+  "components": {
+    "preview": "Открыть сообщение",
+    "viewImage": "Открыть изображение",
+    "spoiler": "Спойлер",
+    "failed": "Не удалось отправить это приложению. Попробуйте ещё раз.",
+    "select": {
+      "placeholder": "Сделайте выбор",
+      "search": "Поиск"
+    }
+  },
+  "modals": {
+    "submit": "Отправить",
+    "cancel": "Отмена",
+    "sending": "Отправка…",
+    "optional": "Необязательно",
+    "gone": "Эта форма больше не открыта: время вышло или она уже отправлена. Используй команду или кнопку ещё раз.",
+    "failed": "Не удалось отправить форму. Попробуй ещё раз.",
+    "problem": {
+      "requiredText": "Заполни это поле.",
+      "requiredSelect": "Выбери вариант.",
+      "tooShort_one": "Напиши хотя бы {{count}} символ.",
+      "tooShort_few": "Напиши хотя бы {{count}} символа.",
+      "tooShort_many": "Напиши хотя бы {{count}} символов.",
+      "tooShort_other": "Напиши хотя бы {{count}} символа.",
+      "tooLong_one": "Не больше {{count}} символа.",
+      "tooLong_few": "Не больше {{count}} символов.",
+      "tooLong_many": "Не больше {{count}} символов.",
+      "tooLong_other": "Не больше {{count}} символа.",
+      "tooFew_one": "Выбери хотя бы {{count}}.",
+      "tooFew_few": "Выбери хотя бы {{count}}.",
+      "tooFew_many": "Выбери хотя бы {{count}}.",
+      "tooFew_other": "Выбери хотя бы {{count}}.",
+      "tooMany_one": "Выбери не больше {{count}}.",
+      "tooMany_few": "Выбери не больше {{count}}.",
+      "tooMany_many": "Выбери не больше {{count}}.",
+      "tooMany_other": "Выбери не больше {{count}}.",
+      "unavailable": "Что-то из выбранного здесь больше недоступно. Выбери другое.",
+      "invalid": "Приложение не принимает это поле. Проверь его.",
+      "requiredFiles": "Загрузи файл.",
+      "fileType": "Приложение не принимает файлы этого типа.",
+      "fileTooLarge": "Один из файлов больше, чем здесь позволяет твой план.",
+      "unknownFile": "Один из файлов больше недоступен. Убери его и загрузи снова.",
+      "tooFewFiles_one": "Загрузи хотя бы {{count}} файл.",
+      "tooFewFiles_few": "Загрузи хотя бы {{count}} файла.",
+      "tooFewFiles_many": "Загрузи хотя бы {{count}} файлов.",
+      "tooFewFiles_other": "Загрузи хотя бы {{count}} файла.",
+      "tooManyFiles_one": "Не больше {{count}} файла.",
+      "tooManyFiles_few": "Не больше {{count}} файлов.",
+      "tooManyFiles_many": "Не больше {{count}} файлов.",
+      "tooManyFiles_other": "Не больше {{count}} файла."
+    },
+    "files": {
+      "chooseOne": "Выбери файл",
+      "chooseMany": "Выбери файлы",
+      "dropOne": "или перетащи его сюда",
+      "dropMany": "или перетащи их сюда",
+      "only": "только {{types}}",
+      "group": {
+        "image": "изображения",
+        "video": "видео",
+        "audio": "аудио"
+      },
+      "uploading": "Загрузка…",
+      "waiting": "Загрузка файлов…",
+      "limit_one": "До {{count}} файла",
+      "limit_few": "До {{count}} файлов",
+      "limit_many": "До {{count}} файлов",
+      "limit_other": "До {{count}} файла"
+    }
+  }
+}

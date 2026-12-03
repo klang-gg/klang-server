@@ -1,0 +1,67 @@
+{
+  "inbox": {
+    "title": "Boîte de réception",
+    "open": "Boîte de réception ({{shortcut}})",
+    "new_one": "{{count}} nouvelle notification",
+    "new_many": "{{count, number}} de nouvelles notifications",
+    "new_other": "{{count, number}} nouvelles notifications",
+    "tabs": {
+      "notifications": "Notifications",
+      "saved": "Enregistrés"
+    }
+  },
+  "panel": {
+    "markAllRead": "Tout marquer comme lu",
+    "settings": "Paramètres de notification",
+    "emptyTitle": "Rien pour l’instant",
+    "emptyText": "Quand on vous mentionne, vous répond ou vous ajoute, vous le verrez ici.",
+    "showMore": "Voir plus"
+  },
+  "row": {
+    "someone": "Quelqu’un",
+    "now": "à l’instant",
+    "new": "Nouveau",
+    "mentionInServer": "<strong>{{name}}</strong> vous a mentionné <place>dans {{channel}} · {{server}}</place>",
+    "mentionInDm": "<strong>{{name}}</strong> vous a mentionné <place>dans un message privé</place>",
+    "replyInServer": "<strong>{{name}}</strong> a répondu à votre message <place>dans {{channel}} · {{server}}</place>",
+    "replyInDm": "<strong>{{name}}</strong> a répondu à votre message <place>dans un message privé</place>",
+    "request": "<strong>{{name}}</strong> vous a envoyé une demande d’ami",
+    "requestAccepted": "<strong>{{name}}</strong> a accepté votre demande d’ami",
+    "decline": "Refuser",
+    "staffNotice": "Message de l’équipe",
+    "appealAccepted": "Nous avons examiné votre appel et l’avons accepté.",
+    "appealUpheld": "Nous avons examiné votre appel et la décision est maintenue.",
+    "reportActioned": "Nous avons examiné votre signalement et avons pris des mesures. Merci de nous avoir prévenus.",
+    "reportNoViolation": "Nous avons examiné votre signalement : le contenu n’enfreint pas les règles. Merci quand même de nous avoir prévenus.",
+    "betaApproved": "Vous faites partie de la bêta des bots",
+    "betaApprovedText": "Vous pouvez maintenant créer votre première application.",
+    "betaRejected": "Votre demande pour la bêta des bots n’a pas été acceptée",
+    "tokenLeaked": "Le token de « {{application}} » a été trouvé en public",
+    "tokenLeakedText": "Nous l’avons révoqué et votre bot a été déconnecté. Réinitialisez-le pour en avoir un nouveau.",
+    "verificationApproved": "{{name}} est vérifié",
+    "verificationApprovedText": "Il peut maintenant rejoindre plus de serveurs, et une coche s’affiche à côté de son étiquette Bot.",
+    "verificationRejected": "Nous n’avons pas pu vérifier {{name}}",
+    "intentsOff": "{{name}} est sur plus de 100 serveurs",
+    "intentsOffText_one": "{{intents}} est désactivé jusqu’à ce que l’équipe Klang le vérifie. Demandez la vérification dans Vérification.",
+    "intentsOffText_many": "{{intents}} sont désactivés jusqu’à ce que l’équipe Klang les vérifie. Demandez la vérification dans Vérification.",
+    "intentsOffText_other": "{{intents}} sont désactivés jusqu’à ce que l’équipe Klang les vérifie. Demandez la vérification dans Vérification.",
+    "intentsReviewApproved": "Les intents de {{name}} sont vérifiés",
+    "intentsReviewApprovedText": "Ils fonctionnent sur tous ses serveurs.",
+    "intentsReviewRejected": "Nous n’avons pas pu approuver les intents de {{name}}"
+  },
+  "system": {
+    "titleInServer": "{{author}} dans {{channel}} · {{server}}",
+    "someone": "Quelqu’un",
+    "request": "Veut devenir ton ami.",
+    "file": "A envoyé un fichier.",
+    "someoneMention": "@quelqu’un",
+    "roleMention": "@rôle",
+    "channel": "#salon",
+    "hiddenMessage": "Nouveau message"
+  },
+  "invite": {
+    "text": "On t’a écrit pendant que Klang était en arrière-plan. Active les notifications du navigateur pour ne rien manquer.",
+    "enable": "Activer les notifications",
+    "notNow": "Plus tard"
+  }
+}

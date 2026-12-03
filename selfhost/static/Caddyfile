@@ -1,0 +1,19 @@
+# The web or the panel, as static files (apps/web/Dockerfile, apps/admin/Dockerfile), behind
+# the kit's Caddy. Plain HTTP inside the network; the front Caddy does TLS and compression.
+{
+	admin off
+	auto_https off
+	persist_config off
+}
+
+:8080 {
+	root * /srv
+	# The security headers the build wrote for this deployment (render-config.sh).
+	import /run/klang/headers.caddy
+	# index.html carries the runtime config: always asked again. What's in assets/ carries
+	# its hash in the name and never changes (its header comes with the others).
+	@entry path / /index.html
+	header @entry Cache-Control "no-cache"
+	try_files {path} /index.html
+	file_server
+}

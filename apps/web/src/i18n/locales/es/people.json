@@ -1,0 +1,319 @@
+{
+  "friends": {
+    "title": "Amigos",
+    "tabs": {
+      "whatToShow": "Qué ver",
+      "everyone": "Todos",
+      "requests": "Solicitudes",
+      "newGroup": "Nuevo grupo",
+      "blocked": "Bloqueados",
+      "addFriend": "Añadir amigo"
+    },
+    "allFriends": "Todos tus amigos",
+    "messageTo": "Escribir a {{name}}",
+    "empty": {
+      "title": "Todavía no hablas con nadie",
+      "text": "Pide su nombre de usuario a quien quieras y mándale una solicitud."
+    },
+    "requests": {
+      "emptyTitle": "No hay nada pendiente",
+      "emptyText": "Aquí aparecen las solicitudes que te llegan y las que has mandado.",
+      "incoming": "Te han añadido",
+      "outgoing": "Esperando respuesta",
+      "pending": "Pendiente",
+      "acceptUser": "Aceptar a {{name}}",
+      "declineUser": "Rechazar a {{name}}"
+    },
+    "groupWithoutFriends": {
+      "title": "Para un grupo hacen falta amigos",
+      "text": "Añade al menos a una persona y podréis juntaros en un grupo."
+    },
+    "blocked": {
+      "emptyTitle": "No has bloqueado a nadie",
+      "emptyText": "Desde el perfil de alguien puedes bloquearle: no podrá escribirte ni mandarte solicitudes, y no se le avisa.",
+      "unblock": "Desbloquear"
+    }
+  },
+  "add": {
+    "title": "Añadir a un amigo",
+    "explanation": "Escribe su nombre de usuario tal cual, sin espacios. Le llegará tu solicitud al momento.",
+    "label": "Nombre de usuario",
+    "placeholder": "nombre.de.usuario",
+    "send": "Enviar solicitud",
+    "sending": "Enviando",
+    "sent": "Solicitud enviada a {{username}}",
+    "error": "No se ha podido enviar la solicitud. Inténtalo otra vez."
+  },
+  "newGroup": {
+    "title": "Nuevo grupo",
+    "explanation": "Elige a quién quieres juntar. Podrás añadir a más gente después.",
+    "whoIsIn": "Quién entra",
+    "selected_one": "{{count}} elegido",
+    "selected_many": "{{count}} elegidos",
+    "selected_other": "{{count}} elegidos",
+    "name": "Nombre del grupo",
+    "optionalName": "Nombre del grupo (opcional)",
+    "nameRequired": "Con una sola persona hace falta un nombre; si no, es un mensaje directo.",
+    "create": "Crear grupo",
+    "creating": "Creando",
+    "startOver": "Empezar de cero",
+    "error": "No se ha podido crear el grupo."
+  },
+  "list": {
+    "title": "Mensajes",
+    "conversations": "Conversaciones",
+    "friends": "Amigos",
+    "upgradeToPlus": "Mejorar a Plus",
+    "yourPro": "Tu Pro",
+    "yourPlus": "Tu Plus",
+    "directMessages": "Mensajes directos",
+    "pinned": "Fijadas",
+    "pinnedOne": "Fijada",
+    "empty": "Aquí aparecerán tus conversaciones en cuanto empieces una.",
+    "people_one": "{{count}} persona",
+    "people_many": "{{count, number}} de personas",
+    "people_other": "{{count}} personas",
+    "unread": "Sin leer"
+  },
+  "rail": {
+    "servers": "Servidores",
+    "directMessages": "Mensajes directos",
+    "addServer": "Añadir un servidor",
+    "download": "Descargar la app",
+    "mentions_one": "{{count}} mención",
+    "mentions_many": "{{count, number}} de menciones",
+    "mentions_other": "{{count, number}} menciones",
+    "unreadMessages_one": "{{count}} mensaje sin leer",
+    "unreadMessages_many": "{{count, number}} de mensajes sin leer",
+    "unreadMessages_other": "{{count, number}} mensajes sin leer",
+    "online_one": "{{count}} en línea",
+    "online_many": "{{count, number}} en línea",
+    "online_other": "{{count, number}} en línea",
+    "members_one": "{{count}} miembro",
+    "members_many": "{{count, number}} de miembros",
+    "members_other": "{{count, number}} miembros"
+  },
+  "card": {
+    "yourStatusAndProfile": "Tu estado y tu perfil",
+    "status": {
+      "online": "En línea",
+      "idle": "Ausente",
+      "dnd": "No molestar",
+      "invisible": "Invisible"
+    },
+    "explanation": {
+      "dnd": "Sin notificaciones ni tono de llamada.",
+      "invisible": "Los demás te ven desconectado."
+    },
+    "editProfile": "Editar tu perfil",
+    "editServerProfile": "Editar perfil del servidor",
+    "settings": "Ajustes",
+    "setCustomStatus": "Poner un estado personalizado",
+    "editCustomStatus": "Editar el estado personalizado",
+    "clearCustomStatus": "Quitar el estado personalizado"
+  },
+  "profile": {
+    "subscriber": "Suscriptor de Klang",
+    "rolesIn": "Roles en {{server}}",
+    "moreOptions": "Más opciones",
+    "block": "Bloquear",
+    "unblock": "Desbloquear",
+    "report": "Reportar",
+    "avatarOf": "Avatar de {{name}}",
+    "memberSinceDate": "Miembro desde el {{date}}",
+    "friendsSinceDate": "Amigos desde el {{date}}",
+    "note": "Nota",
+    "noteHelp": "Haz clic para añadir una nota",
+    "notePrivate": "Solo la ves tú.",
+    "noteSaveFailed": "No se ha podido guardar la nota. Inténtalo otra vez.",
+    "noteCharactersLeft_one": "Queda {{count}} carácter.",
+    "noteCharactersLeft_many": "Quedan {{count, number}} de caracteres.",
+    "noteCharactersLeft_other": "Quedan {{count, number}} caracteres.",
+    "sendMessage": "Enviar un mensaje",
+    "tabs": {
+      "activity": "Actividad",
+      "friends_one": "{{count}} amigo en común",
+      "friends_many": "{{count, number}} de amigos en común",
+      "friends_other": "{{count, number}} amigos en común",
+      "servers_one": "{{count}} servidor en común",
+      "servers_many": "{{count, number}} de servidores en común",
+      "servers_other": "{{count, number}} servidores en común"
+    },
+    "noActivity": "No está jugando a nada ni ha jugado últimamente.",
+    "noActivityOwn": "Cuando juegues a algo, saldrá aquí.",
+    "noMutualFriends": "No tenéis amigos en común.",
+    "noMutualServers": "No compartís ningún servidor.",
+    "links": "Enlaces"
+  },
+  "dmProfilePanel": {
+    "profileOf": "Perfil de {{name}}",
+    "mutualError": "No se ha podido ver lo que tenéis en común.",
+    "mutualServers": "Servidores en común",
+    "mutualFriends": "Amigos en común",
+    "viewFullProfile": "Ver perfil completo"
+  },
+  "friendship": {
+    "add": "Añadir amigo",
+    "sent": "Solicitud enviada",
+    "cancel": "Cancelar solicitud",
+    "sentYouRequest": "{{name}} te ha enviado una solicitud",
+    "accept": "Aceptar",
+    "dmClosed": {
+      "blocked": "No puedes escribir a {{name}}.",
+      "friendsOnly": "{{name}} solo acepta mensajes directos de sus amigos. Mándale una solicitud de amistad para escribirle.",
+      "friendsOnlyPending": "{{name}} solo acepta mensajes directos de sus amigos. Podréis hablar cuando acepte tu solicitud.",
+      "mutualServer": "{{name}} solo acepta mensajes directos de sus amigos y de gente con la que comparte servidor. Mándale una solicitud de amistad para escribirle.",
+      "mutualServerPending": "{{name}} solo acepta mensajes directos de sus amigos y de gente con la que comparte servidor. Podréis hablar cuando acepte tu solicitud.",
+      "alreadyFriends": "Ya sois amigos: vuelve a enviarlo."
+    }
+  },
+  "connection": {
+    "connecting": "Conectando",
+    "recovering": "Recuperando la conexión",
+    "retrying": "Sin conexión. Reintentando",
+    "offline": "Sin conexión"
+  },
+  "desktop": {
+    "screenShare": "Compartir pantalla",
+    "withAudio": "Compartir también el sonido",
+    "share": "Compartir",
+    "macPermission": "Para compartir la pantalla, macOS tiene que dar permiso a Klang para grabarla. Sin él se ven en negro. Después de darlo, cierra y vuelve a abrir la app.",
+    "openSystemSettings": "Abrir Preferencias del Sistema",
+    "whatToShare": "Qué compartir",
+    "screens": "Pantallas",
+    "windows": "Ventanas",
+    "nothingToShare": "No hay nada que compartir aquí.",
+    "update": "Actualizar",
+    "updateReady": "La versión {{version}} está lista. Reinicia Klang para instalarla.",
+    "restart": "Reiniciar y actualizar",
+    "startup": "Abrir Klang al iniciar el ordenador",
+    "startupExplanation": "Arranca escondida en la bandeja, para que te lleguen los mensajes.",
+    "closeWindow": "Cerrar la ventana",
+    "closeWindowExplanation": "La esconde en la bandeja y sigues conectado. Para salir del todo, «Salir de Klang» en el icono de la bandeja.",
+    "notifications": "Notificaciones",
+    "notificationsExplanation": "Qué te avisa el sistema, de quién y si una llamada trae Klang al frente.",
+    "configureNotifications": "Configurar",
+    "version": "Versión {{version}} · se actualiza sola.",
+    "updates": "Actualizaciones",
+    "checkForUpdates": "Buscar actualizaciones",
+    "checkingForUpdates": "Buscando actualizaciones…",
+    "upToDate": "Versión {{version}} · estás al día.",
+    "checkFailed": "No se ha podido comprobar. Mira la conexión e inténtalo de nuevo.",
+    "downloading": "Descargando la versión {{version}} · {{percent}} %",
+    "ready": "La versión {{version}} está lista.",
+    "pinnedAMessage": "Ha fijado un mensaje."
+  },
+  "modifiedClient": {
+    "text": "Esta copia de Klang está modificada. Descarga la app oficial en klang.gg para tenerla segura y al día.",
+    "download": "Descargar Klang",
+    "close": "Cerrar"
+  },
+  "forcedUpdate": {
+    "title": "Klang necesita actualizarse",
+    "explanation": "Esta versión de la app es demasiado antigua para seguir funcionando. Tu cuenta y tus ajustes se quedan como están.",
+    "checking": "Buscando la versión nueva…",
+    "downloading": "Descargando la versión {{version}}",
+    "percent": "{{percent}} %",
+    "progress": "Descarga de la versión nueva",
+    "manual": "No se ha podido actualizar sola. Descarga la app otra vez e instálala encima.",
+    "versions": "Tienes la versión {{current}} y hace falta la {{minimum}} o una posterior."
+  },
+  "confirm": {
+    "typeToConfirm": "Escribe <strong>{{text}}</strong> para confirmar"
+  },
+  "crop": {
+    "framing": "Encuadre de la imagen. Arrastra o usa las flechas para moverla, y + y − para acercarla.",
+    "zoomOut": "Alejar",
+    "zoomIn": "Acercar",
+    "zoomInMore": "Acercar más",
+    "cropping": "Recortando",
+    "apply": "Aplicar",
+    "failed": "No se ha podido recortar la imagen.",
+    "cannotOpen": "Esa imagen no se puede abrir. Prueba con un PNG, un JPEG o un WebP."
+  },
+  "image": {
+    "invalid": "Esa imagen no vale. Usa un PNG, un JPEG o un WebP.",
+    "uploadFailed": "No se ha podido subir la imagen. Inténtalo otra vez.",
+    "bannerTooBig": "El banner no puede pasar de {{size}}.",
+    "tooBig": "Esta imagen no puede pesar más de {{size}}."
+  },
+  "activeNow": {
+    "title": "Activo ahora",
+    "list": "Lo que hacen tus amigos",
+    "empty": {
+      "title": "Ahora mismo está todo tranquilo",
+      "text": "Cuando un amigo se ponga a jugar o entre en una llamada, lo verás aquí.",
+      "noFriends": "Añade a tus amigos y aquí verás a qué juegan y dónde están hablando."
+    },
+    "game": {
+      "label": "{{name}}, jugando a {{game}}"
+    },
+    "call": {
+      "label": "Llamada en {{place}}",
+      "dmLabel": "Llamada con {{name}}",
+      "withYou": "Llamada contigo",
+      "group": "Llamada del grupo",
+      "whoIsIn_one": "{{count}} persona en la llamada",
+      "whoIsIn_many": "{{count, number}} personas en la llamada",
+      "whoIsIn_other": "{{count}} personas en la llamada",
+      "more_one": "Y {{count}} persona más",
+      "more_many": "Y {{count, number}} personas más",
+      "more_other": "Y {{count}} personas más",
+      "watchScreen": "Ver pantalla",
+      "watchScreenOf": "Ver la pantalla de {{name}}",
+      "live": "En directo",
+      "youAreIn": "Estás dentro",
+      "full": "Está lleno",
+      "noPermission": "No puedes entrar",
+      "join": "Unirse"
+    }
+  },
+  "streamer": {
+    "banner": "Modo streamer",
+    "byProgram": "{{program}} está abierto",
+    "disable": "Desactivar",
+    "enableMode": "Activar el modo streamer",
+    "disableMode": "Desactivar el modo streamer"
+  },
+  "bot": {
+    "label": "Bot",
+    "explanation": "Una cuenta automática que maneja una aplicación, no una persona.",
+    "about": "Sobre la aplicación",
+    "verified": "Verificado",
+    "verifiedExplanation": "Una cuenta automática que maneja una aplicación verificada por el equipo de Klang."
+  },
+  "customStatus": {
+    "title": "Poner un estado personalizado",
+    "editTitle": "Editar tu estado personalizado",
+    "label": "¿Qué estás haciendo?",
+    "placeholder": "De vacaciones",
+    "chooseEmoji": "Elegir un emoji",
+    "changeEmoji": "Cambiar el emoji",
+    "clear": "Borrar",
+    "clearAfter": "Quitarlo dentro de",
+    "remove": "Quitar el estado",
+    "expiry": {
+      "30m": "30 minutos",
+      "1h": "1 hora",
+      "4h": "4 horas",
+      "today": "Hoy",
+      "never": "No quitarlo"
+    }
+  },
+  "messageRequests": {
+    "title": "Solicitudes de mensaje",
+    "explanation": "Los primeros mensajes de quien no es tu amigo esperan aquí, sin avisarte. Acepta uno para pasarlo a tus mensajes. Nadie se entera de lo que eliges.",
+    "waiting": "Esperándote",
+    "emptyTitle": "No tienes solicitudes de mensaje",
+    "emptyText": "Cuando alguien que no es tu amigo te escribe por primera vez, la conversación espera aquí.",
+    "accept": "Aceptar",
+    "ignore": "Ignorar",
+    "block": "Bloquear",
+    "acceptUser": "Aceptar la solicitud de {{name}}",
+    "ignoreUser": "Ignorar la solicitud de {{name}}",
+    "blockUser": "Bloquear a {{name}}",
+    "barLabel": "Solicitud de mensaje",
+    "bar": "{{name}} no es tu amigo. Esta conversación es una solicitud de mensaje: no te avisará hasta que la aceptes o contestes.",
+    "failed": "No se ha podido actualizar la solicitud. Inténtalo otra vez."
+  }
+}

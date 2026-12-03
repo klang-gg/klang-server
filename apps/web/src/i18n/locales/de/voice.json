@@ -1,0 +1,237 @@
+{
+  "room": {
+    "activeFor": "Seit {{duration}} sind Leute hier",
+    "inChannel": "In {{channel}}"
+  },
+  "volume": {
+    "from": "Lautstärke von {{name}}",
+    "percentage": "{{value}} %",
+    "resetTo100": "Doppelklick setzt auf 100 % zurück"
+  },
+  "participant": {
+    "encrypting": "Wird verschlüsselt…: Der Schlüssel ist noch nicht angekommen",
+    "viewProfileAndOptions": "{{name}}: Profil ansehen (Rechtsklick für Optionen)",
+    "mutedForYou": "Für dich stummgeschaltet",
+    "deafenedByModerator": "Von einem Moderator taubgeschaltet",
+    "deafened": "Taubgeschaltet",
+    "mutedByModerator": "Von einem Moderator stummgeschaltet",
+    "muted": "Stummgeschaltet",
+    "viewProfile": "Profil ansehen",
+    "unmuteForMe": "Wieder hören",
+    "muteForMe": "Für mich stummschalten",
+    "watchScreenOf": "Bildschirm von {{name}} ansehen",
+    "live": "Live"
+  },
+  "moderation": {
+    "title": "Moderation",
+    "serverUnmute": "Server-Stummschaltung aufheben",
+    "mute": "Auf dem Server stummschalten",
+    "serverUndeafen": "Server-Taubschaltung aufheben",
+    "deafen": "Auf dem Server taubschalten",
+    "moveTo": "Verschieben nach",
+    "disconnect": "Vom Sprachkanal trennen",
+    "dragHint": "Du kannst Leute auch in einen anderen Sprachkanal ziehen."
+  },
+  "sidebar": {
+    "reload": "Neu laden",
+    "connection": {
+      "connecting": "Wird verbunden…",
+      "reconnecting": "Wiederverbinden…",
+      "connected": "Verbindung steht"
+    },
+    "dismiss": "Hinweis schließen",
+    "audioPaused": "Der Browser hat den Ton beim Neuladen pausiert.",
+    "enableAudio": "Ton einschalten",
+    "voiceChannel": "Sprachkanal",
+    "callWith": "Anruf mit {{name}}",
+    "logOut": "Sprachkanal verlassen"
+  },
+  "buttons": {
+    "mutedByModerator": "Ein Moderator hat dich stummgeschaltet",
+    "unmute": "Mikrofon einschalten",
+    "mute": "Mikrofon stummschalten",
+    "deafenedByModerator": "Ein Moderator hat dich taubgeschaltet",
+    "unmuteForMe": "Wieder hören",
+    "deafen": "Taubschalten",
+    "pushToTalkOn": "Push-to-Talk aktiv",
+    "noiseSuppression": {
+      "enabled": "Rauschunterdrückung an",
+      "off": "Rauschunterdrückung aus"
+    },
+    "cameraOff": "Kamera ausschalten",
+    "cameraOn": "Kamera einschalten",
+    "stopSharing": "Bildschirm nicht mehr teilen",
+    "screenShare": "Bildschirm teilen"
+  },
+  "quality": {
+    "title": "Qualität deines Bildschirms",
+    "inUse": "Aktiv",
+    "needsUpgrade": "Upgrade nötig",
+    "name": "{{height}}p mit {{fps}} fps"
+  },
+  "viewer": {
+    "enableAudio": "Ton des Bildschirms einschalten",
+    "mute": "Bildschirm stummschalten",
+    "volume": "Lautstärke des Bildschirms",
+    "screenOf": "Bildschirm von {{name}}",
+    "live": "Live",
+    "expand": "Vergrößern",
+    "minimize": "Minimieren",
+    "openChat": "Chat öffnen",
+    "closeChat": "Chat schließen",
+    "chatFullView": "Chat im Vollbild öffnen",
+    "chatOf": "Chat von {{name}}",
+    "chatWidth": "Chatbreite ändern",
+    "backToPage": "Zurück zur Seite",
+    "pictureInPicture": "Bild-in-Bild",
+    "exitFullScreen": "Vollbild beenden",
+    "fullScreen": "Vollbild",
+    "close": "Bildschirm schließen",
+    "connecting": "Verbindung zum Bildschirm wird hergestellt…"
+  },
+  "call": {
+    "join": "Anruf beitreten",
+    "call": "Anrufen",
+    "joinWithVideo": "Mit Video beitreten",
+    "videoCall": "Videoanruf"
+  },
+  "chip": {
+    "encrypting": "Wird verschlüsselt…",
+    "you": "{{name}} (du)",
+    "screenOf": "Bildschirm von {{name}}",
+    "calling": "{{name}}, es klingelt",
+    "nameCalling": "{{name}} · klingelt…",
+    "sharing": "{{name}} teilt den Bildschirm",
+    "watchScreen": "Bildschirm ansehen",
+    "loading": "Bildschirm wird geladen…",
+    "expand": "Vergrößern",
+    "expandLabel": "Vergrößern: {{label}}"
+  },
+  "panel": {
+    "title": "Anruf",
+    "showEveryone": "Alle anzeigen",
+    "exitFullScreen": "Vollbild beenden",
+    "fullScreen": "Vollbild",
+    "callAgain": "Erneut anrufen",
+    "hangUp": "Auflegen",
+    "join": "Beitreten",
+    "withVideo": "Mit Video",
+    "resize": "Höhe des Anrufs ändern"
+  },
+  "incoming": {
+    "someone": "Jemand",
+    "callFrom": "Anruf von {{name}}",
+    "callingGroup": "{{name}} ruft die Gruppe an",
+    "callingYou": "Ruft dich an",
+    "decline": "Ablehnen",
+    "acceptWithVideo": "Mit Video annehmen",
+    "accept": "Annehmen"
+  },
+  "row": {
+    "someone": "Jemand",
+    "ongoing": "<who>{{name}}</who> hat einen Anruf gestartet.",
+    "noAnswer": "Du hast angerufen, aber niemand hat abgenommen.",
+    "missed": "Verpasster Anruf von <who>{{name}}</who>.",
+    "ended": "<who>{{name}}</who> hat einen Anruf gestartet, der {{duration}} gedauert hat.",
+    "join": "Beitreten"
+  },
+  "duration": {
+    "fewSeconds": "ein paar Sekunden",
+    "minutes_one": "{{count}} Minute",
+    "minutes_other": "{{count, number}} Minuten",
+    "hours_one": "{{count}} Stunde",
+    "hours_other": "{{count, number}} Stunden"
+  },
+  "notices": {
+    "browserWithoutEncryption": "Anrufe in Klang sind Ende-zu-Ende-verschlüsselt, und dieser Browser kann das nicht. Aktualisiere ihn oder nutze die Desktop-App, um beizutreten.",
+    "micSwitchFailed": "Das Mikrofon konnte nicht gewechselt werden.",
+    "listenOnly": "Kein Zugriff auf das Mikrofon: Du bist drin, kannst aber nur zuhören.",
+    "disconnected": "Du wurdest vom Sprachkanal getrennt.",
+    "connectFailed": "Keine Verbindung zum Sprachkanal möglich. Versuch es noch mal.",
+    "connectionLost": "Die Sprachverbindung ist abgebrochen.",
+    "fromAnotherWindow": "Du bist in einem anderen Fenster einem Sprachkanal beigetreten.",
+    "qualityUnchanged": "Die Bildschirmqualität konnte nicht geändert werden. Es bleibt bei der bisherigen.",
+    "noSystemAudio": "Dein Browser konnte den Systemton nicht aufnehmen ({{error}}). Der Bildschirm wird ohne Ton geteilt.",
+    "noSystemAudioHandsFree": "Dein Browser konnte den Systemton nicht aufnehmen ({{error}}). Der Bildschirm wird ohne Ton geteilt. Das liegt daran, dass du das Mikrofon von Bluetooth-Kopfhörern nutzt: Windows schaltet sie in den Freisprechmodus. Wähl unter Einstellungen › Audio ein anderes Mikrofon, dann kannst du den Ton teilen (und hörst besser).",
+    "captureFailed": "Der Bildschirm konnte nicht aufgenommen werden ({{error}}).",
+    "shareFailed": "Der Bildschirm konnte nicht geteilt werden ({{error}}).",
+    "sharedWithoutAudio": "Der Bildschirm wird geteilt, aber ohne Ton ({{error}}).",
+    "cameraNoPermission": "Der Browser erlaubt die Kamera nicht. Prüf die Berechtigungen der Website.",
+    "cameraFailed": "Die Kamera konnte nicht eingeschaltet werden.",
+    "screenLimit_one": "In diesem Kanal wird schon {{count}} Bildschirm geteilt, das Maximum im Plan des Servers.",
+    "screenLimit_other": "In diesem Kanal werden schon {{count, number}} Bildschirme geteilt, das Maximum im Plan des Servers.",
+    "cannotJoinThatChannel": "Diese Person darf diesem Kanal nicht beitreten.",
+    "noPermissionFromInvite": "Du bist auf {{server}}, darfst diesem Sprachkanal aber nicht beitreten.",
+    "screenAbovePlan": "Dein Bildschirm wird in höherer Qualität geteilt, als dein Plan erlaubt ({{quality}}). Wenn das so bleibt, wird die Übertragung in weniger als einer Minute beendet.",
+    "screenStopped": "Deine Bildschirmübertragung wurde beendet, weil sie über dem lag, was dein Plan erlaubt ({{quality}}). In ein paar Minuten kannst du wieder teilen.",
+    "cameraAbovePlan": "Deine Kamera wird in höherer Qualität gesendet, als dein Plan erlaubt ({{quality}}). Wenn das so bleibt, wird sie in weniger als einer Minute ausgeschaltet.",
+    "cameraStopped": "Deine Kamera wurde ausgeschaltet, weil sie über dem lag, was dein Plan erlaubt ({{quality}}). Um {{time}} kannst du sie wieder einschalten.",
+    "cameraSuspended": "Du kannst deine Kamera noch nicht einschalten: Sie wurde ausgeschaltet, weil sie über dem lag, was dein Plan erlaubt. Um {{time}} kannst du sie wieder einschalten."
+  },
+  "network": {
+    "ms": "{{value, number}} ms",
+    "label": "Sprachverbindung",
+    "labelWithPing": "Sprachverbindung: {{value, number}} ms, {{quality}}",
+    "title": "Sprachverbindung",
+    "server": "Server",
+    "serverInRegion": "{{server}} ({{region}})",
+    "media": "Durchschnittlicher Ping",
+    "last": "Letzter Ping",
+    "missed": "Ausgehender Paketverlust",
+    "percentage": "{{value}} %",
+    "noData": "Wird gemessen …",
+    "notice": "Wenn deine Stimme roboterhaft oder abgehackt klingt, gehen vielleicht Pakete verloren. Versuch es mit Kabel statt WLAN oder schließ, was gerade das Netzwerk nutzt.",
+    "chart": "Ping der letzten Minuten. Durchschnitt: {{average}} ms.",
+    "minutesAgo_one": "Vor {{count, number}} Minute",
+    "minutesAgo_other": "Vor {{count, number}} Minuten",
+    "now": "Jetzt",
+    "copy": "Debug-Infos kopieren",
+    "copied": "Kopiert",
+    "quality": {
+      "good": "Gute Verbindung",
+      "fair": "Mittlere Verbindung",
+      "poor": "Schlechte Verbindung",
+      "unknown": "Verbindung wird geprüft"
+    },
+    "encryption": {
+      "e2eeText": "Nur die Leute im Anruf haben die Schlüssel: Der Sprachserver kann nicht mithören.",
+      "title": "Bei der Übertragung verschlüsselt.",
+      "text": "DTLS-SRTP zwischen deinem Gerät und dem Sprachserver.",
+      "e2ee": "Ende-zu-Ende-verschlüsselt."
+    },
+    "route": "Route",
+    "routes": {
+      "udp": "Direktes UDP",
+      "tcp": "TCP",
+      "relay": "TURN-Relay ({{protocol}})",
+      "relayWithoutProtocol": "TURN-Relay"
+    },
+    "yourMicrophone": "Dein Mikrofon",
+    "audio": "{{codec}} mit {{kbps, number}} kbit/s",
+    "yourScreen": "Dein Bildschirm",
+    "yourCamera": "Deine Kamera",
+    "watching": "Angesehener Bildschirm",
+    "receiving": "Empfangenes Video",
+    "codecHardware": "{{codec}} per Hardware",
+    "codecSoftware": "{{codec}} per Software",
+    "video": "{{width}} × {{height}} mit {{fps, number}} fps, {{mbps}} Mbit/s",
+    "limited": {
+      "cpu": "Durch die CPU begrenzt",
+      "bandwidth": "Durch das Netzwerk begrenzt",
+      "other": "Begrenzt"
+    },
+    "frozen_one": "{{count, number}}-mal eingefroren (insgesamt {{seconds}} s)",
+    "frozen_other": "{{count, number}}-mal eingefroren (insgesamt {{seconds}} s)",
+    "lowLayer": "Niedrige Qualität: kleines Fenster oder zu wenig Bandbreite"
+  },
+  "channelStatus": {
+    "label": "Kanalstatus",
+    "placeholder": "Was läuft im Anruf?",
+    "add": "Status festlegen",
+    "change": "Status ändern",
+    "remove": "Status entfernen",
+    "help": "Enter speichert, Escape beendet",
+    "locked": "Nicht festgelegt: Er enthält Wörter, die dieser Server nicht erlaubt (Regel „{{rule}}“).",
+    "description": "Status: {{status}}"
+  }
+}

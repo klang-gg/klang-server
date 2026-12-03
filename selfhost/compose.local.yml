@@ -1,0 +1,61 @@
+# Trying Klang on one computer, without public hostnames or Let's Encrypt:
+#
+#   docker compose -f docker-compose.yml -f compose.local.yml up -d
+#
+# (after `docker compose pull`, or `docker compose build` to build the images here).
+#
+# With, in .env, hostnames under `.localhost` (browsers send them to this computer):
+#
+#   KLANG_DOMAIN=klang.localhost            KLANG_ADMIN_DOMAIN=admin.klang.localhost
+#   KLANG_FILES_DOMAIN=files.klang.localhost KLANG_VOICE_DOMAIN=voice.klang.localhost
+#   LIVEKIT_USE_EXTERNAL_IP=false           LIVEKIT_NODE_IP=127.0.0.1
+#
+# Caddy signs the certificates with its own authority: the browser warns once per hostname, and the
+# API and the gateway trust it here (they reach the files and LiveKit through Caddy). Never facing
+# browsers in production. Behind your own reverse proxy, which holds the real certificates, it's
+# the right one: the guide's "Behind your own reverse proxy".
+
+x-trust-caddy: &trust-caddy
+  environment:
+    NODE_EXTRA_CA_CERTS: /local-ca/root.crt
+  volumes:
+    - local-ca:/local-ca:ro
+  # Node reads the extra authority once, when it starts: it has to be there before.
+  depends_on:
+    local-ca: { condition: service_completed_successfully }
+
+services:
+  caddy:
+    environment:
+      CADDY_GLOBAL_OPTIONS: local_certs
+    # Caddy first: the others need its authority.
+    depends_on: !reset {}
+
+  # Copies the public certificate of Caddy's authority (never its key) where the API and the
+  # gateway can read it. As Caddy's user, the only one that can read its files. The volume is
+  # mounted on the image's /tmp, so it starts out writable by that user (a new volume takes the
+  # owner and mode of the folder it's first mounted on).
+  local-ca:
+    image: caddy:2.11.9-alpine
+    restart: 'no'
+    user: '65534:65534'
+    depends_on:
+      caddy: { condition: service_started }
+    volumes:
+      - caddy-data:/caddy-data:ro
+      - local-ca:/tmp
+    entrypoint:
+      - sh
+      - -c
+      - >-
+        until [ -s /caddy-data/caddy/pki/authorities/local/root.crt ]; do sleep 1; done;
+        install -m 0644 /caddy-data/caddy/pki/authorities/local/root.crt /tmp/root.crt
+
+  api:
+    <<: *trust-caddy
+
+  gateway:
+    <<: *trust-caddy
+
+volumes:
+  local-ca:

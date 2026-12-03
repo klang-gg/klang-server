@@ -1,0 +1,210 @@
+{
+  "unregistered": "Unregistered",
+  "signals": {
+    "klangcord_flag": "Klangcord flag",
+    "klangcord_pill": "Klangcord pill",
+    "klangcord_theme": "Klangcord style",
+    "json_parse_patched": "JSON.parse changed",
+    "response_json_patched": "Response.json changed",
+    "rtc_set_parameters_patched": "setParameters changed",
+    "get_display_media_patched": "getDisplayMedia changed"
+  },
+  "list": {
+    "title": "Users",
+    "description": "The platform’s accounts and how they are right now.",
+    "filtersLabel": "Who",
+    "filters": {
+      "all": {
+        "label": "All",
+        "empty": "Nobody matches."
+      },
+      "online": {
+        "label": "Online now",
+        "empty": "Nobody is online right now."
+      },
+      "inVoice": {
+        "label": "In voice",
+        "empty": "Nobody is in voice right now."
+      },
+      "sanctioned": {
+        "label": "Sanctioned",
+        "empty": "Nobody has a sanction in force."
+      },
+      "modified": {
+        "label": "Modified client",
+        "empty": "Nobody has signed in with a modified copy of Klang."
+      },
+      "flagged": {
+        "label": "Flagged signups",
+        "empty": "No new account to review."
+      },
+      "refused": {
+        "label": "Refused signups",
+        "empty": "No refused signup with that email or IP in the last 30 days."
+      }
+    },
+    "search": "Search by name, username, email or ID",
+    "sanctioned": "Sanctioned",
+    "joined": "Joined {{date}}",
+    "modifiedLabel": "Modified clients",
+    "lastSeen": "Last seen {{when}}",
+    "since": "Since {{date}}",
+    "flaggedLabel": "Flagged new accounts",
+    "reviewLabel": "Which",
+    "review": {
+      "pending": "To review",
+      "cleared": "Reviewed"
+    },
+    "clearedEmpty": "No flag reviewed in the last 30 days.",
+    "fromIpOf": "From {{ip}}, an IP of {{name}}",
+    "signedUp": "Signed up {{when}}",
+    "reviewedBy": "Reviewed by {{name}}",
+    "refusedSearch": "Email or IP",
+    "refusedHint": "Search for the email or the IP of whoever wrote to {{contact}}. Refused signups are kept for 30 days.",
+    "refusedHintNoContact": "Search for the email or the IP of whoever got in touch. Refused signups are kept for 30 days.",
+    "refusedInvalid": "Type a whole email or an IP.",
+    "refusedLabel": "Refused signups",
+    "anonymousSignup": "Without signing up",
+    "refusedBy": "Device blocked by {{name}}’s sanction",
+    "someoneSanctioned": "someone sanctioned"
+  },
+  "sanction": {
+    "lifted": "Lifted",
+    "inForce": "In force",
+    "expired": "Expired",
+    "read": "Read {{when}}",
+    "unread": "Not read yet",
+    "liftedFromPage": "Lifted from their page"
+  },
+  "signupBlock": {
+    "heading": "Signup blocks: no accounts from their devices, and new ones from their IPs are flagged",
+    "kinds": {
+      "ip": "IP",
+      "device": "Device"
+    },
+    "period": "From {{from}} until {{to}}",
+    "lifted": "Lifted",
+    "liftedBy": "Lifted by {{name}}",
+    "active": "Active",
+    "expired": "Expired",
+    "liftTitle": "Lift the signup block",
+    "liftText": {
+      "ip": "New accounts from the IP {{value}} won’t be flagged any more. The sanction stays as it is.",
+      "device": "Accounts can be created from the device {{value}} again. The sanction stays as it is."
+    },
+    "liftAction": "Lift the block",
+    "liftPlaceholder": "Why: a shared IP, a university…",
+    "flags": "Flags signups",
+    "shared": "Shared",
+    "sharedTitle_one": "{{count}} other device used it in the 30 days before: it flags nothing.",
+    "sharedTitle_other": "{{count}} other devices used it in the 30 days before: it flags nothing."
+  },
+  "billing": {
+    "plan": "Plan:",
+    "givePlan": "Give a plan",
+    "subscriptions": "Subscriptions",
+    "noSubscriptions": "They haven’t paid for anything.",
+    "gifts": "Gifts from the staff",
+    "noGifts": "The staff hasn’t given them anything.",
+    "payments": "Payments",
+    "noPayments": "They haven’t paid anything through Stripe."
+  },
+  "conversations": {
+    "lastMessage": "Last message on {{date}}",
+    "closed": "Closed on {{date}}",
+    "note": "Who with and when. Reading one requires opening an investigation with a reason.",
+    "empty": "No private conversations."
+  },
+  "page": {
+    "sanction": "Sanction",
+    "email": "Email",
+    "joined": "Joined",
+    "twoFactor": "Two-factor authentication",
+    "reportsMade": "Reports they’ve made",
+    "modifiedClient": "Modified client: last seen {{when}}",
+    "firstSeen": "First seen on {{date}}",
+    "sanctionUntil": "{{sanction}} until {{date}}",
+    "tabsLabel": "What to see",
+    "tabs": {
+      "moderation": "Moderation",
+      "conversations": "Conversations",
+      "servers": "Servers",
+      "sessions": "Sessions",
+      "billing": "Billing"
+    },
+    "sanctions": "Sanctions",
+    "noSanctions": "No sanctions.",
+    "reportsAbout": "Reports about this person",
+    "noReports": "Nobody has reported them.",
+    "noServers": "They aren’t in any server.",
+    "owner": "Owner",
+    "noSessions": "No open sessions.",
+    "unknownBrowser": "Unknown browser",
+    "sessionSince": "Since {{date}}"
+  },
+  "staff": {
+    "title": "Staff",
+    "description": "Moderators and admins. They need two-factor authentication to enter the panel.",
+    "noTwoFactor": "No 2FA",
+    "since": "since {{date}}",
+    "you": "You",
+    "roleOf": "{{name}}’s role",
+    "addTitle": "Add someone",
+    "addText": "Paste their ID (you’ll find it on their page in Users). They join as a moderator; you can change it later.",
+    "accountId": "Account ID"
+  },
+  "auditLog": {
+    "title": "Staff audit log",
+    "description": "Everything the staff does or looks at. It can’t be edited or deleted.",
+    "label": "Audit log",
+    "actions": {
+      "login": "Signed in to the panel",
+      "staff_update": "Changed the staff",
+      "report_view": "Opened a report",
+      "report_resolve": "Resolved a report",
+      "report_dismiss": "Dismissed a report",
+      "content_view": "Read a conversation",
+      "investigation_open": "Opened an investigation",
+      "user_view": "Opened a user’s page",
+      "guild_view": "Opened a server’s page",
+      "sanction_create": "Issued a sanction",
+      "sanction_revoke": "Lifted a sanction",
+      "message_remove": "Removed a message",
+      "avatar_remove": "Removed an avatar",
+      "banner_remove": "Removed a profile banner",
+      "bio_remove": "Removed a bio",
+      "display_name_reset": "Reset a display name",
+      "guild_icon_remove": "Removed a server icon",
+      "guild_banner_remove": "Removed a server banner",
+      "beta_invite_create": "Created beta codes",
+      "beta_invite_revoke": "Revoked a beta code",
+      "billing_view": "Looked at billing data",
+      "subscription_cancel": "Canceled a subscription at the end of the period",
+      "subscription_revoke": "Revoked a subscription",
+      "order_refund": "Refunded a payment",
+      "plan_grant_create": "Gave a plan",
+      "plan_grant_revoke": "Removed a gifted plan",
+      "game_create": "Added a game to the catalog",
+      "game_update": "Changed a game in the catalog",
+      "game_task_start": "Started a games catalog task",
+      "discovery_hide": "Removed a server from Discovery",
+      "discovery_unhide": "Returned a server to Discovery",
+      "discovery_feature": "Featured a server in Discovery",
+      "discovery_unfeature": "Stopped featuring a server in Discovery",
+      "overture_revoke": "Revoked an Overture Pass",
+      "channel_view": "Looked at what a conversation is",
+      "investigation_close": "Closed an investigation"
+    }
+  },
+  "signupFlag": {
+    "title": "New account from the IP of someone sanctioned",
+    "text": "Created {{when}} from {{ip}}, an IP {{name}} used before their sanction.",
+    "open": "See the sanction",
+    "clear": "Mark as reviewed",
+    "clearTitle": "Mark the account as reviewed",
+    "clearText": "It leaves the list of flagged signups. The account doesn’t change, and neither does the sanction.",
+    "clearPlaceholder": "Why: their sibling, a shared network, already decided…",
+    "reviewed": "Reviewed by {{name}} {{when}}",
+    "reviewedNoName": "Reviewed {{when}}"
+  }
+}

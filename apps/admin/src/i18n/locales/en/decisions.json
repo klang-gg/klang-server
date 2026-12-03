@@ -1,0 +1,609 @@
+{
+  "reasons": {
+    "child_sexual_content": {
+      "name": "Sexual content involving minors"
+    },
+    "child_sexualization": {
+      "name": "Sexualising minors or grooming"
+    },
+    "terrorist_content": {
+      "name": "Terrorist content"
+    },
+    "illegal_goods": {
+      "name": "Selling or getting illegal goods"
+    },
+    "illegal_other": {
+      "name": "Other illegal content or activity"
+    },
+    "harassment": {
+      "name": "Harassment"
+    },
+    "threats": {
+      "name": "Threats"
+    },
+    "coordinated_harassment": {
+      "name": "Coordinated harassment or raids"
+    },
+    "hate_speech": {
+      "name": "Hate speech"
+    },
+    "violence_incitement": {
+      "name": "Inciting violence"
+    },
+    "doxxing": {
+      "name": "Sharing someone’s personal data"
+    },
+    "intimate_imagery": {
+      "name": "Intimate images without consent"
+    },
+    "self_harm_promotion": {
+      "name": "Promoting self-harm or suicide"
+    },
+    "spam": {
+      "name": "Spam"
+    },
+    "scam": {
+      "name": "Scams or phishing"
+    },
+    "impersonation": {
+      "name": "Impersonation"
+    },
+    "malware": {
+      "name": "Links to malware"
+    },
+    "payment_abuse": {
+      "name": "Payment abuse"
+    },
+    "covert_recording": {
+      "name": "Recording people without them knowing"
+    },
+    "intellectual_property": {
+      "name": "Copyright or trademark infringement"
+    },
+    "service_attack": {
+      "name": "Attacking the service"
+    },
+    "limit_circumvention": {
+      "name": "Getting around the service’s limits"
+    },
+    "automation": {
+      "name": "Automating accounts or scraping"
+    },
+    "offensive_name": {
+      "name": "A name that offends or impersonates"
+    },
+    "underage": {
+      "name": "Under the minimum age"
+    },
+    "report_abuse": {
+      "name": "Abusing reports"
+    },
+    "sanction_evasion": {
+      "name": "Getting around a team decision"
+    },
+    "sexual_content_public": {
+      "name": "Explicit sexual content in public places"
+    },
+    "graphic_violence": {
+      "name": "Graphic violence"
+    }
+  },
+  "rules": {
+    "rules-child-safety": "Child safety",
+    "rules-illegal": "Illegal content or activity",
+    "rules-harassment": "Harassment, threats, hate or violence",
+    "rules-privacy": "Someone else’s personal data or intimate images",
+    "rules-self-harm": "Promoting self-harm or suicide",
+    "rules-spam": "Spam, scams, impersonation and malware",
+    "rules-recording": "Recording people without their knowledge",
+    "rules-ip": "Copyright, trademarks and other rights",
+    "rules-platform": "Attacking the service or getting around its limits",
+    "account-names": "Names that impersonate or offend",
+    "edad": "Minimum age",
+    "rules-report-abuse": "Abusing reports",
+    "rules-sanction-evasion": "Getting around a team decision",
+    "rules-sexual-content": "Explicit sexual content in public places",
+    "rules-graphic-violence": "Graphic violence"
+  },
+  "treatments": {
+    "standard": "Standard",
+    "protected": "Protected",
+    "restricted": "Restricted"
+  },
+  "treatmentHelp": {
+    "standard": "The notice tells where and when it happened.",
+    "protected": "Protected: the notice leaves out the channel and the day, so nobody is singled out. Don’t name anyone in your note.",
+    "restricted": "Restricted: the person gets a neutral notice, with no facts and no note. Before deciding, confirm the evidence and the report to the authority."
+  },
+  "types": {
+    "warning": "Warning",
+    "content_removal": "Remove content",
+    "feature_limit": "Limit features",
+    "suspension": "Suspend",
+    "ban": "Ban",
+    "guild_suspension": "Suspend the server",
+    "application_suspension": "Suspend the application"
+  },
+  "limits": {
+    "direct_messages": {
+      "name": "Direct messages",
+      "effect": "Can’t open DMs, nor write or call in DMs and groups."
+    },
+    "friend_requests": {
+      "name": "Friend requests",
+      "effect": "Can’t send them. Accepting the ones they get, yes."
+    },
+    "reports": {
+      "name": "Reporting",
+      "effect": "Can’t report. Appealing this decision, yes."
+    },
+    "purchases": {
+      "name": "Purchases",
+      "effect": "Can’t buy plans, tiers or the Overture Pass. What they have stays."
+    }
+  },
+  "durations": {
+    "h1": "1 hour",
+    "h12": "12 hours",
+    "d1": "1 day",
+    "d3": "3 days",
+    "w1": "1 week",
+    "d30": "30 days",
+    "d90": "90 days",
+    "d365": "1 year"
+  },
+  "outcomes": {
+    "content_removed": "Actioned: content removed",
+    "warning": "Actioned: warning",
+    "restriction": "Actioned: restriction",
+    "other_action": "Actioned: other action",
+    "no_violation": "No violation",
+    "duplicate": "Duplicate",
+    "decision_upheld": "Appeal: decision upheld",
+    "decision_reversed": "Appeal: decision reversed"
+  },
+  "notice": {
+    "statement": "Note from the team"
+  },
+  "dialog": {
+    "title": "Decide about {{name}}",
+    "removeTitle_one": "Remove {{name}}’s message",
+    "removeTitle_other": "Remove {{name}}’s messages",
+    "fromReport": "From report {{id}}",
+    "staffReview": "Own review: no report",
+    "serverReview": "About the whole server. Its owner gets the notice.",
+    "applicationReview": "About a bot’s application. Its owner gets the notice.",
+    "reason": "Reason",
+    "searchReasons": "Search the reasons",
+    "searchKeys": "↑ ↓ Enter",
+    "noReasons": "No reason matches “{{q}}”. If a case doesn’t fit any, a code is added: there’s no “other”.",
+    "suggested": "{{rule}}. Suggested by the report: check it.",
+    "change": "Change",
+    "what": "What",
+    "notAllowed": "This reason doesn’t allow it",
+    "signupBlockBan": "For 30 days no accounts can be created from their devices, and new ones from their IPs are flagged for review.",
+    "signupBlockSuspension": "While it lasts, no accounts can be created from their devices, and new ones from their IPs are flagged for review.",
+    "howLong": "How long",
+    "until": "Until {{date}}",
+    "whichLimits": "What they can’t do",
+    "basedOn": "Based on",
+    "toRemove": "Messages to remove",
+    "pickedOf": "{{picked}} of {{total}}",
+    "reported": "Reported",
+    "basedOnHelp": "The notice says where and when, never what they wrote.",
+    "restrictedNoFacts": "A restricted notice doesn’t tell the facts. The messages stay in the report’s copy.",
+    "automated": "Something automatic spotted it first",
+    "automatedHelp": "The AutoMod, the raid alert or the modified client signals. The decision is still a person’s, and the notice says so.",
+    "statement": "Note for {{name}}",
+    "statementOwner": "Note for its owner",
+    "statementPlaceholder": "Optional. What you’d want them to know.",
+    "statementHelp": "They’ll read it as you write it.",
+    "statementProtected": "They’ll read it as you write it. Don’t name whoever reported nor anyone else: this case is protected.",
+    "statementRestricted": "Restricted decisions carry no note.",
+    "internalNote": "Internal note",
+    "internalPlaceholder": "What you saw and why you decide this.",
+    "internalHelp": "Only the staff sees it. It can’t be edited and it’s deleted after a year; the reason stays in the audit log.",
+    "restricted": {
+      "title": "Before deciding",
+      "evidence": "The evidence is preserved",
+      "evidenceHelp": "The report’s copy and, with images, the private copy. Nobody keeps it on their computer.",
+      "authority": "Report to the authority",
+      "sent": "Sent",
+      "sentHelp": "The authority or the hotline has been told.",
+      "not_required": "Not required",
+      "not_requiredHelp": "Say why in the internal note.",
+      "reference": "Their reference, if they gave one"
+    },
+    "preview": {
+      "label": "Notice preview",
+      "title": "What {{name}} will see",
+      "titleOwner": "What its owner will see",
+      "language": "Language of the preview",
+      "theirs": "Theirs",
+      "yours": "Yours",
+      "empty": "Pick a reason and you’ll see the notice exactly as they’ll get it.",
+      "appealBox": "Here they can appeal, once."
+    },
+    "missing": {
+      "reason": "Pick a reason.",
+      "limits": "Pick at least one limit.",
+      "messages": "Pick at least one message.",
+      "evidence": "Confirm the evidence is preserved.",
+      "authority": "Say whether the authority was told.",
+      "internalNote": "Write the internal note: 10 characters at least."
+    },
+    "shortcut": "Ctrl+Enter decides.",
+    "actions": {
+      "warning": "Send the warning",
+      "feature_limit": "Limit features",
+      "suspension": "Suspend for {{duration}}",
+      "ban": "Ban {{name}}",
+      "guild_suspension": "Suspend the server",
+      "application_suspension": "Suspend the application",
+      "content_removal_one": "Remove {{count, number}} message",
+      "content_removal_other": "Remove {{count, number}} messages"
+    },
+    "toRemovePiece": "What’s removed"
+  },
+  "notes": {
+    "title": "Internal notes",
+    "empty": "No notes yet. Anything the next person should know goes here.",
+    "formerStaff": "Former staff",
+    "label": "New internal note",
+    "placeholder": "Write a note for the staff",
+    "help": "Only the staff sees them. They can’t be edited and they’re deleted after a year.",
+    "add": "Add the note"
+  },
+  "close": {
+    "title": "Close the report",
+    "subtitle": "The reporter is told the outcome.",
+    "outcome": "Outcome",
+    "endings": {
+      "actioned": "Actioned",
+      "no_violation": "No violation",
+      "duplicate": "Duplicate",
+      "decision_upheld": "Upheld",
+      "decision_reversed": "Reversed"
+    },
+    "whatWasDone": "What was done",
+    "actions": {
+      "content_removed": "Content removed",
+      "warning": "Warning",
+      "restriction": "Restriction",
+      "other_action": "Other action"
+    },
+    "duplicateOf": "Duplicate of",
+    "duplicatePlaceholder": "The original report’s ID",
+    "duplicateHelp": "It takes the original’s outcome, now or when it’s closed.",
+    "duplicateNotFound": "There’s no report with that ID.",
+    "comment": "Comment for {{name}}",
+    "theReporter": "the reporter",
+    "commentPlaceholder": "Optional",
+    "commentHelp": "They read it in “My reports”. Nothing about the other person.",
+    "commentDuplicate": "They get the original’s comment.",
+    "note": "Internal note",
+    "notePlaceholder": "What was done and why.",
+    "noteHelp": "Only the staff sees it.",
+    "missing": {
+      "outcome": "Pick how it ends.",
+      "action": "Pick what was done.",
+      "duplicate": "Write the original report’s ID.",
+      "note": "Write the internal note."
+    },
+    "shortcut": "Ctrl+Enter closes it.",
+    "closeAndNext": "Close and go to the next",
+    "closedDuplicate": "Duplicate of report {{id}}",
+    "commentSent": "Comment sent to the reporter"
+  },
+  "hold": {
+    "title": "Legal hold",
+    "none": "Not held. It’s deleted two years after it’s closed, like the rest.",
+    "hold": "Hold",
+    "until": "Held until {{date}}",
+    "by": "Held by {{name}}",
+    "extend": "Extend",
+    "lift": "Lift",
+    "holdTitle": "Hold the report",
+    "holdText": "The report, its decisions and the private evidence are kept until that date, even if they’d have to be deleted.",
+    "liftTitle": "Lift the hold",
+    "liftText": "From now on it’s deleted when it’s due, like any other.",
+    "untilLabel": "Until",
+    "untilHelp": "Five years at most.",
+    "reason": "Reason",
+    "reasonPlaceholder": "The request, its reference and who made it.",
+    "holdAction": "Hold the report",
+    "liftAction": "Lift the hold",
+    "logged": "It goes to the staff audit log."
+  },
+  "report": {
+    "decide": "Decide about {{name}}",
+    "removeMessages_one": "Remove the message",
+    "removeMessages_other": "Remove messages",
+    "close": "Close the report"
+  },
+  "peek": {
+    "label": "A quick look at the account",
+    "about": "About",
+    "joined": "Joined on {{date}}",
+    "inForceUntil": "{{what}} until {{date}}",
+    "reportsAbout": "Reports",
+    "decisions": "Decisions",
+    "blockedBy": "Blocked by",
+    "lastDecisions": "Last decisions",
+    "noDecisions": "No decisions.",
+    "openPage": "Open their page"
+  },
+  "page": {
+    "decide": "Decide",
+    "more": "More",
+    "investigate": "Investigate the account",
+    "deleteAll": "Delete all their messages",
+    "investigateTitle": "Investigate {{name}}",
+    "investigateText": "For 24 hours you’ll see their relationships with names. Only you, and every page is recorded. Their conversations still need their own investigation.",
+    "investigateAction": "Open the investigation",
+    "investigatePlaceholder": "Why: the report, the pattern you see.",
+    "decisions": "Decisions",
+    "noDecisions": "No decisions.",
+    "tabs": {
+      "relationships": "Relationships",
+      "audit": "Staff log"
+    }
+  },
+  "decisions": {
+    "appealed": "Appealed",
+    "fromUntil": "{{from}} until {{to}}",
+    "by": "by {{name}}",
+    "detailDescription": "{{reason}}. Decided on {{date}}.",
+    "legacyDescription": "Decided on {{date}}, before 0.0.22: free text.",
+    "asSent": "The notice as it was sent ({{language}})",
+    "legacy": "What they were told",
+    "lift": "Lift the decision"
+  },
+  "relationships": {
+    "types": {
+      "friend": "Friends",
+      "pending_incoming": "Requests received",
+      "pending_outgoing": "Requests sent",
+      "blocked": "They’ve blocked"
+    },
+    "blockedBy": "Blocked by",
+    "blockedByNote": "Who blocks them is never shown: only how many.",
+    "moreThan": "10 000+",
+    "since": "Since {{date}}",
+    "cantRemoveBlocks": "Their blocks are never removed",
+    "removeOne": "Remove {{name}}",
+    "locked": {
+      "title": "The list with names needs a reason",
+      "text": "It opens with an open report about this account or your own investigation on it. The counts above are for all the staff.",
+      "investigate": "Investigate the account"
+    },
+    "basis": {
+      "report": "Open because of",
+      "reportLink": "an open report",
+      "investigation": "Open because of your investigation, {{left}}.",
+      "logged": "Every page you see is recorded."
+    },
+    "empty": {
+      "friend": "{{name}} has no friends here.",
+      "pending_incoming": "{{name}} has no requests waiting.",
+      "pending_outgoing": "{{name}} hasn’t sent any request.",
+      "blocked": "{{name}} hasn’t blocked anyone."
+    },
+    "removeAll": {
+      "pending_incoming_one": "Remove the request received",
+      "pending_incoming_other": "Remove the {{count, number}} requests received",
+      "pending_outgoing_one": "Remove the request sent",
+      "pending_outgoing_other": "Remove the {{count, number}} requests sent"
+    },
+    "removeTitle": {
+      "friend": "Remove the friendship",
+      "pending_incoming": "Remove the request",
+      "pending_outgoing": "Remove the request"
+    },
+    "removeText": "It isn’t notified to {{name}}: it goes to the audit log and, if it’s part of a decision, its facts tell it.",
+    "removeAction": "Remove",
+    "removeAllAction_one": "Remove {{count, number}}",
+    "removeAllAction_other": "Remove {{count, number}}",
+    "reason": "Reason",
+    "reasonPlaceholder": "Why: spam, a mass of requests…"
+  },
+  "sessions": {
+    "count_one": "{{count, number}} open session",
+    "count_other": "{{count, number}} open sessions",
+    "closeAll": "Close all sessions",
+    "desktopApp": "Klang for desktop on {{os}}",
+    "browserOn": "{{browser}} on {{os}}",
+    "sameIp_one": "other account on this IP",
+    "sameIp_other": "other accounts on this IP",
+    "sameDevice_one": "other account on this device",
+    "sameDevice_other": "other accounts on this device",
+    "signupBlocks_one": "signup block",
+    "signupBlocks_other": "signup blocks",
+    "noteModerator": "Counted from live sessions and signup blocks, nothing kept for it. IPv6 counts only the exact address, so it may count fewer. Which accounts they are, only admins.",
+    "noteAdmin": "Counted from live sessions and signup blocks, nothing kept for it. IPv6 counts only the exact address, so it may count fewer. Pressing a number shows which accounts, with a reason that goes to the audit log.",
+    "closeTitle": "Close {{name}}’s sessions",
+    "closeText_one": "Their only session is closed: they’ll have to sign in again.",
+    "closeText_other": "All {{count, number}} are closed: they’ll have to sign in again everywhere.",
+    "closeAction_one": "Close the session",
+    "closeAction_other": "Close {{count, number}} sessions",
+    "reason": "Reason",
+    "reasonPlaceholder": "Why: a stolen account, a shared password…",
+    "lookIpTitle": "Accounts on this IP",
+    "lookDeviceTitle": "Accounts on this device",
+    "lookText": "It links accounts with each other: say why. It goes to the audit log.",
+    "lookFound_one": "{{count, number}} account, now",
+    "lookFound_other": "{{count, number}} accounts, now",
+    "lookReason": "Reason",
+    "lookReasonPlaceholder": "Why: sanction evasion, a raid…",
+    "lookAction": "See the accounts",
+    "noneShared": "No other account shares it"
+  },
+  "deleteAll": {
+    "title": "Delete all of {{name}}’s messages",
+    "description": "Every message they’ve written, in servers, DMs and groups. It can’t be undone.",
+    "messages_one": "{{n}} message",
+    "messages_other": "{{n}} messages",
+    "where": "In {{channels}} channels of {{servers}} and {{conversations}}.",
+    "servers_one": "{{count, number}} server",
+    "servers_other": "{{count, number}} servers",
+    "conversations_one": "{{count, number}} private conversation",
+    "conversations_other": "{{count, number}} private conversations",
+    "capped": "There may be more: it counts up to 50 000 messages and 500 channels.",
+    "noRestricted": "Not for the restricted reasons: there the evidence is kept message by message.",
+    "confirmLabel": "To confirm, type {{n}}",
+    "howItRuns": "It runs in the background, in batches. They get one notice when it ends, with the real count.",
+    "missingConfirm": "Type the number of messages to confirm.",
+    "action_one": "Delete {{n}} message",
+    "action_other": "Delete {{n}} messages",
+    "started_one": "Deleting {{n}} message. {{name}} will get the notice when it ends.",
+    "started_other": "Deleting {{n}} messages. {{name}} will get the notice when it ends."
+  },
+  "joins": {
+    "title": "Joins",
+    "open": "Anyone with an invite can join.",
+    "pause": "Pause joins",
+    "pauseAsStaff": "Pause as the staff",
+    "durations": {
+      "hour": "For 1 hour",
+      "sixHours": "For 6 hours",
+      "day": "For 24 hours",
+      "untilResumed": "Until we resume them"
+    },
+    "pausedByStaff": "Paused by the Klang team",
+    "pausedByOwner": "Paused by the server",
+    "pausedByAlert": "Paused by the raid alert",
+    "until": "Until {{date}}",
+    "untilResumed": "Until the staff resumes them",
+    "ownerCant": "Whoever manages the server sees it and can’t resume them.",
+    "resume": "Resume joins",
+    "pauseTitle": "Pause joins to {{name}}",
+    "pauseText": "Nobody can join, with an invite or from Discovery. Whoever manages it will see “Paused by the Klang team”; it isn’t a decision and they aren’t notified.",
+    "resumeTitle": "Resume joins",
+    "resumeText": "Invites work again right away.",
+    "pauseAction": "Pause joins",
+    "reason": "Reason",
+    "reasonPlaceholder": "Why: a raid in progress, a report…"
+  },
+  "serverPage": {
+    "staffLog": "Staff log"
+  },
+  "audit": {
+    "actions": {
+      "report_legal_hold": "Put a legal hold",
+      "report_legal_hold_lift": "Lifted a legal hold",
+      "staff_note_create": "Wrote an internal note",
+      "relationships_view": "Viewed the relationships",
+      "relationships_remove": "Removed relationships",
+      "messages_delete_all": "Deleted all the messages",
+      "sessions_revoke": "Closed the sessions",
+      "shared_accounts_view": "Viewed the accounts sharing an IP or device",
+      "guild_joins_pause": "Paused the joins",
+      "guild_joins_resume": "Resumed the joins",
+      "platform_banner_create": "Created a banner",
+      "platform_banner_cancel": "Cancelled a banner",
+      "signup_block_lift": "Lifted a signup block",
+      "webhook_remove": "Removed a webhook",
+      "signup_flag_clear": "Marked a flagged signup as reviewed",
+      "signup_attempts_search": "Searched the refused signups"
+    },
+    "targets": {
+      "user": "account",
+      "guild": "server",
+      "report": "report",
+      "sanction": "decision",
+      "channel": "conversation",
+      "webhook": "webhook",
+      "application": "application"
+    },
+    "count_one": "{{count, number}}",
+    "count_other": "{{count, number}}",
+    "groups": {
+      "decisions": "Decisions and content",
+      "reports": "Reports",
+      "reading": "Viewing",
+      "accounts": "Accounts",
+      "servers": "Servers",
+      "platform": "Platform",
+      "billing": "Billing",
+      "games": "Games",
+      "bots": "Bots"
+    },
+    "filters": {
+      "text": "Search the reasons",
+      "textNote": "The text is searched in the last 90 days.",
+      "staff": "Who",
+      "anyone": "Anyone",
+      "action": "What",
+      "anyAction": "Any action",
+      "targetType": "On what",
+      "anyTarget": "On anything",
+      "targetId": "ID",
+      "clear": "Clear"
+    },
+    "noMatch": "Nothing matches these filters.",
+    "emptyAccount": "The staff hasn’t done anything with this account yet.",
+    "emptyServer": "The staff hasn’t done anything with this server yet.",
+    "accountLabel": "The account’s staff log",
+    "pieces": {
+      "pronouns": "Removed pronouns",
+      "links": "Removed profile links"
+    },
+    "inServer": {
+      "avatar_remove": "Removed an avatar in {{server}}",
+      "banner_remove": "Removed a banner in {{server}}",
+      "bio_remove": "Removed a bio in {{server}}"
+    }
+  },
+  "banners": {
+    "title": "Global banner",
+    "description": "A notice at the top of the app for everyone: a maintenance, an incident. One at a time, 14 days at most; whoever closes it doesn’t see it again in that browser.",
+    "new": "New banner",
+    "oneAtATime": "There’s already one live or scheduled: to publish another, cancel it first.",
+    "empty": "No banners yet.",
+    "status": {
+      "live": "Live",
+      "scheduled": "Scheduled",
+      "ended": "Ended",
+      "cancelled": "Cancelled"
+    },
+    "languages_one": "{{count, number}} language",
+    "languages_other": "{{count, number}} languages",
+    "window": "From {{from}} to {{to}}",
+    "by": "by {{name}}",
+    "takeDown": "Take down",
+    "cancel": "Cancel",
+    "editor": {
+      "title": "New banner",
+      "description": "It can’t be edited once it’s out: to change it, it’s cancelled and another one is made.",
+      "text": "Text",
+      "textPlaceholder": "Klang will be down for maintenance from 02:00 to 03:00 UTC.",
+      "englishRequired": "required",
+      "addLanguage": "Add a language",
+      "removeLanguage": "Remove {{language}}",
+      "fallback": "Whoever has no text in their language sees the English one. 280 characters each, no Markdown.",
+      "link": "Link (optional)",
+      "linkHelp": "Only https. The app shows its domain.",
+      "linkBad": "It has to be an https address.",
+      "when": "When",
+      "starts": "Starts",
+      "now": "Now",
+      "later": "Later",
+      "ends": "Ends",
+      "lasts_one": "It’ll be shown for {{count, number}} hour.",
+      "lasts_other": "It’ll be shown for {{count, number}} hours.",
+      "windowBad": "It has to end after it starts, and last 14 days at most.",
+      "preview": "How it looks",
+      "previewLanguage": "Language of the preview",
+      "previewHelp": "At the top of the app, under the top bar, on the web and on desktop. On mobile it takes two lines if it needs them.",
+      "missing": {
+        "english": "Write the text in English.",
+        "empty": "A language you added has no text.",
+        "tooLong": "A text goes over 280 characters.",
+        "link": "Fix the link.",
+        "window": "Fix when it starts and ends."
+      },
+      "publish": "Publish the banner",
+      "schedule": "Schedule the banner"
+    }
+  }
+}

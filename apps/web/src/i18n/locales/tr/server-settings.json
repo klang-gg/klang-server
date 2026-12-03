@@ -1,0 +1,928 @@
+{
+  "sections": {
+    "serverSettings": "Sunucu ayarları",
+    "name": "Bölümler",
+    "overview": "Genel bakış",
+    "roles": "Roller",
+    "members": "Üyeler",
+    "invites": "Davetler",
+    "bans": "Yasaklar",
+    "auditLog": "Denetim kaydı",
+    "emojis": "Emojiler",
+    "stickers": "Çıkartmalar",
+    "automod": "AutoMod",
+    "rolePanels": "Rol panelleri",
+    "tickets": "Destek talepleri",
+    "safety": "Güvenlik",
+    "integrations": "Entegrasyonlar"
+  },
+  "status": {
+    "loading": "Yükleniyor…",
+    "loadMore": "Daha fazla yükle",
+    "saving": "Kaydediliyor",
+    "saved": "Kaydedildi",
+    "uploading": "Yükleniyor",
+    "removing": "Kaldırılıyor"
+  },
+  "banner": {
+    "title": "Banner",
+    "noBanner": "Banner yok",
+    "add": "Banner ekle",
+    "change": "Banner’ı değiştir",
+    "help": "Kanal listesinin üstünde, 16:9 oranında kırpılarak görünür; en iyisi 960 × 540. PNG, JPEG, WebP ya da hareketli GIF, en fazla {{size}}.",
+    "noTier": "Kanal listesinin üstünde, sunucuya giren herkesin gördüğü bir görsel. Tier 1 ve üstü sunuculara özel.",
+    "savedWithoutTier": "Banner hâlâ kayıtlı ama görünmüyor: sunucu yeniden Tier 1 ya da üstüne çıkınca geri gelir.",
+    "upgrade": "Sunucuyu yükselt",
+    "planLimit": "Banner, Tier 1 ve üstü sunuculara özel."
+  },
+  "overview": {
+    "changeIcon": "Simgeyi değiştir",
+    "animatedIcon": "Kare; PNG, JPEG, WebP ya da hareketli GIF.",
+    "staticIcon": "Kare; PNG, JPEG ya da WebP. Hareketli simge Tier 1 ve üstünde.",
+    "iconError": "Simge yüklenemedi.",
+    "cropTitle": "Simgeyi kırp",
+    "cropText": "Çerçevelemek için sürükle, görünmesini istediğin kadar yakınlaştır.",
+    "name": "Sunucu adı",
+    "welcome": "Karşılama kanalı",
+    "none": "Yok",
+    "delete": {
+      "title": "Sunucuyu sil",
+      "text": "Kanalları ve mesajlarıyla birlikte herkes için kaybolur. Geri alınamaz.",
+      "button": "Sunucuyu sil",
+      "confirmTitle": "Sunucuyu sil: {{name}}",
+      "confirmAction": "Kalıcı olarak sil",
+      "confirmText": "Tüm kanallar ve içlerinde yazılan her şey herkes için silinir."
+    },
+    "autoWelcome": {
+      "title": "Katılanlara hoş geldin de",
+      "description": "Biri sunucuya her katıldığında hoş geldin kanalında rastgele bir mesaj.",
+      "noChannel": "Görünmesi için bir hoş geldin kanalı seç."
+    },
+    "transfer": {
+      "title": "Sahipliği aktar",
+      "text": "Sunucuyu içindeki birine devret. Rollerin sende kalır.",
+      "button": "Sahipliği aktar"
+    }
+  },
+  "roles": {
+    "newRoleName": "yeni rol",
+    "create": "Rol oluştur",
+    "locked": "Bunu değiştiremezsin",
+    "aboveYou": "Bu rol seninkiyle aynı seviyede ya da daha üstte: yalnızca daha yüksek roldeki biri değiştirebilir.",
+    "everyone": "Burada verilen izinler, sunucudaki herkeste yalnızca sunucuda olduğu için bulunur.",
+    "name": "Rol adı",
+    "color": "Renk",
+    "noColor": "Renk yok",
+    "colorHex": "Renk {{hex}}",
+    "customColor": "Başka renk",
+    "hoist": "Ayrı göster",
+    "hoistHelp": "Bu role sahip olanlar üye listesinde kendi gruplarında görünür.",
+    "mentionable": "Bahsedilebilir",
+    "mentionableHelp": "Herkes @{{name}} yazarak bu roldeki herkese haber verebilir.",
+    "unnamedRole": "rol",
+    "delete": "Rolü sil",
+    "unsaved": "Kaydedilmemiş değişikliklerin var.",
+    "saveError": "Kaydedilemedi. Kendinde olmayan bir izni veriyor olabilirsin.",
+    "confirmDeleteTitle": "Rolü sil: {{name}}",
+    "confirmDeleteText": "Bu role sahip olanlar onu ve verdiği izinleri kaybeder.",
+    "managed": {
+      "title": "Bu bir botun rolü",
+      "text": "Bot eklenince onunla geldi. Bot sunucudayken kimseye verilemez ve silinemez, ama izinlerini değiştirebilirsin.",
+      "locked": "Bot rolü: verilemez ve silinemez"
+    }
+  },
+  "members": {
+    "search_one": "{{count}} kişi arasında ara",
+    "search_other": "{{count, number}} kişi arasında ara",
+    "searchMembers": "Üyelerde ara",
+    "removeRole": "Rolü kaldır: {{role}} ({{name}})",
+    "giveRoleTo": "Rol ver: {{name}}",
+    "addRole": "Rol ver",
+    "optionsFor": "Seçenekler: {{name}}",
+    "kick": "Sunucudan at",
+    "ban": "Yasakla",
+    "transfer": "Sahipliği aktar",
+    "kickUser": "Sunucudan at: {{name}}",
+    "banUser": "Yasakla: {{name}}",
+    "hierarchyError": "Yapılamadı: bu kişinin rolü seninkiyle aynı seviyede ya da daha yüksek olabilir.",
+    "kickText": "Sunucudan çıkar ama biri onu yeniden davet ederse geri dönebilir.",
+    "banText": "Yasak kaldırılana kadar yeni bir davetle bile geri giremez."
+  },
+  "invites": {
+    "empty": "Etkin davet yok. Davetler sunucu menüsündeki “Kişileri davet et” bölümünden oluşturulur.",
+    "deletedChannel": "silinmiş kanal",
+    "placeAndAuthor": "{{place}} · oluşturan: {{author}}",
+    "uses_one": "{{count}}/{{max}} kullanım",
+    "uses_other": "{{count, number}}/{{max}} kullanım",
+    "neverExpires": "Süresi dolmaz",
+    "until": "Son tarih: {{date}}",
+    "revoke": "İptal et: {{code}}",
+    "active": "Etkin davetler"
+  },
+  "customInvite": {
+    "title": "Özel davet bağlantısı",
+    "placeholder": "sunucun",
+    "help": "Açan herkes sunucuya katılır. Süresi dolmaz ve kullanım sınırı yoktur. 3 ila 32 küçük harf, rakam ve kısa çizgi.",
+    "copy": "Bağlantıyı kopyala",
+    "uses_zero": "Henüz kimse bu bağlantıyla katılmadı",
+    "uses_one": "{{count}} kişi bu bağlantıyla katıldı",
+    "uses_other": "{{count, number}} kişi bu bağlantıyla katıldı",
+    "noTier": "Sunucunun kendi adını taşıyan, süresi hiç dolmayan bir bağlantı. Tier 2 sunuculara özel.",
+    "savedWithoutTier": "Bağlantı hâlâ kayıtlı ve başka kimse alamaz ama şu an hiçbir yere götürmüyor: sunucu Tier 2’ye çıkınca yeniden çalışır.",
+    "upgrade": "Sunucuyu yükselt",
+    "planLimit": "Özel davet bağlantısı Tier 2 sunuculara özel.",
+    "error": {
+      "length": "3 ila 32 karakter olmalı.",
+      "characters": "Yalnızca aksansız küçük harfler, rakamlar ve kısa çizgiler.",
+      "hyphens": "Başta ya da sonda kısa çizgi olmaz, iki tane de yan yana gelmez.",
+      "reserved": "Bu bağlantı ayrılmış. Başka bir tane dene.",
+      "looksGenerated": "Normal bir davet koduna fazla benziyor. Bir kısa çizgi ekle ya da uzunluğunu değiştir.",
+      "taken": "Bu bağlantı başka bir sunucuda var. Başka bir tane dene."
+    }
+  },
+  "bans": {
+    "empty": "Yasaklanan kimse yok.",
+    "noReason": "Sebep belirtilmedi",
+    "remove": "Yasağı kaldır"
+  },
+  "auditLog": {
+    "empty": "Henüz anlatacak bir şey olmadı.",
+    "someone": "Biri",
+    "actions": {
+      "guildUpdate": "<actor>{{actor}}</actor> <action>sunucu ayarlarını değiştirdi</action> <target>{{target}}</target>",
+      "channelCreate": "<actor>{{actor}}</actor> <target>{{target}}</target> <action>kanalını oluşturdu</action>",
+      "channelUpdate": "<actor>{{actor}}</actor> <target>{{target}}</target> <action>kanalını değiştirdi</action>",
+      "channelDelete": "<actor>{{actor}}</actor> <action>bir kanalı sildi</action> <target>{{target}}</target>",
+      "overwriteUpdate": "<actor>{{actor}}</actor> <action>izinleri değiştirdi:</action> <target>{{target}}</target>",
+      "roleCreate": "<actor>{{actor}}</actor> <target>{{target}}</target> <action>rolünü oluşturdu</action>",
+      "roleUpdate": "<actor>{{actor}}</actor> <target>{{target}}</target> <action>rolünü değiştirdi</action>",
+      "roleDelete": "<actor>{{actor}}</actor> <action>bir rolü sildi</action> <target>{{target}}</target>",
+      "memberRoleUpdate": "<actor>{{actor}}</actor> <action>rolleri değiştirdi:</action> <target>{{target}}</target>",
+      "memberKick": "<actor>{{actor}}</actor> <action>sunucudan attı:</action> <target>{{target}}</target>",
+      "memberBan": "<actor>{{actor}}</actor> <action>yasakladı:</action> <target>{{target}}</target>",
+      "memberUnban": "<actor>{{actor}}</actor> <action>yasağı kaldırdı:</action> <target>{{target}}</target>",
+      "inviteCreate": "<actor>{{actor}}</actor> <action>bir davet oluşturdu</action> <target>{{target}}</target>",
+      "inviteDelete": "<actor>{{actor}}</actor> <action>bir daveti iptal etti</action> <target>{{target}}</target>",
+      "other": "<actor>{{actor}}</actor> <action>{{action}}</action> <target>{{target}}</target>",
+      "emojiCreate": "<actor>{{actor}}</actor> <target>{{target}}</target> <action>emojisini yükledi</action>",
+      "emojiUpdate": "<actor>{{actor}}</actor> <target>{{target}}</target> <action>emojisini yeniden adlandırdı</action>",
+      "emojiDelete": "<actor>{{actor}}</actor> <target>{{target}}</target> <action>bir emojiyi sildi</action>",
+      "stickerCreate": "<actor>{{actor}}</actor> <target>{{target}}</target> <action>çıkartmasını yükledi</action>",
+      "stickerUpdate": "<actor>{{actor}}</actor> <target>{{target}}</target> <action>çıkartmasını düzenledi</action>",
+      "stickerDelete": "<actor>{{actor}}</actor> <target>{{target}}</target> <action>bir çıkartmayı sildi</action>",
+      "memberTimeout": "<actor>{{actor}}</actor> <action>zaman aşımı verdi:</action> <target>{{target}}</target>",
+      "memberTimeoutRemove": "<actor>{{actor}}</actor> <action>zaman aşımını kaldırdı:</action> <target>{{target}}</target>",
+      "memberTimeoutAutomod": "<action>AutoMod,</action> <target>{{target}}</target> <action>kullanıcısına zaman aşımı verdi; kural:</action> <rule>{{rule}}</rule>",
+      "automodRuleCreate": "<actor>{{actor}}</actor> <action>AutoMod kuralını oluşturdu:</action> <rule>{{rule}}</rule>",
+      "automodRuleUpdate": "<actor>{{actor}}</actor> <action>AutoMod kuralını değiştirdi:</action> <rule>{{rule}}</rule>",
+      "automodRuleDelete": "<actor>{{actor}}</actor> <action>AutoMod kuralını sildi:</action> <rule>{{rule}}</rule>",
+      "automodBlock": "<action>AutoMod,</action> <target>{{target}}</target> <action>kanalında</action> <actor>{{actor}}</actor> <action>kullanıcısının bir mesajını engelledi; kural:</action> <rule>{{rule}}</rule>",
+      "guildImport": "<actor>{{actor}}</actor> <action>sunucuyu Discord’dan içe aktardı</action> <target>{{target}}</target>",
+      "rolePanelCreate": "<actor>{{actor}}</actor> <action>rol panelini yayınladı:</action> <rule>{{rule}}</rule>",
+      "rolePanelUpdate": "<actor>{{actor}}</actor> <action>rol panelini değiştirdi:</action> <rule>{{rule}}</rule>",
+      "rolePanelDelete": "<actor>{{actor}}</actor> <action>rol panelini sildi:</action> <rule>{{rule}}</rule>",
+      "memberRolePanelAdd": "<actor>{{actor}}</actor> <action>bir rol paneliyle şu rolü aldı:</action> <role>{{role}}</role>",
+      "memberRolePanelRemove": "<actor>{{actor}}</actor> <action>bir rol paneliyle şu rolü bıraktı:</action> <role>{{role}}</role>",
+      "voiceChannelStatusUpdate": "<actor>{{actor}}</actor> <target>{{target}}</target> <action>kanalının durumunu değiştirdi</action>",
+      "voiceChannelStatusRemove": "<actor>{{actor}}</actor> <target>{{target}}</target> <action>kanalının durumunu kaldırdı</action>",
+      "automodBlockStatus": "<action>AutoMod,</action> <target>{{target}}</target> <action>kanalında</action> <actor>{{actor}}</actor> <action>kullanıcısının bir durumunu engelledi; kural:</action> <rule>{{rule}}</rule>",
+      "ticketPanelCreate": "<actor>{{actor}}</actor> <action>destek panelini yayınladı:</action> <rule>{{rule}}</rule>",
+      "ticketPanelUpdate": "<actor>{{actor}}</actor> <action>destek panelini değiştirdi:</action> <rule>{{rule}}</rule>",
+      "ticketPanelDelete": "<actor>{{actor}}</actor> <action>destek panelini sildi:</action> <rule>{{rule}}</rule>",
+      "ticketOpen": "<actor>{{actor}}</actor> <action>talebi açtı:</action> <target>{{target}}</target>",
+      "ticketClaim": "<actor>{{actor}}</actor> <action>talebi üstlendi:</action> <target>{{target}}</target>",
+      "ticketClose": "<actor>{{actor}}</actor> <action>talebi kapattı:</action> <target>{{target}}</target>",
+      "ticketCloseOpenerLeft": "<actor>{{actor}}</actor> <action>artık sunucuda olmadığı için talebi kapatıldı:</action> <target>{{target}}</target>",
+      "ticketReopen": "<actor>{{actor}}</actor> <action>talebi yeniden açtı:</action> <target>{{target}}</target>",
+      "ticketDelete": "<actor>{{actor}}</actor> <action>talebi sildi:</action> <target>{{target}}</target>",
+      "ticketMemberAdd": "<actor>{{actor}}</actor>, <target>{{target}}</target> <action>talebine şu kişiyi ekledi:</action> <person>{{person}}</person>",
+      "ticketMemberRemove": "<actor>{{actor}}</actor>, <target>{{target}}</target> <action>talebinden şu kişiyi çıkardı:</action> <person>{{person}}</person>",
+      "ticketTransfer": "<actor>{{actor}}</actor>, <target>{{target}}</target> <action>talebini şu kişiye devretti:</action> <person>{{person}}</person>",
+      "memberUpdate": "<actor>{{actor}}</actor> <action>şu kişinin takma adını değiştirdi:</action> <target>{{target}}</target><action>; yeni ad:</action> <nickname>{{nickname}}</nickname>",
+      "memberUpdateRemove": "<actor>{{actor}}</actor> <action>şu kişinin takma adını kaldırdı:</action> <target>{{target}}</target>",
+      "memberUpdateSelf": "<actor>{{actor}}</actor> <action>kendi takma adını şöyle yaptı:</action> <nickname>{{nickname}}</nickname>",
+      "memberUpdateSelfRemove": "<actor>{{actor}}</actor> <action>kendi takma adını kaldırdı</action>",
+      "automodBlockNickname": "<action>AutoMod,</action> <actor>{{actor}}</actor> <action>kullanıcısının şu kişiye vermek istediği takma adı engelledi:</action> <target>{{target}}</target><action>; kural:</action> <rule>{{rule}}</rule>",
+      "automodBlockNicknameSelf": "<action>AutoMod,</action> <actor>{{actor}}</actor> <action>kullanıcısının kendine koymak istediği takma adı engelledi; kural:</action> <rule>{{rule}}</rule>",
+      "guildSafetyUpdate": "<actor>{{actor}}</actor> <action>sunucunun güvenlik ayarlarını değiştirdi</action>",
+      "guildJoinsPause": "<actor>{{actor}}</actor> <action>katılımları şu zamana kadar duraklattı:</action> <until>{{until}}</until>",
+      "guildJoinsPauseIndefinite": "<actor>{{actor}}</actor> <action>katılımları devam ettirilene kadar duraklattı</action>",
+      "guildJoinsResume": "<actor>{{actor}}</actor> <action>katılımları devam ettirdi</action>",
+      "guildRaidAlert": "<action>Baskın uyarısı katılımları şu zamana kadar duraklattı:</action> <until>{{until}}</until><action> ({{window}} içinde {{joins}} kişi katıldı)</action>",
+      "guildOwnerTransfer": "<actor>{{actor}}</actor> <action>sunucunun sahipliğini aktardı:</action> <target>{{target}}</target>",
+      "webhookCreate": "<actor>{{actor}}</actor> <target>{{target}}</target> <action>kanalında</action> <webhook>{{webhook}}</webhook> <action>webhook’unu oluşturdu</action>",
+      "webhookUpdate": "<actor>{{actor}}</actor> <webhook>{{webhook}}</webhook> <action>webhook’unu düzenledi</action>",
+      "webhookToken": "<actor>{{actor}}</actor> <webhook>{{webhook}}</webhook> <action>webhook’unun URL’sini yeniledi</action>",
+      "webhookDelete": "<actor>{{actor}}</actor> <webhook>{{webhook}}</webhook> <action>webhook’unu sildi</action>",
+      "automodBlockWebhook": "<action>AutoMod,</action> <target>{{target}}</target> <action>kanalında</action> <webhook>{{webhook}}</webhook> <action>webhook’unun bir mesajını engelledi; kural:</action> <rule>{{rule}}</rule>",
+      "threadRename": "<actor>{{actor}}</actor> <action>alt başlığın adını</action> <thread>{{before}}</thread> <action>yerine</action> <thread>{{thread}}</thread> <action>yaptı</action>",
+      "threadLock": "<actor>{{actor}}</actor> <action>alt başlığı kilitledi:</action> <thread>{{thread}}</thread>",
+      "threadUnlock": "<actor>{{actor}}</actor> <action>alt başlığın kilidini açtı:</action> <thread>{{thread}}</thread>",
+      "threadDelete": "<actor>{{actor}}</actor> <action>alt başlığı sildi:</action> <thread>{{thread}}</thread>",
+      "botAdd": "<actor>{{actor}}</actor> <target>{{target}}</target> <action>botunu ekledi</action>",
+      "botRemove": "<actor>{{actor}}</actor> <target>{{target}}</target> <action>botunu kaldırdı</action>",
+      "commandPermissionsUpdate": "<actor>{{actor}}</actor> <target>{{target}}</target> <action>botunun</action> <command>{{command}}</command> <action>komutunu kimlerin kullanabileceğini değiştirdi</action>",
+      "commandPermissionsUpdateAll": "<actor>{{actor}}</actor> <target>{{target}}</target> <action>botunun komutlarını kimlerin kullanabileceğini değiştirdi</action>"
+    },
+    "unknown": "(artık yok)",
+    "webhook": {
+      "renamed": "Adı {{before}} iken {{after}} oldu",
+      "moved": "{{channel}} kanalına taşındı",
+      "everyoneOn": "Artık @everyone’dan bahsedebilir",
+      "everyoneOff": "Artık @everyone’dan bahsedemez",
+      "avatarSet": "Yeni avatar",
+      "avatarRemoved": "Avatar kaldırıldı"
+    },
+    "safety": {
+      "level": "Doğrulama seviyesi: {{level}}",
+      "accountAge": "Katılmak için hesap yaşı: {{accountAge}}",
+      "alertOn": "Baskın uyarısı: açık",
+      "alertOff": "Baskın uyarısı: kapalı"
+    }
+  },
+  "channel": {
+    "category": "Kategori",
+    "channel": "Kanal",
+    "overview": "Genel bakış",
+    "permissions": "İzinler",
+    "permissionsHelp": "Burada ayarladıkların, yalnızca bu kanalda, rolün ayarlarından önce gelir. Kanalı özel yapmak için @everyone için “{{permission}}” iznini reddet ve istediğin role izin ver.",
+    "inheritsFromCategory": "Bu kanal {{category}} kategorisinin izinlerini devralır. Burada ayarladıkların devralınanlardan önce gelir.",
+    "permissionsHelpCategory": "Bu kategorideki kanallar burada ayarlananları devralır; bir kanal aksini söylemedikçe.",
+    "categoryName": "Kategori adı",
+    "channelName": "Kanal adı",
+    "topic": "Konu",
+    "topicPlaceholder": "Bu kanal ne hakkında? Adının yanında görünür.",
+    "parentCategory": "Kategori",
+    "none": "Yok",
+    "deleteCategory": "Kategoriyi sil",
+    "deleteChannel": "Kanalı sil",
+    "deleteCategoryText": "İçindeki kanallar kalır ve kategorisiz olarak en üste taşınır.",
+    "deleteChannelText": "Tüm mesajlarıyla birlikte silinir. Geri alınamaz.",
+    "confirmCategoryTitle": "Kategoriyi sil: {{name}}",
+    "confirmChannelTitle": "Kanalı sil: #{{name}}",
+    "confirmCategoryText": "Kategori silinir ve kanalları kategorisiz kalır; devraldıkları izinler korunur.",
+    "confirmChannelText": "Kanal ve içinde yazılan her şey herkes için kaybolur.",
+    "rolesAndMembers": "Roller ve kişiler",
+    "addRole": "Rol ekle",
+    "someone": "Biri",
+    "removeRole": "Bu rolü kanaldan kaldır",
+    "saveError": "Kaydedilemedi. Kendinde olmayan bir izni değiştiriyor olabilirsin.",
+    "triState": {
+      "deny": "Reddet",
+      "neutral": "Role göre",
+      "allow": "İzin ver"
+    },
+    "slowmode": "Yavaş mod",
+    "slowmodeOff": "Kapalı",
+    "slowmodeHelp": "Herkesin bir mesajla bir sonraki arasında beklediği süre. Mesajları veya kanalı yönetenler beklemez.",
+    "integrations": "Entegrasyonlar"
+  },
+  "permissions": {
+    "groups": {
+      "general": "Genel",
+      "moderation": "Moderasyon",
+      "text": "Metin",
+      "voice": "Ses",
+      "advanced": "Gelişmiş"
+    },
+    "viewChannels": {
+      "name": "Kanalları görüntüle",
+      "explanation": "Bu izin olmadan kanal onlar için yoktur: ne görürler ne de ondan bir şey alırlar."
+    },
+    "manageChannels": {
+      "name": "Kanalları yönet",
+      "explanation": "Kanal ve kategori oluşturma, düzenleme, sıralama ve silme."
+    },
+    "manageRoles": {
+      "name": "Rolleri yönet",
+      "explanation": "Kendi rolünün altındaki rolleri oluşturma ve düzenleme, kanal izinlerini değiştirme."
+    },
+    "manageServer": {
+      "name": "Sunucuyu yönet",
+      "explanation": "Sunucunun adını, simgesini ve davetlerini değiştirme."
+    },
+    "viewAuditLog": {
+      "name": "Denetim kaydını görüntüle",
+      "explanation": "Sunucuda kimin neyi değiştirdiğini görme."
+    },
+    "createInvites": {
+      "name": "Kişileri davet et",
+      "explanation": "Davet bağlantısı oluşturma."
+    },
+    "kickMembers": {
+      "name": "Üyeleri sunucudan at",
+      "explanation": "Birini sunucudan çıkarma. Bir davetle geri dönebilir."
+    },
+    "banMembers": {
+      "name": "Üyeleri yasakla",
+      "explanation": "Birini sunucudan çıkarma ve davetle bile geri dönememesini sağlama."
+    },
+    "manageMessages": {
+      "name": "Mesajları yönet",
+      "explanation": "Başkalarının mesajlarını silme."
+    },
+    "manageThreads": {
+      "name": "Alt başlıkları yönet",
+      "explanation": "Herkesin alt başlıklarını yeniden adlandır, kilitle ve sil; kilitli olanlara da yaz."
+    },
+    "sendMessages": {
+      "name": "Mesaj gönder",
+      "explanation": "Metin kanallarına mesaj gönderme."
+    },
+    "createThreads": {
+      "name": "Alt başlık oluştur",
+      "explanation": "Bir mesajdan ya da bağımsız olarak alt başlık aç."
+    },
+    "sendMessagesInThreads": {
+      "name": "Alt başlıklarda mesaj gönder",
+      "explanation": "Kanalın kendisi yazmaya kapalı olsa bile alt başlıklara yaz."
+    },
+    "attachFiles": {
+      "name": "Dosya ekle",
+      "explanation": "Görsel, video ve dosya yükleme."
+    },
+    "addReactions": {
+      "name": "Tepki ekle",
+      "explanation": "Mesajlara tepki ekleme."
+    },
+    "pinMessages": {
+      "name": "Mesajları sabitle",
+      "explanation": "Kanaldaki mesajları sabitleme ve sabitlemeyi kaldırma; başkalarının mesajlarını silme yetkisi olmadan."
+    },
+    "mentionEveryone": {
+      "name": "Herkesten bahset",
+      "explanation": "@everyone kullanma ve bahsedilemeyen rollerden bahsetme."
+    },
+    "useApplicationCommands": {
+      "name": "Uygulama komutlarını kullan",
+      "explanation": "Botların komutlarını kullan: / ile yazılanları ve bir kişinin ya da mesajın menüsündekileri."
+    },
+    "connect": {
+      "name": "Bağlan",
+      "explanation": "Ses kanallarına katılma."
+    },
+    "speak": {
+      "name": "Konuş",
+      "explanation": "Sesinin duyulması."
+    },
+    "video": {
+      "name": "Video",
+      "explanation": "Kamerayı açma."
+    },
+    "screenShare": {
+      "name": "Ekran paylaş",
+      "explanation": "Ekranını ya da bir pencereyi yayınlama."
+    },
+    "muteMembers": {
+      "name": "Başkalarını sustur",
+      "explanation": "Konuşan birinin mikrofonunu kapatma."
+    },
+    "moveMembers": {
+      "name": "Üyeleri taşı",
+      "explanation": "Birini bir ses kanalından diğerine taşıma."
+    },
+    "administrator": {
+      "name": "Yönetici",
+      "explanation": "Tüm kanallarda, her kısıtlamanın üstünde tüm izinler. Yalnızca tamamen güvendiğin kişilere ver."
+    },
+    "manageEmojis": {
+      "name": "Emojileri yönet",
+      "explanation": "Sunucunun emojilerini yükleme, yeniden adlandırma ve silme."
+    },
+    "manageWebhooks": {
+      "name": "Webhook’ları yönet",
+      "explanation": "Webhook oluştur, düzenle, sil ve URL’lerini kopyala. Bir webhook’un URL’siyle bir hizmet onun kanalında paylaşım yapabilir."
+    },
+    "viewStats": {
+      "name": "İstatistikleri görüntüle",
+      "explanation": "Sunucunun istatistiklerini açma ve kendi panolarını oluşturma. Paylaşılan panoları yalnızca sunucuyu da yönetebilenler değiştirebilir."
+    },
+    "timeoutMembers": {
+      "name": "Üyelere zaman aşımı ver",
+      "explanation": "Senden aşağıdaki birini bir süre yalnızca okuyabilir halde bırakma: mesaj, tepki, ses ve davet yok."
+    },
+    "changeNickname": {
+      "name": "Takma adı değiştirme",
+      "explanation": "Bu sunucuda kendine takma ad koyma ya da kaldırma."
+    },
+    "manageNicknames": {
+      "name": "Takma adları yönetme",
+      "explanation": "Rolü daha aşağıda olan herkesin takma adını değiştirme ya da kaldırma."
+    }
+  },
+  "emojis": {
+    "explanation": "Sunucudaki herkes bunları her yerde kullanabilir: başka sunucularda ve direkt mesajlarında. Hareketli olanlar da.",
+    "drag": "Görsellerini buraya sürükle",
+    "drop": "Yüklemek için bırak",
+    "uploading": "{{total}} dosyadan {{done}}. yükleniyor…",
+    "formats": "PNG, JPEG, WebP veya GIF, en fazla {{size}}. Kare ve 128 × 128 en iyisi. Ad dosyadan gelir, listede değiştirilebilir.",
+    "upload": "Emoji yükle",
+    "notUploaded": "<file>{{file}}</file>: {{reason}}",
+    "list": "Sunucunun emojileri",
+    "counter": "{{used}} / {{max}}",
+    "full": "Sunucu, seviyesinin izin verdiği tüm emojilere sahip. Daha fazla yüklemek için birini sil veya sunucuyu yükselt.",
+    "aboveYou": "Sunucuda şu anki seviyesinin izin verdiğinden ({{max}}) fazla emoji var. Hepsi kullanılmaya devam eder; yenisini yüklemek için bazılarını sil veya sunucuyu yükselt.",
+    "hardLimit": "En fazla olan 100 emojinin hepsi kullanımda. Yenisini yüklemek için birini sil.",
+    "upgrade": "Sunucuyu yükselt",
+    "empty": "Bu sunucuda henüz emoji yok. İlkini yükle.",
+    "nameOf": "{{name}} adı",
+    "nameRule": "Aksansız harf, rakam veya alt çizgiyle 2 ila 32 karakter.",
+    "delete": "{{name}} sil",
+    "deleteTitle": ":{{name}}: silinsin mi?",
+    "deleteAction": "Emojiyi sil",
+    "deleteExplanation": "Kullanıldığı yerlerde görsel yerine adı görünecek. Bu geri alınamaz.",
+    "errors": {
+      "format": "Bu dosya desteklenen bir görsel değil. PNG, JPEG, WebP veya GIF dene.",
+      "tooBig": "Çok büyük: bir emoji en fazla {{size}} olabilir.",
+      "upload": "Yüklenemedi. Bağlantını kontrol edip tekrar dene."
+    },
+    "columns": {
+      "image": "Görsel",
+      "name": "Ad",
+      "author": "Yükleyen"
+    }
+  },
+  "stickers": {
+    "explanation": "Sunucudaki herkes bunları her yerde gönderebilir: başka sunucularda ve direkt mesajlarında. Hareketli olanlar da.",
+    "drag": "Bir görseli buraya sürükle",
+    "drop": "Hazırlamak için bırak",
+    "preparing": "Görsel hazırlanıyor…",
+    "formats": "PNG, APNG, WebP veya GIF, en fazla {{size}} ve en çok {{side}} × {{side}}. Daha büyük hareketsiz bir görsel kendiliğinden küçültülür; hareketli olanın baştan bu boyutta olması gerekir.",
+    "choose": "Görsel seç",
+    "new": {
+      "title": "Yeni çıkartma",
+      "name": "Ad",
+      "emoji": "İlgili emoji",
+      "chooseEmoji": "İlgili emojiyi seç",
+      "emojiHelp": "Seçicide arama yapılınca çıkartma bununla bulunur.",
+      "description": "Açıklama",
+      "descriptionPlaceholder": "Görselde ne var",
+      "descriptionHelp": "İsteğe bağlı. Görseli göremeyenler ekran okuyucuyla bunu duyar.",
+      "scaledDown": "Sığması için {{width}} × {{height}} boyutuna küçültüldü.",
+      "missingEmoji": "Çıkartma için bir emoji seç.",
+      "upload": "Çıkartmayı yükle",
+      "uploading": "Yükleniyor…",
+      "cancel": "İptal"
+    },
+    "list": "Sunucunun çıkartmaları",
+    "counter": "{{used}} / {{max}}",
+    "full": "Sunucu, seviyesinin izin verdiği tüm çıkartmalara sahip. Daha fazla yüklemek için birini sil veya sunucuyu yükselt.",
+    "aboveYou": "Sunucuda şu anki seviyesinin izin verdiğinden ({{max}}) fazla çıkartma var. Hepsi gönderilmeye devam eder; yenisini yüklemek için bazılarını sil veya sunucuyu yükselt.",
+    "hardLimit": "En fazla olan 30 çıkartmanın hepsi kullanımda. Yenisini yüklemek için birini sil.",
+    "upgrade": "Sunucuyu yükselt",
+    "empty": "Bu sunucuda henüz çıkartma yok. İlkini yükle.",
+    "nameOf": "{{name}} adı",
+    "emojiOf": "{{name}} için emojiyi değiştir",
+    "descriptionOf": "{{name}} açıklaması",
+    "noDescription": "Açıklama yok",
+    "nameRule": "2 ila 30 karakter.",
+    "delete": "{{name}} sil",
+    "deleteTitle": "“{{name}}” silinsin mi?",
+    "deleteAction": "Çıkartmayı sil",
+    "deleteExplanation": "Gönderildiği yerlerde onun yerine “Silinmiş çıkartma” görünecek. Bu geri alınamaz.",
+    "errors": {
+      "format": "Bu dosya çıkartma olarak kullanılamaz. PNG, APNG, WebP veya GIF dene.",
+      "tooBig": "Çok büyük: bir çıkartma en fazla {{size}} olabilir.",
+      "animatedTooBig": "Hareketli bir çıkartma en çok {{side}} × {{side}} olabilir ve bu, hareketini kaybetmeden küçültülemiyor. Yüklemeden önce küçült.",
+      "scaleDown": "Görsel küçültülemedi. Başka bir tane dene.",
+      "upload": "Yüklenemedi. Bağlantını kontrol edip tekrar dene."
+    },
+    "columns": {
+      "image": "Görsel",
+      "name": "Ad ve açıklama",
+      "emoji": "Emoji",
+      "author": "Yükleyen"
+    }
+  },
+  "automod": {
+    "explanation": "Her mesajı yayınlanmadan önce kontrol eden kurallar: kelimeler, bağlantılar, davetler ve fazla bahsetmeler. Sunucu sahibi ve yöneticiler bunlardan muaftır.",
+    "list_one": "{{count}} kural",
+    "list_other": "{{count, number}} kural",
+    "counter": "{{used}} / {{max}}",
+    "empty": "Henüz kural yok. İlkini aşağıdan ekle.",
+    "add": "Kural ekle",
+    "full": "Zaten azami sayı olan {{max}} kural var. Yenisini eklemek için birini sil.",
+    "edit": "{{name}} kuralını düzenle",
+    "enabled": "{{name}}, açık",
+    "deletedChannel": "silinmiş bir kanal",
+    "deleted": "(artık yok)",
+    "overview": {
+      "keyword_one": "{{count}} kelime veya ifade.",
+      "keyword_other": "{{count, number}} kelime veya ifade.",
+      "linksAll": "Tüm bağlantılar.",
+      "linksExcept_one": "{{count}} alan adı dışındaki tüm bağlantılar.",
+      "linksExcept_other": "{{count, number}} alan adı dışındaki tüm bağlantılar.",
+      "invites": "Başka sunuculara davetler.",
+      "mention_spam_one": "Bir mesajda {{count}} bahsetmeden fazlası.",
+      "mention_spam_other": "Bir mesajda {{count, number}} bahsetmeden fazlası.",
+      "blocks": "Mesajı engeller.",
+      "blocksAndAlerts": "Mesajı engeller ve {{channel}} kanalında bildirir.",
+      "alerts": "{{channel}} kanalında bildirir.",
+      "timesOut": "{{duration}} zaman aşımı verir."
+    },
+    "types": {
+      "keyword": {
+        "name": "Yasaklı kelimeler",
+        "description": "Tam ya da joker karakterli kelimeler veya ifadeler; büyük-küçük harf ve aksan fark etmez."
+      },
+      "links": {
+        "name": "Bağlantılar",
+        "description": "Tümü veya bazı alan adları dışındakilerin tümü."
+      },
+      "invites": {
+        "name": "Davetler",
+        "description": "Başka Klang sunucularına ve herhangi bir Discord sunucusuna."
+      },
+      "mention_spam": {
+        "name": "Bahsetme spamı",
+        "description": "Bir mesajda çok fazla kişiden veya rolden bahsetmek."
+      }
+    },
+    "back": "Kurallara dön",
+    "new": "Yeni kural",
+    "name": "Kural adı",
+    "whatItChecks": "Neyi kontrol eder",
+    "words": "Kelimeler veya ifadeler",
+    "wordsHint_one": "Her satıra bir tane ya da virgülle ayrılmış. Başta veya sonda * ile: “kedi*” “kedicik”i bulur. Büyük-küçük harf ve aksan fark etmez. {{count}} / {{max}}.",
+    "wordsHint_other": "Her satıra bir tane ya da virgülle ayrılmış. Başta veya sonda * ile: “kedi*” “kedicik”i bulur. Büyük-küçük harf ve aksan fark etmez. {{count, number}} / {{max}}.",
+    "wordsExample": "küfür\nyasaklı ifade\nkedi*",
+    "exceptions": "İstisnalar",
+    "exceptionsHint": "Eşleşse bile geçenler: “*göt*” ve “götür” istisnasıyla “götür” geçer.",
+    "allowSomeDomains": "Bazı alan adlarına izin ver",
+    "allowSomeDomainsHint": "Kapalıyken tüm bağlantılar engellenir.",
+    "domains": "İzin verilen alan adları",
+    "domainsHint": "Her satıra bir tane. Alt alan adları da geçerlidir: “youtube.com”, “m.youtube.com”a da izin verir.",
+    "invitesText": "Başka Klang sunucularına ve herhangi bir Discord sunucusuna davetleri engeller. Bu sunucunun davetleri geçer.",
+    "maxMentions": "En fazla bahsetme",
+    "maxMentionsHint": "Bir mesajdaki farklı kişiler ve roller; @everyone da sayılır. 1 ile {{max}} arası.",
+    "whatItDoes": "Ne yapar",
+    "block": "Mesajı engelle",
+    "blockHint": "Yayınlanmaz ve gönderen nedenini görür.",
+    "alert": "Bir kanalda bildir",
+    "alertHint": "Kim, nerede, hangi kural ve metin; moderatörler için.",
+    "alertChannel": "Bildirim kanalı",
+    "timeout": "Gönderene zaman aşımı ver",
+    "timeoutHint": "Bu süre boyunca okuyabilir ama yazamaz, tepki veremez ve seste konuşamaz.",
+    "timeoutDuration": "Ne kadar süre",
+    "chooseChannel": "Bir kanal seç",
+    "atLeastOneAction": "En az birini seç.",
+    "exemptions": "Muafiyetler",
+    "exemptionsHint": "Sunucu sahibi ve yöneticiler AutoMod’dan her zaman muaftır.",
+    "exemptRoles": "Muaf roller",
+    "addRole": "Rol ekle",
+    "exemptChannels": "Muaf kanallar",
+    "addChannel": "Kanal veya kategori ekle",
+    "removeExempt": "{{name}} kaldır",
+    "save": "Kuralı kaydet",
+    "delete": "Kuralı sil",
+    "deleteTitle": "{{name}} kuralını sil",
+    "deleteText": "Silindiği anda mesajları kontrol etmeyi bırakır. Engellediği şeyler kayıtta kalır."
+  },
+  "rolePanels": {
+    "explanation": "Herkesin kendine rol alıp bırakabildiği düğmeli bir mesaj, bot gerekmeden. Yalnızca senin rolünün ve moderasyon rollerinin altındaki, yönetim ya da moderasyon izni olmayan roller eklenebilir.",
+    "list_one": "{{count}} panel",
+    "list_other": "{{count, number}} panel",
+    "counter": "{{used}} / {{max}}",
+    "empty": "Henüz hiç yok. Herkes rollerini tek tıkla seçebilsin diye bir tane oluştur.",
+    "create": "Panel oluştur",
+    "full": "Zaten {{max}} panel var, sınır bu. Yenisini oluşturmak için birini sil.",
+    "noChannels": "Panel yayınlamak için yazabildiğin bir metin kanalı gerekir.",
+    "overview": {
+      "channel": "Kanal: {{channel}}.",
+      "roles_one": "{{count}} rol.",
+      "roles_other": "{{count, number}} rol.",
+      "one": "Biri seçilir.",
+      "multiple": "İstenen kadar seçilir."
+    },
+    "disabled_one": "Bir düğme artık rolünü veremiyor.",
+    "disabled_other": "{{count, number}} düğme artık rolünü veremiyor.",
+    "deletedChannel": "silinmiş bir kanal",
+    "edit": "{{title}} panelini düzenle",
+    "locked": "Senin seviyende ya da üstünde roller içeriyor, değiştiremezsin",
+    "back": "Panellere dön",
+    "new": "Yeni panel",
+    "channel": "Kanal",
+    "fixedChannel": "Yayınlanan panel kanalında kalır. Başka bir kanal için yeni bir panel oluştur.",
+    "title": "Başlık",
+    "titleExample": "Platform",
+    "description": "Açıklama",
+    "descriptionHint": "İsteğe bağlı. Mesaj biçimlendirmesi çalışır.",
+    "mode": "Nasıl seçilir",
+    "modeMultiple": "Birkaç",
+    "modeMultipleHint": "Her düğme ayrı çalışır, birkaç rol alınabilir.",
+    "modeOne": "Bir",
+    "modeOneHint": "Birini seçmek paneldeki diğerlerini kaldırır, bölge gibi.",
+    "buttons": "Düğmeler",
+    "buttonsHint": "Her rol için bir düğme. Kendi metni yoksa rolün adını gösterir.",
+    "emojiOf": "{{role}} düğmesinin emojisi",
+    "removeEmoji": "Emojiyi kaldır",
+    "labelFor": "{{role}} düğmesinin metni",
+    "removeRole": "{{role}} rolünü panelden kaldır",
+    "addRole": "Rol ekle",
+    "noRoles": "Panele ekleyebileceğin rol yok. Roller bölümünde, senin rolünün ve moderasyon rollerinin altında, yönetim ya da moderasyon izni olmayan bir rol oluştur.",
+    "preview": "Önizleme",
+    "previewEmpty": "Nasıl göründüğünü görmek için bir başlık ve bir rol ekle.",
+    "publish": "Paneli yayınla",
+    "save": "Değişiklikleri kaydet",
+    "delete": "Paneli sil",
+    "deleteTitle": "{{title}} sil",
+    "deleteText": "Mesajı kanaldan silinir ve düğmeleri artık rol vermez. Rolleri zaten olanlar onları korur.",
+    "notAllowed": {
+      "dangerous": "{{role}} yönetim ya da moderasyon izni veriyor ve panel bunları veremez.",
+      "aboveYou": "{{role}} senin seviyende ya da üstünde: panele yalnızca senin rolünün altındaki roller girer.",
+      "everyone": "@everyone herkeste zaten var, panele eklenmez.",
+      "noPermission": "{{role}} rolünü panele eklemek için rolleri yönetebilmen gerekir.",
+      "roleDeleted": "Bu rol artık yok: panelden kaldır.",
+      "aboveModeration": "{{role}} bir moderasyon rolüyle aynı seviyede ya da üstünde: onu alan moderasyonun erişemeyeceği bir yere çıkar. Roller bölümünde aşağı taşı."
+    }
+  },
+  "tickets": {
+    "explanation": "Herkesin destek ekibiyle özel bir kanal açabildiği düğmeli bir mesaj, bot gerekmez. Her düğme kendi ekibi ve sorularıyla bir talep türüdür.",
+    "list_one": "{{count}} panel",
+    "list_other": "{{count, number}} panel",
+    "counter": "{{used}} / {{max}}",
+    "empty": "Henüz yok. İnsanlar ekipten yardım isteyebilsin diye bir tane oluştur.",
+    "create": "Panel oluştur",
+    "full": "Bu sunucu, planının izin verdiği tüm destek panellerine sahip. Daha fazlası için birini sil ya da sunucuyu yükselt.",
+    "hardLimit": "Zaten {{max}} panel var, bu en fazlası. Yenisini oluşturmak için birini sil.",
+    "aboveYou": "Sunucuda, planının şu an izin verdiğinden ({{max}}) fazla panel var. Talep açmaya devam ediyorlar; yenisi için birini sil ya da sunucuyu yükselt.",
+    "upgrade": "Sunucuyu yükselt",
+    "noChannels": "Panel yayınlamak için yazabildiğin bir metin kanalı gerekir.",
+    "overview": {
+      "channel": "{{channel}} kanalında.",
+      "types_one": "{{count}} talep türü.",
+      "types_other": "{{count, number}} talep türü."
+    },
+    "disabled_one": "Bir düğme şu anda talep açamıyor.",
+    "disabled_other": "{{count, number}} düğme şu anda talep açamıyor.",
+    "deletedChannel": "silinmiş bir kanal",
+    "edit": "{{title}} panelini düzenle",
+    "back": "Panellere dön",
+    "new": "Yeni panel",
+    "channel": "Kanal",
+    "fixedChannel": "Yayınlanan panel kanalında kalır. Başka bir kanal için yeni bir panel oluştur.",
+    "title": "Başlık",
+    "titleExample": "Destek",
+    "description": "Açıklama",
+    "descriptionHint": "İsteğe bağlı. Mesaj biçimlendirmesi çalışır.",
+    "types": "Talep türleri",
+    "typesHint": "Her tür, kendi ekibi ve sorularıyla paneldeki bir düğmedir.",
+    "label": "Düğme metni",
+    "labelExample": "Yardım iste",
+    "emojiOf": "{{type}} düğmesinin emojisi",
+    "removeEmoji": "Emojiyi kaldır",
+    "removeType": "{{type}} türünü kaldır",
+    "addType": "Tür ekle",
+    "category": "Taleplerin kategorisi",
+    "noCategory": "Kategori yok",
+    "deletedCategory": "Silinmiş bir kategori",
+    "max": "Kişi başına aynı anda açık",
+    "maxOption_one": "Aynı anda {{count}}",
+    "maxOption_other": "Aynı anda {{count, number}}",
+    "team": "Destek ekibi",
+    "teamHint": "Bu türdeki talepleri görür; üstlenebilir, kapatabilir, yeniden açabilir ve silebilir. Kanalları yönetebilen herkes de öyle.",
+    "deletedRole": "Silinmiş rol",
+    "removeRole": "{{role}} rolünü ekipten çıkar",
+    "addRole": "Rol ekle",
+    "problems": {
+      "category": "Bu kategori artık yok: başka birini seç.",
+      "role": "Ekipteki bir rol artık yok: onu kaldır."
+    },
+    "questions": "Açarken sorulacaklar",
+    "questionsHint": "İsteğe bağlı. Talebi açan kişi önce yanıtlar ve yanıtlar talebin karşılama mesajında görünür.",
+    "question": "Soru",
+    "questionExample": "Ne oldu?",
+    "removeQuestion": "{{question}} sorusunu kaldır",
+    "hint": "Örnek metin",
+    "hintHelp": "İsteğe bağlı. Bir şey yazılana kadar alanda gri görünür.",
+    "answerStyle": "Nasıl yanıtlanır",
+    "short": "Kısa yanıt",
+    "long": "Uzun yanıt",
+    "required": "Zorunlu",
+    "addQuestion": "Soru ekle",
+    "preview": "Önizleme",
+    "previewEmpty": "Nasıl göründüğünü görmek için bir başlık ve bir düğme ekle.",
+    "publish": "Paneli yayınla",
+    "save": "Değişiklikleri kaydet",
+    "delete": "Paneli sil",
+    "deleteTitle": "{{title}} panelini sil",
+    "deleteText": "Mesajı kanaldan silinir ve artık talep açmaz. Var olan talepler olduğu gibi kalır."
+  },
+  "safety": {
+    "explanation": "Sunucuyu baskına karşı koruyan ayarlar: toplu katılımlar ve yeni açılmış hesaplar. Tüm sunucularda ücretsiz.",
+    "pause": {
+      "title": "Katılımlar",
+      "explanation": "Baskın sırasında katılımları duraklat: yeni kimse katılamaz, davetler sonrası için geçerli kalır.",
+      "pause": "Katılımları duraklat",
+      "forDuration": "{{duration}} boyunca",
+      "untilResumed": "Ben devam ettirene kadar",
+      "paused": "Katılımlar duraklatıldı",
+      "byAlert": "Baskın uyarısı katılımları duraklattı",
+      "resume": "Katılımları devam ettir",
+      "invitesRemain": "Davetler duruyor; o zamana kadar yeni kimse katılamaz.",
+      "indefinite": "Biri devam ettirene kadar.",
+      "untilTime": "{{time}} saatine kadar.",
+      "untilDate": "{{date}} tarihine kadar."
+    },
+    "alert": {
+      "title": "Baskın uyarısı",
+      "description": "{{window}} içinde {{min}} veya daha fazla kişi katılırsa (ya da üyelerin {{percent}} kadarı, en fazla {{max}}), katılımlar {{pause}} boyunca duraklatılır ve sunucuyu yönetenlere haber verilir. Sunucu {{grace}} dolmadan çalışmaz; taşınan bir topluluk tam o sırada bir anda katılır."
+    },
+    "level": {
+      "title": "Doğrulama seviyesi",
+      "description": "Mesaj yazmak, tepki vermek ve talep açmak için gerekenler. Katılmayı ve okumayı engellemez. Her seviye öncekileri de kapsar.",
+      "exempt": "Sahip, yöneticiler ve herhangi bir rolü olanlar seviyeye tabi değildir.",
+      "options": {
+        "none": {
+          "title": "Yok",
+          "description": "Katılan herkes yazabilir."
+        },
+        "registered": {
+          "title": "Kayıtlı hesap",
+          "description": "Hesabı olmayan misafirler okuyabilir ama yazamaz."
+        },
+        "email": {
+          "title": "Doğrulanmış e-posta",
+          "description": "Kayıtlı bir hesap ve doğrulanmış e-posta."
+        },
+        "account_age": {
+          "title": "10 dakikadan eski hesap",
+          "description": "Ayrıca hesap 10 dakikadan eski olmalı."
+        },
+        "member_age": {
+          "title": "10 dakikadan uzun süredir üye",
+          "description": "Ayrıca 10 dakikadan uzun süredir sunucuda olmak gerekir."
+        }
+      }
+    },
+    "accountAge": {
+      "title": "Katılmak için hesap yaşı",
+      "description": "Daha yeni hesaplar ne davetle ne de Keşfet üzerinden katılabilir; ne zaman katılabilecekleri söylenir.",
+      "label": "En az hesap yaşı",
+      "noMinimum": "Alt sınır yok",
+      "atLeast": "En az {{duration}}"
+    }
+  },
+  "transfer": {
+    "title": "{{server}} sahipliğini aktar",
+    "pick": "Kime aktaracağını seç: sunucuda olan ve hesabını kaydetmiş biri.",
+    "search": "Üye ara",
+    "candidates": "Kime aktarılacak",
+    "nobody": "Sunucuda hesabını kaydetmiş başka kimse yok.",
+    "nobodyHint": "Yönetmesini istediğin kişiyi davet et: kayıtlı bir hesapla katıldığında sunucuyu ona aktarabilirsin.",
+    "noMatch": "Bu adda kimse yok.",
+    "consequences": {
+      "owner": "Sunucu {{name}} kişisine geçer; sunucuyu silebilir ya da başkasına aktarabilir.",
+      "you": "Rollerinle birlikte sunucuda kalırsın.",
+      "tier": "Tier değişmez: kim ödüyorsa kendi aboneliğinden ödemeye devam eder.",
+      "undo": "Geri almak için {{name}} sunucuyu sana geri aktarmalı."
+    },
+    "button": "Sahipliği aktar",
+    "transferring": "Aktarılıyor…",
+    "done": "{{server}} sunucusunu {{name}} kişisine aktardın.",
+    "refused": {
+      "self": "Bu sunucu zaten senin.",
+      "not_member": "{{name}} artık sunucuda değil.",
+      "anonymous": "{{name}} misafir hesabı kullanıyor: önce hesabını kaydetmesi gerekiyor.",
+      "bot": "Bir bot sunucu sahibi olamaz.",
+      "unavailable": "{{name}} hesabı şu anda sunucu sahibi olamaz."
+    }
+  },
+  "integrations": {
+    "title": "Entegrasyonlar",
+    "explanation": "Webhook, bir hizmetin hesabı olmadan bir kanalda paylaşım yapmasını sağlar: GitHub, bir CI, bir oyun sunucusu ya da bir Discord webhook’una gönderebilen herhangi bir şey. Bir tane oluştur ve URL’sini oraya yapıştır.",
+    "learnMore": "Webhook’lar hakkında daha fazla bilgi",
+    "create": {
+      "title": "Webhook oluştur",
+      "action": "Webhook oluştur",
+      "creating": "Oluşturuluyor…"
+    },
+    "created": "Webhook oluşturuldu. URL’sini hizmetine kopyala.",
+    "name": {
+      "label": "Ad",
+      "placeholder": "Örneğin GitHub",
+      "hint": "En fazla 80 karakter ve “Klang” olmadan: bir webhook kendini ekip gibi gösteremez.",
+      "errors": {
+        "empty": "Bir ad ver.",
+        "too_long": "Bir ad en fazla 80 karakter olabilir.",
+        "reserved": "Bir webhook’un adı “everyone” ya da “here” olamaz.",
+        "impersonation": "Bir webhook’un adı “Klang” içeremez."
+      }
+    },
+    "channel": {
+      "label": "Kanal"
+    },
+    "list": "Webhook’lar",
+    "counter": "{{used}} / {{max}}",
+    "full": {
+      "guild": "Bu sunucuda 50 webhook var, olabilecek en fazla sayı. Yenisini oluşturmak için birini sil.",
+      "channel": "Bu kanalda 15 webhook var, olabilecek en fazla sayı. Yenisini oluşturmak için birini sil."
+    },
+    "empty": {
+      "guild": "Henüz webhook yok. Yukarıdan bir tane oluştur ve URL’sini burada paylaşım yapacak hizmete yapıştır.",
+      "channel": "Bu kanalda henüz webhook yok. Yukarıdan bir tane oluştur ve URL’sini burada paylaşım yapacak hizmete yapıştır."
+    },
+    "createdBy": "{{name}} tarafından {{date}} tarihinde oluşturuldu",
+    "createdOn": "{{date}} tarihinde oluşturuldu",
+    "copyUrl": "URL’yi kopyala",
+    "urlCopied": "Webhook URL’si kopyalandı",
+    "secret": "URL’ye sahip olan herkes bu webhook olarak paylaşım yapabilir. Gizli tut ve sızarsa yenisini oluştur.",
+    "edit": {
+      "label": "{{name}} düzenle",
+      "title": "Webhook’u düzenle"
+    },
+    "avatar": {
+      "change": "Avatarı değiştir",
+      "remove": "Avatarı kaldır",
+      "hint": "PNG, JPEG veya WebP. Bir mesaj kendi avatarını vermedikçe mesajlarında görünür.",
+      "failed": "Avatar yüklenemedi. Tekrar dene."
+    },
+    "everyone": {
+      "title": "@everyone’dan bahsedebilir",
+      "description": "@everyone tüm kanala bildirim gönderir. Kapalıyken metin olarak görünür ve kimseye bildirim gitmez.",
+      "noPermission": "Açmak için bu kanalda “{{permission}}” iznine ihtiyacın var."
+    },
+    "regenerate": {
+      "action": "URL’yi yenile",
+      "title": "URL yenilensin mi?",
+      "text": "Mevcut URL hemen çalışmayı bırakır. Yenisini onu kullanan her hizmete yapıştır.",
+      "done": "Yeni URL hazır. Hizmetlerine kopyala."
+    },
+    "delete": {
+      "action": "Webhook’u sil",
+      "title": "{{name}} silinsin mi?",
+      "text": "URL’si çalışmayı bırakır. Zaten paylaştığı mesajlar kalır."
+    },
+    "github": "GitHub için URL’nin sonuna <code>/github</code> ekle ve içerik türü olarak <code>application/json</code> seç.",
+    "githubLink": "GitHub’ı bağla",
+    "failed": "Yapılamadı. Tekrar dene.",
+    "webhooksTitle": "Webhook’lar"
+  },
+  "bots": {
+    "title": "Botlar",
+    "explanation": "Bu sunucudaki botlar, onları kimin eklediği ve rollerinin neye izin verdiği. Bir botu kaldırmak onu rolüyle birlikte sunucudan çıkarır.",
+    "learnMore": "Botlar hakkında",
+    "list": "Sunucudaki botlar",
+    "addedBy": "{{name}} tarafından {{date}} tarihinde eklendi",
+    "addedOn": "{{date}} tarihinde eklendi",
+    "suspended": "Klang ekibi askıya aldı: sunucuda kalıyor ama sessiz.",
+    "permissionsOf": "{{name}} neler yapabilir",
+    "noPermissions": "Kendi izni yok.",
+    "morePermissions_one": "ve {{count}} tane daha",
+    "morePermissions_other": "ve {{count, number}} tane daha",
+    "empty": "Bu sunucuda bot yok. Bir bot, kurulum bağlantısıyla eklenir.",
+    "failed": "Botlar yüklenemedi. Tekrar dene.",
+    "remove": {
+      "action": "Kaldır",
+      "label": "{{name}} botunu kaldır",
+      "title": "{{name}} botunu kaldır",
+      "confirm": "Botu kaldır",
+      "text": "{{name}} sunucudan ayrılacak ve rolü silinecek. Kurulum bağlantısıyla onu yeniden ekleyebilirsin."
+    },
+    "commands": {
+      "open": "Komutlar",
+      "openLabel": "{{name}} komutları",
+      "title": "Komutlar",
+      "back": "Entegrasyonlara dön",
+      "backToList": "{{name}} komutlarına dön",
+      "explanation": "{{name}} komutlarını bu sunucuda kimin ve nerede kullanabileceğini seç. Değiştirmediklerin, her komutun istediğine göre işler.",
+      "all": "Tüm komutlar",
+      "allDescription": "Kendi ayarı olmayan komutlar için geçerli.",
+      "allExplanation": "Burada belirlediğin, kendi ayarı olanlar dışında bu botun tüm komutları için geçerli.",
+      "empty": "{{name}} botunun bu sunucuda henüz komutu yok.",
+      "failed": "Komutlar yüklenemedi. Tekrar dene.",
+      "saveFailed": "Kaydedilemedi. Tekrar dene.",
+      "custom": "Değiştirildi",
+      "locked": "Bunu değiştirmek için komutu kendin kullanabilmelisin.",
+      "edit": "{{command}} komutunu kimler kullanabilir",
+      "kinds": {
+        "user": "Bir kişiye sağ tıklayınca, Uygulamalar altında",
+        "message": "Bir mesaja sağ tıklayınca, Uygulamalar altında"
+      },
+      "default": {
+        "everyone": "Varsayılan: herkes",
+        "admins": "Varsayılan: yalnızca yöneticiler",
+        "permissions": "Varsayılan: şu izne sahip olanlar: {{permissions}}",
+        "special": "Varsayılan: istediği izinlere sahip olanlar"
+      },
+      "editor": {
+        "explanation": "Burada belirlediğin önceliklidir.",
+        "roles": "Roller",
+        "rolesHint": "Kimler kullanabilir. Birden fazla rolde, izin veren biri yeterli. Yöneticiler her zaman kullanabilir.",
+        "channels": "Kanallar",
+        "channelsHint": "Nerede kullanılabilir. Bir alt başlıkta, onun kanalı geçerlidir.",
+        "addRole": "Rol ekle",
+        "addChannel": "Kanal ekle",
+        "allChannels": "Tüm kanallar",
+        "noRoles": "Değişiklik yok: varsayılan geçerli.",
+        "noChannels": "Değişiklik yok: tüm kanallarda kullanılabilir.",
+        "allow": "İzin ver",
+        "deny": "Reddet",
+        "remove": "{{name}} kaldır",
+        "unknownChannel": "Göremediğin bir kanal",
+        "save": "Değişiklikleri kaydet",
+        "reset": "Varsayılana dön"
+      }
+    }
+  }
+}

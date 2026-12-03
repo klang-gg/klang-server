@@ -1,0 +1,203 @@
+{
+  "hidden": "Oculto",
+  "platform": "Sistema operacional",
+  "igdbId": "ID do IGDB",
+  "list": {
+    "title": "Jogos",
+    "description": "O catálogo que o app para computador detecta, com as capas do IGDB.",
+    "filtersLabel": "Quais",
+    "filters": {
+      "all": {
+        "label": "Todos",
+        "empty": "O catálogo está vazio. Sincronize com o Discord."
+      },
+      "withCover": {
+        "label": "Com capa",
+        "empty": "Nenhum tem capa ainda."
+      },
+      "withoutCover": {
+        "label": "Sem capa",
+        "empty": "Todos os conferidos no IGDB têm capa."
+      },
+      "unchecked": {
+        "label": "Não conferidos",
+        "empty": "Todos já foram conferidos no IGDB."
+      },
+      "discord": {
+        "label": "Do Discord",
+        "empty": "Não há nenhum da lista do Discord."
+      },
+      "staff": {
+        "label": "Da equipe",
+        "empty": "A equipe não adicionou nenhum."
+      },
+      "hidden": {
+        "label": "Ocultos",
+        "empty": "Nenhum está oculto."
+      }
+    },
+    "search": "Buscar por nome, executável ou ID",
+    "noMatch": "Nenhum corresponde.",
+    "andMore_one": "e mais {{count, number}}",
+    "andMore_many": "e mais {{count, number}}",
+    "andMore_other": "e mais {{count, number}}",
+    "byStaff": "Da equipe",
+    "edited": "Editado",
+    "coverSetByStaff": "Definida pela equipe",
+    "checkedInIgdb": "Conferido no IGDB",
+    "notChecked": "Não conferido"
+  },
+  "stats": {
+    "inCatalog": "No catálogo",
+    "inCatalogDetail": "{{byStaff}} da equipe, {{hidden}}",
+    "hidden_one": "{{count, number}} oculto",
+    "hidden_many": "{{count, number}} ocultos",
+    "hidden_other": "{{count, number}} ocultos",
+    "games_one": "{{count, number}} jogo",
+    "games_many": "{{count, number}} jogos",
+    "games_other": "{{count, number}} jogos",
+    "withoutCoverDetail": "Conferidos no IGDB, sem resultado",
+    "uncheckedDetail": "Esperando a busca no IGDB"
+  },
+  "tasks": {
+    "names": {
+      "sync": "Sincronizar com o Discord",
+      "missingCovers": "Buscar as capas que faltam",
+      "renewCovers": "Renovar todas as capas",
+      "sweep": "Varredura automática"
+    },
+    "phases": {
+      "catalog": "Baixando a lista do Discord",
+      "covers": "Buscando capas no IGDB"
+    },
+    "running": "Em andamento",
+    "savingList": "Salvando a lista do Discord",
+    "starting": "Iniciando",
+    "progress": "{{phase}}: {{done}} de {{total}}.",
+    "phaseOnly": "{{phase}}…",
+    "startedByAgo": "Iniciada por {{name}} {{when}}.",
+    "progressLabel": "Progresso",
+    "noneYet": "Nenhuma tarefa terminou ainda. A varredura automática confere a cada seis horas se está na hora, e baixa a lista do Discord uma vez por semana.",
+    "last": "A última: {{task}}",
+    "failed": "Falhou",
+    "done": "Concluída",
+    "finished": "Terminou {{when}}, em {{duration}}.",
+    "finishedNoDate": "Terminou.",
+    "startedBy": "Iniciada por {{name}}.",
+    "failures": {
+      "steps": {
+        "catalog": "Lista do Discord",
+        "covers": "IGDB"
+      },
+      "inStep": "{{step}}: {{text}}",
+      "cutOff": "Interrompida no meio: a API parou enquanto ela rodava. O que já foi feito fica; inicie de novo para terminar.",
+      "unreachable": "Não foi possível conectar: não responde ou demora demais.",
+      "noIgdbKeys": "Sem as chaves do IGDB (IGDB_CLIENT_ID e IGDB_CLIENT_SECRET) não há capas.",
+      "failed": "Falhou."
+    },
+    "result": {
+      "discordList": "Lista do Discord",
+      "games": "Jogos",
+      "unchanged": "Sem mudanças",
+      "added": "Novos",
+      "removed": "Removidos",
+      "igdbCovers": "Capas do IGDB",
+      "checked": "Conferidas",
+      "found": "Encontradas",
+      "renewed": "Renovadas",
+      "notFound": "Não encontradas",
+      "fromPeople": "Das pessoas"
+    }
+  },
+  "maintenance": {
+    "title": "Manutenção",
+    "sync": "Sincronizar agora",
+    "syncText": "O mesmo que a varredura semanal: baixa a lista do Discord, adiciona os jogos novos e busca as capas pendentes.",
+    "missingCovers": "Buscar as capas que faltam",
+    "missingCoversText": "Busca no IGDB os jogos sem capa, mesmo os conferidos há pouco. Não os que a equipe deixou sem capa.",
+    "noIgdb": "Sem chaves do IGDB neste ambiente, não é possível buscar.",
+    "renewCovers": "Renovar todas as capas",
+    "renewCoversText": "Pede de novo ao IGDB as capas do catálogo inteiro. Leva cerca de um minuto.",
+    "renewConfirmText": "O IGDB recebe de novo o pedido da capa de cada jogo, inclusive os conferidos há pouco. São cerca de 90 requisições e leva cerca de um minuto; enquanto isso, nenhuma outra tarefa pode ser iniciada.",
+    "renewAll": "Renovar todas",
+    "renewConfirmNote": "As que a equipe escolheu manualmente são renovadas pelo ID do IGDB: não mudam de jogo."
+  },
+  "newGame": {
+    "title": "Adicionar um jogo",
+    "description": "Um que não está na lista do Discord. A varredura não mexe nele nem o exclui.",
+    "add": "Adicionar o jogo",
+    "adding": "Adicionando…",
+    "name": "Nome",
+    "namePlaceholder": "Como as pessoas o conhecem",
+    "executable": "Executável",
+    "executablePlaceholder": "game.exe",
+    "executableHelp": "O nome do processo ou o fim do caminho dele. O resto, na página do jogo."
+  },
+  "cover": {
+    "title": "Capa",
+    "removedByStaff": "A equipe a removeu {{when}}. A varredura não a procura.",
+    "chosenByStaff": "Escolhida pela equipe {{when}}. A varredura só a renova.",
+    "notChecked": "Ainda não conferido no IGDB.",
+    "foundBySweep": "Encontrada pela varredura {{when}}.",
+    "notFoundBySweep": "A varredura não a encontrou {{when}}.",
+    "noYearOrPlatforms": "Sem ano nem plataformas",
+    "current": "A atual",
+    "noCoverInIgdb": "Não tem capa no IGDB.",
+    "useThis": "Usar esta",
+    "remove": "Remover a capa",
+    "automatic": "Voltar à automática",
+    "set": "Definir",
+    "search": "Buscar no IGDB",
+    "searchPlaceholder": "O nome no IGDB",
+    "searching": "Buscando…",
+    "nothingFound": "O IGDB não tem nada chamado “{{name}}”. Tente o nome em inglês ou sem a edição.",
+    "candidates": "Candidatas do IGDB"
+  },
+  "page": {
+    "nameAndAliases": "Nome e nomes alternativos",
+    "aliases": "Nomes alternativos",
+    "removeAlias": "Remover o nome alternativo {{alias}}",
+    "aliasPlaceholder": "Outro nome pelo qual é conhecido",
+    "aliasesHelp": "Ajudam a encontrar a capa no IGDB. Não são usados para detectá-lo.",
+    "undo": "Desfazer",
+    "saving": "Salvando…",
+    "save": "Salvar as mudanças",
+    "executables": "Executáveis ({{n}})",
+    "removeExecutable": "Remover {{name}}",
+    "onlyExecutable": "É o único: adicione outro antes de removê-lo.",
+    "newExecutable": "Novo executável",
+    "newExecutablePlaceholder": "game.exe ou win64/game.exe",
+    "executablesHelp": "O nome do processo ou o fim do caminho dele. É salvo em minúsculas.",
+    "fromDiscord": "Da lista do Discord",
+    "addedByStaff": "Adicionado pela equipe",
+    "editedByHand": "Editado manualmente",
+    "coverSet": "Capa definida",
+    "backToDiscordHint": "A próxima sincronização devolve o nome, os nomes alternativos e os executáveis do Discord.",
+    "backToDiscord": "Voltar ao do Discord",
+    "hide": "Ocultar",
+    "unhide": "Mostrar de novo",
+    "hiddenNote": "Oculto {{when}}: não está no catálogo do app para computador, então não é detectado nem aparece na presença.",
+    "data": "Dados",
+    "discordId": "ID do Discord",
+    "steamId": "ID da Steam",
+    "seenInList": "Visto na lista",
+    "added": "Adicionado",
+    "staffLog": "O que a equipe fez com ele",
+    "staffLogEmpty": "Nada: está como a varredura o trouxe.",
+    "someone": "Alguém",
+    "log": {
+      "game_create": "Adicionou",
+      "game_update": "Alterou",
+      "changedWhat": "Alterou: {{what}}"
+    },
+    "changed": {
+      "name": "o nome",
+      "aliases": "os nomes alternativos",
+      "executables": "os executáveis",
+      "cover": "a capa",
+      "hid": "ocultou",
+      "unhid": "mostrou de novo",
+      "backToDiscord": "voltou ao do Discord"
+    }
+  }
+}

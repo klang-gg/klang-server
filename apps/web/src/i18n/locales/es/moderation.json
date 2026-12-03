@@ -1,0 +1,66 @@
+{
+  "report": {
+    "title": {
+      "message": "Reportar el mensaje",
+      "user": "Reportar a esta persona",
+      "guild": "Reportar el servidor",
+      "application": "Reportar este bot"
+    },
+    "thanks": "Gracias. El equipo lo revisará y te avisaremos de lo que se decida. Nadie más sabe que lo has reportado.",
+    "youBlocked": "Has bloqueado a <strong>{{name}}</strong>: ya no puede escribirte.",
+    "done": "Hecho",
+    "whatsGoingOn": "¿Qué pasa?",
+    "anythingElse": "Algo más (opcional)",
+    "anythingElsePlaceholder": "Lo que ayude al equipo a entenderlo.",
+    "alsoBlock": "Bloquear también a <strong>{{name}}</strong>",
+    "blockExplanation": "No podrá escribirte ni mandarte solicitudes. No se le avisa.",
+    "failed": "No se ha podido enviar el reporte.",
+    "send": "Enviar el reporte"
+  },
+  "reasons": {
+    "child_safety": "Abuso o explotación de menores",
+    "illegal": "Contenido ilegal",
+    "self_harm": "Autolesiones o suicidio",
+    "harassment": "Acoso o amenazas",
+    "spam": "Spam o estafa",
+    "other": "Otra cosa"
+  },
+  "sanctions": {
+    "warning": "Aviso",
+    "suspension": "Suspensión temporal",
+    "ban": "Expulsión de la plataforma",
+    "guild_suspension": "Suspensión del servidor"
+  },
+  "sanction": {
+    "banned": "Tu cuenta ha sido expulsada",
+    "suspended": "Tu cuenta está suspendida",
+    "when": "{{type}} · {{from}}",
+    "whenAndUntil": "{{type}} · {{from}} · hasta el {{until}}",
+    "reason": "El motivo",
+    "canComeBack": "Ya puedes volver",
+    "noLongerInEffect": "La sanción de tu cuenta ya no está en vigor.",
+    "connect": "Entrar",
+    "logOut": "Cerrar sesión"
+  },
+  "appeal": {
+    "appealed": "Has recurrido esta decisión. El equipo la revisará y te avisaremos aquí.",
+    "form": "Recurrir",
+    "question": "¿Crees que es un error? Puedes recurrir una vez.",
+    "placeholder": "Cuéntanos por qué.",
+    "failed": "No se ha podido enviar.",
+    "send": "Enviar el recurso"
+  },
+  "notice": {
+    "official": "Aviso oficial del equipo",
+    "officialOneOf_one": "Aviso oficial del equipo · 1 de {{count}}",
+    "officialOneOf_many": "Aviso oficial del equipo · 1 de {{count}}",
+    "officialOneOf_other": "Aviso oficial del equipo · 1 de {{count}}",
+    "title": "Has recibido un aviso",
+    "reason": "Motivo",
+    "onRecord": "Queda registrado en tu cuenta.",
+    "ifItHappensAgain": "Si vuelve a pasar, tu cuenta puede <strong>suspenderse o expulsarse</strong> de la plataforma.",
+    "cannotAppeal": "Los avisos no se recurren.",
+    "read": "He leído el aviso y entiendo lo que pasa si se repite.",
+    "failed": "No se ha podido confirmar. Inténtalo otra vez."
+  }
+}

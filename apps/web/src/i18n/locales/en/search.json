@@ -1,0 +1,274 @@
+{
+  "tokens": {
+    "from": "from",
+    "mentions": "mentions",
+    "has": "has",
+    "before": "before",
+    "after": "after",
+    "during": "during",
+    "in": "in",
+    "pinned": "pinned"
+  },
+  "content": {
+    "link": "link",
+    "image": "image",
+    "video": "video",
+    "file": "file",
+    "embed": "embed"
+  },
+  "values": {
+    "yes": "yes",
+    "no": "no",
+    "today": "today",
+    "yesterday": "yesterday"
+  },
+  "box": {
+    "search": "Search",
+    "searchIn": "Search {{title}}",
+    "searchMessages": "Search messages",
+    "clear": "Clear search",
+    "suggestions": "Search suggestions",
+    "removeFilter": "Remove the {{label}}: {{value}} filter",
+    "editFilter": "Edit the {{label}}: {{value}} filter"
+  },
+  "chips": {
+    "withColon": "{{label}}:",
+    "from": "From",
+    "mentions": "Mentions",
+    "has": "Has",
+    "before": "Before",
+    "after": "After",
+    "during": "During",
+    "in": "In",
+    "pinned": "Pinned"
+  },
+  "sections": {
+    "search": "Search",
+    "filters": "Filters",
+    "history": "History"
+  },
+  "filters": {
+    "from": {
+      "title": "From a specific user",
+      "detail": "{{key}}: user"
+    },
+    "has": {
+      "title": "Includes a specific type of data",
+      "detail": "{{key}}: {{link}}, {{embed}}, or {{file}}"
+    },
+    "mentions": {
+      "title": "Mentions a specific user",
+      "detail": "{{key}}: user"
+    },
+    "before": {
+      "title": "Before a date",
+      "detail": "{{key}}: date"
+    },
+    "after": {
+      "title": "After a date",
+      "detail": "{{key}}: date"
+    },
+    "during": {
+      "title": "During a day or a month",
+      "detail": "{{key}}: date"
+    },
+    "in": {
+      "title": "In a channel",
+      "detail": "{{key}}: channel"
+    },
+    "pinned": {
+      "title": "Only pinned messages",
+      "detail": "{{key}}: {{yes}}"
+    },
+    "more": {
+      "title": "More filters",
+      "detail": "dates and pinned",
+      "detailWithChannel": "dates, channel, and pinned"
+    }
+  },
+  "suggestions": {
+    "title": {
+      "from": "From a user",
+      "mentions": "Mentioning",
+      "has": "Has",
+      "before": "Before",
+      "after": "After",
+      "during": "During",
+      "in": "In channel",
+      "pinned": "Pinned"
+    },
+    "searchText": "Search for <strong>“{{text}}”</strong>",
+    "onlyPinned": "Yes, only pinned messages",
+    "withoutPinned": "No, leave out pinned messages"
+  },
+  "notes": {
+    "people": "No one by that name around here.",
+    "date": "Type a date, like 2026-12-31, or a month, like 2026-12.",
+    "inSingle": "There’s only one conversation here, so you don’t need it.",
+    "inNone": "No channel you can read goes by that name."
+  },
+  "errors": {
+    "content": "Can’t search for “{{value}}”. Try link, image, video, file, or embed.",
+    "date": "“{{value}}” isn’t a date. Try today, yesterday, 2026-12-31, or 2026-12.",
+    "pinned": "“{{value}}” doesn’t work with {{key}}: type {{yes}} or {{no}}.",
+    "channel": "There’s no channel called “{{value}}” that you can read here.",
+    "person": "There’s no one called “{{value}}” around here."
+  },
+  "history": {
+    "delete": "Clear history"
+  },
+  "keybinds": {
+    "text": "<key>Enter</key> to search, <key>↑ ↓</key> to choose.",
+    "choose": "<key>Enter</key> or <key>Tab</key> to choose, <key>Esc</key> to close.",
+    "onlyHere": "Only in this conversation."
+  },
+  "results": {
+    "label": "Search results",
+    "searching": "Searching…",
+    "none": "No results",
+    "total_one": "{{count}} result",
+    "total_other": "{{count, number}} results",
+    "moreThan_one": "More than {{count, number}} result",
+    "moreThan_other": "More than {{count, number}} results",
+    "noResults": "No results",
+    "filters": "Filters",
+    "onlyWith": "Only messages with",
+    "quick": {
+      "pinned": "Only pinned messages",
+      "link": "A link",
+      "image": "An image",
+      "video": "A video",
+      "file": "A file",
+      "embed": "An embed"
+    },
+    "applied": "(applied)",
+    "sort": "Sort",
+    "orders": {
+      "recent": {
+        "name": "Newest",
+        "detail": "Latest first."
+      },
+      "oldest": {
+        "name": "Oldest",
+        "detail": "From the beginning."
+      },
+      "relevance": {
+        "name": "Most relevant",
+        "detail": "Best match for your words."
+      }
+    },
+    "options": "Search options",
+    "hideBlocked": "Hide messages from people you’ve blocked",
+    "clearHistory": "Clear search history",
+    "close": "Close search",
+    "errors": {
+      "tooMany": "You’ve searched a lot in a row. Wait a few seconds and try again.",
+      "offline": "Couldn’t search. Check your connection and try again."
+    },
+    "empty": {
+      "title": "Try different words",
+      "text": "No message you can read matches this search.",
+      "withFilters": "Removing a filter might help too.",
+      "withoutFilters": "Words are matched from the start, ignoring accents.",
+      "removeFilters": "Remove filters"
+    },
+    "channel": "channel",
+    "goToMessageOf": "Go to {{name}}’s message",
+    "someone": "someone",
+    "loadingMore": "Loading more"
+  },
+  "pinned": {
+    "title": "Pinned messages",
+    "empty": {
+      "dm": "This direct message doesn’t have any pinned messages… yet.",
+      "group": "This group doesn’t have any pinned messages… yet.",
+      "server": "This channel doesn’t have any pinned messages… yet."
+    },
+    "loadError": "Couldn’t load the list. Close it and open it again.",
+    "listTip": "<strong>Tip:</strong> you can pin a message from its context menu, with a right-click or from the three dots on its toolbar.",
+    "jump": "Jump",
+    "unpin": "Unpin",
+    "confirm": {
+      "pinTitle": "Pin message",
+      "unpinTitle": "Unpin message",
+      "pin": "Pin",
+      "unpin": "Unpin",
+      "pinText": {
+        "dm": "It’ll stay in this conversation’s pinned messages, where everyone can see it.",
+        "group": "It’ll stay in this group’s pinned messages, where everyone can see it.",
+        "server": "It’ll stay in this channel’s pinned messages, where everyone can see it."
+      },
+      "unpinText": {
+        "dm": "It’ll be removed from this conversation’s pinned messages. The message isn’t deleted.",
+        "group": "It’ll be removed from this group’s pinned messages. The message isn’t deleted.",
+        "server": "It’ll be removed from this channel’s pinned messages. The message isn’t deleted."
+      },
+      "tip": "<strong>Tip:</strong> hold <key>Shift</key> to skip this question."
+    },
+    "notice": {
+      "yours": {
+        "dm": "You pinned <message>a message</message> to this conversation.",
+        "group": "You pinned <message>a message</message> to this group.",
+        "server": "You pinned <message>a message</message> to this channel."
+      },
+      "fromOther": {
+        "dm": "<author>{{name}}</author> pinned <message>a message</message> to this conversation.",
+        "group": "<author>{{name}}</author> pinned <message>a message</message> to this group.",
+        "server": "<author>{{name}}</author> pinned <message>a message</message> to this channel."
+      },
+      "someone": "Someone",
+      "seeAll": "See all",
+      "delete": "Delete notice"
+    },
+    "error": {
+      "offline": "That didn’t work. Check your connection and try again."
+    }
+  },
+  "saved": {
+    "title": "Saved messages",
+    "empty": "Save the messages you want to keep close at hand.",
+    "tip": "<strong>Tip:</strong> save a message from its context menu, with a right-click or from the three dots on its toolbar. Only you can see your saved messages.",
+    "loadError": "Couldn’t load the list. Close it and open it again.",
+    "jump": "Jump",
+    "remove": "Remove from saved",
+    "place": {
+      "server": "{{channel}} in {{server}}",
+      "dm": "Direct message with {{name}}",
+      "group": "In the group {{name}}",
+      "unknown": "In a conversation"
+    },
+    "notices": {
+      "saved": "Message saved",
+      "removed": "Removed from saved",
+      "offline": "That didn’t work. Check your connection and try again."
+    }
+  },
+  "switcher": {
+    "title": "Quick switcher",
+    "open": "Go to a channel or conversation ({{shortcut}})",
+    "label": "Where would you like to go",
+    "placeholder": "Where would you like to go?",
+    "results": "Places",
+    "empty": "Nothing here yet. Add a friend or join a server.",
+    "nothing": "Nothing matches “{{query}}”. Try another name.",
+    "openFailed": "Couldn’t open the conversation with {{name}}. Try again.",
+    "unread": "Unread",
+    "mentions_one": "{{count, number}} mention",
+    "mentions_other": "{{count, number}} mentions",
+    "kind": {
+      "group": "Group",
+      "server": "Server"
+    },
+    "prefix": {
+      "channels": "channels",
+      "voice": "voice",
+      "people": "people",
+      "servers": "servers"
+    },
+    "keys": {
+      "choose": "choose",
+      "go": "go",
+      "enterKey": "Enter"
+    }
+  }
+}

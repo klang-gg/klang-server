@@ -1,0 +1,33 @@
+# LiveKit configuration for local development.
+# The keys are development ones and are worthless outside your machine:
+# in production they come from the environment and NEVER reach the client (docs/05-voz-video.md).
+
+port: 7880
+
+rtc:
+  tcp_port: 7881
+  # A single multiplexed UDP port: see the comment in docker-compose.yml.
+  udp_port: 7882
+  # Locally the clients are on the same machine as the server: there's no public IP to
+  # discover, and asking for it only adds seconds to startup.
+  use_external_ip: false
+  # With Docker Desktop (Windows and macOS) the container's internal IP isn't reliably
+  # reachable from the browser: ICE got to connect, but the downlink's DTLS dropped and the
+  # second person was stuck on "Connecting…". Announcing 127.0.0.1, everything goes through
+  # the ports published in docker-compose.
+  node_ip: 127.0.0.1
+
+keys:
+  devkey: devsecretdevsecretdevsecretdevsecret
+
+logging:
+  level: info
+  json: false
+
+# Webhooks to the API (docs/05): the voice state's safety net. Signed with the same key.
+# With native LiveKit (`pnpm livekit`) the API is at 127.0.0.1; with the container
+# (--profile livekit) host.docker.internal would have to be used.
+webhook:
+  api_key: devkey
+  urls:
+    - http://127.0.0.1:3001/webhooks/livekit

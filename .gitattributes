@@ -1,0 +1,11 @@
+# LF line endings in the repository and also in the working tree.
+#
+# Without this, on Windows git checks out with CRLF and `pnpm format:check` fails
+# (.prettierrc.json sets endOfLine: lf), while in CI, on Linux, it passes:
+# a failure only seen on the development machine. With eol=lf, Windows,
+# macOS and Linux see exactly the same bytes.
+* text=auto eol=lf
+
+# Generated files: they don't clutter diffs or count in the stats.
+pnpm-lock.yaml linguist-generated=true -diff
+packages/db/drizzle/meta/*.json linguist-generated=true -diff

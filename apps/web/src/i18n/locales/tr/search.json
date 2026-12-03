@@ -1,0 +1,274 @@
+{
+  "tokens": {
+    "from": "kimden",
+    "mentions": "bahseden",
+    "has": "içeren",
+    "before": "önce",
+    "after": "sonra",
+    "during": "sırasında",
+    "in": "kanal",
+    "pinned": "sabitli"
+  },
+  "content": {
+    "link": "bağlantı",
+    "image": "görsel",
+    "video": "video",
+    "file": "dosya",
+    "embed": "gömülü"
+  },
+  "values": {
+    "yes": "evet",
+    "no": "hayır",
+    "today": "bugün",
+    "yesterday": "dün"
+  },
+  "box": {
+    "search": "Ara",
+    "searchIn": "Ara: {{title}}",
+    "searchMessages": "Mesajlarda ara",
+    "clear": "Aramayı temizle",
+    "suggestions": "Arama önerileri",
+    "removeFilter": "Filtreyi kaldır: {{label}}: {{value}}",
+    "editFilter": "Filtreyi düzenle: {{label}}: {{value}}"
+  },
+  "chips": {
+    "withColon": "{{label}}:",
+    "from": "Kimden",
+    "mentions": "Bahseden",
+    "has": "İçeren",
+    "before": "Önce",
+    "after": "Sonra",
+    "during": "Sırasında",
+    "in": "Kanal",
+    "pinned": "Sabitli"
+  },
+  "sections": {
+    "search": "Ara",
+    "filters": "Filtreler",
+    "history": "Geçmiş"
+  },
+  "filters": {
+    "from": {
+      "title": "Belirli bir kullanıcıdan",
+      "detail": "{{key}}: kullanıcı"
+    },
+    "has": {
+      "title": "Belirli bir içerik türü içeren",
+      "detail": "{{key}}: {{link}}, {{embed}} ya da {{file}}"
+    },
+    "mentions": {
+      "title": "Belirli bir kullanıcıdan bahseden",
+      "detail": "{{key}}: kullanıcı"
+    },
+    "before": {
+      "title": "Bir tarihten önce",
+      "detail": "{{key}}: tarih"
+    },
+    "after": {
+      "title": "Bir tarihten sonra",
+      "detail": "{{key}}: tarih"
+    },
+    "during": {
+      "title": "Belirli bir gün ya da ay içinde",
+      "detail": "{{key}}: tarih"
+    },
+    "in": {
+      "title": "Bir kanalda",
+      "detail": "{{key}}: kanal"
+    },
+    "pinned": {
+      "title": "Yalnızca sabitlenmişler",
+      "detail": "{{key}}: {{yes}}"
+    },
+    "more": {
+      "title": "Diğer filtreler",
+      "detail": "tarihler ve sabitlenmişler",
+      "detailWithChannel": "tarihler, kanal ve sabitlenmişler"
+    }
+  },
+  "suggestions": {
+    "title": {
+      "from": "Bir kullanıcıdan",
+      "mentions": "Bahsedilen",
+      "has": "İçeren",
+      "before": "Önce",
+      "after": "Sonra",
+      "during": "Sırasında",
+      "in": "Kanalda",
+      "pinned": "Sabitli"
+    },
+    "searchText": "Ara: <strong>“{{text}}”</strong>",
+    "onlyPinned": "Evet, yalnızca sabitlenmişler",
+    "withoutPinned": "Hayır, sabitlenmişler hariç"
+  },
+  "notes": {
+    "people": "Burada bu adda kimse yok.",
+    "date": "Bir tarih yaz: 31.12.2026, 31.12 ya da 2026-12 gibi bir ay.",
+    "inSingle": "Burada tek bir sohbet var: gerek yok.",
+    "inNone": "Okuyabildiğin kanalların hiçbirinin adı bu değil."
+  },
+  "errors": {
+    "content": "Bu aranamıyor: “{{value}}”. Şunları dene: bağlantı, görsel, video, dosya ya da gömülü.",
+    "date": "Bu bir tarih değil: “{{value}}”. Şunları dene: bugün, dün, 31.12.2026 ya da 2026-12.",
+    "pinned": "{{key}} için geçersiz değer: “{{value}}”. {{yes}} ya da {{no}} yaz.",
+    "channel": "Burada okuyabildiğin böyle bir kanal yok: “{{value}}”.",
+    "person": "Burada bu adda kimse yok: “{{value}}”."
+  },
+  "history": {
+    "delete": "Geçmişi sil"
+  },
+  "keybinds": {
+    "text": "<key>Enter</key> arar; <key>↑ ↓</key> seçer.",
+    "choose": "<key>Enter</key> ya da <key>Tab</key> seçer; <key>Esc</key> kapatır.",
+    "onlyHere": "Yalnızca bu sohbette."
+  },
+  "results": {
+    "label": "Arama sonuçları",
+    "searching": "Aranıyor…",
+    "none": "Sonuç yok",
+    "total_one": "{{count}} sonuç",
+    "total_other": "{{count, number}} sonuç",
+    "moreThan_one": "{{count, number}} sonuçtan fazla",
+    "moreThan_other": "{{count, number}} sonuçtan fazla",
+    "noResults": "Sonuç yok",
+    "filters": "Filtreler",
+    "onlyWith": "Yalnızca şunu içerenler",
+    "quick": {
+      "pinned": "Yalnızca sabitlenmişler",
+      "link": "Bağlantı içeren",
+      "image": "Görsel içeren",
+      "video": "Video içeren",
+      "file": "Dosya içeren",
+      "embed": "Gömülü içerik içeren"
+    },
+    "applied": "(uygulandı)",
+    "sort": "Sırala",
+    "orders": {
+      "recent": {
+        "name": "En yeni",
+        "detail": "Önce en sonuncular."
+      },
+      "oldest": {
+        "name": "En eski",
+        "detail": "En baştan."
+      },
+      "relevance": {
+        "name": "En alakalı",
+        "detail": "Kelimelere en iyi uyanlar."
+      }
+    },
+    "options": "Arama seçenekleri",
+    "hideBlocked": "Engellediğin kişilerinkini gizle",
+    "clearHistory": "Arama geçmişini sil",
+    "close": "Aramayı kapat",
+    "errors": {
+      "tooMany": "Art arda çok fazla arama yaptın. Birkaç saniye bekle ve tekrar dene.",
+      "offline": "Arama yapılamadı. Bağlantını kontrol et ve tekrar dene."
+    },
+    "empty": {
+      "title": "Başka kelimelerle dene",
+      "text": "Okuyabildiğin mesajların hiçbiri bu aramayla eşleşmiyor.",
+      "withFilters": "Bir filtreyi kaldırmak da işe yarayabilir.",
+      "withoutFilters": "Kelimeler baş harflerinden ve aksan işaretleri yok sayılarak aranır.",
+      "removeFilters": "Filtreleri kaldır"
+    },
+    "channel": "kanal",
+    "goToMessageOf": "Mesaja git: {{name}}",
+    "someone": "biri",
+    "loadingMore": "Daha fazlası yükleniyor"
+  },
+  "pinned": {
+    "title": "Sabitlenmiş mesajlar",
+    "empty": {
+      "dm": "Bu özel mesajda henüz sabitlenmiş bir mesaj yok.",
+      "group": "Bu grupta henüz sabitlenmiş bir mesaj yok.",
+      "server": "Bu kanalda henüz sabitlenmiş bir mesaj yok."
+    },
+    "loadError": "Liste yüklenemedi. Kapatıp yeniden aç.",
+    "listTip": "<strong>İpucu:</strong> Bir mesajı sağ tıklayarak ya da çubuğundaki üç noktaya basarak açılan menüden sabitleyebilirsin.",
+    "jump": "Git",
+    "unpin": "Sabitlemeyi kaldır",
+    "confirm": {
+      "pinTitle": "Mesajı sabitle",
+      "unpinTitle": "Mesajın sabitlemesini kaldır",
+      "pin": "Sabitle",
+      "unpin": "Sabitlemeyi kaldır",
+      "pinText": {
+        "dm": "Bu sohbetin sabitlenmiş mesajları arasında, herkesin göreceği şekilde kalacak.",
+        "group": "Bu grubun sabitlenmiş mesajları arasında, herkesin göreceği şekilde kalacak.",
+        "server": "Bu kanalın sabitlenmiş mesajları arasında, herkesin göreceği şekilde kalacak."
+      },
+      "unpinText": {
+        "dm": "Bu sohbetin sabitlenmiş mesajları arasından çıkacak. Mesaj silinmez.",
+        "group": "Bu grubun sabitlenmiş mesajları arasından çıkacak. Mesaj silinmez.",
+        "server": "Bu kanalın sabitlenmiş mesajları arasından çıkacak. Mesaj silinmez."
+      },
+      "tip": "<strong>İpucu:</strong> <key>Shift</key> basılıyken onay sorulmaz."
+    },
+    "notice": {
+      "yours": {
+        "dm": "Bu sohbette <message>bir mesaj</message> sabitledin.",
+        "group": "Bu grupta <message>bir mesaj</message> sabitledin.",
+        "server": "Bu kanalda <message>bir mesaj</message> sabitledin."
+      },
+      "fromOther": {
+        "dm": "<author>{{name}}</author>, bu sohbette <message>bir mesaj</message> sabitledi.",
+        "group": "<author>{{name}}</author>, bu grupta <message>bir mesaj</message> sabitledi.",
+        "server": "<author>{{name}}</author>, bu kanalda <message>bir mesaj</message> sabitledi."
+      },
+      "someone": "Biri",
+      "seeAll": "Tümünü gör",
+      "delete": "Bildirimi sil"
+    },
+    "error": {
+      "offline": "Olmadı. Bağlantını kontrol et ve tekrar dene."
+    }
+  },
+  "saved": {
+    "title": "Kaydedilen mesajlar",
+    "empty": "Elinin altında olsun istediğin mesajları kaydet.",
+    "tip": "<strong>İpucu:</strong> Bir mesajı sağ tıklayarak ya da çubuğundaki üç noktaya basarak açılan menüden kaydedebilirsin. Kaydettiğin mesajları yalnızca sen görürsün.",
+    "loadError": "Liste yüklenemedi. Kapatıp yeniden aç.",
+    "jump": "Git",
+    "remove": "Kaydedilenlerden çıkar",
+    "place": {
+      "server": "{{server}} içinde {{channel}}",
+      "dm": "{{name}} ile direkt mesaj",
+      "group": "{{name}} grubu",
+      "unknown": "Bir sohbette"
+    },
+    "notices": {
+      "saved": "Mesaj kaydedildi",
+      "removed": "Kaydedilenlerden çıkarıldı",
+      "offline": "Olmadı. Bağlantını kontrol et ve tekrar dene."
+    }
+  },
+  "switcher": {
+    "title": "Hızlı geçiş",
+    "open": "Bir kanala veya sohbete git ({{shortcut}})",
+    "label": "Nereye gitmek istiyorsun",
+    "placeholder": "Nereye gitmek istiyorsun?",
+    "results": "Yerler",
+    "empty": "Burada henüz bir şey yok. Bir arkadaş ekle ya da bir sunucuya katıl.",
+    "nothing": "“{{query}}” için sonuç yok. Başka bir ad dene.",
+    "openFailed": "{{name}} ile sohbet açılamadı. Tekrar dene.",
+    "unread": "Okunmamış",
+    "mentions_one": "{{count, number}} bahsetme",
+    "mentions_other": "{{count, number}} bahsetme",
+    "kind": {
+      "group": "Grup",
+      "server": "Sunucu"
+    },
+    "prefix": {
+      "channels": "kanallar",
+      "voice": "ses",
+      "people": "kişiler",
+      "servers": "sunucular"
+    },
+    "keys": {
+      "choose": "seç",
+      "go": "git",
+      "enterKey": "Enter"
+    }
+  }
+}

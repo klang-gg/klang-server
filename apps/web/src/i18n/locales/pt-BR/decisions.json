@@ -1,0 +1,52 @@
+{
+  "notice": {
+    "from": "Uma decisão da equipe do Klang",
+    "statement": "Nota da equipe",
+    "close": "Fechar",
+    "failed": "Não foi possível carregar a decisão. Tente de novo daqui a pouco."
+  },
+  "types": {
+    "warning": "Um aviso da equipe do Klang",
+    "content_removal": "Conteúdo removido",
+    "feature_limit": "Funções limitadas",
+    "suspension": "Conta suspensa",
+    "ban": "Conta encerrada",
+    "guild_suspension": "Servidor suspenso",
+    "application_suspension": "Aplicativo suspenso"
+  },
+  "limits": {
+    "view": "Ver a decisão",
+    "direct_messages": {
+      "composer": "Você não pode escrever em mensagens diretas nem em grupos até {{date}}."
+    },
+    "friend_requests": {
+      "add": "Você não pode enviar pedidos de amizade até {{date}}. Você ainda pode aceitar os que receber."
+    },
+    "purchases": {
+      "here": "Você não pode comprar planos, tiers nem o Overture Pass até {{date}}. O que você já tem continua, e você pode cancelar."
+    },
+    "reports": {
+      "here": "Você não pode denunciar até {{date}}. Você ainda pode recorrer de uma decisão sobre a sua conta."
+    }
+  },
+  "settings": {
+    "title": "Decisões da equipe",
+    "description": "O que a equipe do Klang decidiu sobre a sua conta, com o comunicado que você recebeu. Você pode recorrer uma vez de cada uma.",
+    "empty": "A equipe não decidiu nada sobre a sua conta.",
+    "inForceUntil": "Até {{date}}",
+    "inForce": "Em vigor",
+    "ended": "Encerrada",
+    "lifted": "Retirada",
+    "appealed": "Recorrida",
+    "more": "Ver mais"
+  },
+  "banner": {
+    "close": "Fechar o aviso",
+    "opens": "Abrir {{domain}}"
+  },
+  "inbox": {
+    "decision": "A equipe do Klang tomou uma decisão sobre a sua conta",
+    "lifted": "A equipe do Klang retirou uma decisão sobre a sua conta",
+    "open": "Ler o comunicado"
+  }
+}

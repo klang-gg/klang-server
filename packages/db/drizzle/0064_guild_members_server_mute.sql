@@ -1,0 +1,1 @@
+ALTER TABLE "guild_members" ADD COLUMN "is_muted_by_server" boolean DEFAULT false NOT NULL;

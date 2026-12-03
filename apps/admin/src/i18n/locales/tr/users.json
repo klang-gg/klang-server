@@ -1,0 +1,210 @@
+{
+  "unregistered": "Kayıtsız",
+  "signals": {
+    "klangcord_flag": "Klangcord işareti",
+    "klangcord_pill": "Klangcord etiketi",
+    "klangcord_theme": "Klangcord stili",
+    "json_parse_patched": "JSON.parse değiştirilmiş",
+    "response_json_patched": "Response.json değiştirilmiş",
+    "rtc_set_parameters_patched": "setParameters değiştirilmiş",
+    "get_display_media_patched": "getDisplayMedia değiştirilmiş"
+  },
+  "list": {
+    "title": "Kullanıcılar",
+    "description": "Platformdaki hesaplar ve şu anki durumları.",
+    "filtersLabel": "Kimler",
+    "filters": {
+      "all": {
+        "label": "Tümü",
+        "empty": "Eşleşen kimse yok."
+      },
+      "online": {
+        "label": "Şu an çevrimiçi",
+        "empty": "Şu an kimse çevrimiçi değil."
+      },
+      "inVoice": {
+        "label": "Seste",
+        "empty": "Şu an seste kimse yok."
+      },
+      "sanctioned": {
+        "label": "Yaptırımlı",
+        "empty": "Yürürlükte yaptırımı olan kimse yok."
+      },
+      "modified": {
+        "label": "Değiştirilmiş istemci",
+        "empty": "Klang’ın değiştirilmiş bir kopyasıyla giriş yapan kimse yok."
+      },
+      "flagged": {
+        "label": "İşaretli kayıtlar",
+        "empty": "İncelenecek yeni hesap yok."
+      },
+      "refused": {
+        "label": "Reddedilen kayıtlar",
+        "empty": "Son 30 günde bu e-posta ya da IP ile reddedilen kayıt yok."
+      }
+    },
+    "search": "Ad, kullanıcı adı, e-posta ya da ID ile ara",
+    "sanctioned": "Yaptırımlı",
+    "joined": "Katılma: {{date}}",
+    "modifiedLabel": "Değiştirilmiş istemciler",
+    "lastSeen": "Son görülme: {{when}}",
+    "since": "Başlangıç: {{date}}",
+    "flaggedLabel": "İşaretli yeni hesaplar",
+    "reviewLabel": "Hangileri",
+    "review": {
+      "pending": "İncelenecek",
+      "cleared": "İncelendi"
+    },
+    "clearedEmpty": "Son 30 günde incelenen işaret yok.",
+    "fromIpOf": "{{ip}} adresinden, {{name}} kullanıcısının bir IP’si",
+    "signedUp": "Kayıt: {{when}}",
+    "reviewedBy": "İnceleyen: {{name}}",
+    "refusedSearch": "E-posta ya da IP",
+    "refusedHint": "{{contact}} adresine yazan kişinin e-postasını ya da IP’sini ara. Reddedilen kayıtlar 30 gün saklanır.",
+    "refusedHintNoContact": "İletişime geçen kişinin e-postasını ya da IP’sini ara. Reddedilen kayıtlar 30 gün saklanır.",
+    "refusedInvalid": "Tam bir e-posta ya da bir IP yaz.",
+    "refusedLabel": "Reddedilen kayıtlar",
+    "anonymousSignup": "Kayıt olmadan",
+    "refusedBy": "{{name}} için verilen yaptırımla engellenen cihaz",
+    "someoneSanctioned": "yaptırım alan biri"
+  },
+  "sanction": {
+    "lifted": "Kaldırıldı",
+    "inForce": "Yürürlükte",
+    "expired": "Süresi doldu",
+    "read": "{{when}} okundu",
+    "unread": "Henüz okunmadı",
+    "liftedFromPage": "Kişinin sayfasından kaldırıldı"
+  },
+  "signupBlock": {
+    "heading": "Kayıt engelleri: cihazlarından hesap oluşturulamaz, IP’lerinden açılan yeni hesaplar işaretlenir",
+    "kinds": {
+      "ip": "IP",
+      "device": "Cihaz"
+    },
+    "period": "Başlangıç: {{from}}, bitiş: {{to}}",
+    "lifted": "Kaldırıldı",
+    "liftedBy": "Kaldıran: {{name}}",
+    "active": "Etkin",
+    "expired": "Süresi doldu",
+    "liftTitle": "Kayıt engelini kaldır",
+    "liftText": {
+      "ip": "{{value}} IP adresinden açılan yeni hesaplar artık işaretlenmez. Yaptırım olduğu gibi kalır.",
+      "device": "{{value}} cihazından yeniden hesap oluşturulabilir. Yaptırım olduğu gibi kalır."
+    },
+    "liftAction": "Engeli kaldır",
+    "liftPlaceholder": "Neden: paylaşılan bir IP, bir üniversite…",
+    "flags": "Kayıtları işaretler",
+    "shared": "Ortak",
+    "sharedTitle_one": "Önceki 30 günde {{count}} başka cihaz kullandı: hiçbir şeyi işaretlemez.",
+    "sharedTitle_other": "Önceki 30 günde {{count}} başka cihaz kullandı: hiçbir şeyi işaretlemez."
+  },
+  "billing": {
+    "plan": "Plan:",
+    "givePlan": "Plan ver",
+    "subscriptions": "Abonelikler",
+    "noSubscriptions": "Hiçbir şey için ödeme yapmadı.",
+    "gifts": "Ekipten hediyeler",
+    "noGifts": "Ekip ona hiçbir şey hediye etmedi.",
+    "payments": "Ödemeler",
+    "noPayments": "Stripe üzerinden hiçbir şey ödemedi."
+  },
+  "conversations": {
+    "lastMessage": "Son mesaj: {{date}}",
+    "closed": "Kapatılma: {{date}}",
+    "note": "Kiminle ve ne zaman. Birini okumak için sebebiyle birlikte bir inceleme açmak gerekir.",
+    "empty": "Özel sohbet yok."
+  },
+  "page": {
+    "sanction": "Yaptırım",
+    "email": "E-posta",
+    "joined": "Katılma tarihi",
+    "twoFactor": "İki adımlı doğrulama",
+    "reportsMade": "Yaptığı şikâyetler",
+    "modifiedClient": "Değiştirilmiş istemci: son görülme {{when}}",
+    "firstSeen": "İlk görülme: {{date}}",
+    "sanctionUntil": "{{sanction}}, bitiş: {{date}}",
+    "tabsLabel": "Görüntülenecek",
+    "tabs": {
+      "moderation": "Moderasyon",
+      "conversations": "Sohbetler",
+      "servers": "Sunucular",
+      "sessions": "Oturumlar",
+      "billing": "Faturalandırma"
+    },
+    "sanctions": "Yaptırımlar",
+    "noSanctions": "Yaptırım yok.",
+    "reportsAbout": "Bu kişi hakkındaki şikâyetler",
+    "noReports": "Kimse onu şikâyet etmedi.",
+    "noServers": "Hiçbir sunucuda değil.",
+    "owner": "Sahibi",
+    "noSessions": "Açık oturum yok.",
+    "unknownBrowser": "Bilinmeyen tarayıcı",
+    "sessionSince": "Başlangıç: {{date}}"
+  },
+  "staff": {
+    "title": "Ekip",
+    "description": "Moderatörler ve yöneticiler. Panele girmek için iki adımlı doğrulama gerekir.",
+    "noTwoFactor": "2FA yok",
+    "since": "başlangıç: {{date}}",
+    "you": "Sen",
+    "roleOf": "{{name}} adlı kişinin rolü",
+    "addTitle": "Birini ekle",
+    "addText": "ID’sini yapıştır (Kullanıcılar bölümünde, kişinin sayfasında bulursun). Moderatör olarak katılır; sonra değiştirebilirsin.",
+    "accountId": "Hesap ID’si"
+  },
+  "auditLog": {
+    "title": "Ekip denetim kaydı",
+    "description": "Ekibin yaptığı ya da baktığı her şey. Düzenlenemez ve silinemez.",
+    "label": "Denetim kaydı",
+    "actions": {
+      "login": "Panele giriş yaptı",
+      "staff_update": "Ekibi değiştirdi",
+      "report_view": "Bir şikâyeti açtı",
+      "report_resolve": "Bir şikâyeti çözdü",
+      "report_dismiss": "Bir şikâyeti reddetti",
+      "content_view": "Bir sohbeti okudu",
+      "investigation_open": "Bir inceleme açtı",
+      "user_view": "Bir kullanıcının sayfasını açtı",
+      "guild_view": "Bir sunucunun sayfasını açtı",
+      "sanction_create": "Bir yaptırım uyguladı",
+      "sanction_revoke": "Bir yaptırımı kaldırdı",
+      "message_remove": "Bir mesajı kaldırdı",
+      "avatar_remove": "Bir avatarı kaldırdı",
+      "banner_remove": "Bir profil banner’ını kaldırdı",
+      "bio_remove": "Bir Hakkımda metnini kaldırdı",
+      "display_name_reset": "Bir görünen adı sıfırladı",
+      "guild_icon_remove": "Bir sunucu simgesini kaldırdı",
+      "guild_banner_remove": "Bir sunucu banner’ını kaldırdı",
+      "beta_invite_create": "Beta kodları oluşturdu",
+      "beta_invite_revoke": "Bir beta kodunu iptal etti",
+      "billing_view": "Faturalandırma verilerine baktı",
+      "subscription_cancel": "Bir aboneliği dönem sonunda iptal etti",
+      "subscription_revoke": "Bir aboneliği hemen iptal etti",
+      "order_refund": "Bir ödemeyi iade etti",
+      "plan_grant_create": "Bir plan verdi",
+      "plan_grant_revoke": "Hediye edilen bir planı kaldırdı",
+      "game_create": "Kataloğa bir oyun ekledi",
+      "game_update": "Katalogdaki bir oyunu değiştirdi",
+      "game_task_start": "Bir oyun kataloğu görevi başlattı",
+      "discovery_hide": "Bir sunucuyu Keşfet’ten kaldırdı",
+      "discovery_unhide": "Bir sunucuyu Keşfet’e geri döndürdü",
+      "discovery_feature": "Bir sunucuyu Keşfet’te öne çıkardı",
+      "discovery_unfeature": "Bir sunucuyu Keşfet’te öne çıkarmayı bıraktı",
+      "overture_revoke": "Bir Overture Pass’i iptal etti",
+      "channel_view": "Bir sohbetin ne olduğuna baktı",
+      "investigation_close": "Bir incelemeyi kapattı"
+    }
+  },
+  "signupFlag": {
+    "title": "Yaptırım alan birinin IP’sinden yeni hesap",
+    "text": "{{when}} {{ip}} adresinden oluşturuldu; bu IP’yi {{name}} yaptırımdan önce kullanıyordu.",
+    "open": "Yaptırımı gör",
+    "clear": "İncelendi olarak işaretle",
+    "clearTitle": "Hesabı incelendi olarak işaretle",
+    "clearText": "İşaretli kayıtlar listesinden çıkar. Hesap değişmez, yaptırım da.",
+    "clearPlaceholder": "Neden: kardeşi, ortak bir ağ, zaten karar verildi…",
+    "reviewed": "İnceleyen: {{name}}, {{when}}",
+    "reviewedNoName": "İncelendi: {{when}}"
+  }
+}

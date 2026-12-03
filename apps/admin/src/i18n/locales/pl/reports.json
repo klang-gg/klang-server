@@ -1,0 +1,309 @@
+{
+  "reasons": {
+    "child_safety": "Wykorzystywanie lub krzywdzenie dzieci",
+    "illegal": "Treści niezgodne z prawem",
+    "self_harm": "Samookaleczenia lub samobójstwo",
+    "harassment": "Nękanie lub groźby",
+    "spam": "Spam lub oszustwo",
+    "other": "Coś innego",
+    "appeal": "Odwołanie od sankcji"
+  },
+  "sanctions": {
+    "warning": "Ostrzeżenie",
+    "suspension": "Tymczasowe zawieszenie",
+    "ban": "Wykluczenie z platformy",
+    "guild_suspension": "Zawieszenie serwera",
+    "application_suspension": "Zawieszenie aplikacji",
+    "content_removal": "Usunięcie treści",
+    "feature_limit": "Ograniczenie funkcji"
+  },
+  "status": {
+    "open": "Otwarte",
+    "resolved": "Rozpatrzone",
+    "dismissed": "Odrzucone"
+  },
+  "subject": {
+    "message": "Wiadomość od: {{name}}",
+    "user": "Profil: {{name}}",
+    "guild": "Serwer: {{name}}",
+    "appeal": "Odwołanie: {{name}}",
+    "application": "Aplikacja {{name}}",
+    "someone": "ktoś"
+  },
+  "until": "do {{date}}",
+  "issuedBy": "nałożona przez {{name}}",
+  "queue": {
+    "title": "Zgłoszenia",
+    "label": "Kolejka zgłoszeń",
+    "statusLabel": "Status",
+    "tabs": {
+      "open": "Otwarte",
+      "resolved": "Rozpatrzone",
+      "dismissed": "Odrzucone"
+    },
+    "reportedBy": "Zgłasza: {{name}}",
+    "nothingPending": "Nic nie czeka.",
+    "nothingHere": "Nic tu nie ma.",
+    "capped": "To {{shown}} najpilniejszych z {{total}}. W miarę rozpatrywania pojawiają się kolejne.",
+    "allDone": "Wszystko załatwione",
+    "nothingHereTitle": "Nic tu nie ma",
+    "allDoneText": "Gdy ktoś coś zgłosi, pojawi się tutaj."
+  },
+  "report": {
+    "label": "Zgłoszenie",
+    "backToQueue": "Wróć do kolejki",
+    "position": "{{position}} z {{total}} · <j>J</j> <k>K</k>, aby przejść",
+    "reportedBy": "Zgłasza",
+    "reported": "Zgłoszono",
+    "deletedOrEmpty": "(usunięto albo brak treści)",
+    "components": "Przyciski, menu i tekst bota",
+    "snapshotNote": "Kopia z chwili zgłoszenia: nie zmienia się, nawet jeśli ta osoba później coś zmieni.",
+    "snapshotMessageNote": "Kopia z chwili zgłoszenia: nie zmienia się, nawet jeśli wiadomość zostanie edytowana lub usunięta.",
+    "bannerGone": "Tego banera już nie ma.",
+    "bannerAlt": "Baner tej osoby",
+    "appealedSanction": "Sankcja, od której jest odwołanie",
+    "messageIn": "Wiadomość, na serwerze {{server}} › #{{channel}}",
+    "messageInThread": "Wiadomość, w {{server}} › #{{channel}} › wątek „{{thread}}”",
+    "messageInPrivate": "Wiadomość, w rozmowie prywatnej",
+    "seeMore": "Zobacz więcej z rozmowy",
+    "profileWhenReported": "Profil w chwili zgłoszenia",
+    "noBio": "Brak sekcji „O mnie”.",
+    "serverWhenReported": "Serwer w chwili zgłoszenia",
+    "inDiscovery": "W Odkrywaj",
+    "openPage": "Otwórz stronę",
+    "whatTheySay": "Komentarz do zgłoszenia",
+    "whatAppealSays": "Treść odwołania",
+    "whoAppeals": "Kto się odwołuje",
+    "whoIsAffected": "Kogo dotyczy",
+    "moreReports_one": "Jeszcze {{count, number}} zgłoszenie",
+    "moreReports_few": "Jeszcze {{count, number}} zgłoszenia",
+    "moreReports_many": "Jeszcze {{count, number}} zgłoszeń",
+    "moreReports_other": "Jeszcze {{count, number}} zgłoszenia",
+    "noSanctions": "Brak sankcji",
+    "sanctionCount_one": "{{count, number}} sankcja",
+    "sanctionCount_few": "{{count, number}} sankcje",
+    "sanctionCount_many": "{{count, number}} sankcji",
+    "sanctionCount_other": "{{count, number}} sankcji",
+    "page": "Strona",
+    "howResolved": "Jak zostało rozpatrzone",
+    "whyDismissed": "Dlaczego zostało odrzucone",
+    "resolveTitle": "Rozpatrz zgłoszenie",
+    "dismissTitle": "Odrzuć zgłoszenie",
+    "closingNote": "zostaje w dzienniku, a osoba zgłaszająca dostaje informację",
+    "quick": {
+      "sanctioned": "Nałożono sankcję",
+      "messageRemoved": "Usunięto wiadomość",
+      "warned": "Udzielono ostrzeżenia",
+      "notABreach": "Nie narusza zasad",
+      "duplicate": "Duplikat",
+      "lacksContext": "Za mało kontekstu"
+    },
+    "resolutionPlaceholder": "Co zrobiono i dlaczego.",
+    "resolutionLabel": "Rozstrzygnięcie",
+    "resolveAndNext": "Rozpatrz i przejdź do następnego",
+    "dismissAndNext": "Odrzuć i przejdź do następnego",
+    "acceptAppeal": "Przyjmij odwołanie i uchyl sankcję",
+    "sanction": "Nałóż sankcję: {{name}}",
+    "removeMessage": "Usuń wiadomość",
+    "messageRemoved": "Wiadomość usunięta",
+    "dismiss": "Odrzuć",
+    "resolve": "Rozpatrz",
+    "removeMessageReason": "Zgłoszona treść",
+    "messageRemovedResolution": "Wiadomość usunięta.",
+    "appealAccepted": "Odwołanie przyjęte",
+    "appealAcceptedResolution": "Odwołanie przyjęte: sankcja uchylona.",
+    "issued": "Sankcje nałożone na podstawie tego zgłoszenia",
+    "webhook": {
+      "tag": "Webhook",
+      "heading": "Opublikowane przez webhook",
+      "where": "#{{channel}} na {{server}}",
+      "gone": "Już nie istnieje. Nazwa to ta, z którą opublikowano wiadomość.",
+      "createdBy": "Utworzył(a)",
+      "noticeToCreator": "Usunięcie jego wiadomości powiadamia osobę, która go utworzyła.",
+      "noticeToOwner": "Osoby, która go utworzyła, już nie ma: usunięcie jego wiadomości powiadomi {{name}}, właściciela serwera.",
+      "unknownCreator": "Konto usunięte",
+      "remove": "Usuń webhook",
+      "removeTitle": "Usunąć webhook {{name}}?",
+      "removeText": "Jego URL od razu przestaje działać dla każdej usługi, która go używa. To, co już opublikował, zostaje: te wiadomości usuwa się osobno.",
+      "reason": "Notatka wewnętrzna",
+      "reasonPlaceholder": "Dlaczego jest usuwany: spam, oszustwa, podszywanie się…",
+      "removeAction": "Usuń webhook"
+    }
+  },
+  "sanctionDialog": {
+    "title": "Nałóż sankcję: {{name}}",
+    "description": "Osoba objęta sankcją zobaczy powód dokładnie tak, jak go napiszesz, i może się odwołać jeden raz.",
+    "what": "Co",
+    "howLong": "Na jak długo",
+    "actions": {
+      "warning": "Wyślij ostrzeżenie",
+      "suspension": "Zawieś konto",
+      "ban": "Wyklucz z platformy",
+      "guild_suspension": "Zawieś serwer"
+    },
+    "durations": {
+      "day": "1 dzień",
+      "threeDays": "3 dni",
+      "week": "1 tydzień",
+      "thirtyDays": "30 dni"
+    },
+    "signupBlockBan": "Przez 30 dni z urządzeń tej osoby nie da się zakładać nowych kont, a nowe z jej adresów IP zostaną oznaczone do sprawdzenia. Logowanie na istniejące nadal działa.",
+    "signupBlockSuspension": "Dopóki trwa, najwyżej 30 dni, z urządzeń tej osoby nie da się zakładać nowych kont, a nowe z jej adresów IP zostaną oznaczone do sprawdzenia. Logowanie na istniejące nadal działa.",
+    "reasonLabel": "Powód (ta osoba go zobaczy)",
+    "reasonPlaceholder": "Na przykład: „Kilka osób dostało od ciebie nękające wiadomości.”"
+  },
+  "remove": {
+    "pieces": {
+      "avatar": {
+        "item": "Awatar",
+        "action": "Usuń awatar",
+        "title": "Usuń awatar: {{name}}",
+        "done": "Awatar usunięty.",
+        "after": "W jego miejscu pojawi się inicjał nazwy."
+      },
+      "banner": {
+        "item": "Baner",
+        "action": "Usuń baner",
+        "title": "Usuń baner: {{name}}",
+        "done": "Baner usunięty.",
+        "after": "W jego miejscu pojawi się pasek w kolorze tej osoby."
+      },
+      "bio": {
+        "item": "Sekcja „O mnie”",
+        "action": "Usuń sekcję „O mnie”",
+        "title": "Usuń sekcję „O mnie”: {{name}}",
+        "done": "Sekcja „O mnie” usunięta.",
+        "after": "Profil tej osoby zostaje bez sekcji „O mnie”."
+      },
+      "name": {
+        "item": "Wyświetlana nazwa",
+        "action": "Zresetuj nazwę",
+        "title": "Zresetuj nazwę: {{name}}",
+        "done": "Nazwa zresetowana.",
+        "after": "Będzie się wyświetlać jako {{username}}, czyli nazwa użytkownika."
+      },
+      "icon": {
+        "item": "Ikona",
+        "action": "Usuń ikonę",
+        "title": "Usuń ikonę: {{name}}",
+        "done": "Ikona usunięta.",
+        "after": "W jej miejscu pojawi się inicjał serwera."
+      },
+      "serverBanner": {
+        "item": "Baner",
+        "action": "Usuń baner",
+        "title": "Usuń baner: {{name}}",
+        "done": "Baner usunięty.",
+        "after": "Nad kanałami znów będzie widać tylko nazwę."
+      },
+      "pronouns": {
+        "item": "Zaimki",
+        "action": "Usuń zaimki",
+        "title": "Usuń zaimki: {{name}}",
+        "done": "Zaimki usunięte.",
+        "after": "Profil zostaje bez zaimków."
+      },
+      "links": {
+        "item": "Linki",
+        "action": "Usuń linki",
+        "title": "Usuń linki: {{name}}",
+        "done": "Linki usunięte.",
+        "after": "Profil zostaje bez linków."
+      },
+      "memberAvatar": {
+        "item": "Awatar na tym serwerze",
+        "action": "Usuń awatar",
+        "title": "Usuń awatar: {{name}} na serwerze {{server}}",
+        "done": "Awatar na serwerze usunięty."
+      },
+      "memberBanner": {
+        "item": "Baner na tym serwerze",
+        "action": "Usuń baner",
+        "title": "Usuń baner: {{name}} na serwerze {{server}}",
+        "done": "Baner na serwerze usunięty."
+      },
+      "memberBio": {
+        "item": "Sekcja „O mnie” na tym serwerze",
+        "action": "Usuń sekcję „O mnie”",
+        "title": "Usuń sekcję „O mnie”: {{name}} na serwerze {{server}}",
+        "done": "Sekcja „O mnie” na serwerze usunięta."
+      },
+      "memberAfter": "Na serwerze {{server}} widać zamiast tego profil globalny."
+    },
+    "reasons": {
+      "sexual": "Treści seksualne",
+      "violence": "Przemoc lub drastyczne treści",
+      "hateSymbols": "Symbole nienawiści",
+      "impersonation": "Podszywanie się pod kogoś",
+      "insults": "Obelgi lub nękanie",
+      "hateSpeech": "Mowa nienawiści",
+      "spam": "Spam lub oszustwo"
+    },
+    "descriptionImage": "Od razu znika dla wszystkich, a obraz zostaje usunięty. Wpis z powodem zostaje w dzienniku zespołu; ta osoba nie dostaje powiadomienia.",
+    "descriptionText": "Od razu znika dla wszystkich. Wpis z powodem zostaje w dzienniku zespołu; ta osoba nie dostaje powiadomienia.",
+    "bannerAlt": "Baner",
+    "reasonLegend": "Powód (widzi go tylko zespół)",
+    "reasonLabel": "Powód",
+    "reasonPlaceholder": "Albo wpisz go: co zawiera i dlaczego tu nie pasuje.",
+    "menu": {
+      "button": "Usuń",
+      "fromProfile": "Usuń z profilu…",
+      "fromServer": "Usuń z serwera…",
+      "fromServerProfile": "Usuń z profilu na serwerze {{server}}…"
+    },
+    "guildProfiles": "Profile na serwerach",
+    "onlyAvatar": "Własny awatar",
+    "onlyBanner": "Własny baner"
+  },
+  "conversation": {
+    "types": {
+      "dm": "Wiadomość prywatna",
+      "group": "Grupa",
+      "server": "Kanał serwera"
+    },
+    "channelFallback": "kanał",
+    "lastMessage": "Ostatnia wiadomość {{when}}",
+    "noMessages": "Brak wiadomości",
+    "inServer": "Na serwerze",
+    "participants": "Uczestnicy",
+    "openAttachment": "Otwórz {{name}}",
+    "nobodyWrote": "Nikt jeszcze nic nie napisał w tej rozmowie.",
+    "loadOlder": "Wczytaj wcześniejsze",
+    "start": "To początek rozmowy.",
+    "messages": "Wiadomości",
+    "deletedMessage": "Wiadomość usunięta",
+    "attachments": "Załączniki",
+    "pollEnded": "Ankieta „{{question}}” została zakończona.",
+    "pollEndedWithoutVotes": "Ankieta „{{question}}” zakończyła się bez głosów.",
+    "pollWinner_one": "Wygrywa {{answers}} ({{count}} głos, {{percent}}).",
+    "pollWinner_few": "Wygrywa {{answers}} ({{count}} głosy, {{percent}}).",
+    "pollWinner_many": "Wygrywa {{answers}} ({{count, number}} głosów, {{percent}}).",
+    "pollWinner_other": "Wygrywa {{answers}} ({{count, number}} głosu, {{percent}}).",
+    "pollTie_one": "Remis: {{answers}} (po {{count}} głosie, {{percent}}).",
+    "pollTie_few": "Remis: {{answers}} (po {{count}} głosy, {{percent}}).",
+    "pollTie_many": "Remis: {{answers}} (po {{count, number}} głosów, {{percent}}).",
+    "pollTie_other": "Remis: {{answers}} (po {{count, number}} głosu, {{percent}})."
+  },
+  "investigation": {
+    "neededTitle": "Potrzebne jest dochodzenie",
+    "neededText_one": "Treść rozmów nie jest pokazywana bez powodu. Otwarcie dochodzenia daje dostęp na {{count, number}} godzinę, a powód i każdy odczyt zostają w dzienniku zespołu.",
+    "neededText_few": "Treść rozmów nie jest pokazywana bez powodu. Otwarcie dochodzenia daje dostęp na {{count, number}} godziny, a powód i każdy odczyt zostają w dzienniku zespołu.",
+    "neededText_many": "Treść rozmów nie jest pokazywana bez powodu. Otwarcie dochodzenia daje dostęp na {{count, number}} godzin, a powód i każdy odczyt zostają w dzienniku zespołu.",
+    "neededText_other": "Treść rozmów nie jest pokazywana bez powodu. Otwarcie dochodzenia daje dostęp na {{count, number}} godziny, a powód i każdy odczyt zostają w dzienniku zespołu.",
+    "placeholder": "Dlaczego musisz to przeczytać (co najmniej 10 znaków).",
+    "reasonLabel": "Powód dochodzenia",
+    "open": "Otwórz dochodzenie",
+    "label": "Dochodzenie",
+    "active": "Dochodzenie otwarte",
+    "until": "Do {{date}}",
+    "close": "Zamknij dochodzenie",
+    "closeTitle": "Zamknij dochodzenie",
+    "closeText": "Przestaniesz widzieć tę rozmowę. Aby znów ją przeczytać, musisz otworzyć kolejne dochodzenie, z powodem."
+  },
+  "messageText": {
+    "user": "Użytkownik {{id}}",
+    "role": "Rola {{id}}",
+    "rolePill": "@rola {{id}}",
+    "spoiler": "Spoiler: w aplikacji był ukryty"
+  }
+}

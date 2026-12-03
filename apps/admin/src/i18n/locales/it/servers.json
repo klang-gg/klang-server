@@ -1,0 +1,100 @@
+{
+  "suspended": "Sospeso",
+  "list": {
+    "title": "Server",
+    "description": "Tutti, dal più recente al più vecchio.",
+    "filtersLabel": "Quali",
+    "filters": {
+      "all": {
+        "label": "Tutti",
+        "empty": "Nessuno corrisponde."
+      },
+      "listed": {
+        "label": "In Esplora",
+        "empty": "Nessun server si è iscritto."
+      },
+      "featured": {
+        "label": "In evidenza",
+        "empty": "Nessuno è in evidenza."
+      },
+      "hidden": {
+        "label": "Rimossi",
+        "empty": "Il team non ne ha rimosso nessuno."
+      }
+    },
+    "search": "Cerca per nome",
+    "ownedBy": "di proprietà di {{name}}",
+    "noOwner": "Senza proprietario",
+    "hidden": "Rimosso da Esplora",
+    "listed": "In Esplora",
+    "inVoice_one": "{{count, number}} in vocale",
+    "inVoice_many": "{{count, number}} in vocale",
+    "inVoice_other": "{{count, number}} in vocale"
+  },
+  "billing": {
+    "title": "Pagamenti",
+    "giveTier": "Regala un tier",
+    "free": "Piano gratuito.",
+    "tierUntil": "<b>{{tier}}</b> fino al {{date}}.",
+    "tierNoEnd": "<b>{{tier}}</b>, senza data di fine.",
+    "boostedBy": "Gli applicano il loro Tier 1 di Pro: {{names}}.",
+    "noSubscriptions": "Nessuno paga per questo server."
+  },
+  "page": {
+    "suspensionLiftedReason": "Sospensione revocata",
+    "bannerHidden": "Salvato: senza tier non si vede",
+    "summary": "{{members}} · creato il {{date}}",
+    "liftSuspension": "Revoca la sospensione",
+    "suspend": "Sospendi il server",
+    "server": "Il server",
+    "owner": "Proprietario",
+    "inVoiceNow": "In vocale ora",
+    "roles": "Ruoli",
+    "channels": "Canali ({{n}})",
+    "sanctionsAndReports": "Sanzioni e segnalazioni",
+    "lifted": "revocata",
+    "auditLog": "Il suo registro attività"
+  },
+  "discovery": {
+    "title": "Esplora",
+    "feature": "Metti in evidenza",
+    "unfeature": "Togli dall’evidenza",
+    "hide": "Rimuovi da Esplora",
+    "unhide": "Rimetti in Esplora",
+    "hideTitle": "Rimuovi {{name}} da Esplora",
+    "unhideTitle": "Rimetti {{name}} in Esplora",
+    "hideText": "Smette di apparire e nessuno può entrare senza invito. Quello che ha scritto il proprietario resta salvato, e nelle sue impostazioni vedrà che il team l’ha rimosso. Il motivo resta nel registro del team; il proprietario non lo vede.",
+    "unhideText": "Torna ad apparire se rispetta il resto (iscritto, 10 membri o in evidenza, nessun canale per adulti). Il motivo resta nel registro del team.",
+    "reason": "Motivo",
+    "hidePlaceholder": "Per esempio: «Descrizione con spam.»",
+    "unhidePlaceholder": "Per esempio: «L’hanno già cambiata.»",
+    "visible": "Appare ora",
+    "notVisible": "Non appare",
+    "featured": "In evidenza",
+    "hiddenByStaff": "Rimosso dal team",
+    "whyNot": {
+      "notListed": "Il proprietario non l’ha iscritto (o manca la descrizione o la categoria).",
+      "fewMembers": "Ha meno di 10 membri con un account (gli ospiti non contano).",
+      "hiddenByStaff": "Il team l’ha rimosso.",
+      "adultChannels": "Ha canali per adulti.",
+      "suspended": "È sospeso."
+    },
+    "featuredNotListed": "È in evidenza, ma il proprietario non l’ha iscritto: non apparirà finché non lo farà nelle sue impostazioni.",
+    "description": "Descrizione",
+    "noDescription": "Nessuna descrizione",
+    "categoryAndTags": "Categoria e tag",
+    "noCategory": "Nessuna categoria",
+    "categories": {
+      "gaming": "Videogiochi",
+      "music": "Musica",
+      "entertainment": "Intrattenimento",
+      "tech": "Tecnologia",
+      "study": "Studio",
+      "anime": "Anime e manga",
+      "art": "Arte",
+      "community": "Community"
+    },
+    "featuredSince": "In evidenza dal",
+    "hiddenSince": "Rimosso dal"
+  }
+}

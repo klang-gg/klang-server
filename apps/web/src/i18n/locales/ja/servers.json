@@ -1,0 +1,439 @@
+{
+  "status": {
+    "creating": "作成中",
+    "joining": "参加中"
+  },
+  "sidebar": {
+    "channels": "{{name}}のチャンネル",
+    "voice": {
+      "label": "{{name}}、ボイスチャンネル",
+      "fullLabel": "{{name}}、ボイスチャンネル、満員",
+      "edit": "{{name}}を編集",
+      "invite": "{{name}}に招待",
+      "openChat": "{{name}}のチャットを開く"
+    },
+    "channel": {
+      "unread": "未読",
+      "mentions_other": "メンション{{count, number}}件",
+      "invite": "#{{name}}に招待",
+      "edit": "#{{name}}を編集",
+      "ticket": {
+        "closed": "クローズしたチケット",
+        "handledByYou": "あなたが担当しています",
+        "handledBy": "担当者: {{name}}さん",
+        "handledBySomeone": "チームの誰かが担当しています"
+      }
+    },
+    "category": {
+      "edit": "カテゴリー「{{name}}」を編集",
+      "createChannel": "{{name}}にチャンネルを作成"
+    },
+    "tier": {
+      "label": "Tier {{tier}}",
+      "labelUntil": "Tier {{tier}}（{{date}}まで）"
+    },
+    "menu": {
+      "invite": "メンバーを招待",
+      "upgrade": "サーバーをアップグレード",
+      "settings": "サーバー設定",
+      "createChannel": "チャンネルを作成",
+      "createCategory": "カテゴリーを作成",
+      "logOut": "サーバーから退出",
+      "report": "サーバーを通報",
+      "stats": "統計",
+      "nickname": "ニックネームを変更",
+      "serverProfile": "サーバープロフィールを編集"
+    },
+    "logOut": {
+      "title": "{{name}}から退出",
+      "text": "もう一度参加するには、誰かに招待してもらう必要があります。"
+    },
+    "pause": {
+      "paused": "参加を一時停止中",
+      "byAlert": "レイド警報：参加を一時停止中",
+      "resume": "再開"
+    }
+  },
+  "createServer": {
+    "title": "サーバーを作成しましょう",
+    "description": "仲間のための場所です。あとからすべて変更できます。",
+    "cropTitle": "アイコンを切り抜く",
+    "cropDescription": "ドラッグして位置を決め、見せたい部分を拡大してください。",
+    "guest": "サーバーを作成するには、アカウントの登録が必要です。サーバーには持ち主が必要ですが、未登録のアカウントはこのブラウザにしか保存されないためです。サーバーへの参加は登録しなくても自由にできます。",
+    "claim": "アカウントを登録",
+    "name": "サーバー名",
+    "nameTooShort": "2文字以上にしてください。",
+    "defaultName": "{{name}}のサーバー",
+    "defaultNameAnonymous": "誰かのサーバー",
+    "create": "サーバーを作成",
+    "joinWithInvite": "招待で参加",
+    "back": "戻る",
+    "startWith": "テンプレート",
+    "comesWith": "作成される内容",
+    "channelsCreated": "作成されるチャンネル",
+    "templates": {
+      "blank": {
+        "title": "ゼロから",
+        "text": "#generalだけ"
+      },
+      "friends": {
+        "title": "フレンド",
+        "text": "集まる、遊ぶ、話す"
+      },
+      "study": {
+        "title": "勉強",
+        "text": "ノート、質問、自習室"
+      },
+      "community": {
+        "title": "コミュニティ",
+        "text": "お知らせと雑談"
+      }
+    },
+    "icon": {
+      "change": "アイコンを変更",
+      "upload": "アイコンをアップロード",
+      "changeShort": "変更",
+      "icon": "アイコン",
+      "remove": "アイコンを削除",
+      "choose": "アイコンの画像を選ぶ",
+      "invalid": "この画像は使えません。PNG、JPEG、WebP、GIFを使ってください。"
+    }
+  },
+  "join": {
+    "title": "サーバーに参加",
+    "description": "受け取った招待リンクかコードを貼り付けてください。",
+    "code": "招待リンクまたはコード",
+    "hint": "リンク全体でも、末尾のコード（ab3k9xyzなど）だけでもかまいません。",
+    "invalid": "この招待は無効です。期限が切れたか、使用回数の上限に達した可能性があります。",
+    "join": "参加"
+  },
+  "import": {
+    "entry": {
+      "title": "Discordからインポート",
+      "text": "サーバーのチャンネル、ロール、権限"
+    },
+    "title": "Discordのサーバーを持ってくる",
+    "description": "サーバーテンプレートのリンクを貼り付けてください。そのチャンネル、ロール、権限で新しいサーバーを作ります。",
+    "link": "テンプレートのリンク",
+    "hint": "Discordで「サーバー設定 › サーバーテンプレート」からテンプレートを作り、リンクをコピーします。",
+    "whatComesOver": "作成する前に、何が移せて何が移せないかを確認できます。メッセージとメンバーは移せません。テンプレートに含まれないためです。",
+    "notALink": "Discordのテンプレートのリンクではありません。discord.new/コード の形です。",
+    "seeWhatComesOver": "移せるものを見る",
+    "reading": "テンプレートを読み込み中",
+    "tooManyAttempts": "続けて試しすぎました。数分待ってからもう一度お試しください。",
+    "previewTitle": "移せるもの",
+    "previewDescription": "テンプレート「{{template}}」から。あとですべて変更できます。",
+    "channels": "チャンネル",
+    "roles": "ロール",
+    "noChannels": "チャンネルはありません。空のサーバーで始まります。",
+    "noRoles": "@everyone 以外はありません。@everyone は権限ごと移します。",
+    "rolesCreated": "作成されるロール",
+    "private": "非公開",
+    "review": "権限を確認してください",
+    "administrator": "管理者",
+    "nsfw": "年齢制限あり",
+    "slowmode": "低速モード",
+    "converted": {
+      "announcement": "元はアナウンス",
+      "stage": "元はステージ",
+      "forum": "元はフォーラム",
+      "media": "元はメディア"
+    },
+    "approximated_other": "{{count, number}}個のチャンネルで、権限がDiscordより少し厳しくなります（緩くなることはありません）。印を付けてあるので、入ったら確認してください。",
+    "whatDoesNotComeOver": "移せないもの",
+    "alwaysLeftOut": "メッセージ、メンバー、絵文字、スタンプ、ボット：Discordのテンプレートには含まれません。アイコンはあとで設定できます。",
+    "typesLeftOut_other": "スレッドやディレクトリなど、Klangにない種類のチャンネルが{{count, number}}個：",
+    "channelsWithoutRoom_other": "{{count, number}}個のチャンネルが入りません。新しいサーバーは最大{{max}}個です。リストの最後のものが外れます：",
+    "rolesWithoutRoom_other": "{{count, number}}個のロールが入りません。最大{{max}}個です。いちばん下のものが外れます：",
+    "permissions": "Discordの権限の一部（履歴を読む、リンクの埋め込み、スレッド、イベントなど）はここにないため、移せません。",
+    "people_other": "特定の人に与えた権限が{{count, number}}件：新しいサーバーにはまだ誰もいません。",
+    "andMore_other": "ほか{{count, number}}件",
+    "level": "Discordでは書き込みに「{{level}}」が必要でした。ここではレベルなしで始まるので、引っ越しのあいだコミュニティのメンバーはゲストとして参加して書き込めます。サーバー設定 › 安全でいつでも上げられます。"
+  },
+  "errors": {
+    "create": {
+      "dailyLimitHours_other": "1日に作成できるサーバーは5つまでで、上限に達しました。あと{{count, number}}時間で次のサーバーを作成できます。",
+      "dailyLimitMinutes_other": "1日に作成できるサーバーは5つまでで、上限に達しました。あと{{count, number}}分で次のサーバーを作成できます。",
+      "tooManyServers": "参加できるサーバーは{{max}}個までで、上限に達しています。新しく作成するには、どれかのサーバーから退出してください。",
+      "other": "サーバーを作成できませんでした。もう一度お試しください。"
+    },
+    "connect": {
+      "tooManyServers": "参加できるサーバーは{{max}}個までで、上限に達しています。このサーバーに参加するには、どれかのサーバーから退出してください。",
+      "banned": "参加できません。このサーバーからBANされています。",
+      "tooManyAttempts": "続けて何度も試しすぎています。少し待ってから、もう一度お試しください。"
+    }
+  },
+  "invite": {
+    "title": "{{name}}に招待",
+    "description": "フレンドに送るか、リンクを共有してください。",
+    "noFriends": "フレンドができたら、ここからワンクリックで招待できます。それまではリンクを共有してください。",
+    "searchLabel": "フレンドとグループを検索",
+    "searchPlaceholder": "フレンドを検索",
+    "noResults": "フレンドにもグループにも、その名前の人はいません。",
+    "friendsAndGroups": "フレンドとグループ",
+    "row": {
+      "alreadyIn": "参加済み",
+      "group_other": "グループ、{{count}}人",
+      "sent": "送信済み",
+      "inviteUser": "{{name}}を招待",
+      "sending": "送信中",
+      "invite": "招待"
+    },
+    "sending": {
+      "tooManyInARow": "続けて送りすぎています。少し待ってください。",
+      "noLongerAllowed": "このサーバーには招待できなくなりました。",
+      "error": "送信できませんでした。"
+    },
+    "shareLink": "またはリンクを共有",
+    "overview": {
+      "expiresUnlimited": "{{duration}}後に期限切れ、使用回数は無制限です。",
+      "expiresWithUses_other": "{{duration}}後に期限切れ、{{count, number}}回まで使えます。",
+      "neverExpiresUnlimited": "無期限、使用回数も無制限です。",
+      "neverExpiresWithUses_other": "無期限、{{count, number}}回まで使えます。",
+      "custom": "サーバーのリンクです。無期限、使用回数も無制限です。"
+    },
+    "keepAsIs": "このままにする",
+    "change": "変更",
+    "createAnother": "期限や回数を決めて作成",
+    "useCustom": "サーバーのリンクを使う",
+    "creatingLink": "リンクを作成中…",
+    "link": "招待リンク",
+    "error": "リンクを作成できませんでした。ここで招待する権限がない可能性があります。",
+    "tooManyError": "このサーバーでは短時間にたくさんのリンクが作成されました。数分後にもう一度お試しください。",
+    "expiresAfter": "有効期限",
+    "expiry": {
+      "thirtyMinutes": "30分",
+      "oneHour": "1時間",
+      "sixHours": "6時間",
+      "oneDay": "1日",
+      "sevenDays": "7日",
+      "never": "無期限"
+    },
+    "uses": "使用回数",
+    "unlimited": "無制限",
+    "usesCount_other": "{{count, number}}回",
+    "createWithThis": "この設定でリンクを作成",
+    "titleVoice": "{{channel}}に招待",
+    "descriptionVoice": "承認した人は{{name}}のボイスチャンネル「{{channel}}」に入ります。",
+    "pause": "参加を一時停止しています。{{until}}それまでは招待を使っても参加できません。"
+  },
+  "card": {
+    "labelMine": "サーバーへの招待を送りました",
+    "labelOthers": "サーバーに招待されています",
+    "loading": "招待を読み込み中",
+    "invalid": "無効な招待",
+    "notLoaded": "招待を読み込めていません",
+    "loadFailed": "読み込めませんでした",
+    "expiredMine": "期限が切れたか、取り消されました。新しく作成してください。",
+    "expiredOthers": "期限が切れたか、取り消されました。新しい招待をもらってください。",
+    "checkConnection": "接続を確認してください。",
+    "inviteTo": "{{name}}への招待",
+    "online_other": "{{count, number}}人がオンライン",
+    "members_other": "メンバー{{count, number}}人",
+    "joinedGoTo": "参加済み：{{name}}へ移動",
+    "joined": "参加済み",
+    "joining": "参加中",
+    "join": "参加",
+    "labelFrom": "{{name}}さんからサーバーへの招待",
+    "voice": {
+      "labelMine": "ボイスチャンネルへの招待を送信しました",
+      "labelOthers": "ボイスチャンネルに招待されました",
+      "labelFrom": "{{name}}さんがボイスチャンネルに招待しています",
+      "privateChannel": "ボイスチャンネル",
+      "inside_other": "{{count, number}}人が参加中",
+      "inviteTo": "{{name}}の{{channel}}への招待",
+      "joinServer": "{{channel}}に参加",
+      "youAreIn": "参加中"
+    }
+  },
+  "createChannel": {
+    "channelTitle": "チャンネルを作成",
+    "categoryTitle": "カテゴリーを作成",
+    "type": "種類",
+    "text": "テキスト",
+    "textDetail": "メッセージ、写真、ファイル、メンション",
+    "voice": "ボイス",
+    "voiceDetail": "通話、画面共有、そして同時に書けるチャット",
+    "categoryName": "カテゴリー名",
+    "channelName": "チャンネル名",
+    "categoryExample": "プロジェクト",
+    "channelExample": "新しいチャンネル",
+    "nameHint": "空白と大文字は使えません。空白は自動でハイフンに、英字は小文字になります。",
+    "inCategory": "カテゴリー",
+    "noCategory": "カテゴリーなし",
+    "error": "作成できませんでした。名前を確認して、もう一度お試しください。"
+  },
+  "members": {
+    "panel": "サーバーのメンバー",
+    "loading": "メンバーを読み込み中…",
+    "online": "オンライン",
+    "offline": "オフライン",
+    "owner": "サーバーオーナー",
+    "options": "{{name}}のオプション",
+    "kick": {
+      "action": "キック",
+      "title": "{{name}}をキック",
+      "error": "キックできませんでした。相手のロールが自分と同じか、それより上の可能性があります。",
+      "text": "サーバーから外れますが、誰かに招待されればまた参加できます。"
+    },
+    "ban": {
+      "action": "BAN",
+      "title": "{{name}}をBAN",
+      "error": "BANできませんでした。相手のロールが自分と同じか、それより上の可能性があります。",
+      "text": "サーバーから外れ、設定から誰かがBANを解除するまで、新しい招待でも参加できなくなります。"
+    },
+    "timedOut": "{{time}}までタイムアウト中"
+  },
+  "sort": {
+    "name": {
+      "category": "カテゴリー「{{name}}」",
+      "channel": "#{{name}}",
+      "end": "最後",
+      "role": "ロール"
+    },
+    "move": "{{name}}を移動",
+    "moveCategory": "カテゴリー「{{name}}」を移動",
+    "announcement": {
+      "pickedUp": "{{name}}を持ち上げました。",
+      "over": "{{name}}は{{destination}}の上にあります。",
+      "overNothing": "{{name}}はどこの上にもありません。",
+      "droppedOver": "{{name}}を{{destination}}の上にドロップしました。",
+      "dropped": "{{name}}をドロップしました。",
+      "canceled": "キャンセルしました。{{name}}は元の位置に戻ります。"
+    },
+    "instructions": {
+      "list": "移動するには、Spaceキーを押し、矢印キーで目的の位置まで動かして、もう一度Spaceキーを押してドロップします。Escapeキーでキャンセルします。",
+      "tree": "移動するには、Spaceキーを押します。上下の矢印キーで位置を選び、カテゴリーの端では左右の矢印キーでカテゴリーの外か中かを選びます。Spaceキーでドロップ、Escapeキーでキャンセルします。"
+    },
+    "target": {
+      "atEnd": "{{name}}は最後に移動します。",
+      "before": "{{name}}は{{destination}}の前に移動します。",
+      "insideAtEnd": "{{name}}は{{category}}の中の最後に移動します。",
+      "insideBefore": "{{name}}は{{category}}の中の{{destination}}の前に移動します。",
+      "outsideAtEnd": "{{name}}はカテゴリーの外の最後に移動します。",
+      "outsideBefore": "{{name}}はカテゴリーの外の{{destination}}の前に移動します。",
+      "hintLeaveOutside": "左矢印キーでカテゴリーの外に出します。",
+      "hintPutInside": "右矢印キーでカテゴリーの中に入れます。"
+    },
+    "chip": {
+      "noCategory": "カテゴリーなし",
+      "in": "{{category}}内"
+    }
+  },
+  "channel": {
+    "back": "チャンネル一覧に戻る",
+    "hideMembers": "メンバーリストを隠す",
+    "showMembers": "メンバーリストを表示",
+    "messageIn": "#{{name}}へメッセージを送信",
+    "messageInVoice": "{{name}}へメッセージを送信",
+    "searchIn": "{{name}}内を検索",
+    "joinVoice": "ボイスに参加",
+    "welcome": "#{{name}}へようこそ",
+    "welcomeVoice": "{{name}}へようこそ",
+    "beginning": "#{{name}}チャンネルの始まりです。",
+    "beginningVoice": "{{name}}のチャットの始まりです。ここに書いたことは、ボイスに誰もいなくても残ります。",
+    "someone": "誰か",
+    "notifiesEveryone": "サーバー全員に通知",
+    "nothingToRead": {
+      "title": "閲覧できるチャンネルがありません",
+      "text": "このサーバーには、閲覧できるテキストチャンネルがありません。間違いだと思う場合は、サーバーの管理者に確認してください。"
+    }
+  },
+  "invitePage": {
+    "signedOut": {
+      "description": "今すぐ始めれば、そのまま参加できます。あとでアカウントを残したくなったら登録すれば、何も失いません。",
+      "haveAccount": "アカウントをお持ちの場合は<anchor>ログイン</anchor>してください。この招待に戻ります。",
+      "continueAndJoin": "登録せずに始めて参加",
+      "logInFailed": "始められませんでした。もう一度お試しください。",
+      "error": "参加できませんでした。招待の期限が切れている可能性があります。",
+      "logIn": "自分のアカウントでログイン"
+    },
+    "checking": "招待先を確認中…",
+    "invalid": {
+      "title": "この招待は無効です",
+      "text": "期限が切れたか、使用回数の上限に達したか、取り消された可能性があります。招待してくれた人に新しいリンクをもらってください。",
+      "goToMessages": "メッセージへ移動",
+      "goToKlang": "Klangへ移動"
+    },
+    "youAreInvited": "サーバーに招待されました",
+    "accept": "招待を受ける",
+    "invitesYou": "<name>{{name}}</name>さんからサーバーへの招待です",
+    "goToServer": "サーバーへ移動",
+    "app": {
+      "label": "デスクトップアプリで開く",
+      "question": "パソコンにKlangをインストール済みですか？",
+      "opening": "アプリで招待を開いています。開かない場合は、このまま続けてください。",
+      "open": "アプリで開く",
+      "continue": "ブラウザで続ける"
+    },
+    "voice": {
+      "leadsTo": "ボイスチャンネルに移動します",
+      "join": "ボイスチャンネルに参加",
+      "accept": "承認してボイスに参加"
+    },
+    "raids": {
+      "pause": "このサーバーは参加を一時停止しています。あと{{timeLeft}}で参加できます。",
+      "pauseIndefinite": "このサーバーは現在、参加を一時停止しています。しばらくしてからもう一度お試しください。",
+      "accountAge": "このサーバーは作成から{{accountAge}}以上経ったアカウントを求めているため、新しいゲストアカウントではまだ参加できません。アカウントをお持ちならログインしてください。"
+    }
+  },
+  "preview": {
+    "title": "Klangで{{name}}に参加しよう",
+    "description": "{{name}}に招待されました。{{members}}、{{online}}。",
+    "online_other": "{{count, number}}人がオンライン",
+    "members_other": "メンバー{{count, number}}人",
+    "titleVoice": "Klangで{{name}}の{{channel}}に参加しよう",
+    "descriptionVoice": "{{name}}のボイスチャンネル「{{channel}}」に招待されました：{{members}}、{{online}}。"
+  },
+  "timeout": {
+    "timeout": "タイムアウト",
+    "howLong": "期間",
+    "remove": "タイムアウトを解除",
+    "done": "{{name}}を{{duration}}タイムアウトしました。",
+    "removed": "{{name}}のタイムアウトを解除しました。",
+    "error": "タイムアウトできませんでした。もう一度お試しください。",
+    "timedOutNotice": "{{server}}で{{duration}}のタイムアウトを受けました。読むことはできますが、メッセージの送信、リアクション、ボイスチャンネルへの参加はできません。",
+    "releasedNotice": "{{server}}でのタイムアウトが解除されました。"
+  },
+  "nickname": {
+    "titleOwn": "ニックネームを変更",
+    "titleOther": "{{name}}のニックネームを変更",
+    "descriptionOwn": "{{server}}でだけ表示されます。ほかの場所では今の名前のままです。",
+    "descriptionOther": "{{server}}でだけ表示されます。ほかの場所では名前は変わりません。",
+    "label": "ニックネーム",
+    "helpOwn": "空欄にすると{{name}}として表示されます。",
+    "helpOther": "空欄にすると{{name}}として表示されます。",
+    "preview": "プレビュー",
+    "remove": "ニックネームを削除",
+    "tooLong": "{{max}}文字までです。",
+    "oneLine": "ニックネームは1行で、見える文字が必要です。",
+    "locked": "このサーバーではそのニックネームは使えません（ルール「{{rule}}」）。別のものにしてください。",
+    "noPermission": "このニックネームはもう変更できません。権限が外されたか、ロールの順位が変わりました。"
+  },
+  "serverProfile": {
+    "title": "サーバープロフィールを編集",
+    "description": "{{server}} での見え方です。ほかの場所ではいつものプロフィールのままです。",
+    "avatar": "アバター",
+    "banner": "バナー",
+    "changeAvatar": "アバターを変更",
+    "addBanner": "バナーを設定",
+    "changeBanner": "バナーを変更",
+    "useGlobal": "いつものものに戻す",
+    "uploading": "アップロード中…",
+    "removing": "削除中…",
+    "formats": "PNG、JPEG、WebP（{{size}} まで）。",
+    "formatsWithAnimated": "PNG、JPEG、WebP、アニメーション GIF（{{size}} まで）。",
+    "animatedIsPaid": "アニメーションのアバターとバナーは Plus と Pro で使えます。",
+    "animatedUpsell": "アニメーションのアバターとバナーは Plus か Pro で使えます。",
+    "seePlans": "プランを見る",
+    "guestBanner": "登録済みのアカウントなら、ここにもバナーを設定できます。",
+    "bio": "自己紹介",
+    "bioHint": "空欄にすると、いつもの自己紹介が表示されます。",
+    "preview": "{{server}} では",
+    "elsewhere": "ほかの場所ではいつものプロフィール",
+    "saved": "保存しました"
+  },
+  "raids": {
+    "notice": "{{server}}でレイド警報：参加を{{pause}}一時停止しました。"
+  }
+}

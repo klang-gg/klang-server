@@ -1,0 +1,132 @@
+# The images of a release, on GitHub's registry (ghcr.io/klang-gg/klang-<name>), when a
+# version tag is pushed. They're what selfhost/docker-compose.yml pulls; anyone can build them
+# locally from the same Dockerfiles instead.
+#
+# Each image is built for linux/amd64 and linux/arm64, each on a runner of its own architecture
+# (no emulation), and pushed by digest only. Then one manifest per image joins the two under the
+# version's tag and `latest`, so `docker compose pull` gets the right one on either machine.
+name: Images
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: read
+  packages: write
+
+concurrency:
+  group: images-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  # BuildKit for the builds: a builder of its own (the docker-container driver) can push by digest.
+  BUILDKIT_IMAGE: moby/buildkit:v0.35.0
+
+jobs:
+  build:
+    name: ${{ matrix.name }} (${{ matrix.arch }})
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      # One image per Dockerfile in the repository (apps/<name>/Dockerfile), all built from the
+      # root, times the two architectures.
+      matrix:
+        name: [api, gateway, bot-gateway, web, admin]
+        arch: [amd64, arm64]
+        include:
+          - arch: amd64
+            runner: ubuntu-24.04
+          - arch: arm64
+            runner: ubuntu-24.04-arm
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+
+      - name: Sign in to the registry
+        run: echo "$TOKEN" | docker login ghcr.io --username "$ACTOR" --password-stdin
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ACTOR: ${{ github.actor }}
+
+      - name: Build and push by digest
+        env:
+          NAME: ${{ matrix.name }}
+          ARCH: ${{ matrix.arch }}
+        run: |
+          set -eu
+          image="ghcr.io/klang-gg/klang-${NAME}"
+          version="${GITHUB_REF_NAME#v}"
+          docker buildx create --use --name klang --driver docker-container \
+            --driver-opt "image=${BUILDKIT_IMAGE}"
+          docker buildx build \
+            --file "apps/${NAME}/Dockerfile" \
+            --platform "linux/${ARCH}" \
+            --label "org.opencontainers.image.source=https://github.com/${GITHUB_REPOSITORY}" \
+            --label "org.opencontainers.image.version=${version}" \
+            --label "org.opencontainers.image.licenses=AGPL-3.0-only" \
+            --metadata-file "${RUNNER_TEMP}/metadata.json" \
+            --output "type=image,name=${image},push-by-digest=true,name-canonical=true,push=true" \
+            .
+          digest="$(jq -r '."containerimage.digest"' "${RUNNER_TEMP}/metadata.json")"
+          case "$digest" in
+            sha256:*) ;;
+            *) echo "no digest in the build's metadata: ${digest}" >&2; exit 1 ;;
+          esac
+          mkdir -p "${RUNNER_TEMP}/digests"
+          touch "${RUNNER_TEMP}/digests/${digest#sha256:}"
+          echo "${image}@${digest} (linux/${ARCH})"
+
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: digests-${{ matrix.name }}-${{ matrix.arch }}
+          path: ${{ runner.temp }}/digests/*
+          if-no-files-found: error
+          retention-days: 1
+
+  manifest:
+    name: ${{ matrix.name }} (manifest)
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        name: [api, gateway, bot-gateway, web, admin]
+    steps:
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          pattern: digests-${{ matrix.name }}-*
+          path: ${{ runner.temp }}/digests
+          merge-multiple: true
+
+      - name: Sign in to the registry
+        run: echo "$TOKEN" | docker login ghcr.io --username "$ACTOR" --password-stdin
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ACTOR: ${{ github.actor }}
+
+      - name: One tag for both architectures
+        env:
+          NAME: ${{ matrix.name }}
+        run: |
+          set -eu
+          image="ghcr.io/klang-gg/klang-${NAME}"
+          version="${GITHUB_REF_NAME#v}"
+          cd "${RUNNER_TEMP}/digests"
+          # Exactly the two builds of this image (amd64 and arm64), or nothing is tagged.
+          count="$(ls | wc -l)"
+          if [ "$count" -ne 2 ]; then
+            echo "expected 2 digests for ${NAME}, found ${count}" >&2
+            exit 1
+          fi
+          set --
+          for digest in *; do set -- "$@" "${image}@sha256:${digest}"; done
+          docker buildx imagetools create \
+            --tag "${image}:${version}" \
+            --tag "${image}:latest" \
+            --annotation "index:org.opencontainers.image.source=https://github.com/${GITHUB_REPOSITORY}" \
+            --annotation "index:org.opencontainers.image.version=${version}" \
+            --annotation "index:org.opencontainers.image.licenses=AGPL-3.0-only" \
+            "$@"
+          docker buildx imagetools inspect "${image}:${version}"

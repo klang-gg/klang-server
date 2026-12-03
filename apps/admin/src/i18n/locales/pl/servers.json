@@ -1,0 +1,101 @@
+{
+  "suspended": "Zawieszony",
+  "list": {
+    "title": "Serwery",
+    "description": "Wszystkie, od najnowszego do najstarszego.",
+    "filtersLabel": "Które",
+    "filters": {
+      "all": {
+        "label": "Wszystkie",
+        "empty": "Nic nie pasuje."
+      },
+      "listed": {
+        "label": "W Odkrywaj",
+        "empty": "Żaden serwer nie jest zgłoszony do Odkrywaj."
+      },
+      "featured": {
+        "label": "Polecane",
+        "empty": "Żaden nie jest polecany."
+      },
+      "hidden": {
+        "label": "Usunięte",
+        "empty": "Zespół nie usunął żadnego."
+      }
+    },
+    "search": "Szukaj po nazwie",
+    "ownedBy": "właściciel: {{name}}",
+    "noOwner": "Bez właściciela",
+    "hidden": "Usunięty z Odkrywaj",
+    "listed": "W Odkrywaj",
+    "inVoice_one": "{{count, number}} na głosowym",
+    "inVoice_few": "{{count, number}} na głosowym",
+    "inVoice_many": "{{count, number}} na głosowym",
+    "inVoice_other": "{{count, number}} na głosowym"
+  },
+  "billing": {
+    "title": "Płatności",
+    "giveTier": "Daj tier",
+    "free": "Plan darmowy.",
+    "tierUntil": "<b>{{tier}}</b> do {{date}}.",
+    "tierNoEnd": "<b>{{tier}}</b>, bez daty końcowej.",
+    "boostedBy": "Dają mu swój Tier 1 z Pro: {{names}}.",
+    "noSubscriptions": "Nikt nie płaci za ten serwer."
+  },
+  "page": {
+    "suspensionLiftedReason": "Zawieszenie uchylone",
+    "bannerHidden": "Zapisany: bez tieru nie jest pokazywany",
+    "summary": "{{members}} · utworzony {{date}}",
+    "liftSuspension": "Uchyl zawieszenie",
+    "suspend": "Zawieś serwer",
+    "server": "Serwer",
+    "owner": "Właściciel",
+    "inVoiceNow": "Teraz na głosowym",
+    "roles": "Role",
+    "channels": "Kanały ({{n}})",
+    "sanctionsAndReports": "Sankcje i zgłoszenia",
+    "lifted": "uchylona",
+    "auditLog": "Jego dziennik zdarzeń"
+  },
+  "discovery": {
+    "title": "Odkrywaj",
+    "feature": "Poleć",
+    "unfeature": "Usuń z polecanych",
+    "hide": "Usuń z Odkrywaj",
+    "unhide": "Przywróć do Odkrywaj",
+    "hideTitle": "Usuń z Odkrywaj: {{name}}",
+    "unhideTitle": "Przywróć do Odkrywaj: {{name}}",
+    "hideText": "Przestaje się pokazywać i nikt nie dołączy bez zaproszenia. To, co napisał właściciel, zostaje, a w ustawieniach zobaczy, że zespół usunął serwer. Powód zostaje w dzienniku zespołu; właściciel go nie widzi.",
+    "unhideText": "Znów się pokaże, jeśli spełnia resztę warunków (zgłoszony, 10 członków albo polecany, bez kanałów dla dorosłych). Powód zostaje w dzienniku zespołu.",
+    "reason": "Powód",
+    "hidePlaceholder": "Na przykład: „Opis ze spamem.”",
+    "unhidePlaceholder": "Na przykład: „Już to zmienili.”",
+    "visible": "Teraz widoczny",
+    "notVisible": "Niewidoczny",
+    "featured": "Polecany",
+    "hiddenByStaff": "Usunięty przez zespół",
+    "whyNot": {
+      "notListed": "Właściciel nie zgłosił go do Odkrywaj (albo brakuje opisu lub kategorii).",
+      "fewMembers": "Ma mniej niż 10 członków z kontem (goście się nie liczą).",
+      "hiddenByStaff": "Zespół go usunął.",
+      "adultChannels": "Ma kanały dla dorosłych.",
+      "suspended": "Jest zawieszony."
+    },
+    "featuredNotListed": "Jest polecany, ale właściciel go nie zgłosił: nie pojawi się, dopóki tego nie zrobi w ustawieniach.",
+    "description": "Opis",
+    "noDescription": "Brak opisu",
+    "categoryAndTags": "Kategoria i tagi",
+    "noCategory": "Brak kategorii",
+    "categories": {
+      "gaming": "Gry",
+      "music": "Muzyka",
+      "entertainment": "Rozrywka",
+      "tech": "Technologia",
+      "study": "Nauka",
+      "anime": "Anime i manga",
+      "art": "Sztuka",
+      "community": "Społeczność"
+    },
+    "featuredSince": "Polecany od",
+    "hiddenSince": "Usunięty od"
+  }
+}

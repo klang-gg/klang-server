@@ -1,0 +1,330 @@
+{
+  "friends": {
+    "title": "Znajomi",
+    "tabs": {
+      "whatToShow": "Widok",
+      "everyone": "Wszyscy",
+      "requests": "Zaproszenia",
+      "newGroup": "Nowa grupa",
+      "blocked": "Zablokowani",
+      "addFriend": "Dodaj znajomego"
+    },
+    "allFriends": "Wszyscy twoi znajomi",
+    "messageTo": "Napisz: {{name}}",
+    "empty": {
+      "title": "Na razie z nikim nie rozmawiasz",
+      "text": "Poproś kogoś o nazwę użytkownika i wyślij zaproszenie do znajomych."
+    },
+    "requests": {
+      "emptyTitle": "Nic nie czeka",
+      "emptyText": "Tutaj pojawiają się zaproszenia, które dostajesz i które wysyłasz.",
+      "incoming": "Otrzymane",
+      "outgoing": "Czekają na odpowiedź",
+      "pending": "Oczekuje",
+      "acceptUser": "Akceptuj: {{name}}",
+      "declineUser": "Odrzuć: {{name}}"
+    },
+    "groupWithoutFriends": {
+      "title": "Do grupy potrzebni są znajomi",
+      "text": "Dodaj do znajomych choć jedną osobę, a będziecie mogli utworzyć grupę."
+    },
+    "blocked": {
+      "emptyTitle": "Nikogo nie blokujesz",
+      "emptyText": "Możesz zablokować kogoś z poziomu jego profilu: ta osoba nie będzie mogła do ciebie pisać ani wysyłać ci zaproszeń i nie dostanie o tym powiadomienia.",
+      "unblock": "Odblokuj"
+    }
+  },
+  "add": {
+    "title": "Dodaj znajomego",
+    "explanation": "Wpisz dokładnie nazwę użytkownika, bez spacji. Zaproszenie dotrze od razu.",
+    "label": "Nazwa użytkownika",
+    "placeholder": "nazwa.uzytkownika",
+    "send": "Wyślij zaproszenie",
+    "sending": "Wysyłanie",
+    "sent": "Wysłano zaproszenie do znajomych: {{username}}",
+    "error": "Nie udało się wysłać zaproszenia. Spróbuj ponownie."
+  },
+  "newGroup": {
+    "title": "Nowa grupa",
+    "explanation": "Wybierz, kogo chcesz zebrać. Później możesz dodać więcej osób.",
+    "whoIsIn": "Kto dołącza",
+    "selected_one": "{{count}} wybrana osoba",
+    "selected_few": "{{count}} wybrane osoby",
+    "selected_many": "{{count}} wybranych osób",
+    "selected_other": "{{count}} wybranej osoby",
+    "name": "Nazwa grupy",
+    "optionalName": "Nazwa grupy (opcjonalnie)",
+    "nameRequired": "Z jedną osobą potrzebna jest nazwa; bez niej to wiadomość prywatna.",
+    "create": "Utwórz grupę",
+    "creating": "Tworzenie",
+    "startOver": "Zacznij od nowa",
+    "error": "Nie udało się utworzyć grupy."
+  },
+  "list": {
+    "title": "Wiadomości",
+    "conversations": "Rozmowy",
+    "friends": "Znajomi",
+    "upgradeToPlus": "Przejdź na Plus",
+    "yourPro": "Twój Pro",
+    "yourPlus": "Twój Plus",
+    "directMessages": "Wiadomości prywatne",
+    "pinned": "Przypięte",
+    "pinnedOne": "Przypięta",
+    "empty": "Tutaj pojawią się twoje rozmowy, gdy tylko jakąś zaczniesz.",
+    "people_one": "{{count}} osoba",
+    "people_few": "{{count, number}} osoby",
+    "people_many": "{{count, number}} osób",
+    "people_other": "{{count}} osoby",
+    "unread": "Nieprzeczytane"
+  },
+  "rail": {
+    "servers": "Serwery",
+    "directMessages": "Wiadomości prywatne",
+    "addServer": "Dodaj serwer",
+    "download": "Pobierz aplikację",
+    "mentions_one": "{{count}} wzmianka",
+    "mentions_few": "{{count, number}} wzmianki",
+    "mentions_many": "{{count, number}} wzmianek",
+    "mentions_other": "{{count, number}} wzmianki",
+    "unreadMessages_one": "{{count}} nieprzeczytana wiadomość",
+    "unreadMessages_few": "{{count, number}} nieprzeczytane wiadomości",
+    "unreadMessages_many": "{{count, number}} nieprzeczytanych wiadomości",
+    "unreadMessages_other": "{{count, number}} nieprzeczytanej wiadomości",
+    "online_one": "{{count, number}} online",
+    "online_few": "{{count, number}} online",
+    "online_many": "{{count, number}} online",
+    "online_other": "{{count, number}} online",
+    "members_one": "{{count, number}} członek",
+    "members_few": "{{count, number}} członków",
+    "members_many": "{{count, number}} członków",
+    "members_other": "{{count, number}} członka"
+  },
+  "card": {
+    "yourStatusAndProfile": "Twój status i profil",
+    "status": {
+      "online": "Online",
+      "idle": "Zaraz wracam",
+      "dnd": "Nie przeszkadzać",
+      "invisible": "Tryb niewidoczny"
+    },
+    "explanation": {
+      "dnd": "Bez powiadomień i dzwonka połączeń.",
+      "invisible": "Inni widzą cię jako offline."
+    },
+    "editProfile": "Edytuj profil",
+    "editServerProfile": "Edytuj profil na serwerze",
+    "settings": "Ustawienia",
+    "setCustomStatus": "Ustaw własny status",
+    "editCustomStatus": "Edytuj własny status",
+    "clearCustomStatus": "Wyczyść własny status"
+  },
+  "profile": {
+    "subscriber": "Subskrypcja Klang",
+    "rolesIn": "Role na serwerze {{server}}",
+    "moreOptions": "Więcej opcji",
+    "block": "Zablokuj",
+    "unblock": "Odblokuj",
+    "report": "Zgłoś",
+    "avatarOf": "Awatar: {{name}}",
+    "memberSinceDate": "Członek od {{date}}",
+    "friendsSinceDate": "Znajomi od {{date}}",
+    "note": "Notatka",
+    "noteHelp": "Kliknij, aby dodać notatkę",
+    "notePrivate": "Widzisz ją tylko ty.",
+    "noteSaveFailed": "Nie udało się zapisać notatki. Spróbuj ponownie.",
+    "noteCharactersLeft_one": "Został {{count}} znak.",
+    "noteCharactersLeft_few": "Zostały {{count, number}} znaki.",
+    "noteCharactersLeft_many": "Zostało {{count, number}} znaków.",
+    "noteCharactersLeft_other": "Zostało {{count, number}} znaku.",
+    "sendMessage": "Wyślij wiadomość",
+    "tabs": {
+      "activity": "Aktywność",
+      "friends_one": "{{count}} wspólny znajomy",
+      "friends_few": "{{count, number}} wspólnych znajomych",
+      "friends_many": "{{count, number}} wspólnych znajomych",
+      "friends_other": "{{count, number}} wspólnego znajomego",
+      "servers_one": "{{count}} wspólny serwer",
+      "servers_few": "{{count, number}} wspólne serwery",
+      "servers_many": "{{count, number}} wspólnych serwerów",
+      "servers_other": "{{count, number}} wspólnego serwera"
+    },
+    "noActivity": "Teraz w nic nie gra i nie ma ostatnich gier.",
+    "noActivityOwn": "Gdy w coś zagrasz, pojawi się to tutaj.",
+    "noMutualFriends": "Nie macie wspólnych znajomych.",
+    "noMutualServers": "Nie macie wspólnych serwerów.",
+    "links": "Linki"
+  },
+  "dmProfilePanel": {
+    "profileOf": "Profil: {{name}}",
+    "mutualError": "Nie udało się sprawdzić, co was łączy.",
+    "mutualServers": "Wspólne serwery",
+    "mutualFriends": "Wspólni znajomi",
+    "viewFullProfile": "Zobacz pełny profil"
+  },
+  "friendship": {
+    "add": "Dodaj do znajomych",
+    "sent": "Zaproszenie wysłane",
+    "cancel": "Anuluj zaproszenie",
+    "sentYouRequest": "{{name}} zaprasza cię do znajomych",
+    "accept": "Akceptuj",
+    "dmClosed": {
+      "blocked": "Nie możesz pisać do użytkownika {{name}}.",
+      "friendsOnly": "{{name}} przyjmuje wiadomości prywatne tylko od znajomych. Wyślij zaproszenie do znajomych, aby napisać.",
+      "friendsOnlyPending": "{{name}} przyjmuje wiadomości prywatne tylko od znajomych. Porozmawiacie, gdy zaproszenie zostanie przyjęte.",
+      "mutualServer": "{{name}} przyjmuje wiadomości prywatne tylko od znajomych i osób, z którymi ma wspólny serwer. Wyślij zaproszenie do znajomych, aby napisać.",
+      "mutualServerPending": "{{name}} przyjmuje wiadomości prywatne tylko od znajomych i osób, z którymi ma wspólny serwer. Porozmawiacie, gdy zaproszenie zostanie przyjęte.",
+      "alreadyFriends": "Jesteście już znajomymi. Wyślij ponownie."
+    }
+  },
+  "connection": {
+    "connecting": "Łączenie",
+    "recovering": "Przywracanie połączenia",
+    "retrying": "Brak połączenia. Ponawianie",
+    "offline": "Brak połączenia"
+  },
+  "desktop": {
+    "screenShare": "Udostępnij ekran",
+    "withAudio": "Udostępnij też dźwięk",
+    "share": "Udostępnij",
+    "macPermission": "Żeby udostępniać ekran, macOS musi zezwolić aplikacji Klang na jego nagrywanie. Bez tego widać tylko czerń. Po nadaniu uprawnienia zamknij aplikację i otwórz ją ponownie.",
+    "openSystemSettings": "Otwórz Ustawienia systemowe",
+    "whatToShare": "Co udostępnić",
+    "screens": "Ekrany",
+    "windows": "Okna",
+    "nothingToShare": "Nie ma tu nic do udostępnienia.",
+    "update": "Aktualizuj",
+    "updateReady": "Wersja {{version}} jest gotowa. Uruchom ponownie Klang, aby ją zainstalować.",
+    "restart": "Uruchom ponownie i zaktualizuj",
+    "startup": "Otwieraj Klang przy uruchamianiu komputera",
+    "startupExplanation": "Uruchamia się ukryta w zasobniku systemowym, żeby docierały do ciebie wiadomości.",
+    "closeWindow": "Zamykanie okna",
+    "closeWindowExplanation": "Chowa okno do zasobnika, a połączenie zostaje. Żeby całkiem wyjść, wybierz „Zakończ Klang” w ikonie w zasobniku.",
+    "notifications": "Powiadomienia",
+    "notificationsExplanation": "O czym i od kogo powiadamia system oraz czy połączenie wyciąga Klang na wierzch.",
+    "configureNotifications": "Ustaw",
+    "version": "Wersja {{version}} · aktualizuje się sama.",
+    "updates": "Aktualizacje",
+    "checkForUpdates": "Sprawdź aktualizacje",
+    "checkingForUpdates": "Sprawdzanie aktualizacji…",
+    "upToDate": "Wersja {{version}} · masz najnowszą.",
+    "checkFailed": "Nie udało się sprawdzić. Sprawdź połączenie i spróbuj ponownie.",
+    "downloading": "Pobieranie wersji {{version}} · {{percent}}%",
+    "ready": "Wersja {{version}} jest gotowa.",
+    "pinnedAMessage": "Nowa przypięta wiadomość."
+  },
+  "modifiedClient": {
+    "text": "Ta kopia Klang została zmodyfikowana. Pobierz oficjalną aplikację z klang.gg, żeby korzystać z niej bezpiecznie i zawsze mieć aktualną wersję.",
+    "download": "Pobierz Klang",
+    "close": "Zamknij"
+  },
+  "forcedUpdate": {
+    "title": "Klang wymaga aktualizacji",
+    "explanation": "Ta wersja aplikacji jest zbyt stara, żeby dalej działać. Twoje konto i ustawienia zostaną bez zmian.",
+    "checking": "Szukanie nowej wersji…",
+    "downloading": "Pobieranie wersji {{version}}",
+    "percent": "{{percent}}%",
+    "progress": "Pobieranie nowej wersji",
+    "manual": "Nie udało się zaktualizować automatycznie. Pobierz aplikację jeszcze raz i zainstaluj ją na tej.",
+    "versions": "Masz wersję {{current}}, a potrzebna jest {{minimum}} lub nowsza."
+  },
+  "confirm": {
+    "typeToConfirm": "Aby potwierdzić, wpisz <strong>{{text}}</strong>"
+  },
+  "crop": {
+    "framing": "Kadr obrazu. Przeciągnij go lub przesuń strzałkami, a klawiszami + i − przybliżaj i oddalaj.",
+    "zoomOut": "Oddal",
+    "zoomIn": "Przybliż",
+    "zoomInMore": "Przybliż bardziej",
+    "cropping": "Przycinanie",
+    "apply": "Zastosuj",
+    "failed": "Nie udało się przyciąć obrazu.",
+    "cannotOpen": "Nie da się otworzyć tego obrazu. Spróbuj pliku PNG, JPEG lub WebP."
+  },
+  "image": {
+    "invalid": "Ten obraz nie nadaje się. Użyj pliku PNG, JPEG lub WebP.",
+    "uploadFailed": "Nie udało się przesłać obrazu. Spróbuj ponownie.",
+    "bannerTooBig": "Baner może mieć najwyżej {{size}}.",
+    "tooBig": "Ten obraz może mieć najwyżej {{size}}."
+  },
+  "activeNow": {
+    "title": "Teraz aktywni",
+    "list": "Co robią twoi znajomi",
+    "empty": {
+      "title": "Na razie jest spokojnie",
+      "text": "Gdy znajomy zacznie grać albo dołączy do rozmowy, zobaczysz to tutaj.",
+      "noFriends": "Dodaj znajomych, żeby widzieć, w co grają i gdzie rozmawiają."
+    },
+    "game": {
+      "label": "{{name}} gra w {{game}}"
+    },
+    "call": {
+      "label": "Rozmowa: {{place}}",
+      "dmLabel": "Rozmowa z: {{name}}",
+      "withYou": "Rozmowa z tobą",
+      "group": "Rozmowa grupowa",
+      "whoIsIn_one": "{{count}} osoba w rozmowie",
+      "whoIsIn_few": "{{count}} osoby w rozmowie",
+      "whoIsIn_many": "{{count}} osób w rozmowie",
+      "whoIsIn_other": "{{count}} osoby w rozmowie",
+      "more_one": "I jeszcze {{count}} osoba",
+      "more_few": "I jeszcze {{count}} osoby",
+      "more_many": "I jeszcze {{count}} osób",
+      "more_other": "I jeszcze {{count}} osoby",
+      "watchScreen": "Oglądaj ekran",
+      "watchScreenOf": "Oglądaj ekran: {{name}}",
+      "live": "Na żywo",
+      "youAreIn": "Jesteś w środku",
+      "full": "Brak miejsc",
+      "noPermission": "Nie możesz dołączyć",
+      "join": "Dołącz"
+    }
+  },
+  "streamer": {
+    "banner": "Tryb streamera",
+    "byProgram": "{{program}} jest otwarty",
+    "disable": "Wyłącz",
+    "enableMode": "Włącz tryb streamera",
+    "disableMode": "Wyłącz tryb streamera"
+  },
+  "bot": {
+    "label": "Bot",
+    "explanation": "Automatyczne konto obsługiwane przez aplikację, a nie osoba.",
+    "about": "O aplikacji",
+    "verified": "Zweryfikowany",
+    "verifiedExplanation": "Automatyczne konto obsługiwane przez aplikację zweryfikowaną przez zespół Klang."
+  },
+  "customStatus": {
+    "title": "Ustaw własny status",
+    "editTitle": "Edytuj swój status",
+    "label": "Co porabiasz?",
+    "placeholder": "Na urlopie",
+    "chooseEmoji": "Wybierz emoji",
+    "changeEmoji": "Zmień emoji",
+    "clear": "Wyczyść",
+    "clearAfter": "Kiedy wyczyścić",
+    "remove": "Usuń status",
+    "expiry": {
+      "30m": "Po 30 minutach",
+      "1h": "Po godzinie",
+      "4h": "Po 4 godzinach",
+      "today": "Dzisiaj",
+      "never": "Nie czyść"
+    }
+  },
+  "messageRequests": {
+    "title": "Prośby o wiadomość",
+    "explanation": "Pierwsze wiadomości od osób, które nie są twoimi znajomymi, czekają tutaj bez powiadomień. Zaakceptuj jedną, aby przenieść ją do swoich wiadomości. Nikt nie dowie się, co wybierzesz.",
+    "waiting": "Czekają na ciebie",
+    "emptyTitle": "Brak próśb o wiadomość",
+    "emptyText": "Gdy ktoś, kto nie jest twoim znajomym, napisze do ciebie po raz pierwszy, rozmowa poczeka tutaj.",
+    "accept": "Akceptuj",
+    "ignore": "Ignoruj",
+    "block": "Zablokuj",
+    "acceptUser": "Zaakceptuj prośbę od {{name}}",
+    "ignoreUser": "Zignoruj prośbę od {{name}}",
+    "blockUser": "Zablokuj użytkownika {{name}}",
+    "barLabel": "Prośba o wiadomość",
+    "bar": "{{name}} nie jest twoim znajomym. Ta rozmowa to prośba o wiadomość: nie powiadomi cię, dopóki jej nie zaakceptujesz lub nie odpowiesz.",
+    "failed": "Nie udało się zaktualizować prośby. Spróbuj ponownie."
+  }
+}

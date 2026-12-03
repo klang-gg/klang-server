@@ -1,0 +1,102 @@
+{
+  "title": "Découvrir",
+  "rail": "Découvrir des serveurs",
+  "landing": {
+    "title": "Trouve ta communauté",
+    "text": "Des serveurs ouverts que tu peux rejoindre sans invitation."
+  },
+  "search": {
+    "label": "Rechercher des serveurs",
+    "placeholder": "Cherche par nom ou par tag",
+    "clear": "Effacer la recherche"
+  },
+  "categories": {
+    "title": "Catégories",
+    "all": "Toutes",
+    "gaming": "Jeux vidéo",
+    "music": "Musique",
+    "entertainment": "Divertissement",
+    "tech": "Tech",
+    "study": "Études",
+    "anime": "Anime et manga",
+    "art": "Art",
+    "community": "Communauté"
+  },
+  "sort": {
+    "label": "Trier",
+    "members": "Plus de membres",
+    "activity": "Plus actifs"
+  },
+  "sections": {
+    "featured": "À la une",
+    "everyone": "Tous les serveurs",
+    "results": "Résultats pour « {{search}} »"
+  },
+  "card": {
+    "featured": "À la une",
+    "online_one": "{{count, number}} en ligne",
+    "online_many": "{{count, number}} en ligne",
+    "online_other": "{{count, number}} en ligne",
+    "members_one": "{{count, number}} membre",
+    "members_many": "{{count, number}} de membres",
+    "members_other": "{{count, number}} membres",
+    "tags": "Tags",
+    "join": "Rejoindre",
+    "joinServer": "Rejoindre {{name}}",
+    "joining": "Connexion…",
+    "joined": "Rejoint",
+    "goTo": "Aller sur {{name}}",
+    "report": "Signaler {{name}}"
+  },
+  "loadMore": "Afficher plus",
+  "loading": "Chargement des serveurs…",
+  "empty": {
+    "title": "Rien ici pour ça",
+    "text": "Essaie un autre mot ou regarde dans toutes les catégories.",
+    "seeAll": "Voir tous les serveurs",
+    "noneTitle": "Pas encore de serveurs dans Découvrir",
+    "noneText": "Si tu en as un avec 10 personnes ou plus, inscris-le depuis ses paramètres."
+  },
+  "error": {
+    "title": "Impossible de charger Découvrir",
+    "text": "Vérifie ta connexion et réessaie.",
+    "retry": "Réessayer"
+  },
+  "signedOut": {
+    "connect": "Se connecter",
+    "signUp": "S’inscrire"
+  },
+  "joiningServer": "Connexion au serveur…",
+  "errors": {
+    "noLongerListed": "Ce serveur n’est plus dans Découvrir.",
+    "banned": "Tu as été banni de ce serveur.",
+    "tooManyServers": "Tu es déjà sur {{max}} serveurs, c’est le maximum. Quittes-en un pour en rejoindre un autre.",
+    "tooManyAttempts": "Tu as essayé de rejoindre beaucoup de serveurs d’affilée. Attends quelques minutes.",
+    "other": "Impossible de rejoindre. Réessaie."
+  },
+  "settings": {
+    "section": "Découvrir",
+    "explanation": "N’importe qui pourra trouver le serveur dans Découvrir et le rejoindre sans invitation, même sans compte Klang.",
+    "toggle": "Apparaître dans Découvrir",
+    "description": "Description",
+    "descriptionHint": "Ce qu’on fait ici, en une ou deux phrases. Entre 10 et {{max}} caractères.",
+    "category": "Catégorie",
+    "chooseOne": "Choisis-en une",
+    "tags": "Tags",
+    "tagsHint": "Jusqu’à {{max}}, séparés par des virgules. Ils aident à le trouver.",
+    "preview": "Voici à quoi il ressemblera",
+    "requirements": "Pour apparaître, il faut une description et une catégorie.",
+    "saved": "Enregistré",
+    "error": "Impossible d’enregistrer. Vérifie la description et les tags.",
+    "status": {
+      "visible": "Il apparaît dans Découvrir.",
+      "off": "Il n’apparaît pas dans Découvrir.",
+      "tooFewMembers_one": "Il apparaîtra quand il aura {{min}} membres avec un compte (les invités ne comptent pas). Il en a {{count, number}} pour l’instant.",
+      "tooFewMembers_many": "Il apparaîtra quand il aura {{min}} membres avec un compte (les invités ne comptent pas). Il en a {{count, number}} pour l’instant.",
+      "tooFewMembers_other": "Il apparaîtra quand il aura {{min}} membres avec un compte (les invités ne comptent pas). Il en a {{count, number}} pour l’instant.",
+      "hiddenByStaff": "L’équipe de Klang l’a retiré de Découvrir. Ce que tu indiques ici est enregistré, mais il n’apparaîtra pas.",
+      "nsfw": "Il n’apparaît pas, car il a des salons réservés aux adultes.",
+      "suspended": "Il n’apparaît pas : le serveur est suspendu."
+    }
+  }
+}

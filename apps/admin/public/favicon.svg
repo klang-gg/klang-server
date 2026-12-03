@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1254 1254">
+  <rect x="40" y="40" width="1174" height="1174" rx="270" fill="#0D0F1A"/>
+  <g fill="#5F5FFC">
+    <rect x="427" y="400" width="130" height="435" rx="65"/>
+    <path id="arm" d="M713.3 408.3 A66 66 0 0 1 806.7 501.7 L713 595.4 Q693.4 615 668 615 L625 615 Q580 615 580 575 L580 560 Q580 541.6 598 523.6 Z"/>
+    <use href="#arm" transform="matrix(1 0 0 -1 0 1253)"/>
+  </g>
+</svg>

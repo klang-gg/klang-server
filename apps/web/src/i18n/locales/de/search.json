@@ -1,0 +1,274 @@
+{
+  "tokens": {
+    "from": "von",
+    "mentions": "erwähnt",
+    "has": "hat",
+    "before": "vor",
+    "after": "nach",
+    "during": "während",
+    "in": "in",
+    "pinned": "angeheftet"
+  },
+  "content": {
+    "link": "link",
+    "image": "bild",
+    "video": "video",
+    "file": "datei",
+    "embed": "einbettung"
+  },
+  "values": {
+    "yes": "ja",
+    "no": "nein",
+    "today": "heute",
+    "yesterday": "gestern"
+  },
+  "box": {
+    "search": "Suchen",
+    "searchIn": "{{title}} durchsuchen",
+    "searchMessages": "Nachrichten durchsuchen",
+    "clear": "Suche leeren",
+    "suggestions": "Suchvorschläge",
+    "removeFilter": "Filter {{label}}: {{value}} entfernen",
+    "editFilter": "Filter {{label}}: {{value}} bearbeiten"
+  },
+  "chips": {
+    "withColon": "{{label}}:",
+    "from": "Von",
+    "mentions": "Erwähnt",
+    "has": "Hat",
+    "before": "Vor",
+    "after": "Nach",
+    "during": "Während",
+    "in": "In",
+    "pinned": "Angeheftet"
+  },
+  "sections": {
+    "search": "Suchen",
+    "filters": "Filter",
+    "history": "Verlauf"
+  },
+  "filters": {
+    "from": {
+      "title": "Von einem bestimmten Nutzer",
+      "detail": "{{key}}: nutzer"
+    },
+    "has": {
+      "title": "Enthält eine bestimmte Art von Inhalt",
+      "detail": "{{key}}: {{link}}, {{embed}} oder {{file}}"
+    },
+    "mentions": {
+      "title": "Erwähnt einen bestimmten Nutzer",
+      "detail": "{{key}}: nutzer"
+    },
+    "before": {
+      "title": "Vor einem Datum",
+      "detail": "{{key}}: datum"
+    },
+    "after": {
+      "title": "Nach einem Datum",
+      "detail": "{{key}}: datum"
+    },
+    "during": {
+      "title": "An einem Tag oder in einem Monat",
+      "detail": "{{key}}: datum"
+    },
+    "in": {
+      "title": "In einem Kanal",
+      "detail": "{{key}}: kanal"
+    },
+    "pinned": {
+      "title": "Nur angeheftete",
+      "detail": "{{key}}: {{yes}}"
+    },
+    "more": {
+      "title": "Weitere Filter",
+      "detail": "Datum und angeheftet",
+      "detailWithChannel": "Datum, Kanal und angeheftet"
+    }
+  },
+  "suggestions": {
+    "title": {
+      "from": "Von einem Nutzer",
+      "mentions": "Erwähnt",
+      "has": "Enthält",
+      "before": "Vor",
+      "after": "Nach",
+      "during": "Während",
+      "in": "Im Kanal",
+      "pinned": "Angeheftet"
+    },
+    "searchText": "Nach <strong>„{{text}}“</strong> suchen",
+    "onlyPinned": "Ja, nur angeheftete",
+    "withoutPinned": "Nein, ohne angeheftete"
+  },
+  "notes": {
+    "people": "Hier heißt niemand so.",
+    "date": "Gib ein Datum ein: 31.12.2026, 31.12. oder einen Monat wie 2026-12.",
+    "inSingle": "Hier gibt es nur eine Unterhaltung: Das brauchst du nicht.",
+    "inNone": "Kein Kanal, den du lesen kannst, heißt so."
+  },
+  "errors": {
+    "content": "Nach „{{value}}“ kann ich nicht suchen. Versuch es mit link, bild, video, datei oder einbettung.",
+    "date": "„{{value}}“ ist kein Datum. Versuch es mit heute, gestern, 31.12.2026 oder 2026-12.",
+    "pinned": "„{{value}}“ geht nicht für {{key}}: Schreib {{yes}} oder {{no}}.",
+    "channel": "Hier gibt es keinen Kanal „{{value}}“, den du lesen kannst.",
+    "person": "Hier heißt niemand „{{value}}“."
+  },
+  "history": {
+    "delete": "Verlauf löschen"
+  },
+  "keybinds": {
+    "text": "<key>Enter</key> sucht, <key>↑ ↓</key> wählen aus.",
+    "choose": "<key>Enter</key> oder <key>Tab</key> wählen aus, <key>Esc</key> schließt.",
+    "onlyHere": "Nur in dieser Unterhaltung."
+  },
+  "results": {
+    "label": "Suchergebnisse",
+    "searching": "Wird gesucht…",
+    "none": "Keine Ergebnisse",
+    "total_one": "{{count}} Ergebnis",
+    "total_other": "{{count, number}} Ergebnisse",
+    "moreThan_one": "Mehr als {{count, number}} Ergebnis",
+    "moreThan_other": "Mehr als {{count, number}} Ergebnisse",
+    "noResults": "Keine Ergebnisse",
+    "filters": "Filter",
+    "onlyWith": "Nur mit",
+    "quick": {
+      "pinned": "Nur angeheftete",
+      "link": "Mit Link",
+      "image": "Mit Bild",
+      "video": "Mit Video",
+      "file": "Mit Datei",
+      "embed": "Mit Einbettung"
+    },
+    "applied": "(aktiv)",
+    "sort": "Sortieren",
+    "orders": {
+      "recent": {
+        "name": "Neueste",
+        "detail": "Das Neueste zuerst."
+      },
+      "oldest": {
+        "name": "Älteste",
+        "detail": "Von Anfang an."
+      },
+      "relevance": {
+        "name": "Relevanteste",
+        "detail": "Was am besten zu den Suchbegriffen passt."
+      }
+    },
+    "options": "Suchoptionen",
+    "hideBlocked": "Blockierte Nutzer ausblenden",
+    "clearHistory": "Suchverlauf löschen",
+    "close": "Suche schließen",
+    "errors": {
+      "tooMany": "Du hast oft hintereinander gesucht. Warte ein paar Sekunden und versuch es noch mal.",
+      "offline": "Die Suche hat nicht geklappt. Prüf deine Verbindung und versuch es noch mal."
+    },
+    "empty": {
+      "title": "Versuch es mit anderen Wörtern",
+      "text": "Keine Nachricht, die du lesen kannst, passt zu dieser Suche.",
+      "withFilters": "Es hilft auch, einen Filter zu entfernen.",
+      "withoutFilters": "Gesucht wird nach dem Wortanfang, ohne Akzente.",
+      "removeFilters": "Filter entfernen"
+    },
+    "channel": "Kanal",
+    "goToMessageOf": "Zur Nachricht von {{name}}",
+    "someone": "jemand",
+    "loadingMore": "Mehr wird geladen"
+  },
+  "pinned": {
+    "title": "Angeheftete Nachrichten",
+    "empty": {
+      "dm": "In dieser Direktnachricht ist noch keine Nachricht angeheftet.",
+      "group": "In dieser Gruppe ist noch keine Nachricht angeheftet.",
+      "server": "In diesem Kanal ist noch keine Nachricht angeheftet."
+    },
+    "loadError": "Die Liste konnte nicht geladen werden. Schließ sie und öffne sie erneut.",
+    "listTip": "<strong>Tipp:</strong> Du kannst eine Nachricht über ihr Kontextmenü anheften, per Rechtsklick oder über die drei Punkte in ihrer Leiste.",
+    "jump": "Springen",
+    "unpin": "Loslösen",
+    "confirm": {
+      "pinTitle": "Nachricht anheften",
+      "unpinTitle": "Nachricht loslösen",
+      "pin": "Anheften",
+      "unpin": "Loslösen",
+      "pinText": {
+        "dm": "Sie bleibt in den angehefteten Nachrichten dieser Unterhaltung, für alle sichtbar.",
+        "group": "Sie bleibt in den angehefteten Nachrichten dieser Gruppe, für alle sichtbar.",
+        "server": "Sie bleibt in den angehefteten Nachrichten dieses Kanals, für alle sichtbar."
+      },
+      "unpinText": {
+        "dm": "Sie verschwindet aus den angehefteten Nachrichten dieser Unterhaltung. Die Nachricht selbst wird nicht gelöscht.",
+        "group": "Sie verschwindet aus den angehefteten Nachrichten dieser Gruppe. Die Nachricht selbst wird nicht gelöscht.",
+        "server": "Sie verschwindet aus den angehefteten Nachrichten dieses Kanals. Die Nachricht selbst wird nicht gelöscht."
+      },
+      "tip": "<strong>Tipp:</strong> Mit gedrückter <key>Umschalt</key>-Taste wird nicht nachgefragt."
+    },
+    "notice": {
+      "yours": {
+        "dm": "Du hast <message>eine Nachricht</message> in dieser Unterhaltung angeheftet.",
+        "group": "Du hast <message>eine Nachricht</message> in dieser Gruppe angeheftet.",
+        "server": "Du hast <message>eine Nachricht</message> in diesem Kanal angeheftet."
+      },
+      "fromOther": {
+        "dm": "<author>{{name}}</author> hat <message>eine Nachricht</message> in dieser Unterhaltung angeheftet.",
+        "group": "<author>{{name}}</author> hat <message>eine Nachricht</message> in dieser Gruppe angeheftet.",
+        "server": "<author>{{name}}</author> hat <message>eine Nachricht</message> in diesem Kanal angeheftet."
+      },
+      "someone": "Jemand",
+      "seeAll": "Alle ansehen",
+      "delete": "Hinweis löschen"
+    },
+    "error": {
+      "offline": "Das hat nicht geklappt. Prüf deine Verbindung und versuch es noch mal."
+    }
+  },
+  "saved": {
+    "title": "Gespeicherte Nachrichten",
+    "empty": "Speichere die Nachrichten, die du griffbereit haben willst.",
+    "tip": "<strong>Tipp:</strong> Du kannst eine Nachricht über ihr Kontextmenü speichern, per Rechtsklick oder über die drei Punkte in ihrer Leiste. Nur du siehst deine gespeicherten Nachrichten.",
+    "loadError": "Die Liste konnte nicht geladen werden. Schließ sie und öffne sie erneut.",
+    "jump": "Springen",
+    "remove": "Aus Gespeicherten entfernen",
+    "place": {
+      "server": "{{channel}} in {{server}}",
+      "dm": "Direktnachricht mit {{name}}",
+      "group": "In der Gruppe {{name}}",
+      "unknown": "In einer Unterhaltung"
+    },
+    "notices": {
+      "saved": "Nachricht gespeichert",
+      "removed": "Aus Gespeicherten entfernt",
+      "offline": "Das hat nicht geklappt. Prüf deine Verbindung und versuch es noch mal."
+    }
+  },
+  "switcher": {
+    "title": "Schnellwechsel",
+    "open": "Zu einem Kanal oder einer Unterhaltung ({{shortcut}})",
+    "label": "Wohin möchtest du",
+    "placeholder": "Wohin möchtest du?",
+    "results": "Orte",
+    "empty": "Hier ist noch nichts. Füge einen Freund hinzu oder tritt einem Server bei.",
+    "nothing": "Nichts zu „{{query}}“. Probier einen anderen Namen.",
+    "openFailed": "Die Unterhaltung mit {{name}} konnte nicht geöffnet werden. Versuch es noch einmal.",
+    "unread": "Ungelesen",
+    "mentions_one": "{{count, number}} Erwähnung",
+    "mentions_other": "{{count, number}} Erwähnungen",
+    "kind": {
+      "group": "Gruppe",
+      "server": "Server"
+    },
+    "prefix": {
+      "channels": "Kanäle",
+      "voice": "Sprache",
+      "people": "Personen",
+      "servers": "Server"
+    },
+    "keys": {
+      "choose": "auswählen",
+      "go": "öffnen",
+      "enterKey": "Enter"
+    }
+  }
+}

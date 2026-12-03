@@ -1,0 +1,65 @@
+{
+  "report": {
+    "title": {
+      "message": "Mesajı şikâyet et",
+      "user": "Bu kişiyi şikâyet et",
+      "guild": "Sunucuyu şikâyet et",
+      "application": "Bu botu şikâyet et"
+    },
+    "thanks": "Teşekkürler. Ekip inceleyecek ve verilen kararı sana bildireceğiz. Şikâyet ettiğini başka kimse bilmiyor.",
+    "youBlocked": "<strong>{{name}}</strong> engellendi: artık sana mesaj gönderemez.",
+    "done": "Tamam",
+    "whatsGoingOn": "Sorun ne?",
+    "anythingElse": "Eklemek istediğin bir şey (isteğe bağlı)",
+    "anythingElsePlaceholder": "Ekibin durumu anlamasına yardımcı olacak her şey.",
+    "alsoBlock": "<strong>{{name}}</strong> adlı kişiyi de engelle",
+    "blockExplanation": "Sana mesaj ya da istek gönderemez. Ona haber verilmez.",
+    "failed": "Şikâyet gönderilemedi.",
+    "send": "Şikâyeti gönder"
+  },
+  "reasons": {
+    "child_safety": "Çocuk istismarı",
+    "illegal": "Yasa dışı içerik",
+    "self_harm": "Kendine zarar verme ya da intihar",
+    "harassment": "Taciz ya da tehdit",
+    "spam": "Spam ya da dolandırıcılık",
+    "other": "Başka bir şey"
+  },
+  "sanctions": {
+    "warning": "Uyarı",
+    "suspension": "Geçici askıya alma",
+    "ban": "Platformdan uzaklaştırma",
+    "guild_suspension": "Sunucunun askıya alınması"
+  },
+  "sanction": {
+    "banned": "Hesabın platformdan uzaklaştırıldı",
+    "suspended": "Hesabın askıya alındı",
+    "when": "{{type}} · {{from}}",
+    "whenAndUntil": "{{type}} · {{from}} · bitiş: {{until}}",
+    "reason": "Sebep",
+    "canComeBack": "Artık geri dönebilirsin",
+    "noLongerInEffect": "Hesabına uygulanan yaptırım artık yürürlükte değil.",
+    "connect": "Giriş yap",
+    "logOut": "Çıkış yap"
+  },
+  "appeal": {
+    "appealed": "Bu karara itiraz ettin. Ekip inceleyecek ve sana buradan haber vereceğiz.",
+    "form": "İtiraz et",
+    "question": "Bir hata olduğunu mu düşünüyorsun? Bir kez itiraz edebilirsin.",
+    "placeholder": "Nedenini anlat.",
+    "failed": "Gönderilemedi.",
+    "send": "İtirazı gönder"
+  },
+  "notice": {
+    "official": "Ekipten resmî uyarı",
+    "officialOneOf_one": "Ekipten resmî uyarı · 1 / {{count}}",
+    "officialOneOf_other": "Ekipten resmî uyarı · 1 / {{count}}",
+    "title": "Bir uyarı aldın",
+    "reason": "Sebep",
+    "onRecord": "Bu uyarı hesabının kayıtlarında kalır.",
+    "ifItHappensAgain": "Tekrar olursa hesabın <strong>askıya alınabilir ya da platformdan uzaklaştırılabilir</strong>.",
+    "cannotAppeal": "Uyarılara itiraz edilemez.",
+    "read": "Uyarıyı okudum ve tekrarlanırsa ne olacağını anlıyorum.",
+    "failed": "Onaylanamadı. Tekrar dene."
+  }
+}

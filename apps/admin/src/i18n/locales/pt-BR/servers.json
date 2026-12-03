@@ -1,0 +1,100 @@
+{
+  "suspended": "Suspenso",
+  "list": {
+    "title": "Servidores",
+    "description": "Todos, do mais novo ao mais antigo.",
+    "filtersLabel": "Quais",
+    "filters": {
+      "all": {
+        "label": "Todos",
+        "empty": "Nenhum corresponde."
+      },
+      "listed": {
+        "label": "No Explorar",
+        "empty": "Nenhum servidor se inscreveu."
+      },
+      "featured": {
+        "label": "Em destaque",
+        "empty": "Nenhum está em destaque."
+      },
+      "hidden": {
+        "label": "Retirados",
+        "empty": "A equipe não retirou nenhum."
+      }
+    },
+    "search": "Buscar por nome",
+    "ownedBy": "de {{name}}",
+    "noOwner": "Sem dono",
+    "hidden": "Retirado do Explorar",
+    "listed": "No Explorar",
+    "inVoice_one": "{{count, number}} em voz",
+    "inVoice_many": "{{count, number}} em voz",
+    "inVoice_other": "{{count, number}} em voz"
+  },
+  "billing": {
+    "title": "Cobrança",
+    "giveTier": "Dar um tier",
+    "free": "Plano grátis.",
+    "tierUntil": "<b>{{tier}}</b> até {{date}}.",
+    "tierNoEnd": "<b>{{tier}}</b>, sem data de término.",
+    "boostedBy": "Aplicam o Tier 1 do Pro a ele: {{names}}.",
+    "noSubscriptions": "Ninguém paga por este servidor."
+  },
+  "page": {
+    "suspensionLiftedReason": "Suspensão retirada",
+    "bannerHidden": "Salvo: não aparece sem tier",
+    "summary": "{{members}} · criado em {{date}}",
+    "liftSuspension": "Retirar a suspensão",
+    "suspend": "Suspender o servidor",
+    "server": "O servidor",
+    "owner": "Dono",
+    "inVoiceNow": "Em voz agora",
+    "roles": "Cargos",
+    "channels": "Canais ({{n}})",
+    "sanctionsAndReports": "Sanções e denúncias",
+    "lifted": "retirada",
+    "auditLog": "O registro de auditoria dele"
+  },
+  "discovery": {
+    "title": "Explorar",
+    "feature": "Destacar",
+    "unfeature": "Tirar dos destaques",
+    "hide": "Retirar do Explorar",
+    "unhide": "Devolver ao Explorar",
+    "hideTitle": "Retirar {{name}} do Explorar",
+    "unhideTitle": "Devolver {{name}} ao Explorar",
+    "hideText": "Deixa de aparecer e ninguém pode entrar sem convite. O que o dono escreveu é mantido, e nas configurações ele verá que a equipe o retirou. O motivo fica no registro de auditoria da equipe; o dono não o vê.",
+    "unhideText": "Volta a aparecer se cumprir o resto (inscrito, 10 membros ou em destaque, sem canais adultos). O motivo fica no registro de auditoria da equipe.",
+    "reason": "Motivo",
+    "hidePlaceholder": "Por exemplo: “Descrição com spam.”",
+    "unhidePlaceholder": "Por exemplo: “Já mudaram.”",
+    "visible": "Aparece agora",
+    "notVisible": "Não aparece",
+    "featured": "Em destaque",
+    "hiddenByStaff": "Retirado pela equipe",
+    "whyNot": {
+      "notListed": "O dono não o inscreveu (ou falta a descrição ou a categoria).",
+      "fewMembers": "Tem menos de 10 membros com conta (convidados não contam).",
+      "hiddenByStaff": "A equipe o retirou.",
+      "adultChannels": "Tem canais adultos.",
+      "suspended": "Está suspenso."
+    },
+    "featuredNotListed": "Está em destaque, mas o dono não o inscreveu: só vai aparecer quando ele fizer isso nas configurações.",
+    "description": "Descrição",
+    "noDescription": "Sem descrição",
+    "categoryAndTags": "Categoria e tags",
+    "noCategory": "Sem categoria",
+    "categories": {
+      "gaming": "Jogos",
+      "music": "Música",
+      "entertainment": "Entretenimento",
+      "tech": "Tecnologia",
+      "study": "Estudos",
+      "anime": "Anime e mangá",
+      "art": "Arte",
+      "community": "Comunidade"
+    },
+    "featuredSince": "Em destaque desde",
+    "hiddenSince": "Retirado desde"
+  }
+}

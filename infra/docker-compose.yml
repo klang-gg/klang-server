@@ -1,0 +1,137 @@
+name: klang
+
+# Development infrastructure. The app runs OUTSIDE the containers with `pnpm dev`
+# (docs/01-arquitectura.md): only Postgres, Valkey and LiveKit go here.
+#
+#   docker compose -f infra/docker-compose.yml up -d
+#
+# The credentials are development ones and in plain sight on purpose. They match the
+# example values in .env.example, so there's nothing to configure.
+
+services:
+  postgres:
+    image: ${KLANG_REGISTRY:-docker.io}/library/postgres:17-alpine
+    container_name: klang-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: klang
+      POSTGRES_PASSWORD: klang
+      POSTGRES_DB: klang
+      # Deterministic collation: prevents a different locale from changing the order of
+      # the indexes between your machine and production.
+      POSTGRES_INITDB_ARGS: '--locale-provider=icu --icu-locale=und-x-icu --encoding=UTF8'
+    ports:
+      - '5432:5432'
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U klang -d klang']
+      interval: 5s
+      timeout: 5s
+      retries: 12
+      start_period: 15s
+
+  valkey:
+    image: ${KLANG_REGISTRY:-docker.io}/valkey/valkey:8-alpine
+    container_name: klang-valkey
+    restart: unless-stopped
+    # Valkey is cache and transport, never the source of truth, but in development it's
+    # handy for it to survive a restart so sessions aren't lost every so often.
+    command: ['valkey-server', '--appendonly', 'yes']
+    ports:
+      - '6379:6379'
+    volumes:
+      - valkey-data:/data
+    healthcheck:
+      test: ['CMD', 'valkey-cli', 'ping']
+      interval: 5s
+      timeout: 3s
+      retries: 12
+      start_period: 5s
+
+  # In development LiveKit runs natively with `pnpm livekit` (scripts/livekit.mjs): on
+  # Windows and macOS Docker Desktop's UDP forwarding lost the DTLS. This service stays for
+  # Linux or for testing the image: `docker compose --profile livekit up -d`.
+  livekit:
+    profiles: ['livekit']
+    image: livekit/livekit-server:v1.13.7
+    container_name: klang-livekit
+    restart: unless-stopped
+    command: ['--config', '/etc/livekit.yaml', '--dev']
+    ports:
+      - '7880:7880' # HTTP/WebSocket signalling
+      - '7881:7881' # WebRTC over TCP (fallback when UDP doesn't get through)
+      # A single UDP port for all the media (LiveKit multiplexes it). With a range, Docker
+      # Desktop (Windows and macOS) puts a proxy per port, and its UDP forwarding lost the
+      # DTLS every now and then: the call went silent for 15 s and restarted.
+      - '7882:7882/udp'
+    volumes:
+      - ./livekit.yaml:/etc/livekit.yaml:ro
+    healthcheck:
+      test: ['CMD', 'wget', '--spider', '-q', 'http://localhost:7880/']
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 10s
+
+  # MinIO stopped publishing its images (on Docker Hub and quay.io) in autumn 2025: the
+  # Bitnami copy is used, frozen in `bitnamilegacy`. It's the same MinIO. If it disappears
+  # one day, the planned replacement is RustFS (compatible with MinIO's API); see
+  # infra/README.md.
+  # MinIO speaks the S3 API, which is the same one Cloudflare R2 uses. It's for developing
+  # and testing the whole upload flow without touching a real account or spending
+  # bandwidth. In production this doesn't exist: it points to R2.
+  minio:
+    # KLANG_REGISTRY: in CI it's pulled from Google's mirror, because Docker Hub limits
+    # anonymous pulls. By default, Docker Hub.
+    image: ${KLANG_REGISTRY:-docker.io}/bitnamilegacy/minio:2025.7.23-debian-12-r5
+    container_name: klang-minio
+    restart: unless-stopped
+    # The earlier data was written by the official image as root; Bitnami's runs
+    # unprivileged and couldn't touch it.
+    user: '0'
+    environment:
+      MINIO_ROOT_USER: klangdev
+      MINIO_ROOT_PASSWORD: klang-dev-secret
+      MINIO_DATA_DIR: /data
+      MINIO_CONSOLE_PORT_NUMBER: '9001'
+    ports:
+      - '9000:9000' # API S3
+      - '9001:9001' # web console
+    volumes:
+      - minio-data:/data
+    healthcheck:
+      test: ['CMD', 'mc', 'ready', 'local']
+      interval: 5s
+      timeout: 5s
+      retries: 12
+      start_period: 10s
+
+  # Creates the bucket and makes its objects publicly readable, which is how R2's public domain
+  # behaves, with the same lifecycle rule as in R2: whatever has been in `pending/` for more than
+  # a day (uploaded and never confirmed) is deleted (docs/10, step 5). `ilm import` replaces the
+  # whole configuration, so repeating it doesn't duplicate the rule.
+  # Only reading an object (`s3:GetObject`), as in selfhost/s3-init.sh: `mc anonymous set
+  # download` would also let anyone list the bucket, every file of everyone. Running it again
+  # replaces the old policy.
+  # It starts, does its job and exits.
+  minio-init:
+    image: ${KLANG_REGISTRY:-docker.io}/bitnamilegacy/minio-client:2025.7.21-debian-12-r3
+    container_name: klang-minio-init
+    depends_on:
+      minio:
+        condition: service_healthy
+    entrypoint:
+      - /bin/sh
+      - -c
+      - |
+        mc alias set local http://minio:9000 klangdev klang-dev-secret
+        mc mb --ignore-existing local/klang-attachments
+        echo '{"Version":"2012-10-17","Statement":[{"Effect":"Allow","Principal":{"AWS":["*"]},"Action":["s3:GetObject"],"Resource":["arn:aws:s3:::klang-attachments/*"]}]}' > /tmp/public-read.json
+        mc anonymous set-json /tmp/public-read.json local/klang-attachments
+        echo '{"Rules":[{"ID":"pending","Status":"Enabled","Filter":{"Prefix":"pending/"},"Expiration":{"Days":1}}]}' | mc ilm import local/klang-attachments
+
+volumes:
+  postgres-data:
+  valkey-data:
+  minio-data:

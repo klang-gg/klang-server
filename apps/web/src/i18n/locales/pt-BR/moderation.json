@@ -1,0 +1,66 @@
+{
+  "report": {
+    "title": {
+      "message": "Denunciar a mensagem",
+      "user": "Denunciar esta pessoa",
+      "guild": "Denunciar o servidor",
+      "application": "Denunciar este bot"
+    },
+    "thanks": "Obrigado. A equipe vai analisar e avisaremos você sobre a decisão. Ninguém mais sabe que você fez a denúncia.",
+    "youBlocked": "Você bloqueou <strong>{{name}}</strong>: essa pessoa não pode mais enviar mensagens para você.",
+    "done": "Pronto",
+    "whatsGoingOn": "O que está acontecendo?",
+    "anythingElse": "Algo mais (opcional)",
+    "anythingElsePlaceholder": "O que ajudar a equipe a entender o que houve.",
+    "alsoBlock": "Bloquear <strong>{{name}}</strong> também",
+    "blockExplanation": "A pessoa não vai poder enviar mensagens nem pedidos de amizade para você. Ela não é avisada.",
+    "failed": "Não foi possível enviar a denúncia.",
+    "send": "Enviar a denúncia"
+  },
+  "reasons": {
+    "child_safety": "Abuso ou exploração de menores",
+    "illegal": "Conteúdo ilegal",
+    "self_harm": "Automutilação ou suicídio",
+    "harassment": "Assédio ou ameaças",
+    "spam": "Spam ou golpe",
+    "other": "Outra coisa"
+  },
+  "sanctions": {
+    "warning": "Aviso",
+    "suspension": "Suspensão temporária",
+    "ban": "Banimento da plataforma",
+    "guild_suspension": "Suspensão do servidor"
+  },
+  "sanction": {
+    "banned": "Sua conta foi banida",
+    "suspended": "Sua conta está suspensa",
+    "when": "{{type}} · {{from}}",
+    "whenAndUntil": "{{type}} · {{from}} · até {{until}}",
+    "reason": "O motivo",
+    "canComeBack": "Você já pode voltar",
+    "noLongerInEffect": "A sanção da sua conta não está mais em vigor.",
+    "connect": "Entrar",
+    "logOut": "Sair"
+  },
+  "appeal": {
+    "appealed": "Você recorreu desta decisão. A equipe vai analisar e avisaremos você aqui.",
+    "form": "Recorrer",
+    "question": "Acha que foi um engano? Você pode recorrer uma vez.",
+    "placeholder": "Conte para a gente o porquê.",
+    "failed": "Não foi possível enviar.",
+    "send": "Enviar o recurso"
+  },
+  "notice": {
+    "official": "Aviso oficial da equipe",
+    "officialOneOf_one": "Aviso oficial da equipe · 1 de {{count}}",
+    "officialOneOf_many": "Aviso oficial da equipe · 1 de {{count}}",
+    "officialOneOf_other": "Aviso oficial da equipe · 1 de {{count}}",
+    "title": "Você recebeu um aviso",
+    "reason": "Motivo",
+    "onRecord": "Ele fica registrado na sua conta.",
+    "ifItHappensAgain": "Se acontecer de novo, sua conta pode ser <strong>suspensa ou banida</strong> da plataforma.",
+    "cannotAppeal": "Não é possível recorrer de avisos.",
+    "read": "Li o aviso e entendo o que acontece se isso se repetir.",
+    "failed": "Não foi possível confirmar. Tente de novo."
+  }
+}

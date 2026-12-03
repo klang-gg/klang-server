@@ -1,0 +1,310 @@
+{
+  "plans": {
+    "free": "Ücretsiz",
+    "plus": "Plus",
+    "pro": "Pro",
+    "tier1": "Tier 1",
+    "tier2": "Tier 2"
+  },
+  "perks": {
+    "filesUpTo": "En fazla {{size}} boyutunda dosyalar",
+    "storage": "Tüm dosyaların için {{size}}",
+    "yourScreen1080p60": "Ekranın 1080p ve 60 fps’de",
+    "yourVoice128": "Sesin 128 kbps’de",
+    "yourScreen1440p60": "Ekranın 1440p ve 60 fps’de",
+    "yourVoice256": "Sesin 256 kbps’de",
+    "animatedAvatarAndBanner": "Hareketli avatar ve banner",
+    "profileTheme": "İki renkli profil teması",
+    "ownThemes": "Degrade ve arka plan görseliyle {{count}} adede kadar kendi temanı oluştur ve yayınla",
+    "badge": "Profilinde rozet",
+    "everythingInPlus": "Plus’taki her şey",
+    "aTier1": "Seçtiğin sunucu için bir Tier 1",
+    "screen1080p60ForEveryone": "Herkes için 1080p ve 60 fps ekran",
+    "screen1440p60ForEveryone": "Herkes için 1440p ve 60 fps ekran",
+    "voice128": "128 kbps ses",
+    "voice256": "256 kbps ses",
+    "fiveScreens": "Kanal başına aynı anda 5 ekran",
+    "tenScreens": "Kanal başına aynı anda 10 ekran",
+    "animatedIconAndBanner": "Hareketli simge ve banner",
+    "upTo500Channels": "500 kanala kadar",
+    "customInvite": "Özel davet bağlantısı",
+    "emojis": "{{count}} adede kadar sunucu emojisi, hareketliler dahil",
+    "stickers": "{{count}} adede kadar sunucu çıkartması, hareketliler dahil",
+    "ticketPanels_one": "Bir destek paneli",
+    "ticketPanels_other": "{{count}} adede kadar destek paneli",
+    "support": "Klang’ın yaratıcısına ve uygulamanın bakımına destek"
+  },
+  "gift": {
+    "indefinite": "Klang ekibinden hediye olarak, bitiş tarihi olmadan {{plan}} planın var.",
+    "until": "Klang ekibinden hediye olarak {{plan}} planın var. Bitiş: {{date}}."
+  },
+  "interval": {
+    "legend": "Ödeme sıklığı",
+    "monthly": "Aylık",
+    "yearly": "Yıllık, 2 ay bedava"
+  },
+  "price": {
+    "perMonth": "/ay",
+    "perMonthYearly": "/ay, yılda {{price}}"
+  },
+  "card": {
+    "yourPlan": "Planın",
+    "upgradeTo": "{{plan}} planına geç"
+  },
+  "status": {
+    "pastDueWithGift": "{{plan}} ödemen alınamadı. Son tarih {{date}}: o tarihe kadar ödeme bilgilerini güncelle.",
+    "pastDue": "{{plan}} ödemen alınamadı. Son tarih {{date}}: o tarihe kadar ödeme bilgilerini güncellemezsen ücretsiz plana dönersin.",
+    "ended": "{{plan}} planın sona erdi.",
+    "ends": "{{plan}} planın şu tarihte bitiyor: {{date}}. O zamana kadar her şey senin.",
+    "renews": "Yenilenme tarihi: {{date}}.",
+    "renewsYearly": "Yenilenme tarihi: {{date}}. Yılda bir kez yenilenir."
+  },
+  "section": {
+    "opening": "Açılıyor",
+    "yourPlan": "Planın: <strong>{{plan}}</strong>",
+    "guest": "Abone olmak için hesabını kaydetmen gerekiyor: kayıtlı olmayan bir hesap yalnızca bu tarayıcıda yaşar, ödediğin şey ise her yerde senin olmalı. Adın, arkadaşların ve sohbetlerin seninle kalır.",
+    "claimMyAccount": "Hesabımı kaydet",
+    "plansForYou": "Sana uygun planlar",
+    "changePlan": "Yükseltme bugün tahsil edilir ve hemen geçerli olur. Düşürme ya da aylığa geçiş yenilemeyi bekler.",
+    "whatIsFree": "Ücretsiz planda sınırsız mesaj, arkadaş, metin kanalı ve geçmiş, {{size}} boyutuna kadar dosyalar ve 720p ekran paylaşımı var.",
+    "whenGiftEnds": "Abone olursan hediyen bittiğinde ödediğin planla devam edersin.",
+    "paymentsDisabled": "Bu ortamda ödeme etkin değil.",
+    "paymentComplete": "Ödeme tamamlandı. Planın birazdan etkinleşir.",
+    "serversYouUpgrade": "Yükselttiğin sunucular",
+    "server": "Sunucu",
+    "tierPaymentPending": "Ödeme bekleniyor · son tarih: {{date}}",
+    "tierEnds": "Bitiş: {{date}}",
+    "tierRenews": "Yenilenme: {{date}}"
+  },
+  "includedTier": {
+    "title": "Dahil olan Tier 1’in",
+    "noServers": "Tier 1’ini vermek için bir sunucuya katıl.",
+    "none": "Yok"
+  },
+  "upgradeServer": {
+    "title": "Sunucuyu yükselt",
+    "free": "{{server}} ücretsiz planda. Yükseltmeyi bir kişi öder, tüm sunucu yararlanır.",
+    "has": "Sunucu: {{server}} · {{tier}}.",
+    "hasUntil": "Sunucu: {{server}} · {{tier}}, bitiş: {{date}}.",
+    "guest": "Bir sunucuyu yükseltmek için hesabını kaydetmen gerekiyor.",
+    "claimMyAccount": "Hesabımı kaydet",
+    "withPro": "Pro ile seçtiğin sunucu için bir Tier 1 dahil.",
+    "giveIt": "Bu sunucuya ver",
+    "yourTierHere": "Bu sunucuda Pro’ya dahil olan Tier 1’in var.",
+    "alreadyUpgrading": "Bu yükseltmeyi sen ödüyorsun. Burada değiştirebilirsin.",
+    "paymentsDisabled": "Bu ortamda ödeme etkin değil.",
+    "paymentComplete": "Ödeme tamamlandı. Yükseltme birazdan etkinleşir."
+  },
+  "pastDue": {
+    "update": "Ödeme bilgilerini güncelle"
+  },
+  "paymentDone": {
+    "complete": "Ödeme tamamlandı",
+    "activating": "Yükseltmen etkinleştiriliyor",
+    "youNowHave": "Artık {{plan}} planın var. Bu sekmeyi kapatabilir ya da burada kalabilirsin.",
+    "serverNowHas": "Sunucu: {{server}} · artık {{tier}}. Bu sekmeyi kapatabilir ya da burada kalabilirsin.",
+    "theServerNowHas": "Sunucu artık {{tier}}. Bu sekmeyi kapatabilir ya da burada kalabilirsin.",
+    "waiting": "Ödeme yapıldı. Birkaç saniye içinde, sen hiçbir şey yapmadan etkinleşir.",
+    "backToKlang": "Klang’a dön",
+    "backToServer": "Sunucuya dön",
+    "yourPass": "Overture Pass’in geldi. Numaran {{number}}.",
+    "slow": "Hâlâ gelmedi mi? Ödeme tamamlanmadıysa hiçbir şey tahsil edilmedi. Ayarlar’daki Abonelik bölümünden tekrar deneyebilirsin."
+  },
+  "checkout": {
+    "titleServer": "{{server}} sunucusunu {{tier}} seviyesine yükselt",
+    "description": "Ödemeyi Stripe yönetir. Kart bilgilerin hiçbir zaman Klang’dan geçmez.",
+    "loading": "Ödeme formu yükleniyor",
+    "passName": "Overture Pass",
+    "renews": {
+      "month": "İptal edene kadar her ay yenilenir.",
+      "year": "İptal edene kadar her yıl yenilenir."
+    },
+    "renewsFor": {
+      "month": "{{server}} için. İptal edene kadar her ay yenilenir.",
+      "year": "{{server}} için. İptal edene kadar her yıl yenilenir."
+    },
+    "taxesIncluded": "Vergiler dahil.",
+    "taxIncluded": "{{amount}} vergi dahil.",
+    "per": {
+      "month": "aylık",
+      "year": "yıllık"
+    },
+    "once": "tek seferlik ödeme",
+    "subscribe": "Abone ol",
+    "pay": "{{price}} öde",
+    "orCard": "Ya da kartla öde",
+    "testMode": "Test modu",
+    "processing": "Ödeme onaylanıyor",
+    "code": {
+      "open": "Kodun var mı?",
+      "label": "İndirim kodu",
+      "apply": "Uygula",
+      "checking": "Kod kontrol ediliyor",
+      "applied": "{{code}} kodu uygulandı.",
+      "removed": "Kod kaldırıldı.",
+      "remove": "Kodu kaldır",
+      "errors": {
+        "invalid": "Bu kod yok ya da süresi dolmuş. Nasıl yazdığını kontrol et.",
+        "minimum": "Bu kod yalnızca daha yüksek tutarlı alışverişlerde geçerli.",
+        "notApplicable": "Bu kod bu satın alma için geçerli değil.",
+        "failed": "Kod kontrol edilemedi. Bağlantını kontrol edip tekrar dene.",
+        "removeFailed": "Kod kaldırılamadı. Tekrar dene."
+      }
+    },
+    "discount": {
+      "label": "İndirim",
+      "once": "Yalnızca ilk ödemede.",
+      "forever": "Her yenilemede.",
+      "months_one": "{{count}} ay boyunca.",
+      "months_other": "{{count}} ay boyunca.",
+      "before": "İndirimsiz:"
+    },
+    "then": {
+      "month": "Sonra ayda {{price}}.",
+      "year": "Sonra yılda {{price}}."
+    },
+    "today": "bugün"
+  },
+  "quality": {
+    "title": "Ekranın için daha yüksek kalite",
+    "name": "{{height}}p, {{fps}} fps",
+    "comesWithOrServer": "{{quality}} kalitesinde paylaşım, {{plan}} planına ya da Tier {{tier}} olan bir sunucudaki herkese özel.",
+    "comesWith": "{{quality}} kalitesinde paylaşım, {{plan}} planına özel.",
+    "view": "{{plan}} planını gör",
+    "upgradeServer": "Sunucuyu yükselt"
+  },
+  "errors": {
+    "unclaimedAccount": "Abone olmak için hesabını kaydet: kayıtlı olmayan bir hesap yalnızca bu tarayıcıda yaşar.",
+    "alreadySubscribed": "Bu aboneliğin zaten var. Değiştirmek için Ayarlar’daki Abonelik bölümüne git.",
+    "unavailable": "Ödeme şu anda kullanılamıyor. Daha sonra tekrar dene.",
+    "couldNotOpen": "Ödeme sayfası açılamadı. Bağlantını kontrol et ve tekrar dene."
+  },
+  "overture": {
+    "badge": "Overture {{number}}",
+    "planWithPass": "Overture Pass’inle.",
+    "purchase": {
+      "text": "Overture Pass: {{price}}, bir kez. Pro, numaralı bir rozet ve sevdiğin bir sunucu için Tier 1. {{total, number}} taneden {{left, number}} kaldı.",
+      "textWithoutNumbers": "Overture Pass: {{price}}, bir kez. Pro, numaralı bir rozet ve sevdiğin bir sunucu için Tier 1.",
+      "button": "Pass’ini al",
+      "learnMore": "Daha fazla bilgi",
+      "hint": "{{number}} olacaksın. Kesin numaran ödeme tamamlanınca verilir.",
+      "activating": "Ödeme alındı. Pass’in yolda."
+    },
+    "mine": {
+      "title": "Sen Overture {{number}}’sin",
+      "text": "En başından beri burada olduğun için teşekkürler.",
+      "badge": {
+        "title": "Numaranı profilinde göster",
+        "description": "Adının yanında Overture {{number}} rozetin."
+      },
+      "founders": {
+        "title": "Kurucu üyeler sayfasında yer al",
+        "description": "Numaran ve adın klang.gg/overture’da. Sen açana kadar kapalı."
+      },
+      "server": {
+        "title": "Sevdiğin bir sunucu için Tier 1",
+        "description": "30 günde bir taşıyabilirsin.",
+        "next": "{{date}} tarihinde yeniden taşıyabilirsin.",
+        "none": "Sunucu yok",
+        "noServers": "Tier 1 vermek için bir sunucuya katıl ya da bir sunucu oluştur.",
+        "failed": "Sunucu değiştirilemedi. Birazdan yeniden dene.",
+        "alreadyHas": "Zaten Tier {{tier}}",
+        "confirm": {
+          "giveTitle": "{{server}} sunucusuna Tier 1 verilsin mi?",
+          "giveText": "{{date}} tarihine kadar başka bir sunucuya taşıyamazsın.",
+          "moveText": "{{previous}} onu kaybeder ve {{date}} tarihine kadar yeniden taşıyamazsın.",
+          "give": "Tier 1 ver",
+          "removeTitle": "{{server}} sunucusundan Tier 1 alınsın mı?",
+          "removeText": "Hemen kaybeder. {{date}} tarihinden itibaren başka bir sunucuya verebilirsin.",
+          "removeTextNow": "Hemen kaybeder. İstediğin zaman başka bir sunucuya verebilirsin.",
+          "remove": "Tier 1’i al"
+        }
+      },
+      "codes": {
+        "title": "Hediye edebileceğin üç ay Plus",
+        "description": "Her kod, Plus ya da Pro’su olmayan bir hesap için bir aylık Plus’tır ve bir kez kullanılır.",
+        "unused": "Henüz kullanılmadı",
+        "usedBy": "{{name}} kullandı",
+        "copyLink": "Bağlantıyı kopyala",
+        "copyLinkOf": "{{code}} bağlantısını kopyala",
+        "copied": "Kopyalandı"
+      },
+      "privateServer": {
+        "title": "Overture sunucusu",
+        "description": "Ekiple özel bir alan: yol haritasına oy ver, yenilikleri herkesten önce dene.",
+        "connect": "Katıl",
+        "joining": "Katılınıyor",
+        "inside": "Zaten içeridesin"
+      }
+    },
+    "server": {
+      "givesTier": "{{name}} bu sunucuya Tier 1 veriyor (Overture {{number}}).",
+      "anonymous": "Bir Overture üyesi bu sunucuya Tier 1 veriyor (Overture {{number}})."
+    }
+  },
+  "giftCode": {
+    "title": "Hediye kodun mu var?",
+    "field": "Hediye kodu",
+    "redeem": "Kullan",
+    "redeeming": "Kullanılıyor",
+    "done": "Tamam. {{date}} tarihine kadar Plus’ın var.",
+    "failed": "Kod kullanılamadı. Birazdan yeniden dene."
+  },
+  "manage": {
+    "term": {
+      "month": "{{plan}} aylık",
+      "year": "{{plan}} yıllık"
+    },
+    "pricePerPeriod": {
+      "month": "ayda {{price}}",
+      "year": "yılda {{price}}"
+    },
+    "switchTo": "{{plan}} planına geç",
+    "switchToYearly": "Yıllığa geç",
+    "switchToMonthly": "Aylığa geç",
+    "keep": "{{plan}} ile devam et",
+    "from": "{{date}} itibarıyla",
+    "pending": "{{date}} tarihinde {{plan}} planına geçiyorsun.",
+    "pendingServer": "{{date}} tarihinde {{plan}} planına geçiyor.",
+    "undo": "Değişikliği geri al",
+    "cancel": "Yenilemeyi iptal et",
+    "resume": "Yenilemeyi sürdür",
+    "paymentAndInvoices": "Ödeme ve faturalar",
+    "manageTier": "Yönet",
+    "serverTitle": "{{server}} için yükseltmen",
+    "upgradeOnYearly": "Yıllık ödemede plan yükseltmesi de yıllık olur.",
+    "resumeToChange": "Planı değiştirmek için yenilemeyi sürdür.",
+    "payToChange": "Planı değiştirmek için ödemeyi güncelle.",
+    "confirm": {
+      "nowTitle": "{{plan}} planına geçilsin mi?",
+      "nowText": "Hemen geçerli olur. Bugün {{date}} tarihine kadarki fark tahsil edilir: yaklaşık {{amount}}. Sonrasında {{price}}.",
+      "yearlyText": "Bugün bir yıllık {{plan}} başlar: {{price}}, şu anki ödemenden kullanmadığın kısım düşülerek. Toplam yaklaşık {{amount}}. {{date}} tarihinde yenilenir.",
+      "exactAmount": "Stripe’ın tahsil edeceği tutar bu; vergiler dahil, yuvarlamadan bir kuruş fark olabilir.",
+      "nowAction": "{{plan}} planına geç",
+      "renewalTitle": "Yenilemede {{plan}} planına geçilsin mi?",
+      "renewalText": "{{date}} tarihine kadar {{current}} ile devam edersin: ödediğin her şeyi kullanırsın ve iade yapılmaz. O gün {{plan}} planına geçersin ve {{price}} tahsil edilir. O zamana kadar geri alabilirsin.",
+      "renewalTextServer": "{{server}}, {{date}} tarihine kadar {{current}} ile devam eder: ödediğin her şeyi kullanırsın ve iade yapılmaz. O gün {{plan}} planına geçer ve {{price}} tahsil edilir. O zamana kadar geri alabilirsin.",
+      "replaces": "Bu, planladığın değişikliğin yerini alır.",
+      "losesIncludedTier": "O gün {{server}}, Pro’ya dahil Tier 1’i kaybeder.",
+      "renewalAction": "Değişikliği planla",
+      "cancelTitle": "Yenileme iptal edilsin mi?",
+      "cancelText": "{{date}} tarihine kadar {{plan}} sende kalır ve bir daha ücret alınmaz. O güne kadar yenilemeyi sürdürebilirsin.",
+      "cancelTextServer": "{{server}}, {{date}} tarihine kadar {{plan}} ile kalır ve bir daha ücret alınmaz. O güne kadar yenilemeyi sürdürebilirsin.",
+      "keepPlan": "{{plan}} ile devam et",
+      "alreadyHasOtherWay": "{{server}} zaten başka bir yoldan {{tier}} sahibi (bir Overture Pass, bir Pro’nun Tier 1’i, ekipten bir hediye ya da ödeyen başka biri): senin ödemen bir şey eklemez. Yenilemeyi iptal etmeyi tercih edebilirsin.",
+      "keepsOtherWay": "Sonrasında {{server}}, başka bir yoldan {{tier}} ile devam eder.",
+      "withDiscount": "Stripe’ın tahsil edeceği tutar bu; indirimin ve vergiler dahil."
+    },
+    "errors": {
+      "canceled": "İptal edilmiş: değiştirmek için yenilemeyi sürdür.",
+      "unpaid": "Ödeme alınamadı: değiştirmeden önce ödemeyi güncelle.",
+      "upgradeAndShorten": "Yıllık ödemede plan yükseltmesi de yıllık olur.",
+      "otherFamily": "Planın bir sunucunun tier’ına dönüştürülemez.",
+      "withPass": "Overture Pass ile zaten Pro’n var.",
+      "previousProvider": "Bu abonelik önceki ödeme sağlayıcımıza ait, burada değiştirilemez. Bittiğinde yeniden abone olabilirsin.",
+      "paymentFailed": "Ödeme alınamadı, hiçbir şey değişmedi. “Ödeme ve faturalar” bölümünden kartını kontrol et.",
+      "billing": "Ödeme hizmetine ulaşılamadı. Biraz sonra yeniden dene.",
+      "other": "Değişiklik yapılamadı. Biraz sonra yeniden dene."
+    }
+  }
+}

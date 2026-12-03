@@ -1,0 +1,14 @@
+-- Los planes de las sentencias preparadas, siempre con sus valores (docs/01, «Sentencias
+-- preparadas»; octubre de 2026).
+--
+-- Con sentencias preparadas, tras unas pocas ejecuciones Postgres puede pasar a un plan
+-- genérico, sin mirar los valores. Con `messages` particionada por id, el genérico de «los
+-- últimos N de este canal antes de este id» no poda particiones ni baja por el índice: lee
+-- todos los mensajes del canal y los ordena. Medido en local con un canal de 10 000: 6 ms
+-- frente a 0,5, y crece con el canal. Planificar con los valores cada vez cuesta ~0,1 ms y
+-- se sigue ahorrando la ida y vuelta de preparar, que es lo que buscaban.
+--
+-- Va en el rol y no en la conexión: el PgBouncer de producción rechaza los parámetros de
+-- arranque que no conoce. Un rol puede cambiar sus propios valores por defecto; vale en las
+-- conexiones nuevas (PgBouncer renueva las suyas como mucho cada hora).
+ALTER ROLE CURRENT_USER SET plan_cache_mode = force_custom_plan;

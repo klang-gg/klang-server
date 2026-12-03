@@ -1,0 +1,573 @@
+{
+  "version": "7",
+  "dialect": "postgr0044_estado_del_canal_de_voz",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1789220592001,
+      "tag": "0000_init",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1789230717756,
+      "tag": "0001_cuentas",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1789236387348,
+      "tag": "0002_mensajes",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1789236944273,
+      "tag": "0003_denormalizaciones",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1789238761790,
+      "tag": "0004_densidad",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1789681527959,
+      "tag": "0005_servidores",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1791369172131,
+      "tag": "0006_recontar_miembros",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1791394713134,
+      "tag": "0007_llamadas",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "7",
+      "when": 1791398120836,
+      "tag": "0008_moderacion_de_voz",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "7",
+      "when": 1791400437894,
+      "tag": "0009_moderacion_de_la_plataforma",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "7",
+      "when": 1791403843167,
+      "tag": "0010_notificaciones",
+      "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "7",
+      "when": 1791565505143,
+      "tag": "0011_monetizacion",
+      "breakpoints": true
+    },
+    {
+      "idx": 12,
+      "version": "7",
+      "when": 1791568846726,
+      "tag": "0012_rgpd_y_beta",
+      "breakpoints": true
+    },
+    {
+      "idx": 13,
+      "version": "7",
+      "when": 1791576995054,
+      "tag": "0013_concesiones_y_cobro_en_el_panel",
+      "breakpoints": true
+    },
+    {
+      "idx": 14,
+      "version": "7",
+      "when": 1791580544635,
+      "tag": "0014_banner_de_servidor",
+      "breakpoints": true
+    },
+    {
+      "idx": 15,
+      "version": "7",
+      "when": 1791591718401,
+      "tag": "0015_vistas_previas_y_gifs_guardados",
+      "breakpoints": true
+    },
+    {
+      "idx": 16,
+      "version": "7",
+      "when": 1791602486813,
+      "tag": "0016_busqueda_y_fijados",
+      "breakpoints": true
+    },
+    {
+      "idx": 17,
+      "version": "7",
+      "when": 1791603344316,
+      "tag": "0017_juegos",
+      "breakpoints": true
+    },
+    {
+      "idx": 18,
+      "version": "7",
+      "when": 1791603777703,
+      "tag": "0018_idioma_como_el_dispositivo",
+      "breakpoints": true
+    },
+    {
+      "idx": 19,
+      "version": "7",
+      "when": 1791629281835,
+      "tag": "0019_orden_del_rail",
+      "breakpoints": true
+    },
+    {
+      "idx": 20,
+      "version": "7",
+      "when": 1791634472380,
+      "tag": "0020_portadas_de_juegos",
+      "breakpoints": true
+    },
+    {
+      "idx": 21,
+      "version": "7",
+      "when": 1791638106349,
+      "tag": "0021_panel_de_juegos",
+      "breakpoints": true
+    },
+    {
+      "idx": 22,
+      "version": "7",
+      "when": 1791649951917,
+      "tag": "0022_moderar_lo_publico",
+      "breakpoints": true
+    },
+    {
+      "idx": 23,
+      "version": "7",
+      "when": 1791661747343,
+      "tag": "0023_precios_en_usd",
+      "breakpoints": true
+    },
+    {
+      "idx": 24,
+      "version": "7",
+      "when": 1791678612374,
+      "tag": "0024_quien_puede_escribirte",
+      "breakpoints": true
+    },
+    {
+      "idx": 25,
+      "version": "7",
+      "when": 1791681200460,
+      "tag": "0025_descubrir",
+      "breakpoints": true
+    },
+    {
+      "idx": 26,
+      "version": "7",
+      "when": 1791681701959,
+      "tag": "0026_temas",
+      "breakpoints": true
+    },
+    {
+      "idx": 27,
+      "version": "7",
+      "when": 1791732804319,
+      "tag": "0027_emojis_de_servidor",
+      "breakpoints": true
+    },
+    {
+      "idx": 28,
+      "version": "7",
+      "when": 1791741396083,
+      "tag": "0028_juegos_recientes",
+      "breakpoints": true
+    },
+    {
+      "idx": 29,
+      "version": "7",
+      "when": 1791758110659,
+      "tag": "0029_estadisticas",
+      "breakpoints": true
+    },
+    {
+      "idx": 30,
+      "version": "7",
+      "when": 1791798343457,
+      "tag": "0030_relleno_automatico",
+      "breakpoints": true
+    },
+    {
+      "idx": 31,
+      "version": "7",
+      "when": 1791841987107,
+      "tag": "0031_encuestas",
+      "breakpoints": true
+    },
+    {
+      "idx": 32,
+      "version": "7",
+      "when": 1791844987710,
+      "tag": "0032_aislar_miembros",
+      "breakpoints": true
+    },
+    {
+      "idx": 33,
+      "version": "7",
+      "when": 1791845205818,
+      "tag": "0033_automod",
+      "breakpoints": true
+    },
+    {
+      "idx": 34,
+      "version": "7",
+      "when": 1791845289366,
+      "tag": "0034_importar_de_discord",
+      "breakpoints": true
+    },
+    {
+      "idx": 35,
+      "version": "7",
+      "when": 1791968713905,
+      "tag": "0035_notas_personales",
+      "breakpoints": true
+    },
+    {
+      "idx": 36,
+      "version": "7",
+      "when": 1791973283545,
+      "tag": "0036_planes_con_valores",
+      "breakpoints": true
+    },
+    {
+      "idx": 37,
+      "version": "7",
+      "when": 1791986631999,
+      "tag": "0037_overture_pass",
+      "breakpoints": true
+    },
+    {
+      "idx": 38,
+      "version": "7",
+      "when": 1791986967204,
+      "tag": "0038_servidor_con_overture",
+      "breakpoints": true
+    },
+    {
+      "idx": 39,
+      "version": "7",
+      "when": 1792098053867,
+      "tag": "0039_sin_indice_redundante_de_roles",
+      "breakpoints": true
+    },
+    {
+      "idx": 40,
+      "version": "7",
+      "when": 1792269027041,
+      "tag": "0040_cambio_de_plan_pendiente",
+      "breakpoints": true
+    },
+    {
+      "idx": 41,
+      "version": "7",
+      "when": 1792276810453,
+      "tag": "0041_mensajes_de_bienvenida",
+      "breakpoints": true
+    },
+    {
+      "idx": 42,
+      "version": "7",
+      "when": 1792279499162,
+      "tag": "0042_enlace_personalizado",
+      "breakpoints": true
+    },
+    {
+      "idx": 43,
+      "version": "7",
+      "when": 1792283009675,
+      "tag": "0043_paneles_de_roles",
+      "breakpoints": true
+    },
+    {
+      "idx": 44,
+      "version": "7",
+      "when": 1792283326618,
+      "tag": "0044_estado_del_canal_de_voz",
+      "breakpoints": true
+    },
+    {
+      "idx": 45,
+      "version": "7",
+      "when": 1792323639939,
+      "tag": "0045_cerrar_conversaciones",
+      "breakpoints": true
+    },
+    {
+      "idx": 46,
+      "version": "7",
+      "when": 1792326042426,
+      "tag": "0046_conversacion_con_contexto",
+      "breakpoints": true
+    },
+    {
+      "idx": 47,
+      "version": "7",
+      "when": 1792326258734,
+      "tag": "0047_reacciones_por_emoji",
+      "breakpoints": true
+    },
+    {
+      "idx": 48,
+      "version": "7",
+      "when": 1792347723794,
+      "tag": "0048_silenciar",
+      "breakpoints": true
+    },
+    {
+      "idx": 49,
+      "version": "7",
+      "when": 1792403335800,
+      "tag": "0049_tickets",
+      "breakpoints": true
+    },
+    {
+      "idx": 50,
+      "version": "7",
+      "when": 1792411506820,
+      "tag": "0050_pasar_tickets",
+      "breakpoints": true
+    },
+    {
+      "idx": 51,
+      "version": "7",
+      "when": 1792423499985,
+      "tag": "0051_fijar_conversaciones",
+      "breakpoints": true
+    },
+    {
+      "idx": 52,
+      "version": "7",
+      "when": 1792426569292,
+      "tag": "0052_apodos",
+      "breakpoints": true
+    },
+    {
+      "idx": 53,
+      "version": "7",
+      "when": 1792543589259,
+      "tag": "0053_clientes_modificados",
+      "breakpoints": true
+    },
+    {
+      "idx": 54,
+      "version": "7",
+      "when": 1792569763774,
+      "tag": "0054_volver_con_otra_cuenta",
+      "breakpoints": true
+    },
+    {
+      "idx": 55,
+      "version": "7",
+      "when": 1792835254144,
+      "tag": "0055_stickers_de_servidor",
+      "breakpoints": true
+    },
+    {
+      "idx": 56,
+      "version": "7",
+      "when": 1792839061337,
+      "tag": "0056_proteccion_contra_raids",
+      "breakpoints": true
+    },
+    {
+      "idx": 57,
+      "version": "7",
+      "when": 1792882076205,
+      "tag": "0057_mensajes_guardados",
+      "breakpoints": true
+    },
+    {
+      "idx": 58,
+      "version": "7",
+      "when": 1792945231379,
+      "tag": "0058_english_jsonb_keys",
+      "breakpoints": true
+    },
+    {
+      "idx": 59,
+      "version": "7",
+      "when": 1792965506926,
+      "tag": "0059_themes_spanish_keys_only",
+      "breakpoints": true
+    },
+    {
+      "idx": 60,
+      "version": "7",
+      "when": 1792970143075,
+      "tag": "0060_guild_owner_transfer",
+      "breakpoints": true
+    },
+    {
+      "idx": 61,
+      "version": "7",
+      "when": 1793008985787,
+      "tag": "0061_english_jsonb_keys_only",
+      "breakpoints": true
+    },
+    {
+      "idx": 62,
+      "version": "7",
+      "when": 1793018090361,
+      "tag": "0062_english_postgres_objects",
+      "breakpoints": true
+    },
+    {
+      "idx": 63,
+      "version": "7",
+      "when": 1793646641789,
+      "tag": "0063_english_names_contract",
+      "breakpoints": true
+    },
+    {
+      "idx": 64,
+      "version": "7",
+      "when": 1793650107689,
+      "tag": "0064_guild_members_server_mute",
+      "breakpoints": true
+    },
+    {
+      "idx": 65,
+      "version": "7",
+      "when": 1793653023040,
+      "tag": "0065_session_two_factor",
+      "breakpoints": true
+    },
+    {
+      "idx": 66,
+      "version": "7",
+      "when": 1793656387964,
+      "tag": "0066_platform_decisions",
+      "breakpoints": true
+    },
+    {
+      "idx": 67,
+      "version": "7",
+      "when": 1794164954531,
+      "tag": "0067_drop_stats_serie",
+      "breakpoints": true
+    },
+    {
+      "idx": 68,
+      "version": "7",
+      "when": 1794169402553,
+      "tag": "0068_incoming_webhooks",
+      "breakpoints": true
+    },
+    {
+      "idx": 69,
+      "version": "7",
+      "when": 1794250047671,
+      "tag": "0069_threads",
+      "breakpoints": true
+    },
+    {
+      "idx": 70,
+      "version": "7",
+      "when": 1794262604667,
+      "tag": "0070_notification_level_and_poll_result",
+      "breakpoints": true
+    },
+    {
+      "idx": 71,
+      "version": "7",
+      "when": 1794693410265,
+      "tag": "0071_bots_and_applications",
+      "breakpoints": true
+    },
+    {
+      "idx": 72,
+      "version": "7",
+      "when": 1794700531866,
+      "tag": "0072_bot_staff_actions",
+      "breakpoints": true
+    },
+    {
+      "idx": 73,
+      "version": "7",
+      "when": 1794709107240,
+      "tag": "0073_bot_beta_requests",
+      "breakpoints": true
+    },
+    {
+      "idx": 74,
+      "version": "7",
+      "when": 1795598674510,
+      "tag": "0074_application_commands",
+      "breakpoints": true
+    },
+    {
+      "idx": 75,
+      "version": "7",
+      "when": 1795601036231,
+      "tag": "0075_signup_reviews",
+      "breakpoints": true
+    },
+    {
+      "idx": 76,
+      "version": "7",
+      "when": 1795720498904,
+      "tag": "0076_message_components",
+      "breakpoints": true
+    },
+    {
+      "idx": 77,
+      "version": "7",
+      "when": 1795740875123,
+      "tag": "0077_profile_and_privacy",
+      "breakpoints": true
+    },
+    {
+      "idx": 78,
+      "version": "7",
+      "when": 1795747720846,
+      "tag": "0078_message_components_search",
+      "breakpoints": true
+    },
+    {
+      "idx": 79,
+      "version": "7",
+      "when": 1795896032072,
+      "tag": "0079_stripe_billing",
+      "breakpoints": true
+    },
+    {
+      "idx": 80,
+      "version": "7",
+      "when": 1796066073565,
+      "tag": "0080_drop_polar_copies",
+      "breakpoints": true
+    }
+  ]
+}

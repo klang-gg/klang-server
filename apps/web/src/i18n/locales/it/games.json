@@ -1,0 +1,64 @@
+{
+  "elapsed": {
+    "justNow": "Da un momento",
+    "minutes_one": "Da {{count}} min",
+    "minutes_many": "Da {{count, number}} min",
+    "minutes_other": "Da {{count, number}} min",
+    "hours_one": "Da {{count}} h",
+    "hours_many": "Da {{count, number}} h",
+    "hours_other": "Da {{count, number}} h",
+    "hoursAndMinutes": "Da {{hours, number}} h {{minutes}} min"
+  },
+  "activity": {
+    "playingGame": "<hidden>Sta giocando a </hidden>{{name}}",
+    "playing": "Sta giocando",
+    "playingNow": "In gioco ora",
+    "shareInCall": "Condividi {{name}} nella chiamata"
+  },
+  "settings": {
+    "saving": "Salvataggio",
+    "name": {
+      "nameLabel": "Nome",
+      "hint": "Gli altri lo vedono mentre giochi. Viene riconosciuto da {{executable}}."
+    },
+    "add": {
+      "title": "Aggiungi un gioco",
+      "description": "Scegli il gioco tra quello che hai aperto. Se non c’è, aprilo e ricontrolla.",
+      "checkAgain": "Ricontrolla",
+      "searchLabel": "Cerca tra i programmi aperti",
+      "searchPlaceholder": "Cerca",
+      "nothingOpen": "Non c’è niente di aperto con una finestra. Apri il gioco e ricontrolla.",
+      "nothingMatches": "Niente con «{{query}}».",
+      "openPrograms": "Programmi aperti",
+      "alreadyAdded": "È già tra i tuoi giochi",
+      "error": "Impossibile aggiungerlo."
+    },
+    "now": {
+      "title": "Adesso",
+      "download": "Scarica l’app",
+      "browser": "Dal browser non si può sapere a cosa giochi. L’app desktop lo vede da sola e lo mostra agli altri.",
+      "goToPrivacy": "Vai a Privacy",
+      "off": "Non controlliamo a cosa giochi: «Mostra a cosa giochi» è disattivato in Privacy.",
+      "nothing": "Niente di aperto. Apri un gioco e comparirà qui; se non lo riconosce, aggiungilo ai tuoi giochi."
+    },
+    "rename": "Rinomina",
+    "renameGame": "Rinomina {{name}}",
+    "couldNotSave": "Impossibile salvare.",
+    "remove": {
+      "label": "Rimuovi {{name}}",
+      "error": "Impossibile rimuoverlo. Riprova.",
+      "own": "Non verrà più riconosciuto quando lo apri. Puoi aggiungerlo di nuovo quando vuoi.",
+      "fromCatalog": "Tornerà a comparire con il nome del catalogo."
+    },
+    "yourGames": {
+      "title": "I tuoi giochi",
+      "description": "Quelli che hai aggiunto o rinominato. Vengono salvati nel tuo account.",
+      "emptyDesktop": "Se un gioco non viene riconosciuto da solo, aprilo e aggiungilo da qui.",
+      "emptyBrowser": "Non ne hai ancora aggiunto nessuno. Si aggiungono dall’app desktop."
+    },
+    "attribution": "Dati dei giochi: <anchor>IGDB.com</anchor>"
+  },
+  "recent": {
+    "title": "Giocati di recente"
+  }
+}

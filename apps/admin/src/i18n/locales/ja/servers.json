@@ -1,0 +1,98 @@
+{
+  "suspended": "停止中",
+  "list": {
+    "title": "サーバー",
+    "description": "すべてのサーバーを新しい順に表示しています。",
+    "filtersLabel": "表示するサーバー",
+    "filters": {
+      "all": {
+        "label": "すべて",
+        "empty": "該当するものがありません。"
+      },
+      "listed": {
+        "label": "「見つける」に掲載中",
+        "empty": "掲載を申し込んだサーバーはありません。"
+      },
+      "featured": {
+        "label": "おすすめ",
+        "empty": "おすすめのサーバーはありません。"
+      },
+      "hidden": {
+        "label": "削除済み",
+        "empty": "スタッフが削除したサーバーはありません。"
+      }
+    },
+    "search": "名前で検索",
+    "ownedBy": "オーナー：{{name}}",
+    "noOwner": "オーナーなし",
+    "hidden": "「見つける」から削除済み",
+    "listed": "「見つける」に掲載中",
+    "inVoice_other": "ボイス中{{count, number}}人"
+  },
+  "billing": {
+    "title": "決済",
+    "giveTier": "Tierを付与",
+    "free": "無料プラン。",
+    "tierUntil": "<b>{{tier}}</b>（{{date}}まで）。",
+    "tierNoEnd": "<b>{{tier}}</b>（終了日なし）。",
+    "boostedBy": "ProのTier 1をこのサーバーに使っている人：{{names}}。",
+    "noSubscriptions": "このサーバーに支払っている人はいません。"
+  },
+  "page": {
+    "suspensionLiftedReason": "停止を解除",
+    "bannerHidden": "保存済み：Tierがないため表示されません",
+    "summary": "{{members}} · {{date}}に作成",
+    "liftSuspension": "停止を解除",
+    "suspend": "サーバーを停止",
+    "server": "サーバー",
+    "owner": "オーナー",
+    "inVoiceNow": "現在ボイス中",
+    "roles": "ロール",
+    "channels": "チャンネル（{{n}}）",
+    "sanctionsAndReports": "処分と通報",
+    "lifted": "解除済み",
+    "auditLog": "このサーバーの監査ログ"
+  },
+  "discovery": {
+    "title": "「見つける」",
+    "feature": "おすすめにする",
+    "unfeature": "おすすめから外す",
+    "hide": "「見つける」から削除",
+    "unhide": "「見つける」に戻す",
+    "hideTitle": "{{name}}を「見つける」から削除",
+    "unhideTitle": "{{name}}を「見つける」に戻す",
+    "hideText": "表示されなくなり、招待なしでは誰も参加できなくなります。オーナーが書いた内容は保存され、オーナーの設定画面にはスタッフが削除したことが表示されます。理由はスタッフ監査ログに残り、オーナーには表示されません。",
+    "unhideText": "ほかの条件（掲載の申し込み、メンバー10人以上またはおすすめ、成人向けチャンネルなし）を満たしていれば、再び表示されます。理由はスタッフ監査ログに残ります。",
+    "reason": "理由",
+    "hidePlaceholder": "例：「説明文にスパムがある。」",
+    "unhidePlaceholder": "例：「すでに修正済み。」",
+    "visible": "現在表示中",
+    "notVisible": "非表示",
+    "featured": "おすすめ",
+    "hiddenByStaff": "スタッフが削除",
+    "whyNot": {
+      "notListed": "オーナーが掲載を申し込んでいません（または説明かカテゴリーがありません）。",
+      "fewMembers": "アカウントのあるメンバーが10人未満です（ゲストは数えません）。",
+      "hiddenByStaff": "スタッフが削除しました。",
+      "adultChannels": "成人向けチャンネルがあります。",
+      "suspended": "停止中です。"
+    },
+    "featuredNotListed": "おすすめに設定されていますが、オーナーが掲載を申し込んでいません。オーナーが設定で申し込むまで表示されません。",
+    "description": "説明",
+    "noDescription": "説明なし",
+    "categoryAndTags": "カテゴリーとタグ",
+    "noCategory": "カテゴリーなし",
+    "categories": {
+      "gaming": "ゲーム",
+      "music": "音楽",
+      "entertainment": "エンタメ",
+      "tech": "テクノロジー",
+      "study": "勉強",
+      "anime": "アニメ・マンガ",
+      "art": "アート",
+      "community": "コミュニティ"
+    },
+    "featuredSince": "おすすめ開始日",
+    "hiddenSince": "削除日"
+  }
+}

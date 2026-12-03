@@ -1,0 +1,304 @@
+{
+  "reasons": {
+    "child_safety": "Abuso ou exploração de menores",
+    "illegal": "Conteúdo ilegal",
+    "self_harm": "Automutilação ou suicídio",
+    "harassment": "Assédio ou ameaças",
+    "spam": "Spam ou golpe",
+    "other": "Outra coisa",
+    "appeal": "Recurso contra uma sanção"
+  },
+  "sanctions": {
+    "warning": "Aviso",
+    "suspension": "Suspensão temporária",
+    "ban": "Banimento da plataforma",
+    "guild_suspension": "Suspensão do servidor",
+    "application_suspension": "Suspensão de aplicativo",
+    "content_removal": "Remoção de conteúdo",
+    "feature_limit": "Limite de funções"
+  },
+  "status": {
+    "open": "Aberta",
+    "resolved": "Resolvida",
+    "dismissed": "Descartada"
+  },
+  "subject": {
+    "message": "Mensagem de {{name}}",
+    "user": "Perfil de {{name}}",
+    "guild": "Servidor de {{name}}",
+    "appeal": "Recurso de {{name}}",
+    "application": "Aplicativo {{name}}",
+    "someone": "alguém"
+  },
+  "until": "até {{date}}",
+  "issuedBy": "aplicada por {{name}}",
+  "queue": {
+    "title": "Denúncias",
+    "label": "Fila de denúncias",
+    "statusLabel": "Status",
+    "tabs": {
+      "open": "Abertas",
+      "resolved": "Resolvidas",
+      "dismissed": "Descartadas"
+    },
+    "reportedBy": "Denunciado por {{name}}",
+    "nothingPending": "Nada pendente.",
+    "nothingHere": "Nada aqui.",
+    "capped": "Estas são as {{shown}} mais urgentes de {{total}}. Conforme você as resolve, as próximas vão chegando.",
+    "allDone": "Tudo em dia",
+    "nothingHereTitle": "Nada aqui",
+    "allDoneText": "Quando alguém denunciar algo, vai aparecer aqui."
+  },
+  "report": {
+    "label": "Denúncia",
+    "backToQueue": "Voltar à fila",
+    "position": "{{position}} de {{total}} · <j>J</j> <k>K</k> para navegar",
+    "reportedBy": "Denunciado por",
+    "reported": "A denunciada",
+    "deletedOrEmpty": "(excluído ou vazio)",
+    "components": "Botões, menus e texto do bot",
+    "snapshotNote": "Cópia do momento da denúncia: não muda mesmo que a pessoa altere depois.",
+    "snapshotMessageNote": "Cópia do momento da denúncia: não muda mesmo que a mensagem seja editada ou excluída.",
+    "bannerGone": "O banner não existe mais.",
+    "bannerAlt": "O banner da pessoa",
+    "appealedSanction": "A sanção objeto do recurso",
+    "messageIn": "A mensagem, em {{server}} › #{{channel}}",
+    "messageInThread": "A mensagem, em {{server}} › #{{channel}} › tópico “{{thread}}”",
+    "messageInPrivate": "A mensagem, em uma conversa privada",
+    "seeMore": "Ver mais da conversa",
+    "profileWhenReported": "O perfil, no momento da denúncia",
+    "noBio": "Sem biografia.",
+    "serverWhenReported": "O servidor, no momento da denúncia",
+    "inDiscovery": "No Explorar",
+    "openPage": "Abrir a página",
+    "whatTheySay": "O que a pessoa diz",
+    "whatAppealSays": "O que a pessoa diz no recurso",
+    "whoAppeals": "Quem recorre",
+    "whoIsAffected": "Quem é afetado",
+    "moreReports_one": "Mais {{count, number}} denúncia",
+    "moreReports_many": "Mais {{count, number}} denúncias",
+    "moreReports_other": "Mais {{count, number}} denúncias",
+    "noSanctions": "Sem sanções",
+    "sanctionCount_one": "{{count, number}} sanção",
+    "sanctionCount_many": "{{count, number}} sanções",
+    "sanctionCount_other": "{{count, number}} sanções",
+    "page": "Página",
+    "howResolved": "Como foi resolvida",
+    "whyDismissed": "Por que foi descartada",
+    "resolveTitle": "Resolver a denúncia",
+    "dismissTitle": "Descartar a denúncia",
+    "closingNote": "fica no registro e quem denunciou é avisado",
+    "quick": {
+      "sanctioned": "Sancionado",
+      "messageRemoved": "Mensagem removida",
+      "warned": "Avisado",
+      "notABreach": "Não viola as regras",
+      "duplicate": "Duplicada",
+      "lacksContext": "Falta contexto"
+    },
+    "resolutionPlaceholder": "O que foi feito e por quê.",
+    "resolutionLabel": "Resolução",
+    "resolveAndNext": "Resolver e ir para a próxima",
+    "dismissAndNext": "Descartar e ir para a próxima",
+    "acceptAppeal": "Aceitar o recurso e retirar a sanção",
+    "sanction": "Sancionar {{name}}",
+    "removeMessage": "Remover a mensagem",
+    "messageRemoved": "Mensagem removida",
+    "dismiss": "Descartar",
+    "resolve": "Resolver",
+    "removeMessageReason": "Conteúdo denunciado",
+    "messageRemovedResolution": "Mensagem removida.",
+    "appealAccepted": "Recurso aceito",
+    "appealAcceptedResolution": "Recurso aceito: sanção retirada.",
+    "issued": "Sanções aplicadas a partir desta denúncia",
+    "webhook": {
+      "tag": "Webhook",
+      "heading": "Publicado por um webhook",
+      "where": "#{{channel}} em {{server}}",
+      "gone": "Já não existe. O nome é o que a mensagem usou ao ser publicada.",
+      "createdBy": "Criado por",
+      "noticeToCreator": "Remover as mensagens dele avisa quem o criou.",
+      "noticeToOwner": "Quem o criou já não está: remover as mensagens dele avisa {{name}}, dono do servidor.",
+      "unknownCreator": "Conta excluída",
+      "remove": "Remover o webhook",
+      "removeTitle": "Remover o webhook {{name}}?",
+      "removeText": "A URL dele para de funcionar na hora, para qualquer serviço que publique com ela. O que ele já publicou fica: essas mensagens se removem à parte.",
+      "reason": "Nota interna",
+      "reasonPlaceholder": "Por que sai: spam, golpes, falsificação de identidade…",
+      "removeAction": "Remover o webhook"
+    }
+  },
+  "sanctionDialog": {
+    "title": "Sancionar {{name}}",
+    "description": "A pessoa sancionada verá o motivo exatamente como você escrever e pode recorrer uma vez.",
+    "what": "O quê",
+    "howLong": "Por quanto tempo",
+    "actions": {
+      "warning": "Enviar o aviso",
+      "suspension": "Suspender a conta",
+      "ban": "Banir da plataforma",
+      "guild_suspension": "Suspender o servidor"
+    },
+    "durations": {
+      "day": "1 dia",
+      "threeDays": "3 dias",
+      "week": "1 semana",
+      "thirtyDays": "30 dias"
+    },
+    "signupBlockBan": "Não será possível criar contas novas a partir dos dispositivos dessa pessoa por 30 dias, e as novas a partir dos IPs dela ficarão marcadas para revisão. Entrar nas contas que já existem continua funcionando.",
+    "signupBlockSuspension": "Não será possível criar contas novas a partir dos dispositivos dessa pessoa enquanto durar, 30 dias no máximo, e as novas a partir dos IPs dela ficarão marcadas para revisão. Entrar nas contas que já existem continua funcionando.",
+    "reasonLabel": "Motivo (a pessoa vai ver)",
+    "reasonPlaceholder": "Por exemplo: “Você enviou mensagens de assédio para várias pessoas.”"
+  },
+  "remove": {
+    "pieces": {
+      "avatar": {
+        "item": "O avatar",
+        "action": "Remover o avatar",
+        "title": "Remover o avatar de {{name}}",
+        "done": "Avatar removido.",
+        "after": "No lugar, a inicial do nome."
+      },
+      "banner": {
+        "item": "O banner",
+        "action": "Remover o banner",
+        "title": "Remover o banner de {{name}}",
+        "done": "Banner removido.",
+        "after": "No lugar, a faixa com a cor da pessoa."
+      },
+      "bio": {
+        "item": "A biografia",
+        "action": "Remover a biografia",
+        "title": "Remover a biografia de {{name}}",
+        "done": "Biografia removida.",
+        "after": "O perfil fica sem biografia."
+      },
+      "name": {
+        "item": "O nome de exibição",
+        "action": "Redefinir o nome",
+        "title": "Redefinir o nome de {{name}}",
+        "done": "Nome redefinido.",
+        "after": "A pessoa vai aparecer como {{username}}, o nome de usuário."
+      },
+      "icon": {
+        "item": "O ícone",
+        "action": "Remover o ícone",
+        "title": "Remover o ícone de {{name}}",
+        "done": "Ícone removido.",
+        "after": "No lugar, a inicial do servidor."
+      },
+      "serverBanner": {
+        "item": "O banner",
+        "action": "Remover o banner",
+        "title": "Remover o banner de {{name}}",
+        "done": "Banner removido.",
+        "after": "Acima dos canais, volta a aparecer só o nome."
+      },
+      "pronouns": {
+        "item": "Os pronomes",
+        "action": "Remover os pronomes",
+        "title": "Remover os pronomes de {{name}}",
+        "done": "Pronomes removidos.",
+        "after": "O perfil fica sem pronomes."
+      },
+      "links": {
+        "item": "Os links",
+        "action": "Remover os links",
+        "title": "Remover os links de {{name}}",
+        "done": "Links removidos.",
+        "after": "O perfil fica sem links."
+      },
+      "memberAvatar": {
+        "item": "O avatar neste servidor",
+        "action": "Remover o avatar",
+        "title": "Remover o avatar de {{name}} em {{server}}",
+        "done": "Avatar removido no servidor."
+      },
+      "memberBanner": {
+        "item": "O banner neste servidor",
+        "action": "Remover o banner",
+        "title": "Remover o banner de {{name}} em {{server}}",
+        "done": "Banner removido no servidor."
+      },
+      "memberBio": {
+        "item": "A biografia neste servidor",
+        "action": "Remover a biografia",
+        "title": "Remover a biografia de {{name}} em {{server}}",
+        "done": "Biografia removida no servidor."
+      },
+      "memberAfter": "Em {{server}}, aparece o perfil global no lugar."
+    },
+    "reasons": {
+      "sexual": "Conteúdo sexual",
+      "violence": "Violência ou conteúdo explícito",
+      "hateSymbols": "Símbolos de ódio",
+      "impersonation": "Se passa por outra pessoa",
+      "insults": "Insultos ou assédio",
+      "hateSpeech": "Discurso de ódio",
+      "spam": "Spam ou golpe"
+    },
+    "descriptionImage": "Deixa de ser visível para todos na hora e a imagem é excluída. Fica no registro de auditoria da equipe com o motivo; a pessoa não é avisada.",
+    "descriptionText": "Deixa de ser visível para todos na hora. Fica no registro de auditoria da equipe com o motivo; a pessoa não é avisada.",
+    "bannerAlt": "O banner",
+    "reasonLegend": "Motivo (só a equipe vê)",
+    "reasonLabel": "Motivo",
+    "reasonPlaceholder": "Ou escreva: o que tem e por que não pode ficar.",
+    "menu": {
+      "button": "Remover",
+      "fromProfile": "Remover do perfil…",
+      "fromServer": "Remover do servidor…",
+      "fromServerProfile": "Remover do perfil em {{server}}…"
+    },
+    "guildProfiles": "Perfis em servidores",
+    "onlyAvatar": "Avatar próprio",
+    "onlyBanner": "Banner próprio"
+  },
+  "conversation": {
+    "types": {
+      "dm": "Mensagem direta",
+      "group": "Grupo",
+      "server": "Canal de servidor"
+    },
+    "channelFallback": "canal",
+    "lastMessage": "Última mensagem {{when}}",
+    "noMessages": "Sem mensagens",
+    "inServer": "No servidor",
+    "participants": "Participantes",
+    "openAttachment": "Abrir {{name}}",
+    "nobodyWrote": "Ninguém escreveu nada nesta conversa.",
+    "loadOlder": "Carregar anteriores",
+    "start": "Este é o início da conversa.",
+    "messages": "Mensagens",
+    "deletedMessage": "Mensagem excluída",
+    "attachments": "Anexos",
+    "pollEnded": "A enquete “{{question}}” terminou.",
+    "pollEndedWithoutVotes": "A enquete “{{question}}” terminou sem votos.",
+    "pollWinner_one": "Vencedora: {{answers}} ({{count}} voto, {{percent}}).",
+    "pollWinner_many": "Vencedora: {{answers}} ({{count, number}} de votos, {{percent}}).",
+    "pollWinner_other": "Vencedora: {{answers}} ({{count, number}} votos, {{percent}}).",
+    "pollTie_one": "Empate entre {{answers}} ({{count}} voto cada, {{percent}}).",
+    "pollTie_many": "Empate entre {{answers}} ({{count, number}} de votos cada, {{percent}}).",
+    "pollTie_other": "Empate entre {{answers}} ({{count, number}} votos cada, {{percent}})."
+  },
+  "investigation": {
+    "neededTitle": "É preciso uma investigação",
+    "neededText_one": "O conteúdo das conversas não é mostrado sem um motivo. Abrir uma investigação dá acesso por {{count, number}} hora, e o motivo e cada leitura ficam no registro de auditoria da equipe.",
+    "neededText_many": "O conteúdo das conversas não é mostrado sem um motivo. Abrir uma investigação dá acesso por {{count, number}} horas, e o motivo e cada leitura ficam no registro de auditoria da equipe.",
+    "neededText_other": "O conteúdo das conversas não é mostrado sem um motivo. Abrir uma investigação dá acesso por {{count, number}} horas, e o motivo e cada leitura ficam no registro de auditoria da equipe.",
+    "placeholder": "Por que você precisa ler (pelo menos 10 caracteres).",
+    "reasonLabel": "Motivo da investigação",
+    "open": "Abrir a investigação",
+    "label": "Investigação",
+    "active": "Investigação aberta",
+    "until": "Até {{date}}",
+    "close": "Encerrar a investigação",
+    "closeTitle": "Encerrar a investigação",
+    "closeText": "Você deixará de ver esta conversa. Para ler de novo, terá que abrir outra investigação, com o motivo dela."
+  },
+  "messageText": {
+    "user": "Usuário {{id}}",
+    "role": "Cargo {{id}}",
+    "rolePill": "@cargo {{id}}",
+    "spoiler": "Spoiler: estava oculto no app"
+  }
+}

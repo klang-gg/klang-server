@@ -1,0 +1,68 @@
+# Klang behind Caddy (docker-compose.yml): automatic HTTPS for the four hostnames in .env.
+{
+	http_port {$HTTP_PORT}
+	https_port {$HTTPS_PORT}
+	{$CADDY_GLOBAL_OPTIONS}
+	servers {
+		# Behind your own reverse proxy: its addresses (CADDY_TRUSTED_PROXIES in .env), so Caddy
+		# passes on the client's IP it reports. Unset, no one's X-Forwarded-For is kept.
+		trusted_proxies static {$CADDY_TRUSTED_PROXIES}
+	}
+}
+
+(common) {
+	encode zstd gzip
+	# Don't tell browsers which server software this is.
+	header -Server
+	header -Via
+}
+
+# The app: the web, the API and the two gateways, on one origin.
+{$KLANG_DOMAIN} {
+	import common
+	handle /api/* {
+		reverse_proxy api:3001
+	}
+	# The WebSocket of the people's gateway, and of the bots'. Their own paths only: they
+	# answer anything, so nothing else is sent their way.
+	@gateway path /gateway /gateway/*
+	handle @gateway {
+		reverse_proxy gateway:3002
+	}
+	@botGateway path /bot-gateway /bot-gateway/*
+	handle @botGateway {
+		reverse_proxy bot-gateway:3003
+	}
+	handle {
+		reverse_proxy web:8080
+	}
+}
+
+# The staff panel: its own origin, so a problem in the app can't reach it.
+{$KLANG_ADMIN_DOMAIN} {
+	import common
+	# To open the panel only from some addresses (your home, a VPN), uncomment these two lines
+	# and list them, single IPs or ranges. client_ip is the visitor's, also behind your own
+	# reverse proxy once CADDY_TRUSTED_PROXIES names it.
+	# @outside not client_ip 203.0.113.7 2001:db8::/48
+	# respond @outside 403
+	reverse_proxy admin:8080
+}
+
+# The files: S3's API (signed uploads, public reads) on a hostname that isn't the app's. The
+# store's own administration and metrics stay inside.
+{$KLANG_FILES_DOMAIN} {
+	import common
+	@internal path /minio/* /silo/*
+	respond @internal 404
+	reverse_proxy s3:9000 {
+		# Uploads go straight through, without waiting for the whole body.
+		flush_interval -1
+	}
+}
+
+# LiveKit's signalling. The media go straight to its own ports (docker-compose.yml).
+{$KLANG_VOICE_DOMAIN} {
+	import common
+	reverse_proxy livekit:7880
+}

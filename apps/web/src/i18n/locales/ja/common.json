@@ -1,0 +1,73 @@
+{
+  "actions": {
+    "accept": "OK",
+    "add": "追加",
+    "delete": "削除",
+    "cancel": "キャンセル",
+    "close": "閉じる",
+    "confirm": "確認",
+    "continue": "続ける",
+    "copy": "コピー",
+    "copied": "コピーしました",
+    "undo": "元に戻す",
+    "edit": "編集",
+    "send": "送信",
+    "save": "保存",
+    "saveChanges": "変更を保存",
+    "saving": "保存中…",
+    "remove": "外す",
+    "retry": "再試行",
+    "logOut": "退出",
+    "back": "戻る"
+  },
+  "presence": {
+    "online": "オンライン",
+    "idle": "退席中",
+    "dnd": "取り込み中",
+    "invisible": "オフライン",
+    "offline": "オフライン"
+  },
+  "language": {
+    "sameAsDevice": "デバイスの設定に合わせる"
+  },
+  "characterCount_other": "{{written}}/{{count, number}}文字",
+  "startupFailed": {
+    "title": "Klangを開けませんでした",
+    "noNetwork": "サーバーに接続できませんでした。接続を確認して、もう一度お試しください。",
+    "limit": "短時間にリクエストが多すぎます。少し待ってから、もう一度お試しください。",
+    "failed": "サーバーからアカウント情報を取得できませんでした。通常はすぐに直ります。もう一度お試しください。",
+    "status": "サーバーの応答：{{status}}",
+    "retrying": "再試行中…"
+  },
+  "notices": {
+    "idCopied": "IDをコピーしました",
+    "usernameCopied": "ユーザー名をコピーしました",
+    "linkCopied": "リンクをコピーしました",
+    "textCopied": "テキストをコピーしました",
+    "copyFailed": "コピーできませんでした。もう一度お試しください。",
+    "markReadFailed": "既読にできませんでした。もう一度お試しください。",
+    "requestSent": "{{name}}にフレンド申請を送りました",
+    "nowFriends": "{{name}}とフレンドになりました",
+    "requestCanceled": "フレンド申請を取り消しました",
+    "friendRemoved": "{{name}}をフレンドから解除しました",
+    "locked": "{{name}}をブロックしました",
+    "unblocked": "{{name}}のブロックを解除しました",
+    "friendshipFailed": "フレンドの状態を変更できませんでした。もう一度お試しください。",
+    "roleFailed": "ロールを変更できませんでした。もう一度お試しください。",
+    "groupFailed": "グループから外せませんでした。もう一度お試しください。",
+    "inviteSent": "{{name}} に {{server}} への招待を送りました。",
+    "inviteFailed": "招待を送れませんでした。"
+  },
+  "streamer": {
+    "hidden": "非表示",
+    "inviteHidden": "招待リンクは非表示"
+  },
+  "renderFailed": {
+    "title": "この画面を表示できませんでした",
+    "text": "一部を表示できませんでした。もう一度お試しください。繰り返す場合は Klang を再読み込みしてください。",
+    "message": "このメッセージは表示できません。"
+  },
+  "sidebar": {
+    "resize": "チャンネル一覧の幅を変更"
+  }
+}

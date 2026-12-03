@@ -1,0 +1,64 @@
+{
+  "elapsed": {
+    "justNow": "Desde hace un momento",
+    "minutes_one": "Desde hace {{count}} min",
+    "minutes_many": "Desde hace {{count, number}} min",
+    "minutes_other": "Desde hace {{count, number}} min",
+    "hours_one": "Desde hace {{count}} h",
+    "hours_many": "Desde hace {{count, number}} h",
+    "hours_other": "Desde hace {{count, number}} h",
+    "hoursAndMinutes": "Desde hace {{hours, number}} h {{minutes}} min"
+  },
+  "activity": {
+    "playingGame": "<hidden>Jugando a </hidden>{{name}}",
+    "playing": "Jugando",
+    "playingNow": "Jugando ahora",
+    "shareInCall": "Compartir {{name}} en la llamada"
+  },
+  "settings": {
+    "saving": "Guardando",
+    "name": {
+      "nameLabel": "Cómo se llama",
+      "hint": "Lo ven los demás mientras juegas. Se reconoce por {{executable}}."
+    },
+    "add": {
+      "title": "Añadir un juego",
+      "description": "Elige el juego entre lo que tienes abierto. Si no sale, ábrelo y vuelve a mirar.",
+      "checkAgain": "Volver a mirar",
+      "searchLabel": "Buscar entre lo que está abierto",
+      "searchPlaceholder": "Buscar",
+      "nothingOpen": "No hay nada abierto con ventana. Abre el juego y vuelve a mirar.",
+      "nothingMatches": "Nada con «{{query}}».",
+      "openPrograms": "Programas abiertos",
+      "alreadyAdded": "Ya está en tus juegos",
+      "error": "No se ha podido añadir."
+    },
+    "now": {
+      "title": "Ahora",
+      "download": "Descargar la app",
+      "browser": "Desde el navegador no se puede saber a qué juegas. La app de escritorio lo ve sola y se lo enseña a los demás.",
+      "goToPrivacy": "Ir a Privacidad",
+      "off": "No se mira a qué juegas: «Mostrar a qué juegas» está apagado en Privacidad.",
+      "nothing": "Nada abierto. Abre un juego y saldrá aquí; si no lo reconoce, añádelo a tus juegos."
+    },
+    "rename": "Cambiar el nombre",
+    "renameGame": "Cambiar el nombre de {{name}}",
+    "couldNotSave": "No se ha podido guardar.",
+    "remove": {
+      "label": "Quitar {{name}}",
+      "error": "No se ha podido quitar. Inténtalo otra vez.",
+      "own": "Dejará de reconocerse cuando lo abras. Puedes volver a añadirlo cuando quieras.",
+      "fromCatalog": "Volverá a salir con el nombre del catálogo."
+    },
+    "yourGames": {
+      "title": "Tus juegos",
+      "description": "Los que has añadido o renombrado. Se guardan en tu cuenta.",
+      "emptyDesktop": "Si un juego no sale solo, ábrelo y añádelo desde aquí.",
+      "emptyBrowser": "Todavía no has añadido ninguno. Se añaden desde la app de escritorio."
+    },
+    "attribution": "Datos de juegos: <anchor>IGDB.com</anchor>"
+  },
+  "recent": {
+    "title": "Jugado recientemente"
+  }
+}

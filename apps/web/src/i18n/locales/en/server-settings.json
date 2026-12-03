@@ -1,0 +1,928 @@
+{
+  "sections": {
+    "serverSettings": "Server settings",
+    "name": "Sections",
+    "overview": "Overview",
+    "roles": "Roles",
+    "members": "Members",
+    "invites": "Invites",
+    "bans": "Bans",
+    "auditLog": "Audit log",
+    "emojis": "Emoji",
+    "stickers": "Stickers",
+    "automod": "AutoMod",
+    "rolePanels": "Role panels",
+    "tickets": "Tickets",
+    "safety": "Safety",
+    "integrations": "Integrations"
+  },
+  "status": {
+    "loading": "Loading…",
+    "loadMore": "Load more",
+    "saving": "Saving",
+    "saved": "Saved",
+    "uploading": "Uploading",
+    "removing": "Removing"
+  },
+  "banner": {
+    "title": "Banner",
+    "noBanner": "No banner",
+    "add": "Add a banner",
+    "change": "Change banner",
+    "help": "Shown above the channel list, cropped to 16:9. Works best at 960 × 540. PNG, JPEG, WebP, or animated GIF, up to {{size}}.",
+    "noTier": "An image above the channel list, for everyone who joins. Available for servers with Tier 1 or higher.",
+    "savedWithoutTier": "Your banner is still saved, but it’s hidden. It comes back as soon as the server has Tier 1 or higher.",
+    "upgrade": "Upgrade server",
+    "planLimit": "Banners are for servers with Tier 1 or higher."
+  },
+  "overview": {
+    "changeIcon": "Change icon",
+    "animatedIcon": "Square. PNG, JPEG, WebP, or animated GIF.",
+    "staticIcon": "Square. PNG, JPEG, or WebP. Animated icons need Tier 1 or higher.",
+    "iconError": "Couldn’t upload the icon. Try again.",
+    "cropTitle": "Crop the icon",
+    "cropText": "Drag to frame it and zoom in on what you want to show.",
+    "name": "Server name",
+    "welcome": "Welcome channel",
+    "none": "None",
+    "delete": {
+      "title": "Delete server",
+      "text": "It disappears for everyone, along with its channels and messages. This can’t be undone.",
+      "button": "Delete server",
+      "confirmTitle": "Delete {{name}}",
+      "confirmAction": "Delete forever",
+      "confirmText": "Every channel and everything ever said in them will be deleted, for everyone."
+    },
+    "autoWelcome": {
+      "title": "Welcome people who join",
+      "description": "A random message in the welcome channel every time someone joins the server.",
+      "noChannel": "Pick a welcome channel for it to show up."
+    },
+    "transfer": {
+      "title": "Transfer ownership",
+      "text": "Hand the server to someone in it. You keep your roles.",
+      "button": "Transfer ownership"
+    }
+  },
+  "roles": {
+    "newRoleName": "new role",
+    "create": "Create role",
+    "locked": "You can’t edit this",
+    "aboveYou": "This role is at or above your own, so only someone higher up can edit it.",
+    "everyone": "Anything you allow here applies to everyone in the server, just for being in it.",
+    "name": "Role name",
+    "color": "Color",
+    "noColor": "No color",
+    "colorHex": "Color {{hex}}",
+    "customColor": "Custom color",
+    "hoist": "Display separately",
+    "hoistHelp": "Members with this role get their own group in the member list.",
+    "mentionable": "Allow mentions",
+    "mentionableHelp": "Anyone can type @{{name}} to notify everyone with this role.",
+    "unnamedRole": "role",
+    "delete": "Delete role",
+    "unsaved": "You have unsaved changes.",
+    "saveError": "Couldn’t save. You might be granting a permission you don’t have yourself.",
+    "confirmDeleteTitle": "Delete the {{name}} role",
+    "confirmDeleteText": "Everyone who has it will lose it, along with the permissions it gave them.",
+    "managed": {
+      "title": "This is a bot’s role",
+      "text": "It came with the bot when it was added. It can’t be given to anyone or deleted while the bot is in the server, but you can change its permissions.",
+      "locked": "Bot role: can’t be given or deleted"
+    }
+  },
+  "members": {
+    "search_one": "Search {{count}} member",
+    "search_other": "Search {{count, number}} members",
+    "searchMembers": "Search members",
+    "removeRole": "Remove {{role}} from {{name}}",
+    "giveRoleTo": "Give {{name}} a role",
+    "addRole": "Add role",
+    "optionsFor": "Options for {{name}}",
+    "kick": "Kick",
+    "ban": "Ban",
+    "transfer": "Transfer ownership",
+    "kickUser": "Kick {{name}}",
+    "banUser": "Ban {{name}}",
+    "hierarchyError": "Couldn’t do that. They might have a role equal to or higher than yours.",
+    "kickText": "They’ll be removed from the server, but they can come back if someone invites them again.",
+    "banText": "They won’t be able to come back, not even with a new invite, until their ban is lifted."
+  },
+  "invites": {
+    "empty": "No active invites. Create one from “Invite people” in the server menu.",
+    "deletedChannel": "deleted channel",
+    "placeAndAuthor": "{{place}} · by {{author}}",
+    "uses_one": "{{count}}/{{max}} uses",
+    "uses_other": "{{count, number}}/{{max}} uses",
+    "neverExpires": "Never expires",
+    "until": "Until {{date}}",
+    "revoke": "Revoke {{code}}",
+    "active": "Active invites"
+  },
+  "customInvite": {
+    "title": "Custom invite link",
+    "placeholder": "your-server",
+    "help": "Anyone who opens it joins the server. It never expires and has no use limit. 3 to 32 lowercase letters, numbers and hyphens.",
+    "copy": "Copy link",
+    "uses_zero": "Nobody has joined with it yet",
+    "uses_one": "{{count}} person has joined with it",
+    "uses_other": "{{count, number}} people have joined with it",
+    "noTier": "A link with your server’s own name that never expires. Available for servers with Tier 2.",
+    "savedWithoutTier": "Your link is still saved and nobody else can take it, but it doesn’t lead anywhere right now. It works again as soon as the server has Tier 2.",
+    "upgrade": "Upgrade server",
+    "planLimit": "Custom invite links are for servers with Tier 2.",
+    "error": {
+      "length": "Use 3 to 32 characters.",
+      "characters": "Only lowercase letters without accents, numbers and hyphens.",
+      "hyphens": "No hyphens at the start or end, and no two in a row.",
+      "reserved": "That link is reserved. Try a different one.",
+      "looksGenerated": "It looks too much like a regular invite code. Add a hyphen or change the length.",
+      "taken": "Another server already has that link. Try a different one."
+    }
+  },
+  "bans": {
+    "empty": "Nobody’s banned.",
+    "noReason": "No reason given",
+    "remove": "Revoke ban"
+  },
+  "auditLog": {
+    "empty": "Nothing has happened here yet.",
+    "someone": "Someone",
+    "actions": {
+      "guildUpdate": "<actor>{{actor}}</actor> <action>changed the server settings</action> <target>{{target}}</target>",
+      "channelCreate": "<actor>{{actor}}</actor> <action>created the channel</action> <target>{{target}}</target>",
+      "channelUpdate": "<actor>{{actor}}</actor> <action>changed the channel</action> <target>{{target}}</target>",
+      "channelDelete": "<actor>{{actor}}</actor> <action>deleted a channel</action> <target>{{target}}</target>",
+      "overwriteUpdate": "<actor>{{actor}}</actor> <action>changed the permissions for</action> <target>{{target}}</target>",
+      "roleCreate": "<actor>{{actor}}</actor> <action>created the role</action> <target>{{target}}</target>",
+      "roleUpdate": "<actor>{{actor}}</actor> <action>changed the role</action> <target>{{target}}</target>",
+      "roleDelete": "<actor>{{actor}}</actor> <action>deleted a role</action> <target>{{target}}</target>",
+      "memberRoleUpdate": "<actor>{{actor}}</actor> <action>changed the roles of</action> <target>{{target}}</target>",
+      "memberKick": "<actor>{{actor}}</actor> <action>kicked</action> <target>{{target}}</target>",
+      "memberBan": "<actor>{{actor}}</actor> <action>banned</action> <target>{{target}}</target>",
+      "memberUnban": "<actor>{{actor}}</actor> <action>revoked the ban on</action> <target>{{target}}</target>",
+      "inviteCreate": "<actor>{{actor}}</actor> <action>created an invite</action> <target>{{target}}</target>",
+      "inviteDelete": "<actor>{{actor}}</actor> <action>revoked an invite</action> <target>{{target}}</target>",
+      "other": "<actor>{{actor}}</actor> <action>{{action}}</action> <target>{{target}}</target>",
+      "emojiCreate": "<actor>{{actor}}</actor> <action>uploaded the emoji</action> <target>{{target}}</target>",
+      "emojiUpdate": "<actor>{{actor}}</actor> <action>renamed the emoji</action> <target>{{target}}</target>",
+      "emojiDelete": "<actor>{{actor}}</actor> <action>deleted an emoji</action> <target>{{target}}</target>",
+      "stickerCreate": "<actor>{{actor}}</actor> <action>uploaded the sticker</action> <target>{{target}}</target>",
+      "stickerUpdate": "<actor>{{actor}}</actor> <action>edited the sticker</action> <target>{{target}}</target>",
+      "stickerDelete": "<actor>{{actor}}</actor> <action>deleted a sticker</action> <target>{{target}}</target>",
+      "memberTimeout": "<actor>{{actor}}</actor> <action>timed out</action> <target>{{target}}</target>",
+      "memberTimeoutRemove": "<actor>{{actor}}</actor> <action>removed the timeout of</action> <target>{{target}}</target>",
+      "memberTimeoutAutomod": "<action>AutoMod timed out</action> <target>{{target}}</target><action>, with the rule</action> <rule>{{rule}}</rule>",
+      "automodRuleCreate": "<actor>{{actor}}</actor> <action>created the AutoMod rule</action> <rule>{{rule}}</rule>",
+      "automodRuleUpdate": "<actor>{{actor}}</actor> <action>changed the AutoMod rule</action> <rule>{{rule}}</rule>",
+      "automodRuleDelete": "<actor>{{actor}}</actor> <action>deleted the AutoMod rule</action> <rule>{{rule}}</rule>",
+      "automodBlock": "<action>AutoMod blocked a message from</action> <actor>{{actor}}</actor> <action>in</action> <target>{{target}}</target><action>, with the rule</action> <rule>{{rule}}</rule>",
+      "guildImport": "<actor>{{actor}}</actor> <action>imported the server from Discord</action> <target>{{target}}</target>",
+      "rolePanelCreate": "<actor>{{actor}}</actor> <action>published the role panel</action> <rule>{{rule}}</rule>",
+      "rolePanelUpdate": "<actor>{{actor}}</actor> <action>changed the role panel</action> <rule>{{rule}}</rule>",
+      "rolePanelDelete": "<actor>{{actor}}</actor> <action>deleted the role panel</action> <rule>{{rule}}</rule>",
+      "memberRolePanelAdd": "<actor>{{actor}}</actor> <action>took</action> <role>{{role}}</role> <action>from a role panel</action>",
+      "memberRolePanelRemove": "<actor>{{actor}}</actor> <action>removed</action> <role>{{role}}</role> <action>using a role panel</action>",
+      "voiceChannelStatusUpdate": "<actor>{{actor}}</actor> <action>changed the status of</action> <target>{{target}}</target>",
+      "voiceChannelStatusRemove": "<actor>{{actor}}</actor> <action>removed the status of</action> <target>{{target}}</target>",
+      "automodBlockStatus": "<action>AutoMod blocked a status from</action> <actor>{{actor}}</actor> <action>in</action> <target>{{target}}</target><action>, with the rule</action> <rule>{{rule}}</rule>",
+      "ticketPanelCreate": "<actor>{{actor}}</actor> <action>posted the ticket panel</action> <rule>{{rule}}</rule>",
+      "ticketPanelUpdate": "<actor>{{actor}}</actor> <action>changed the ticket panel</action> <rule>{{rule}}</rule>",
+      "ticketPanelDelete": "<actor>{{actor}}</actor> <action>deleted the ticket panel</action> <rule>{{rule}}</rule>",
+      "ticketOpen": "<actor>{{actor}}</actor> <action>opened the ticket</action> <target>{{target}}</target>",
+      "ticketClaim": "<actor>{{actor}}</actor> <action>claimed the ticket</action> <target>{{target}}</target>",
+      "ticketClose": "<actor>{{actor}}</actor> <action>closed the ticket</action> <target>{{target}}</target>",
+      "ticketCloseOpenerLeft": "<actor>{{actor}}</actor> <action>is no longer in the server, so their ticket was closed</action> <target>{{target}}</target>",
+      "ticketReopen": "<actor>{{actor}}</actor> <action>reopened the ticket</action> <target>{{target}}</target>",
+      "ticketDelete": "<actor>{{actor}}</actor> <action>deleted the ticket</action> <target>{{target}}</target>",
+      "ticketMemberAdd": "<actor>{{actor}}</actor> <action>added</action> <person>{{person}}</person> <action>to the ticket</action> <target>{{target}}</target>",
+      "ticketMemberRemove": "<actor>{{actor}}</actor> <action>removed</action> <person>{{person}}</person> <action>from the ticket</action> <target>{{target}}</target>",
+      "ticketTransfer": "<actor>{{actor}}</actor> <action>handed over the ticket</action> <target>{{target}}</target> <action>to</action> <person>{{person}}</person>",
+      "memberUpdate": "<actor>{{actor}}</actor> <action>changed the nickname of</action> <target>{{target}}</target> <action>to</action> <nickname>{{nickname}}</nickname>",
+      "memberUpdateRemove": "<actor>{{actor}}</actor> <action>removed the nickname of</action> <target>{{target}}</target>",
+      "memberUpdateSelf": "<actor>{{actor}}</actor> <action>set their nickname to</action> <nickname>{{nickname}}</nickname>",
+      "memberUpdateSelfRemove": "<actor>{{actor}}</actor> <action>removed their nickname</action>",
+      "automodBlockNickname": "<action>AutoMod blocked a nickname</action> <actor>{{actor}}</actor> <action>tried to give</action> <target>{{target}}</target><action>, with the rule</action> <rule>{{rule}}</rule>",
+      "automodBlockNicknameSelf": "<action>AutoMod blocked a nickname</action> <actor>{{actor}}</actor> <action>tried to use, with the rule</action> <rule>{{rule}}</rule>",
+      "guildSafetyUpdate": "<actor>{{actor}}</actor> <action>changed the server’s safety settings</action>",
+      "guildJoinsPause": "<actor>{{actor}}</actor> <action>paused joins until</action> <until>{{until}}</until>",
+      "guildJoinsPauseIndefinite": "<actor>{{actor}}</actor> <action>paused joins until they’re resumed</action>",
+      "guildJoinsResume": "<actor>{{actor}}</actor> <action>resumed joins</action>",
+      "guildRaidAlert": "<action>The raid alert paused joins until</action> <until>{{until}}</until><action>: {{joins}} people joined within {{window}}</action>",
+      "guildOwnerTransfer": "<actor>{{actor}}</actor> <action>transferred ownership of the server to</action> <target>{{target}}</target>",
+      "webhookCreate": "<actor>{{actor}}</actor> <action>created the webhook</action> <webhook>{{webhook}}</webhook> <action>in</action> <target>{{target}}</target>",
+      "webhookUpdate": "<actor>{{actor}}</actor> <action>edited the webhook</action> <webhook>{{webhook}}</webhook>",
+      "webhookToken": "<actor>{{actor}}</actor> <action>regenerated the URL of the webhook</action> <webhook>{{webhook}}</webhook>",
+      "webhookDelete": "<actor>{{actor}}</actor> <action>deleted the webhook</action> <webhook>{{webhook}}</webhook>",
+      "automodBlockWebhook": "<action>AutoMod blocked a message from the webhook</action> <webhook>{{webhook}}</webhook> <action>in</action> <target>{{target}}</target><action>, with the rule</action> <rule>{{rule}}</rule>",
+      "threadRename": "<actor>{{actor}}</actor> <action>renamed the thread</action> <thread>{{before}}</thread> <action>to</action> <thread>{{thread}}</thread>",
+      "threadLock": "<actor>{{actor}}</actor> <action>locked the thread</action> <thread>{{thread}}</thread>",
+      "threadUnlock": "<actor>{{actor}}</actor> <action>unlocked the thread</action> <thread>{{thread}}</thread>",
+      "threadDelete": "<actor>{{actor}}</actor> <action>deleted the thread</action> <thread>{{thread}}</thread>",
+      "botAdd": "<actor>{{actor}}</actor> <action>added the bot</action> <target>{{target}}</target>",
+      "botRemove": "<actor>{{actor}}</actor> <action>removed the bot</action> <target>{{target}}</target>",
+      "commandPermissionsUpdate": "<actor>{{actor}}</actor> <action>changed who can use</action> <command>{{command}}</command> <action>by</action> <target>{{target}}</target>",
+      "commandPermissionsUpdateAll": "<actor>{{actor}}</actor> <action>changed who can use the commands of</action> <target>{{target}}</target>"
+    },
+    "unknown": "(no longer here)",
+    "webhook": {
+      "renamed": "Renamed from {{before}} to {{after}}",
+      "moved": "Moved to {{channel}}",
+      "everyoneOn": "Can mention @everyone now",
+      "everyoneOff": "Can’t mention @everyone anymore",
+      "avatarSet": "New avatar",
+      "avatarRemoved": "Avatar removed"
+    },
+    "safety": {
+      "level": "Verification level: {{level}}",
+      "accountAge": "Account age to join: {{accountAge}}",
+      "alertOn": "Raid alert: on",
+      "alertOff": "Raid alert: off"
+    }
+  },
+  "channel": {
+    "category": "Category",
+    "channel": "Channel",
+    "overview": "Overview",
+    "permissions": "Permissions",
+    "permissionsHelp": "Anything set here overrides the role’s permissions, in this channel only. To make a channel private, deny “{{permission}}” to @everyone and allow it for the role you want.",
+    "inheritsFromCategory": "This channel inherits the permissions of the {{category}} category. Anything set here overrides what it inherits.",
+    "permissionsHelpCategory": "Channels in this category inherit what’s set here, unless a channel says otherwise.",
+    "categoryName": "Category name",
+    "channelName": "Channel name",
+    "topic": "Topic",
+    "topicPlaceholder": "What this channel is about. Shown next to its name.",
+    "parentCategory": "Category",
+    "none": "None",
+    "deleteCategory": "Delete category",
+    "deleteChannel": "Delete channel",
+    "deleteCategoryText": "The channels inside it stay, ungrouped, at the top.",
+    "deleteChannelText": "It’s deleted along with all its messages. This can’t be undone.",
+    "confirmCategoryTitle": "Delete {{name}}",
+    "confirmChannelTitle": "Delete #{{name}}",
+    "confirmCategoryText": "The category goes away and its channels are left loose, keeping the permissions they inherited.",
+    "confirmChannelText": "The channel and everything said in it will disappear for everyone.",
+    "rolesAndMembers": "Roles and members",
+    "addRole": "Add a role",
+    "someone": "Someone",
+    "removeRole": "Remove this role from the channel",
+    "saveError": "Couldn’t save. You might be changing a permission you don’t have yourself.",
+    "triState": {
+      "deny": "Deny",
+      "neutral": "Use role setting",
+      "allow": "Allow"
+    },
+    "slowmode": "Slowmode",
+    "slowmodeOff": "Off",
+    "slowmodeHelp": "How long each person waits between one message and the next. People who manage messages or the channel don’t wait.",
+    "integrations": "Integrations"
+  },
+  "permissions": {
+    "groups": {
+      "general": "General",
+      "moderation": "Moderation",
+      "text": "Text",
+      "voice": "Voice",
+      "advanced": "Advanced"
+    },
+    "viewChannels": {
+      "name": "View channels",
+      "explanation": "Without this, the channel doesn’t exist for them: they can’t see it or get anything from it."
+    },
+    "manageChannels": {
+      "name": "Manage channels",
+      "explanation": "Create, edit, reorder, and delete channels and categories."
+    },
+    "manageRoles": {
+      "name": "Manage roles",
+      "explanation": "Create and edit roles below their own, and change channel permissions."
+    },
+    "manageServer": {
+      "name": "Manage server",
+      "explanation": "Change the server’s name, icon, and invites."
+    },
+    "viewAuditLog": {
+      "name": "View audit log",
+      "explanation": "See who changed what in the server."
+    },
+    "createInvites": {
+      "name": "Invite people",
+      "explanation": "Create invite links."
+    },
+    "kickMembers": {
+      "name": "Kick members",
+      "explanation": "Remove someone from the server. They can come back with an invite."
+    },
+    "banMembers": {
+      "name": "Ban members",
+      "explanation": "Remove someone and keep them from coming back, even with an invite."
+    },
+    "manageMessages": {
+      "name": "Manage messages",
+      "explanation": "Delete other people’s messages."
+    },
+    "manageThreads": {
+      "name": "Manage threads",
+      "explanation": "Rename, lock and delete anyone’s threads, and write in locked ones."
+    },
+    "sendMessages": {
+      "name": "Send messages",
+      "explanation": "Send messages in text channels."
+    },
+    "createThreads": {
+      "name": "Create threads",
+      "explanation": "Start threads, from a message or on their own."
+    },
+    "sendMessagesInThreads": {
+      "name": "Send messages in threads",
+      "explanation": "Write in threads, even where the channel itself is closed to writing."
+    },
+    "attachFiles": {
+      "name": "Attach files",
+      "explanation": "Upload images, videos, and files."
+    },
+    "addReactions": {
+      "name": "Add reactions",
+      "explanation": "React to messages."
+    },
+    "pinMessages": {
+      "name": "Pin messages",
+      "explanation": "Pin and unpin messages in the channel, without being able to delete anyone’s."
+    },
+    "mentionEveryone": {
+      "name": "Mention everyone",
+      "explanation": "Use @everyone and mention roles that don’t allow mentions."
+    },
+    "useApplicationCommands": {
+      "name": "Use app commands",
+      "explanation": "Use bots’ commands: the ones you type with / and the ones in the menu of a person or a message."
+    },
+    "connect": {
+      "name": "Connect",
+      "explanation": "Join voice channels."
+    },
+    "speak": {
+      "name": "Speak",
+      "explanation": "Be heard by others."
+    },
+    "video": {
+      "name": "Video",
+      "explanation": "Turn on their camera."
+    },
+    "screenShare": {
+      "name": "Share screen",
+      "explanation": "Stream their screen or a window."
+    },
+    "muteMembers": {
+      "name": "Mute members",
+      "explanation": "Mute the mic of anyone who’s talking."
+    },
+    "moveMembers": {
+      "name": "Move members",
+      "explanation": "Move someone from one voice channel to another."
+    },
+    "administrator": {
+      "name": "Administrator",
+      "explanation": "Every permission, in every channel, overriding any restriction. Only give it to people you trust completely."
+    },
+    "manageEmojis": {
+      "name": "Manage emoji",
+      "explanation": "Upload, rename, and delete the server’s emoji."
+    },
+    "manageWebhooks": {
+      "name": "Manage webhooks",
+      "explanation": "Create, edit and delete webhooks, and copy their URLs. With a webhook’s URL, a service can post in its channel."
+    },
+    "viewStats": {
+      "name": "View server insights",
+      "explanation": "Open the server’s insights and build their own dashboards. Shared dashboards can only be changed by people who can also manage the server."
+    },
+    "timeoutMembers": {
+      "name": "Time out members",
+      "explanation": "Let someone below you only read for a while: no messages, reactions, voice or invites."
+    },
+    "changeNickname": {
+      "name": "Change nickname",
+      "explanation": "Set or remove their own nickname in this server."
+    },
+    "manageNicknames": {
+      "name": "Manage nicknames",
+      "explanation": "Change or remove the nickname of anyone with a lower role."
+    }
+  },
+  "emojis": {
+    "explanation": "Anyone in the server can use them anywhere: in other servers and in their direct messages. Animated ones too.",
+    "drag": "Drag your images here",
+    "drop": "Drop them to upload",
+    "uploading": "Uploading {{done}} of {{total}}…",
+    "formats": "PNG, JPEG, WebP, or GIF, up to {{size}}. Square works best, at 128 × 128. The name comes from the file and can be changed in the list.",
+    "upload": "Upload emoji",
+    "notUploaded": "<file>{{file}}</file>: {{reason}}",
+    "list": "Server emoji",
+    "counter": "{{used}} / {{max}}",
+    "full": "This server has all the emoji its tier allows. Delete one or upgrade the server to upload more.",
+    "aboveYou": "This server has more emoji than its tier allows now ({{max}}). They all still work; to upload another, delete some or upgrade the server.",
+    "hardLimit": "All 100 emoji slots are in use, which is the maximum. Delete one to upload another.",
+    "upgrade": "Upgrade server",
+    "empty": "This server doesn’t have any emoji yet. Upload the first one.",
+    "nameOf": "Name of {{name}}",
+    "nameRule": "2 to 32 letters without accents, digits, or underscores.",
+    "delete": "Delete {{name}}",
+    "deleteTitle": "Delete :{{name}}:?",
+    "deleteAction": "Delete emoji",
+    "deleteExplanation": "Where it’s already been used, its name will show instead of the image. This can’t be undone.",
+    "errors": {
+      "format": "That file isn’t a supported image. Try a PNG, JPEG, WebP, or GIF.",
+      "tooBig": "It’s too big: an emoji can be up to {{size}}.",
+      "upload": "It couldn’t be uploaded. Check your connection and try again."
+    },
+    "columns": {
+      "image": "Image",
+      "name": "Name",
+      "author": "Uploaded by"
+    }
+  },
+  "stickers": {
+    "explanation": "Anyone in the server can send them anywhere: in other servers and in their direct messages. Animated ones too.",
+    "drag": "Drag an image here",
+    "drop": "Drop it to get it ready",
+    "preparing": "Getting the image ready…",
+    "formats": "PNG, APNG, WebP, or GIF, up to {{size}} and {{side}} × {{side}} at most. A larger still image is scaled down automatically; an animated one has to be the right size already.",
+    "choose": "Choose an image",
+    "new": {
+      "title": "New sticker",
+      "name": "Name",
+      "emoji": "Related emoji",
+      "chooseEmoji": "Choose the related emoji",
+      "emojiHelp": "It’s how people find the sticker when they search the picker.",
+      "description": "Description",
+      "descriptionPlaceholder": "What’s in the image",
+      "descriptionHelp": "Optional. It’s what people who can’t see the image hear with a screen reader.",
+      "scaledDown": "Scaled down to {{width}} × {{height}} to fit.",
+      "missingEmoji": "Choose an emoji for the sticker.",
+      "upload": "Upload sticker",
+      "uploading": "Uploading…",
+      "cancel": "Cancel"
+    },
+    "list": "Server stickers",
+    "counter": "{{used}} / {{max}}",
+    "full": "This server has all the stickers its tier allows. Delete one or upgrade the server to upload more.",
+    "aboveYou": "This server has more stickers than its tier allows now ({{max}}). They can all still be sent; to upload another, delete some or upgrade the server.",
+    "hardLimit": "All 30 sticker slots are in use, which is the maximum. Delete one to upload another.",
+    "upgrade": "Upgrade server",
+    "empty": "This server doesn’t have any stickers yet. Upload the first one.",
+    "nameOf": "Name of {{name}}",
+    "emojiOf": "Change the emoji for {{name}}",
+    "descriptionOf": "Description of {{name}}",
+    "noDescription": "No description",
+    "nameRule": "2 to 30 characters.",
+    "delete": "Delete {{name}}",
+    "deleteTitle": "Delete “{{name}}”?",
+    "deleteAction": "Delete sticker",
+    "deleteExplanation": "Where it’s already been sent, “Sticker deleted” will show instead. This can’t be undone.",
+    "errors": {
+      "format": "That file can’t be used as a sticker. Try a PNG, APNG, WebP, or GIF.",
+      "tooBig": "It’s too big: a sticker can be up to {{size}}.",
+      "animatedTooBig": "An animated sticker can be {{side}} × {{side}} at most, and this one can’t be scaled down without losing its animation. Resize it before uploading.",
+      "scaleDown": "The image couldn’t be scaled down. Try another one.",
+      "upload": "It couldn’t be uploaded. Check your connection and try again."
+    },
+    "columns": {
+      "image": "Image",
+      "name": "Name and description",
+      "emoji": "Emoji",
+      "author": "Uploaded by"
+    }
+  },
+  "automod": {
+    "explanation": "Rules that check every message before it’s posted: words, links, invites and too many mentions. The owner and administrators skip them.",
+    "list_one": "{{count}} rule",
+    "list_other": "{{count, number}} rules",
+    "counter": "{{used}} / {{max}}",
+    "empty": "No rules yet. Add the first one below.",
+    "add": "Add a rule",
+    "full": "There are already {{max}} rules, the maximum. Delete one to add another.",
+    "edit": "Edit {{name}}",
+    "enabled": "{{name}}, on",
+    "deletedChannel": "a deleted channel",
+    "deleted": "(no longer here)",
+    "overview": {
+      "keyword_one": "{{count}} word or phrase.",
+      "keyword_other": "{{count, number}} words or phrases.",
+      "linksAll": "All links.",
+      "linksExcept_one": "All links except those from {{count}} domain.",
+      "linksExcept_other": "All links except those from {{count, number}} domains.",
+      "invites": "Invites to other servers.",
+      "mention_spam_one": "More than {{count}} mention in a message.",
+      "mention_spam_other": "More than {{count, number}} mentions in a message.",
+      "blocks": "Blocks the message.",
+      "blocksAndAlerts": "Blocks the message and alerts in {{channel}}.",
+      "alerts": "Alerts in {{channel}}.",
+      "timesOut": "Times out for {{duration}}."
+    },
+    "types": {
+      "keyword": {
+        "name": "Blocked words",
+        "description": "Words or phrases, whole or with a wildcard, ignoring case and accents."
+      },
+      "links": {
+        "name": "Links",
+        "description": "All of them, or all except those from some domains."
+      },
+      "invites": {
+        "name": "Invites",
+        "description": "To other Klang servers and to any Discord server."
+      },
+      "mention_spam": {
+        "name": "Mention spam",
+        "description": "Too many people or roles mentioned in one message."
+      }
+    },
+    "back": "Back to the rules",
+    "new": "New rule",
+    "name": "Rule name",
+    "whatItChecks": "What it checks",
+    "words": "Words or phrases",
+    "wordsHint_one": "One per line or separated by commas. With * at the start or the end: “cat*” matches “catalog”. Ignores case and accents. {{count}} of {{max}}.",
+    "wordsHint_other": "One per line or separated by commas. With * at the start or the end: “cat*” matches “catalog”. Ignores case and accents. {{count, number}} of {{max}}.",
+    "wordsExample": "swearword\nbanned phrase\ncat*",
+    "exceptions": "Exceptions",
+    "exceptionsHint": "What gets through even if it matches: with “*ass*” and the exception “class”, “class” gets through.",
+    "allowSomeDomains": "Allow links from some domains",
+    "allowSomeDomainsHint": "Off, every link is blocked.",
+    "domains": "Allowed domains",
+    "domainsHint": "One per line. Their subdomains count too: “youtube.com” allows “m.youtube.com”.",
+    "invitesText": "Blocks invites to other Klang servers and to any Discord server. Invites to this server get through.",
+    "maxMentions": "Most mentions allowed",
+    "maxMentionsHint": "Different people and roles in one message; @everyone counts too. From 1 to {{max}}.",
+    "whatItDoes": "What it does",
+    "block": "Block the message",
+    "blockHint": "It isn’t posted, and the sender sees why.",
+    "alert": "Send an alert to a channel",
+    "alertHint": "Who, where, which rule and the text, for moderators.",
+    "alertChannel": "Alerts channel",
+    "timeout": "Time out the sender",
+    "timeoutHint": "For that long they can read, but not send messages, react or talk in voice.",
+    "timeoutDuration": "How long",
+    "chooseChannel": "Choose a channel",
+    "atLeastOneAction": "Choose at least one.",
+    "exemptions": "Exemptions",
+    "exemptionsHint": "The owner and administrators always skip AutoMod.",
+    "exemptRoles": "Exempt roles",
+    "addRole": "Add a role",
+    "exemptChannels": "Exempt channels",
+    "addChannel": "Add a channel or a category",
+    "removeExempt": "Remove {{name}}",
+    "save": "Save rule",
+    "delete": "Delete rule",
+    "deleteTitle": "Delete {{name}}",
+    "deleteText": "It stops checking messages as soon as it’s deleted. What it already blocked stays in the audit log."
+  },
+  "rolePanels": {
+    "explanation": "A message with buttons so people can give themselves a role or take it off, no bots needed. Only roles below yours and below the moderation roles, with no management or moderation permissions, fit in one.",
+    "list_one": "{{count}} panel",
+    "list_other": "{{count, number}} panels",
+    "counter": "{{used}} / {{max}}",
+    "empty": "There aren’t any yet. Create one so people can pick their roles in one click.",
+    "create": "Create a panel",
+    "full": "There are already {{max}} panels, the maximum. Delete one to create another.",
+    "noChannels": "To publish a panel you need a text channel where you can send messages.",
+    "overview": {
+      "channel": "In {{channel}}.",
+      "roles_one": "{{count}} role.",
+      "roles_other": "{{count, number}} roles.",
+      "one": "People pick one.",
+      "multiple": "People pick any."
+    },
+    "disabled_one": "One button can no longer give its role.",
+    "disabled_other": "{{count, number}} buttons can no longer give their role.",
+    "deletedChannel": "a deleted channel",
+    "edit": "Edit the {{title}} panel",
+    "locked": "It has roles at or above yours, so you can’t change it",
+    "back": "Back to the panels",
+    "new": "New panel",
+    "channel": "Channel",
+    "fixedChannel": "A published panel stays in its channel. For another channel, create another panel.",
+    "title": "Title",
+    "titleExample": "Platform",
+    "description": "Description",
+    "descriptionHint": "Optional. Message formatting works here.",
+    "mode": "How people pick",
+    "modeMultiple": "Several",
+    "modeMultipleHint": "Each button works on its own, so people can take several roles.",
+    "modeOne": "One",
+    "modeOneHint": "Picking one removes the others in the panel, like a region.",
+    "buttons": "Buttons",
+    "buttonsHint": "One button per role. Without text of its own, it shows the role’s name.",
+    "emojiOf": "Emoji for the {{role}} button",
+    "removeEmoji": "Remove the emoji",
+    "labelFor": "Text for the {{role}} button",
+    "removeRole": "Remove {{role}} from the panel",
+    "addRole": "Add a role",
+    "noRoles": "There are no roles you can put in a panel. Create one in Roles, below yours and below the moderation roles, with no management or moderation permissions.",
+    "preview": "Preview",
+    "previewEmpty": "Give it a title and a role to see how it looks.",
+    "publish": "Publish the panel",
+    "save": "Save changes",
+    "delete": "Delete the panel",
+    "deleteTitle": "Delete {{title}}",
+    "deleteText": "Its message is deleted from the channel and its buttons stop giving roles. Anyone who already has the roles keeps them.",
+    "notAllowed": {
+      "dangerous": "{{role}} gives management or moderation permissions, and a panel can’t give those.",
+      "aboveYou": "{{role}} is at or above your highest role: only roles below yours fit in a panel.",
+      "everyone": "Everyone already has @everyone, so it can’t go in a panel.",
+      "noPermission": "To put {{role}} in a panel you need to be able to manage roles.",
+      "roleDeleted": "This role no longer exists: remove it from the panel.",
+      "aboveModeration": "{{role}} is at or above a moderation role: whoever took it would be out of moderators’ reach. Move it down in Roles."
+    }
+  },
+  "tickets": {
+    "explanation": "A message with buttons so anyone can open a private channel with the support team, no bots needed. Each button is a ticket type, with its own team and questions.",
+    "list_one": "{{count}} panel",
+    "list_other": "{{count, number}} panels",
+    "counter": "{{used}} / {{max}}",
+    "empty": "There aren’t any yet. Create one so people can ask the team for help.",
+    "create": "Create a panel",
+    "full": "This server already has all the ticket panels its plan allows. Delete one or upgrade the server to create more.",
+    "hardLimit": "There are already {{max}} panels, which is the maximum. Delete one to create another.",
+    "aboveYou": "The server has more panels than its plan allows now ({{max}}). They still open tickets; to create another, delete one or upgrade the server.",
+    "upgrade": "Upgrade the server",
+    "noChannels": "To post a panel you need a text channel where you can write.",
+    "overview": {
+      "channel": "In {{channel}}.",
+      "types_one": "{{count}} ticket type.",
+      "types_other": "{{count, number}} ticket types."
+    },
+    "disabled_one": "One button can’t open tickets right now.",
+    "disabled_other": "{{count, number}} buttons can’t open tickets right now.",
+    "deletedChannel": "a deleted channel",
+    "edit": "Edit the panel {{title}}",
+    "back": "Back to panels",
+    "new": "New panel",
+    "channel": "Channel",
+    "fixedChannel": "A posted panel stays in its channel. For another channel, create another panel.",
+    "title": "Title",
+    "titleExample": "Support",
+    "description": "Description",
+    "descriptionHint": "Optional. Message formatting works here.",
+    "types": "Ticket types",
+    "typesHint": "Each type is a button on the panel, with its own team and questions.",
+    "label": "Button text",
+    "labelExample": "Get help",
+    "emojiOf": "Emoji for the {{type}} button",
+    "removeEmoji": "Remove emoji",
+    "removeType": "Remove the {{type}} type",
+    "addType": "Add a type",
+    "category": "Category for tickets",
+    "noCategory": "No category",
+    "deletedCategory": "A deleted category",
+    "max": "Open at once per person",
+    "maxOption_one": "{{count}} at a time",
+    "maxOption_other": "{{count, number}} at a time",
+    "team": "Support team",
+    "teamHint": "They’ll see tickets of this type and can claim, close, reopen and delete them. So can anyone who can manage channels.",
+    "deletedRole": "Deleted role",
+    "removeRole": "Remove {{role}} from the team",
+    "addRole": "Add a role",
+    "problems": {
+      "category": "This category no longer exists: choose another one.",
+      "role": "A role on the team no longer exists: remove it."
+    },
+    "questions": "Questions when opening",
+    "questionsHint": "Optional. Whoever opens the ticket answers them first, and their answers show up in the ticket’s welcome.",
+    "question": "Question",
+    "questionExample": "What happened?",
+    "removeQuestion": "Remove the question {{question}}",
+    "hint": "Example text",
+    "hintHelp": "Optional. It shows in grey inside the field until something is typed.",
+    "answerStyle": "How it’s answered",
+    "short": "Short answer",
+    "long": "Long answer",
+    "required": "Required",
+    "addQuestion": "Add a question",
+    "preview": "Preview",
+    "previewEmpty": "Give it a title and a button to see how it looks.",
+    "publish": "Post panel",
+    "save": "Save changes",
+    "delete": "Delete panel",
+    "deleteTitle": "Delete {{title}}",
+    "deleteText": "Its message is deleted from the channel and it stops opening tickets. Existing tickets stay as they are."
+  },
+  "safety": {
+    "explanation": "What protects the server from a raid: mass joins and brand-new accounts. Free on every server.",
+    "pause": {
+      "title": "Joins",
+      "explanation": "In the middle of a raid, pause joins: nobody new can join, and invites keep working for later.",
+      "pause": "Pause joins",
+      "forDuration": "For {{duration}}",
+      "untilResumed": "Until I resume them",
+      "paused": "Joins are paused",
+      "byAlert": "The raid alert paused joins",
+      "resume": "Resume joins",
+      "invitesRemain": "Invites still exist; nobody new can join in the meantime.",
+      "indefinite": "Until someone resumes them.",
+      "untilTime": "Until {{time}}.",
+      "untilDate": "Until {{date}}."
+    },
+    "alert": {
+      "title": "Raid alert",
+      "description": "If {{min}} or more people join within {{window}} (or {{percent}} of members, up to {{max}}), joins are paused for {{pause}} and whoever manages the server is notified. It doesn’t go off while the server is less than {{grace}} old, when a community moving over joins all at once."
+    },
+    "level": {
+      "title": "Verification level",
+      "description": "What it takes to send messages, react and open tickets. It doesn’t stop anyone from joining or reading. Each level includes the ones before it.",
+      "exempt": "The owner, administrators and anyone with a role skip the level.",
+      "options": {
+        "none": {
+          "title": "None",
+          "description": "Anyone who joins can send messages."
+        },
+        "registered": {
+          "title": "Registered account",
+          "description": "Guests without an account can read but not send messages."
+        },
+        "email": {
+          "title": "Verified email",
+          "description": "A registered account with a verified email."
+        },
+        "account_age": {
+          "title": "Account older than 10 minutes",
+          "description": "On top of that, the account must be more than 10 minutes old."
+        },
+        "member_age": {
+          "title": "Member for more than 10 minutes",
+          "description": "On top of that, they must have been in the server for over 10 minutes."
+        }
+      }
+    },
+    "accountAge": {
+      "title": "Account age to join",
+      "description": "Newer accounts can’t join, through an invite or Discover, and they’re told when they can.",
+      "label": "Minimum age",
+      "noMinimum": "No minimum",
+      "atLeast": "At least {{duration}}"
+    }
+  },
+  "transfer": {
+    "title": "Transfer ownership of {{server}}",
+    "pick": "Choose who gets it: someone in the server with a registered account.",
+    "search": "Search members",
+    "candidates": "Who gets it",
+    "nobody": "There’s nobody else in the server with a registered account.",
+    "nobodyHint": "Invite whoever you’d like to run it: once they join with a registered account, you can hand it over.",
+    "noMatch": "Nobody goes by that name.",
+    "consequences": {
+      "owner": "{{name}} gets the server: they’ll be able to delete it and transfer it to someone else.",
+      "you": "You stay in with whatever roles you have.",
+      "tier": "The tier doesn’t change: whoever pays for it keeps paying from their subscription.",
+      "undo": "To get it back, {{name}} would have to transfer it back to you."
+    },
+    "button": "Transfer ownership",
+    "transferring": "Transferring…",
+    "done": "You transferred {{server}} to {{name}}.",
+    "refused": {
+      "self": "This server is already yours.",
+      "not_member": "{{name}} isn’t in the server any more.",
+      "anonymous": "{{name}} is using a guest account: they need to sign up first.",
+      "bot": "A bot can’t own a server.",
+      "unavailable": "{{name}}’s account can’t own a server right now."
+    }
+  },
+  "integrations": {
+    "title": "Integrations",
+    "explanation": "A webhook lets a service post in a channel without an account: GitHub, a CI, a game server or anything that can post to a Discord webhook. Create one and paste its URL there.",
+    "learnMore": "Learn more about webhooks",
+    "create": {
+      "title": "Create a webhook",
+      "action": "Create webhook",
+      "creating": "Creating…"
+    },
+    "created": "Webhook created. Copy its URL into your service.",
+    "name": {
+      "label": "Name",
+      "placeholder": "For example, GitHub",
+      "hint": "Up to 80 characters, and without “Klang”: a webhook can’t pass for the team.",
+      "errors": {
+        "empty": "Give it a name.",
+        "too_long": "A name can have up to 80 characters.",
+        "reserved": "A webhook can’t be called “everyone” or “here”.",
+        "impersonation": "A webhook’s name can’t contain “Klang”."
+      }
+    },
+    "channel": {
+      "label": "Channel"
+    },
+    "list": "Webhooks",
+    "counter": "{{used}} / {{max}}",
+    "full": {
+      "guild": "This server has 50 webhooks, the most it can have. Delete one to create another.",
+      "channel": "This channel has 15 webhooks, the most it can have. Delete one to create another."
+    },
+    "empty": {
+      "guild": "No webhooks yet. Create one above and paste its URL into the service that should post here.",
+      "channel": "This channel has no webhooks yet. Create one above and paste its URL into the service that should post here."
+    },
+    "createdBy": "Created by {{name}} on {{date}}",
+    "createdOn": "Created on {{date}}",
+    "copyUrl": "Copy URL",
+    "urlCopied": "Webhook URL copied",
+    "secret": "Anyone with the URL can post as this webhook. Keep it private, and regenerate it if it leaks.",
+    "edit": {
+      "label": "Edit {{name}}",
+      "title": "Edit webhook"
+    },
+    "avatar": {
+      "change": "Change avatar",
+      "remove": "Remove avatar",
+      "hint": "PNG, JPEG or WebP. It shows on its messages, unless a message sets its own.",
+      "failed": "The avatar couldn’t be uploaded. Try again."
+    },
+    "everyone": {
+      "title": "Can mention @everyone",
+      "description": "Its @everyone notifies the whole channel. Off, it shows as text and notifies no one.",
+      "noPermission": "To turn it on you need “{{permission}}” in this channel."
+    },
+    "regenerate": {
+      "action": "Regenerate URL",
+      "title": "Regenerate the URL?",
+      "text": "The current URL stops working right away. Paste the new one into every service that uses it.",
+      "done": "New URL ready. Copy it into your services."
+    },
+    "delete": {
+      "action": "Delete webhook",
+      "title": "Delete {{name}}?",
+      "text": "Its URL stops working. The messages it already posted stay."
+    },
+    "github": "For GitHub, add <code>/github</code> to the end of the URL and choose <code>application/json</code> as the content type.",
+    "githubLink": "Connect GitHub",
+    "failed": "It couldn’t be done. Try again.",
+    "webhooksTitle": "Webhooks"
+  },
+  "bots": {
+    "title": "Bots",
+    "explanation": "The bots in this server, who added them and what their role lets them do. Removing one takes it out of the server with its role.",
+    "learnMore": "About bots",
+    "list": "Bots in this server",
+    "addedBy": "Added by {{name}} on {{date}}",
+    "addedOn": "Added on {{date}}",
+    "suspended": "Suspended by the Klang team: it stays in the server, silent.",
+    "permissionsOf": "What {{name}} can do",
+    "noPermissions": "No permissions of its own.",
+    "morePermissions_one": "+{{count}} more",
+    "morePermissions_other": "+{{count, number}} more",
+    "empty": "There are no bots in this server. A bot is added with its install link.",
+    "failed": "Couldn’t load the bots. Try again.",
+    "remove": {
+      "action": "Remove",
+      "label": "Remove {{name}}",
+      "title": "Remove {{name}}",
+      "confirm": "Remove bot",
+      "text": "{{name}} will leave the server and its role will be deleted. You can add it again with its install link."
+    },
+    "commands": {
+      "open": "Commands",
+      "openLabel": "{{name}}’s commands",
+      "title": "Commands",
+      "back": "Back to Integrations",
+      "backToList": "Back to {{name}}’s commands",
+      "explanation": "Choose who can use {{name}}’s commands in this server, and where. What you don’t change follows what each command asks for.",
+      "all": "All commands",
+      "allDescription": "For the commands that don’t have their own.",
+      "allExplanation": "What you set here applies to all of this bot’s commands, except the ones that have their own.",
+      "empty": "{{name}} has no commands in this server yet.",
+      "failed": "Couldn’t load the commands. Try again.",
+      "saveFailed": "Couldn’t save. Try again.",
+      "custom": "Customized",
+      "locked": "To change it, you need to be able to use it.",
+      "edit": "Who can use {{command}}",
+      "kinds": {
+        "user": "On a person’s right click, in Apps",
+        "message": "On a message’s right click, in Apps"
+      },
+      "default": {
+        "everyone": "Default: everyone",
+        "admins": "Default: only administrators",
+        "permissions": "Default: anyone who can {{permissions}}",
+        "special": "Default: anyone with the permissions it asks for"
+      },
+      "editor": {
+        "explanation": "What you set here takes precedence.",
+        "roles": "Roles",
+        "rolesHint": "Who can use it. With several roles, one that allows it is enough. Administrators always can.",
+        "channels": "Channels",
+        "channelsHint": "Where it can be used. In a thread, its channel counts.",
+        "addRole": "Add a role",
+        "addChannel": "Add a channel",
+        "allChannels": "All channels",
+        "noRoles": "No changes: the default applies.",
+        "noChannels": "No changes: it can be used in every channel.",
+        "allow": "Allow",
+        "deny": "Deny",
+        "remove": "Remove {{name}}",
+        "unknownChannel": "A channel you can’t see",
+        "save": "Save changes",
+        "reset": "Back to the default"
+      }
+    }
+  }
+}

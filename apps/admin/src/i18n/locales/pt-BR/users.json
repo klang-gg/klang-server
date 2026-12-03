@@ -1,0 +1,211 @@
+{
+  "unregistered": "Sem registro",
+  "signals": {
+    "klangcord_flag": "Flag do Klangcord",
+    "klangcord_pill": "Selo do Klangcord",
+    "klangcord_theme": "Estilo do Klangcord",
+    "json_parse_patched": "JSON.parse alterado",
+    "response_json_patched": "Response.json alterado",
+    "rtc_set_parameters_patched": "setParameters alterado",
+    "get_display_media_patched": "getDisplayMedia alterado"
+  },
+  "list": {
+    "title": "Usuários",
+    "description": "As contas da plataforma e como estão agora.",
+    "filtersLabel": "Quem",
+    "filters": {
+      "all": {
+        "label": "Todos",
+        "empty": "Ninguém corresponde."
+      },
+      "online": {
+        "label": "Online agora",
+        "empty": "Ninguém está online agora."
+      },
+      "inVoice": {
+        "label": "Em voz",
+        "empty": "Ninguém está em voz agora."
+      },
+      "sanctioned": {
+        "label": "Sancionados",
+        "empty": "Ninguém tem uma sanção em vigor."
+      },
+      "modified": {
+        "label": "Cliente modificado",
+        "empty": "Ninguém entrou com uma cópia modificada do Klang."
+      },
+      "flagged": {
+        "label": "Cadastros marcados",
+        "empty": "Nenhuma conta nova para revisar."
+      },
+      "refused": {
+        "label": "Cadastros recusados",
+        "empty": "Nenhum cadastro recusado com esse e-mail ou IP nos últimos 30 dias."
+      }
+    },
+    "search": "Buscar por nome, nome de usuário, e-mail ou ID",
+    "sanctioned": "Sancionado",
+    "joined": "Entrou em {{date}}",
+    "modifiedLabel": "Clientes modificados",
+    "lastSeen": "Visto por último {{when}}",
+    "since": "Desde {{date}}",
+    "flaggedLabel": "Contas novas marcadas",
+    "reviewLabel": "Quais",
+    "review": {
+      "pending": "Para revisar",
+      "cleared": "Revisadas"
+    },
+    "clearedEmpty": "Nenhuma marca revisada nos últimos 30 dias.",
+    "fromIpOf": "De {{ip}}, um IP de {{name}}",
+    "signedUp": "Cadastro {{when}}",
+    "reviewedBy": "Revisada por {{name}}",
+    "refusedSearch": "E-mail ou IP",
+    "refusedHint": "Busque o e-mail ou o IP de quem escreveu para {{contact}}. Os cadastros recusados ficam guardados por 30 dias.",
+    "refusedHintNoContact": "Busque o e-mail ou o IP de quem entrou em contato. Os cadastros recusados ficam guardados por 30 dias.",
+    "refusedInvalid": "Digite um e-mail completo ou um IP.",
+    "refusedLabel": "Cadastros recusados",
+    "anonymousSignup": "Sem cadastro",
+    "refusedBy": "Dispositivo bloqueado pela sanção de {{name}}",
+    "someoneSanctioned": "alguém com sanção"
+  },
+  "sanction": {
+    "lifted": "Retirada",
+    "inForce": "Em vigor",
+    "expired": "Expirada",
+    "read": "Lido {{when}}",
+    "unread": "Ainda não lido",
+    "liftedFromPage": "Retirada na página da pessoa"
+  },
+  "signupBlock": {
+    "heading": "Bloqueios de cadastro: dos dispositivos dessa pessoa não se criam contas, e as novas dos IPs dela ficam marcadas",
+    "kinds": {
+      "ip": "IP",
+      "device": "Dispositivo"
+    },
+    "period": "De {{from}} até {{to}}",
+    "lifted": "Retirado",
+    "liftedBy": "Retirado por {{name}}",
+    "active": "Ativo",
+    "expired": "Expirado",
+    "liftTitle": "Retirar o bloqueio de cadastro",
+    "liftText": {
+      "ip": "As contas novas a partir do IP {{value}} não serão mais marcadas. A sanção continua como está.",
+      "device": "Volta a ser possível criar contas a partir do dispositivo {{value}}. A sanção continua como está."
+    },
+    "liftAction": "Retirar o bloqueio",
+    "liftPlaceholder": "Por quê: um IP compartilhado, uma universidade…",
+    "flags": "Marca cadastros",
+    "shared": "Compartilhado",
+    "sharedTitle_one": "{{count}} outro dispositivo usou nos 30 dias anteriores: não marca nada.",
+    "sharedTitle_many": "{{count}} outros dispositivos usaram nos 30 dias anteriores: não marca nada.",
+    "sharedTitle_other": "{{count}} outros dispositivos usaram nos 30 dias anteriores: não marca nada."
+  },
+  "billing": {
+    "plan": "Plano:",
+    "givePlan": "Dar um plano",
+    "subscriptions": "Assinaturas",
+    "noSubscriptions": "Não pagou por nada.",
+    "gifts": "Presentes da equipe",
+    "noGifts": "A equipe não deu nada para essa pessoa.",
+    "payments": "Pagamentos",
+    "noPayments": "Não pagou nada pelo Stripe."
+  },
+  "conversations": {
+    "lastMessage": "Última mensagem em {{date}}",
+    "closed": "Fechada em {{date}}",
+    "note": "Com quem e quando. Para ler uma é preciso abrir uma investigação com um motivo.",
+    "empty": "Nenhuma conversa privada."
+  },
+  "page": {
+    "sanction": "Sancionar",
+    "email": "E-mail",
+    "joined": "Entrou",
+    "twoFactor": "Verificação em duas etapas",
+    "reportsMade": "Denúncias que fez",
+    "modifiedClient": "Cliente modificado: visto por último {{when}}",
+    "firstSeen": "Visto pela primeira vez em {{date}}",
+    "sanctionUntil": "{{sanction}} até {{date}}",
+    "tabsLabel": "O que ver",
+    "tabs": {
+      "moderation": "Moderação",
+      "conversations": "Conversas",
+      "servers": "Servidores",
+      "sessions": "Sessões",
+      "billing": "Cobrança"
+    },
+    "sanctions": "Sanções",
+    "noSanctions": "Sem sanções.",
+    "reportsAbout": "Denúncias sobre esta pessoa",
+    "noReports": "Ninguém a denunciou.",
+    "noServers": "Não está em nenhum servidor.",
+    "owner": "Dono",
+    "noSessions": "Nenhuma sessão aberta.",
+    "unknownBrowser": "Navegador desconhecido",
+    "sessionSince": "Desde {{date}}"
+  },
+  "staff": {
+    "title": "Equipe",
+    "description": "Moderadores e administradores. Precisam da verificação em duas etapas para entrar no painel.",
+    "noTwoFactor": "Sem 2FA",
+    "since": "desde {{date}}",
+    "you": "Você",
+    "roleOf": "Cargo de {{name}}",
+    "addTitle": "Adicionar alguém",
+    "addText": "Cole o ID da pessoa (fica na página dela, em Usuários). Ela entra como moderadora; você pode mudar depois.",
+    "accountId": "ID da conta"
+  },
+  "auditLog": {
+    "title": "Registro de auditoria da equipe",
+    "description": "Tudo o que a equipe faz ou consulta. Não pode ser editado nem excluído.",
+    "label": "Registro de auditoria",
+    "actions": {
+      "login": "Entrou no painel",
+      "staff_update": "Alterou a equipe",
+      "report_view": "Abriu uma denúncia",
+      "report_resolve": "Resolveu uma denúncia",
+      "report_dismiss": "Descartou uma denúncia",
+      "content_view": "Leu uma conversa",
+      "investigation_open": "Abriu uma investigação",
+      "user_view": "Abriu a página de um usuário",
+      "guild_view": "Abriu a página de um servidor",
+      "sanction_create": "Aplicou uma sanção",
+      "sanction_revoke": "Retirou uma sanção",
+      "message_remove": "Removeu uma mensagem",
+      "avatar_remove": "Removeu um avatar",
+      "banner_remove": "Removeu um banner de perfil",
+      "bio_remove": "Removeu uma biografia",
+      "display_name_reset": "Redefiniu um nome de exibição",
+      "guild_icon_remove": "Removeu o ícone de um servidor",
+      "guild_banner_remove": "Removeu o banner de um servidor",
+      "beta_invite_create": "Criou códigos do beta",
+      "beta_invite_revoke": "Revogou um código do beta",
+      "billing_view": "Consultou dados de cobrança",
+      "subscription_cancel": "Cancelou uma assinatura no fim do período",
+      "subscription_revoke": "Revogou uma assinatura",
+      "order_refund": "Reembolsou um pagamento",
+      "plan_grant_create": "Deu um plano",
+      "plan_grant_revoke": "Removeu um plano de presente",
+      "game_create": "Adicionou um jogo ao catálogo",
+      "game_update": "Alterou um jogo do catálogo",
+      "game_task_start": "Iniciou uma tarefa do catálogo de jogos",
+      "discovery_hide": "Retirou um servidor do Explorar",
+      "discovery_unhide": "Devolveu um servidor ao Explorar",
+      "discovery_feature": "Destacou um servidor no Explorar",
+      "discovery_unfeature": "Tirou um servidor dos destaques do Explorar",
+      "overture_revoke": "Revogou um Overture Pass",
+      "channel_view": "Consultou o que é uma conversa",
+      "investigation_close": "Encerrou uma investigação"
+    }
+  },
+  "signupFlag": {
+    "title": "Conta nova a partir do IP de alguém com sanção",
+    "text": "Criada {{when}} a partir de {{ip}}, um IP que {{name}} usava antes da sanção.",
+    "open": "Ver a sanção",
+    "clear": "Marcar como revisada",
+    "clearTitle": "Marcar a conta como revisada",
+    "clearText": "Ela sai da lista de cadastros marcados. A conta não muda, e a sanção também não.",
+    "clearPlaceholder": "Por quê: é irmão, uma rede compartilhada, já decidido…",
+    "reviewed": "Revisada por {{name}} {{when}}",
+    "reviewedNoName": "Revisada {{when}}"
+  }
+}

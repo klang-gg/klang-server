@@ -1,0 +1,52 @@
+{
+  "notice": {
+    "from": "Eine Entscheidung des Klang-Teams",
+    "statement": "Anmerkung des Teams",
+    "close": "Schließen",
+    "failed": "Die Entscheidung konnte nicht geladen werden. Versuch es gleich noch einmal."
+  },
+  "types": {
+    "warning": "Eine Verwarnung des Klang-Teams",
+    "content_removal": "Inhalt entfernt",
+    "feature_limit": "Funktionen eingeschränkt",
+    "suspension": "Konto gesperrt",
+    "ban": "Konto geschlossen",
+    "guild_suspension": "Server gesperrt",
+    "application_suspension": "Anwendung gesperrt"
+  },
+  "limits": {
+    "view": "Entscheidung ansehen",
+    "direct_messages": {
+      "composer": "Bis {{date}} kannst du nicht in Direktnachrichten oder Gruppen schreiben."
+    },
+    "friend_requests": {
+      "add": "Bis {{date}} kannst du keine Freundschaftsanfragen senden. Erhaltene kannst du weiterhin annehmen."
+    },
+    "purchases": {
+      "here": "Bis {{date}} kannst du keine Pläne, Tiers und keinen Overture Pass kaufen. Was du schon hast, bleibt, und du kannst es kündigen."
+    },
+    "reports": {
+      "here": "Bis {{date}} kannst du nichts melden. Gegen eine Entscheidung zu deinem Konto kannst du weiterhin Einspruch einlegen."
+    }
+  },
+  "settings": {
+    "title": "Entscheidungen des Teams",
+    "description": "Was das Klang-Team zu deinem Konto entschieden hat, mit der Mitteilung, die du bekommen hast. Gegen jede kannst du einmal Einspruch einlegen.",
+    "empty": "Das Team hat zu deinem Konto nichts entschieden.",
+    "inForceUntil": "Bis {{date}}",
+    "inForce": "Gilt",
+    "ended": "Beendet",
+    "lifted": "Aufgehoben",
+    "appealed": "Einspruch eingelegt",
+    "more": "Mehr anzeigen"
+  },
+  "banner": {
+    "close": "Hinweis schließen",
+    "opens": "{{domain}} öffnen"
+  },
+  "inbox": {
+    "decision": "Das Klang-Team hat eine Entscheidung zu deinem Konto getroffen",
+    "lifted": "Das Klang-Team hat eine Entscheidung zu deinem Konto aufgehoben",
+    "open": "Mitteilung lesen"
+  }
+}

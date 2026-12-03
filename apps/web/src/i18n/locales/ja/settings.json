@@ -1,0 +1,757 @@
+{
+  "language": {
+    "title": "言語",
+    "explanation": "アカウントに保存され、すべてのデバイスですぐに切り替わります。",
+    "legend": "表示言語"
+  },
+  "dialog": {
+    "title": "設定",
+    "navigation": "セクション",
+    "logOut": "ログアウト",
+    "version": "Klang {{version}}",
+    "loggingOut": "ログアウト中",
+    "search": {
+      "label": "設定を検索",
+      "placeholder": "検索",
+      "clear": "検索をクリア",
+      "matches": "見つかった設定",
+      "nothing": "「{{query}}」に一致する設定はありません。別の言葉で検索してください。"
+    }
+  },
+  "groups": {
+    "yourAccount": "アカウント",
+    "app": "アプリ"
+  },
+  "sections": {
+    "profile": "プロフィール",
+    "account": "アカウント",
+    "security": "セキュリティ",
+    "privacy": "プライバシー",
+    "subscription": "サブスクリプション",
+    "appearance": "外観",
+    "messages": "メッセージ",
+    "notifications": "通知",
+    "voice": "ボイス",
+    "games": "ゲーム",
+    "desktop": "デスクトップ",
+    "language": "言語",
+    "streamer": "ストリーマーモード",
+    "developers": "開発者向け"
+  },
+  "index": {
+    "avatar": {
+      "title": "アバター",
+      "words": "アイコン 写真 画像 プロフィール画像 gif アニメーション"
+    },
+    "banner": {
+      "title": "バナー",
+      "words": "ヘッダー カバー 画像 背景"
+    },
+    "name": {
+      "title": "表示名",
+      "words": "名前 ニックネーム あだ名"
+    },
+    "bio": {
+      "title": "自己紹介",
+      "words": "プロフィール 紹介文 bio 説明"
+    },
+    "color": {
+      "title": "アクセントカラー",
+      "words": "色 カラー テーマカラー"
+    },
+    "username": {
+      "title": "ユーザー名",
+      "words": "username id @ アットマーク"
+    },
+    "email": {
+      "title": "メールアドレス",
+      "words": "メール email mail アドレス"
+    },
+    "password": {
+      "title": "パスワード",
+      "words": "password 変更 セッション デバイス ログアウト"
+    },
+    "twoFactor": {
+      "title": "2段階認証",
+      "words": "2fa 二段階認証 認証アプリ コード バックアップコード totp 二要素認証 スマートフォン"
+    },
+    "sessions": {
+      "title": "ログイン中のセッション",
+      "words": "デバイス ログアウト サインアウト ブラウザ スマホ パソコン IP chrome firefox"
+    },
+    "directMessages": {
+      "title": "ダイレクトメッセージを送れる人",
+      "words": "ダイレクトメッセージ dm 個人 知らない人 フレンド サーバー スパム"
+    },
+    "messageRequests": {
+      "title": "メッセージリクエスト",
+      "words": "メッセージリクエスト DM ダイレクトメッセージ 知らない人 スパム"
+    },
+    "friendRequests": {
+      "title": "フレンドリクエストを送れる人",
+      "words": "フレンドリクエスト フレンド追加 知らない人 スパム"
+    },
+    "presenceAudience": {
+      "title": "ステータスを見られる人",
+      "words": "ステータス オンライン オフライン 在席 非表示 フレンド サーバー 隠す プライバシー"
+    },
+    "showGame": {
+      "title": "プレイ中のゲームを表示",
+      "words": "ゲーム プレイ中 アクティビティ 非表示 隠す プライベート"
+    },
+    "showRecent": {
+      "title": "プレイしたゲームを表示",
+      "words": "履歴 最近 プレイ ゲーム アクティビティ プロフィール 非表示 削除"
+    },
+    "download": {
+      "title": "データをダウンロード",
+      "words": "エクスポート コピー バックアップ gdpr json 個人データ"
+    },
+    "delete": {
+      "title": "アカウントを削除",
+      "words": "削除 退会 解約 消去"
+    },
+    "plan": {
+      "title": "現在のプラン",
+      "words": "plus pro 無料 支払い 料金 価格 請求 キャンセル 解約 管理 アップグレード サブスク"
+    },
+    "tier": {
+      "title": "アップグレード中のサーバー",
+      "words": "tier 特典 アップグレード サーバー ブースト"
+    },
+    "theme": {
+      "title": "テーマ",
+      "words": "ダーク ライト ダークモード システム 夜 色"
+    },
+    "ownThemes": {
+      "title": "あなたのテーマ",
+      "words": "テーマ 作成 インストール 共有 ギャラリー 公開 色 グラデーション 背景 画像"
+    },
+    "accent": {
+      "title": "アクセントカラー",
+      "words": "アクセント 色 ボタン フォーカス 紫"
+    },
+    "fontSize": {
+      "title": "文字の大きさ",
+      "words": "文字 テキスト フォント サイズ 大きく 小さく ズーム"
+    },
+    "corners": {
+      "title": "角",
+      "words": "角 丸 直角 半径 枠線"
+    },
+    "density": {
+      "title": "表示密度",
+      "words": "コンパクト ゆったり アバター 間隔"
+    },
+    "callsToFront": {
+      "title": "着信時にKlangを前面に表示",
+      "words": "着信 最小化 トレイ ウィンドウ 前面"
+    },
+    "notifyFrom": {
+      "title": "ダイレクトメッセージの通知元",
+      "words": "フレンド 全員 DM ダイレクトメッセージ 通知"
+    },
+    "messageSound": {
+      "title": "メッセージ受信時のサウンド",
+      "words": "サウンド 音 メッセージ 通知"
+    },
+    "desktopNotifications": {
+      "title": "デスクトップ通知",
+      "words": "通知 システム デスクトップ サウンド ダイレクトメッセージ グループ メンション everyone here ロール 通話 ブラウザ 許可 タブ"
+    },
+    "bell": {
+      "title": "受信箱に届く通知",
+      "words": "受信箱 ベル 通知 メンション 返信 フレンド申請 お知らせ"
+    },
+    "devices": {
+      "title": "マイクと出力",
+      "words": "マイク スピーカー イヤホン ヘッドホン ヘッドセット デバイス 入力 出力"
+    },
+    "micTest": {
+      "title": "マイクテスト",
+      "words": "テスト 自分の声 聞く レベル"
+    },
+    "volume": {
+      "title": "出力音量",
+      "words": "音量 ボリューム 音"
+    },
+    "noiseSuppression": {
+      "title": "ノイズ抑制",
+      "words": "rnnoise ノイズ 雑音 背景 キーボード ファン ノイズキャンセル"
+    },
+    "echoCancellation": {
+      "title": "エコー除去",
+      "words": "エコー スピーカー ハウリング"
+    },
+    "autoGain": {
+      "title": "自動ゲイン調整",
+      "words": "音量 ゲイン agc"
+    },
+    "sounds": {
+      "title": "ボイスの効果音",
+      "words": "通知音 参加 退出 ミュート スピーカーミュート"
+    },
+    "screenSounds": {
+      "title": "画面共有の効果音",
+      "words": "画面共有 配信 ストリーム 通知音"
+    },
+    "ringtones": {
+      "title": "着信音",
+      "words": "通話 電話 着信 発信 呼び出し音 鳴る ringtone"
+    },
+    "ptt": {
+      "title": "プッシュトゥトーク",
+      "words": "キー ショートカット ptt push talk 押して話す マウス ボタン サイドボタン"
+    },
+    "currentGame": {
+      "title": "プレイ中のゲーム",
+      "words": "プレイ中 検出 アクティビティ 起動中 名前 名前を変更"
+    },
+    "ownGames": {
+      "title": "自分のゲーム",
+      "words": "追加 登録 プログラム プロセス 名前を変更 削除 コントローラー"
+    },
+    "startup": {
+      "title": "コンピューターの起動時にKlangを開く",
+      "words": "起動 スタートアップ 自動起動 システム windows トレイ"
+    },
+    "close": {
+      "title": "ウィンドウを閉じる",
+      "words": "トレイ 最小化 終了"
+    },
+    "language": {
+      "title": "表示言語",
+      "words": "言語 日本語 英語 english language"
+    },
+    "showInStats": {
+      "title": "サーバーの統計に表示する",
+      "words": "統計 ランキング サーバー 管理者 名前 匿名 非表示 隠す"
+    },
+    "showMutuals": {
+      "title": "共通のサーバーとフレンドを表示",
+      "words": "共通 サーバー フレンド プロフィール 隠す プライバシー"
+    },
+    "keybinds": {
+      "title": "マイクとスピーカーのショートカット",
+      "words": "ショートカット キー 組み合わせ ミュート マイク スピーカー マウス ボタン"
+    },
+    "streamerMode": {
+      "title": "ストリーマーモード",
+      "words": "配信 ライブ 生放送 twitch youtube 隠す プライバシー"
+    },
+    "streamerAuto": {
+      "title": "ストリーマーモードを自動でオンにする",
+      "words": "自動 obs streamlabs xsplit ソフト"
+    },
+    "streamerHides": {
+      "title": "ストリーマーモードで隠すもの",
+      "words": "メール ユーザー名 招待 リンク 通知 音 個人情報"
+    },
+    "pronouns": {
+      "title": "代名詞",
+      "words": "代名詞 she her he him they them"
+    },
+    "customStatus": {
+      "title": "カスタムステータス",
+      "words": "ステータス メッセージ 離席 気分 絵文字"
+    },
+    "profileTheme": {
+      "title": "プロフィールテーマ",
+      "words": "テーマ 色 グラデーション 2色 背景 カード"
+    },
+    "links": {
+      "title": "リンク",
+      "words": "リンク ウェブサイト url SNS"
+    }
+  },
+  "appearance": {
+    "theme": "テーマ",
+    "themes": {
+      "dark": "ダーク",
+      "light": "ライト",
+      "system": "システムに合わせる"
+    }
+  },
+  "messages": {
+    "density": "表示密度",
+    "densities": {
+      "cozy": "ゆったり",
+      "compact": "コンパクト"
+    },
+    "explanation": "コンパクトでは、アバターなしで1行に収まるため、画面に2倍のメッセージを表示できます。"
+  },
+  "notifications": {
+    "inKlang": {
+      "title": "Klang内",
+      "description": "受信箱の通知に届くものです。ここでオフにした通知は記録もカウントもされません。",
+      "mentions": "メンション",
+      "replies": "あなたのメッセージへの返信",
+      "requests": "フレンド申請",
+      "accepted": "承認されたフレンド申請",
+      "always": "チームからのお知らせと通報の結果は、常に届きます。"
+    },
+    "notices": {
+      "title": "サウンドと通知",
+      "description": "見ていないときにメッセージが届いたら知らせます。「取り込み中」のときは鳴らず、表示もされません。",
+      "sound": "メッセージ受信時のサウンド",
+      "soundDescription": "Klangのサウンドです。アプリを開いていても、別の会話を見ているときは鳴ります。オフにすると、システム通知も無音になります。",
+      "enabled": "デスクトップ通知",
+      "enabledDesktop": "Klangが最小化されている、トレイにある、または別のウィンドウの後ろにあるとき。",
+      "enabledBrowser": "Klangが別のタブにある、または別のウィンドウの後ろにあるとき。",
+      "browser": "ブラウザの通知",
+      "browserEnabled": "このブラウザで有効です。",
+      "browserNotAsked": "未設定です。有効にするとブラウザが許可を求めます。",
+      "enable": "有効にする",
+      "browserBlocked": "ブラウザにブロックされています。解除するには、アドレスの横の鍵アイコンをクリックして通知を許可してください。",
+      "browserUnsupported": "このブラウザはシステム通知に対応していません。",
+      "notifyAbout": "通知する内容",
+      "dm": "ダイレクトメッセージ",
+      "groups": "グループ",
+      "mentions": "サーバーでのメンション",
+      "general": "@everyone、ロール",
+      "requests": "フレンド申請",
+      "calls": "着信",
+      "from": "ダイレクトメッセージの通知元",
+      "anyone": "全員",
+      "friends": "フレンドのみ",
+      "toFront": "着信時にKlangを前面に表示",
+      "toFrontDescription": "ウィンドウが最小化またはトレイにあるときに着信があると、前面に開きます。システムが許可しない場合は、タスクバーやDockで点滅します。"
+    }
+  },
+  "common": {
+    "change": "変更",
+    "changing": "変更中",
+    "claimAccount": "このアカウントを登録",
+    "yourPassword": "パスワード",
+    "verificationCode": "認証コード",
+    "verificationCodeHint": "認証アプリに表示されている6桁の数字。",
+    "wrongPassword": "パスワードが正しくありません。",
+    "tooManyAttempts": "続けて試行した回数が多すぎます。しばらく待ってから、もう一度お試しください。"
+  },
+  "change": {
+    "errors": {
+      "couldNotSave": "保存できませんでした。もう一度お試しください。",
+      "samePassword": "新しいパスワードが現在のものと同じです。",
+      "alreadyYourEmail": "これはすでに使っているメールアドレスです。"
+    }
+  },
+  "profile": {
+    "uploading": "アップロード中",
+    "saving": "保存中",
+    "saved": "保存しました",
+    "unsaved": "保存されていない変更があります。",
+    "preview": "プレビュー",
+    "images": {
+      "formatsWithAnimated": "PNG、JPEG、WebP、アニメーションGIF。アバターは{{avatarSize}}まで、バナーは{{bannerSize}}までで5:2に切り抜かれます（推奨は1500×600）。",
+      "formats": "PNG、JPEG、WebP。アニメーションはPlusまたはProで使えます。アバターは{{avatarSize}}まで、バナーは{{bannerSize}}までで5:2に切り抜かれます（推奨は1500×600）。"
+    },
+    "avatar": {
+      "alt": "自分のアバター",
+      "change": "アバターを変更",
+      "animatedIsPaid": "アニメーションアバターはPlusとProで使えます。"
+    },
+    "banner": {
+      "title": "バナー",
+      "guest": "アカウントを登録すると、カラーの帯の代わりに画像を設定できます。",
+      "add": "バナーを設定",
+      "change": "バナーを変更",
+      "removing": "削除中",
+      "animatedIsPaid": "アニメーションバナーはPlusとProで使えます。"
+    },
+    "name": "表示名",
+    "bio": {
+      "title": "自己紹介"
+    },
+    "color": {
+      "title": "アクセントカラー",
+      "swatch": "カラー{{color}}",
+      "other": "その他の色"
+    },
+    "guest": {
+      "text": "このアカウントはこのブラウザにしか保存されていません。登録すれば、何も失わずにどのデバイスでも使えます。",
+      "claim": "アカウントを登録"
+    },
+    "pronouns": {
+      "title": "代名詞",
+      "placeholder": "she/her"
+    },
+    "customStatus": {
+      "title": "カスタムステータス",
+      "none": "カスタムステータスはありません。",
+      "set": "ステータスを設定",
+      "edit": "編集",
+      "clears": "{{when}}にクリアされます。"
+    },
+    "theme": {
+      "title": "プロフィールテーマ",
+      "top": "上",
+      "bottom": "下",
+      "add": "テーマを追加",
+      "remove": "テーマを削除",
+      "locked": "2色のプロフィールテーマはPlusとProで使えます。",
+      "keeps": "テーマはそのまま残りますが、変更するにはPlusかProが必要です。削除はいつでもできます。",
+      "upgrade": "プランを見る",
+      "isPaid": "2色のプロフィールテーマはPlusとProで使えます。"
+    },
+    "links": {
+      "title": "リンク",
+      "hint": "最大3つまで。https://で始まるリンクです。リンク先はみんなに表示されます。",
+      "url": "リンク{{number}}",
+      "label": "リンク{{number}}のラベル",
+      "labelPlaceholder": "ラベル",
+      "add": "リンクを追加",
+      "remove": "リンク{{number}}を削除",
+      "invalid": "https://で始まる完全なリンクを入力してください。"
+    }
+  },
+  "account": {
+    "guest": {
+      "title": "アカウントが登録されていません",
+      "text": "このアカウントはこのブラウザに保存されていて、メールアドレスもパスワードもありません。登録すると、ユーザー名を選んで、どのデバイスからでもログインできます。何も失いません。"
+    },
+    "username": {
+      "title": "ユーザー名",
+      "changeTitle": "ユーザー名を変更",
+      "explanation": "フレンドリクエストを送るときに使われる名前です。今のユーザー名は、ほかの人が使えるようになります。",
+      "action": "ユーザー名を変更",
+      "hint": "英字、数字、ピリオド、ハイフン、アンダースコアが使えます。大文字は使えません。",
+      "done": "ユーザー名が@{{username}}になりました。",
+      "errors": {
+        "tooShort_other": "ユーザー名は{{count, number}}文字以上にしてください。",
+        "tooLong_other": "ユーザー名は{{count, number}}文字以内にしてください。",
+        "characters": "英字、数字、ピリオド、ハイフン、アンダースコアだけを使ってください。"
+      }
+    },
+    "email": {
+      "title": "メールアドレス",
+      "changeTitle": "メールアドレスを変更",
+      "explanation": "新しいメールアドレスにリンクを送ります。リンクを開くまでは、今のアドレスがそのまま使われます。",
+      "sending": "送信中",
+      "action": "リンクを送信",
+      "new": "新しいメールアドレス",
+      "unverified": "（未確認）",
+      "resend": "リンクを再送信",
+      "resent": "{{email}} に新しいリンクを送信しました。有効期限は1時間です。",
+      "resendFailed": "リンクを送信できませんでした。しばらくしてからもう一度お試しください。",
+      "done": "{{email}}にリンクを送りました。リンクを開くと、メールアドレスが変更されます。"
+    }
+  },
+  "security": {
+    "invalidCode": "このコードは無効です。認証アプリに表示されている最新のコードを入力してください。",
+    "guest": {
+      "title": "アカウントにパスワードがありません",
+      "text": "未登録のアカウントはこのブラウザにしか保存されていません。登録するとパスワードを設定でき、ログインのたびにスマートフォンのコードを求めることもできます。"
+    },
+    "password": {
+      "title": "パスワード",
+      "description": "ほかの人に知られたかもしれない場合は変更してください。",
+      "changeTitle": "パスワードを変更",
+      "explanation": "新しいパスワードは、すべてのデバイスで今すぐ有効になります。",
+      "action": "パスワードを変更",
+      "current": "現在のパスワード",
+      "new": "新しいパスワード",
+      "hint_other": "{{count, number}}文字以上。",
+      "logOutOthers": "ほかのデバイスからログアウト",
+      "logOutOthersHint": "ほかのデバイスでは新しいパスワードでログインし直す必要があります。このデバイスはログインしたままです。",
+      "done": "パスワードを変更しました。",
+      "doneAndLoggedOut": "パスワードを変更しました。ほかのデバイスからはログアウトしました。",
+      "errors": {
+        "short_other": "パスワードは{{count, number}}文字以上にしてください。",
+        "long_other": "パスワードは{{count, number}}文字以内にしてください。"
+      }
+    },
+    "twoFactor": {
+      "title": "2段階認証",
+      "description": "ログイン時に、パスワードに加えてスマートフォンのコードを求めます。パスワードが知られても、それだけではログインできません。",
+      "enabled": "有効",
+      "enable": "有効にする"
+    },
+    "scan": {
+      "title": "認証アプリでこのコードをスキャンしてください",
+      "apps": "Google Authenticator、1Password、Authyなど、お使いのアプリで。スキャンできない場合は、キーを手動で入力してください。",
+      "qr": "認証アプリ用のQRコード",
+      "key": "キー",
+      "copyKey": "キーをコピー",
+      "open": "アプリで開く",
+      "code": "アプリのコード",
+      "codeHint": "今表示されている6桁の数字。",
+      "checking": "確認中",
+      "enable": "2段階認証を有効にする"
+    },
+    "backupCodes": {
+      "title": "バックアップコード",
+      "explanation": "なくさない場所に保存してください。スマートフォンが手元にないとき、各コードで1回ログインできます。",
+      "copy": "コードをコピー",
+      "justEnabled": "有効になりました。バックアップコードはこちらです",
+      "new": "新しいバックアップコード",
+      "oldOnesInvalid": "以前のコードは使えなくなりました。",
+      "saved": "保存しました",
+      "description": "なくした場合や使ってしまった場合は、新しいコードを発行してください。",
+      "regenerate": "新しいコードを発行",
+      "dialogTitle": "新しいバックアップコードを発行",
+      "dialogExplanation": "今のコードは使えなくなります。"
+    },
+    "enable": {
+      "dialogTitle": "2段階認証を有効にする",
+      "dialogExplanation": "本人確認を行います。",
+      "failed": "有効にできませんでした。もう一度お試しください。"
+    },
+    "remove": {
+      "title": "2段階認証を無効にする",
+      "description": "パスワードだけでログインできるようになります。",
+      "dialogTitle": "2段階認証を無効にする",
+      "dialogExplanation": "パスワードだけでログインできるようになり、バックアップコードは使えなくなります。"
+    },
+    "sessions": {
+      "title": "ログイン中のセッション",
+      "description": "今アカウントにログインしている場所です。心当たりのないものがあれば、ログアウトさせてパスワードを変更してください。",
+      "logOutOthers": "ほかをすべてログアウト",
+      "thisDevice": "このデバイス",
+      "browserOn": "{{os}}の{{browser}}",
+      "appOn": "{{os}}のデスクトップアプリ",
+      "app": "デスクトップアプリ",
+      "unknownBrowserOn": "{{os}}のブラウザ",
+      "unknown": "不明なデバイス",
+      "activeToday": "今日アクティブ",
+      "activeAgo": "最終アクティブ：{{when}}",
+      "openedAt": "{{date}}にログイン",
+      "ip": "IP {{ip}}",
+      "close": "このセッションをログアウト",
+      "closeTitle": "{{device}}をログアウト",
+      "closeText": "そのデバイスはすぐにKlangからログアウトされ、もう一度ログインが必要になります。",
+      "logOutTitle": "このデバイスでログアウト",
+      "logOutText": "ここでKlangからログアウトし、ログイン画面に戻ります。",
+      "logOut": "ログアウト",
+      "othersTitle": "ほかのセッションをすべてログアウト",
+      "othersText": "ほかのデバイスはすぐにKlangからログアウトされ、もう一度ログインが必要になります。このデバイスはログインしたままです。",
+      "error": "セッションを読み込めませんでした。もう一度お試しください。"
+    }
+  },
+  "privacy": {
+    "directMessages": {
+      "title": "ダイレクトメッセージを送れる人",
+      "description": "フレンドはいつでもメッセージを送れます。あなたがメッセージを送った相手も同じです。",
+      "options": {
+        "everyone": "全員",
+        "servers": "同じサーバーにいる人",
+        "friends": "フレンドのみ"
+      }
+    },
+    "messageRequests": {
+      "title": "メッセージリクエスト",
+      "description": "フレンドではない人からの最初のメッセージは、通知せずにリクエストで待機します。新しい会話にのみ適用されます。"
+    },
+    "friendRequests": {
+      "title": "フレンドリクエストを送れる人",
+      "description": "すでに届いているリクエストはそのまま残ります。",
+      "options": {
+        "everyone": "全員",
+        "friendsOfFriends": "フレンドのフレンド",
+        "servers": "同じサーバーにいる人",
+        "nobody": "誰も送れない"
+      }
+    },
+    "presenceAudience": {
+      "title": "ステータスを見られる人",
+      "description": "見られない人には、ゲームもカスタムステータスもないオフラインとして表示されます。メッセージの送信、ボイスチャンネルへの参加、「入力中」は、その場所では引き続き表示されます。",
+      "options": {
+        "everyone": "全員",
+        "friends": "フレンドのみ",
+        "servers": "同じサーバーにいる人"
+      }
+    },
+    "showGame": {
+      "title": "プレイ中のゲームを表示",
+      "description": "起動中のゲームが名前の下とプロフィールに表示され、ほかの人から見えます。オフにすると誰にも知らせず、デスクトップアプリもゲームの検出をやめます。"
+    },
+    "showRecent": {
+      "title": "プレイしたゲームを表示",
+      "description": "プロフィールに、最近プレイしたゲームとその日時を表示します。プレイ時間は表示しません。オフにすると、記録も表示もしません。"
+    },
+    "clearHistory": {
+      "button": "ゲーム履歴を削除",
+      "title": "ゲーム履歴を削除しますか？",
+      "text": "プレイしたゲームがすべてプロフィールから消えます。元に戻すことはできません。",
+      "confirm": "履歴を削除",
+      "done": "履歴を削除しました。",
+      "error": "削除できませんでした。もう一度お試しください。"
+    },
+    "download": {
+      "title": "データをダウンロード",
+      "button": "ダウンロード",
+      "preparing": "準備中",
+      "description": "アカウントについて保存しているすべてのデータ（プロフィール、メッセージ、フレンド、サーバー、通知、サブスクリプション）のコピーをJSONファイルで受け取れます。ファイルはリンクとして含まれます。",
+      "done": "ダウンロードしました。ダウンロードフォルダを確認してください。",
+      "limit": "今日はすでに2回データをダウンロードしています。明日もう一度お試しください。",
+      "error": "ダウンロードを準備できませんでした。もう一度お試しください。"
+    },
+    "delete": {
+      "title": "アカウントを削除",
+      "button": "アカウントを削除",
+      "guest": "すぐに削除されます。未登録のアカウントは、元に戻すことができません。",
+      "gracePeriod_other": "{{count, number}}日以内なら取り消せます。それまでにもう一度ログインすれば、アカウントは元に戻ります。"
+    },
+    "legal": "データの取り扱いについては<privacy>プライバシーポリシー</privacy>を、Klangの利用条件については<terms>利用規約</terms>をご覧ください。",
+    "showInStats": {
+      "title": "サーバーの統計に表示する",
+      "description": "サーバーを運営している人は、統計で誰が一番書き込んでいるか、誰が一番ボイスにいるかを見られます。オフにすると、どのサーバーの統計にもあなたの名前は出ません。合計には名前なしで数えられます。"
+    },
+    "showMutuals": {
+      "title": "プロフィールに共通のサーバーとフレンドを表示",
+      "description": "オフにすると、共通のサーバーやフレンドはあなた以外の誰にも表示されません。"
+    }
+  },
+  "deleted": {
+    "deleting": "削除中",
+    "guest": "アカウントが登録されていないため、すぐに削除され、元に戻すことはできません。",
+    "scheduled": "{{date}}に削除されます。それまでにもう一度ログインすれば、元に戻せます。",
+    "consequences": {
+      "messages": "メッセージは会話に残り、「削除されたユーザー」として表示されます。",
+      "files": "ファイル、プロフィール、フレンドは削除されます。",
+      "subscription": "{{plan}}のサブスクリプションと、支払っているサーバーのアップグレードは、期間の終了を待たずに削除と同時にキャンセルされます。",
+      "servers": "サーバーとグループから退出します。自分しかいないサーバーは一緒に削除されます。"
+    },
+    "ownsServers_other": "ほかのメンバーがいるサーバーのオーナーになっています。アカウントを削除する前に、サーバーの所有権をだれかに移譲するか、サーバーを削除してください。",
+    "people_other": "{{count, number}}人",
+    "transfer": "移譲",
+    "transferServer": "{{server}}の所有権を移譲",
+    "confirmUsername": "確認のため、ユーザー名（{{username}}）を入力してください",
+    "error": "アカウントを削除できませんでした。もう一度お試しください。",
+    "done": {
+      "titleScheduled": "アカウントは削除されます",
+      "titleImmediate": "アカウントを削除しました",
+      "textScheduled": "{{date}}に完全に削除されます。すべてのデバイスからログアウトしました。気が変わったら、その日までにログインして元に戻してください。",
+      "textImmediate": "アカウントのデータはすべて削除されました。Klangを使ってくれてありがとうございました。",
+      "gotIt": "OK"
+    },
+    "screen": {
+      "title": "アカウントの削除が予定されています",
+      "withDate": "{{date}}に、すべてのデータとともに完全に削除されます。残したい場合は、今すぐ元に戻せば、すべてそのまま使えます。",
+      "withoutDate": "削除を申請したため、期間が終わると完全に削除されます。残したい場合は、今すぐ元に戻せば、すべてそのまま使えます。",
+      "error": "元に戻せませんでした。もう一度お試しください。",
+      "recover": "アカウントを元に戻す",
+      "recovering": "元に戻しています"
+    }
+  },
+  "voice": {
+    "keys": {
+      "noKey": "キーなし",
+      "space": "Space",
+      "backquote": "半角/全角",
+      "capsLock": "Caps Lock",
+      "shiftLeft": "左Shift",
+      "shiftRight": "右Shift",
+      "controlLeft": "左Ctrl",
+      "controlRight": "右Ctrl",
+      "alt": "Alt",
+      "altGr": "AltGr",
+      "middleButton": "マウスの中ボタン",
+      "mouseButton": "マウスのボタン {{number}}",
+      "ctrl": "Ctrl",
+      "shift": "Shift",
+      "windows": "Win"
+    },
+    "permission": {
+      "text": "デバイスを名前で表示するには、ブラウザにマイクの使用を許可する必要があります。",
+      "button": "許可する"
+    },
+    "devices": {
+      "microphone": "マイク",
+      "default": "デフォルト",
+      "output": "出力",
+      "defaultOutput": "デフォルト",
+      "speaker": "スピーカー"
+    },
+    "handsFree": "このマイクはBluetoothヘッドセットのものです。使うとWindowsがハンズフリーモードに切り替えるため、聞こえる音が電話並みの音質になり、画面全体の音声も共有できなくなります。ほかのマイク（ノートパソコンやWebカメラのもの）があれば、ここで選んで、ヘッドセットは聞くためだけに使ってください。",
+    "micTest": {
+      "test": "マイクをテスト",
+      "stop": "停止",
+      "hearMyself": "自分の声を聞く",
+      "hearingYourself": "自分の声を再生中",
+      "couldNotOpen": "マイクを開けませんでした。",
+      "hearingYourselfHint": "ヘッドホンを使ってください。スピーカーではハウリングします。聞こえている音が、ほかの人に聞こえる音です。",
+      "explanation": "話しながらメーターを見てください。設定を比べるには、テスト中にオン・オフを切り替えてください。"
+    },
+    "volume": {
+      "title": "出力音量",
+      "value": "{{value}}%"
+    },
+    "noiseSuppression": {
+      "title": "ノイズ抑制",
+      "rnnoise": "コンピューター上のAI（RNNoise）によるノイズ抑制。キーボードやファンなど、声以外の音をほとんど取り除きます。"
+    },
+    "echoCancellation": {
+      "title": "エコー除去",
+      "description": "スピーカーを使う場合は必要です。ヘッドホンならオフにしたほうが自然に聞こえます。"
+    },
+    "autoGain": {
+      "title": "自動ゲイン調整",
+      "description": "声の音量を自動で上げ下げします。性能のよいマイクなら、オフのほうがきれいに聞こえることが多いです。"
+    },
+    "sounds": {
+      "title": "ボイスの効果音",
+      "description": "チャンネルへの参加・退出時、ほかの人の参加・退出時、ミュート・スピーカーミュート時、プッシュトゥトークのキーを押したときと離したときに鳴ります。"
+    },
+    "screenSounds": {
+      "title": "画面共有の効果音",
+      "description": "自分や、同じチャンネル・通話のほかの人が画面共有を開始・終了したときに鳴ります。"
+    },
+    "ringtones": {
+      "title": "着信音",
+      "description": "電話がかかってきたときの着信音と、相手が出るのを待つ間の呼び出し音です。「取り込み中」のときは、着信は表示されますが音は鳴りません。"
+    },
+    "ptt": {
+      "title": "プッシュトゥトーク",
+      "descriptionGlobal": "キーを押している間だけマイクがオンになります。Klangが背面にあるときや最小化しているときも使えます。",
+      "descriptionBrowser": "キーを押している間だけマイクがオンになります。ブラウザではウィンドウが前面にあるときに使えます。デスクトップアプリでは常に使えます。",
+      "key": "プッシュトゥトークのキー",
+      "pressKey": "キーかマウスのボタンを押してください…"
+    },
+    "keybinds": {
+      "title": "ショートカット",
+      "descriptionGlobal": "キーの組み合わせかマウスのボタン。Klangが背面にあるときや最小化しているときも使えます。",
+      "descriptionBrowser": "キーの組み合わせかマウスのボタン。ブラウザではタブが前面にあるときに使えます。デスクトップアプリでは常に使えます。",
+      "mute": "ミュートの切り替え",
+      "deafen": "スピーカーミュートの切り替え",
+      "noKeybind": "未設定",
+      "pressCombination": "キーかボタンを押してください…",
+      "removeMute": "ミュートのショートカットを削除",
+      "removeDeafen": "スピーカーミュートのショートカットを削除",
+      "clashesWithMute": "ミュートのショートカットと重なっています。別のものを選んでください。",
+      "clashesWithDeafen": "スピーカーミュートのショートカットと重なっています。別のものを選んでください。",
+      "clashesWithPushToTalk": "プッシュトゥトークのキーと重なっています。別のものを選んでください。",
+      "clashesWithSwitcher": "クイックスイッチャーのショートカットです。別のものを選んでください。",
+      "clashesWithInbox": "受信箱のショートカットです。別のものを選んでください。"
+    }
+  },
+  "streamer": {
+    "explanation": "配信中に見せたくないものを隠します。この端末だけの設定で、ほかの端末では別に設定します。",
+    "enable": {
+      "title": "ストリーマーモード",
+      "description": "配信を始める前に自分でオンにします。",
+      "byProgram": "{{program}} が起動中のため、自動でオンになっています。"
+    },
+    "auto": {
+      "title": "自動でオンにする",
+      "description": "OBS Studio、Streamlabs、XSplit、Twitch Studio などの配信ソフトを開くとオンになり、閉じるとオフになります。",
+      "browser": "OBS などの配信ソフトを開いたときに自動でオンにするのは、デスクトップアプリだけの機能です。"
+    },
+    "whatItHides": "オンのあいだ",
+    "data": {
+      "title": "個人情報を隠す",
+      "description": "メールアドレスと、プロフィールのユーザー名。"
+    },
+    "invites": {
+      "title": "招待リンクを隠す",
+      "description": "コピーはできます。"
+    },
+    "notices": {
+      "title": "通知の内容を隠す",
+      "description": "システムの通知には、誰からかだけが表示されます。"
+    },
+    "sounds": {
+      "title": "通知音を消す",
+      "description": "システム通知の音と、着信音。"
+    }
+  }
+}

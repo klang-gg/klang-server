@@ -1,0 +1,187 @@
+{
+  "tag": "BOT",
+  "developers": {
+    "title": "Developers (beta)",
+    "description": "The accounts in the bots beta. Only they see Developers in Settings, create applications and install bots. Removing someone suspends their applications at once.",
+    "addTitle": "Add an account",
+    "who": "Username or ID",
+    "whoPlaceholder": "@username",
+    "note": "Note",
+    "noteHelp": "Only the staff sees it.",
+    "notePlaceholder": "Why they’re in: the bot they’re building, who they are…",
+    "add": "Add to the beta",
+    "adding": "Adding…",
+    "added": "{{name}} is in the beta. They’ll see Developers in Settings.",
+    "notFound": "There’s no account with that username or ID.",
+    "list": "Accounts in the beta",
+    "empty": "No one is in the beta yet.",
+    "applications_one": "{{count, number}} application",
+    "applications_other": "{{count, number}} applications",
+    "termsAccepted": "Terms accepted",
+    "termsPending": "Terms not accepted yet",
+    "noNote": "No note",
+    "addedBy": "Added on {{date}} by {{name}}",
+    "addedOn": "Added on {{date}}",
+    "remove": "Remove",
+    "removeTitle": "Remove {{name}} from the beta",
+    "removeText_one": "Their application is suspended at once: its token stops working and the bot stays in its servers, silent. Adding them back reactivates it.",
+    "removeText_other": "Their {{count, number}} applications are suspended at once: their tokens stop working and the bots stay in their servers, silent. Adding them back reactivates them.",
+    "removeTextNone": "They stop seeing Developers in Settings. They have no applications.",
+    "removeAction": "Remove from the beta"
+  },
+  "requests": {
+    "tabsLabel": "Bots beta",
+    "tabList": "Accounts",
+    "tab": "Requests",
+    "intro": "What people ask for from Developers in the app. Approving adds the account to the beta, with what they want to build as the note. Rejecting lets them ask again after 30 days. Either way, they hear about it in their inbox.",
+    "list": "Pending requests",
+    "empty": "No pending requests.",
+    "sentOn": "Sent on {{date}}",
+    "approve": "Approve",
+    "approving": "Approving…",
+    "approved": "{{name}} is in the beta. We’ve told them in their inbox.",
+    "reject": "Reject",
+    "rejectTitle": "Reject {{name}}’s request",
+    "rejectText": "They can ask again in 30 days. They get a notice in their inbox.",
+    "reason": "Reason (optional)",
+    "reasonHelp": "The person reads it exactly as written.",
+    "reasonPlaceholder": "Tell us a bit more about what the bot will do…",
+    "rejectAction": "Reject",
+    "rejected": "{{name}}’s request was rejected. We’ve told them in their inbox."
+  },
+  "application": {
+    "subtitle": "Its bot is @{{username}}",
+    "states": {
+      "active": "Active",
+      "suspended": "Suspended",
+      "betaRemoved": "Suspended: owner out of the beta",
+      "ownerBlocked": "Suspended: owner’s account stopped",
+      "deleted": "Deleted"
+    },
+    "suspend": "Suspend",
+    "owner": "Owner",
+    "botAccount": "Bot account",
+    "installs": "Servers",
+    "installsOf": "{{n}} of {{limit}}",
+    "created": "Created",
+    "tokenUsed": "Token last used",
+    "tokenCreated": "Token created",
+    "never": "Never",
+    "noToken": "No token",
+    "intents": "Privileged intents",
+    "intentNames": {
+      "guildMembers": "Server members",
+      "messageContent": "Message content"
+    },
+    "noIntents": "None",
+    "compatId": "Application ID",
+    "internalId": "Internal ID",
+    "ownerOutOfBeta": "Its owner isn’t in the beta any more.",
+    "deleted": "Its owner deleted it on {{date}}. The bot left every server.",
+    "betaRemoved": "Suspended since {{date}}: its owner left the beta. Adding them back reactivates it.",
+    "ownerBlocked": "Suspended since {{date}}: its owner’s account is banned, suspended or being deleted. It works again when that ends.",
+    "suspendedSince": "Suspended since {{date}}",
+    "noReason": "No reason recorded",
+    "suspendedEffect": "Its token doesn’t work and the bot stays in its servers, silent. Its owner got the notice.",
+    "openDecision": "View the decision",
+    "reactivate": "Reactivate",
+    "reactivateTitle": "Reactivate {{name}}",
+    "reactivateText": "The decision is lifted and its owner is told. The same token works again.",
+    "reactivatePlaceholder": "Why: the appeal was right, it was a mistake…",
+    "liftedFromPage": "Lifted from the application’s page",
+    "servers": "Where it is",
+    "noServers": "It isn’t in any server.",
+    "installedBy": "Installed on {{date}} by {{name}}",
+    "installedOn": "Installed on {{date}}"
+  },
+  "account": {
+    "inBeta": "Bots beta",
+    "openApplication": "Open the application",
+    "botNotice": "This account is an application’s bot",
+    "ownedBy": "Owned by",
+    "rowDetail": "In {{servers}} servers · created on {{date}}",
+    "tab": "Applications",
+    "empty": "This account has no applications."
+  },
+  "report": {
+    "openApplication": "Open its application",
+    "suspend": "Suspend the application",
+    "application": "The application: {{name}}",
+    "noDescription": "No description."
+  },
+  "audit": {
+    "actions": {
+      "bot_developer_add": "Added to the bots beta",
+      "bot_developer_remove": "Removed from the bots beta",
+      "application_view": "Viewed an application",
+      "application_suspend": "Suspended an application",
+      "application_unsuspend": "Reactivated an application",
+      "bot_beta_request_approve": "Approved a bots beta request",
+      "bot_beta_request_reject": "Rejected a bots beta request",
+      "application_verification_approve": "Verified an application",
+      "application_verification_reject": "Rejected an application’s verification"
+    }
+  },
+  "verification": {
+    "tab": "Verifications",
+    "intro": "Bots that ask to go beyond 100 servers, from their app’s Verification tab. Check that both pages open and cover the bot, and that each privileged intent is needed. Verifying lets it into up to 2,500 servers and gives its Bot tag a check; rejecting lets the owner fix it and ask again. Either way, they hear about it in their inbox.",
+    "list": "Pending verifications",
+    "empty": "No pending verifications.",
+    "title": "Verification",
+    "states": {
+      "pending": "Pending",
+      "verified": "Verified",
+      "rejected": "Rejected",
+      "none": "Not asked"
+    },
+    "askedOn": "Asked on {{date}}",
+    "verifiedOn": "Verified on {{date}}",
+    "rejectedBy": "{{reason}} · {{date}} · {{name}}",
+    "servers": "In {{n}} of {{limit}} servers",
+    "privacy": "Privacy policy",
+    "terms": "Terms of service",
+    "why": "What it uses {{intent}} for",
+    "noIntents": "It doesn’t ask to keep any privileged intent.",
+    "approve": "Verify",
+    "approving": "Verifying…",
+    "approved": "{{name}} is verified. We’ve told its owner in their inbox.",
+    "reject": "Reject",
+    "rejectTitle": "Reject {{name}}’s verification",
+    "rejectText": "The owner reads the reason and your note, and can ask again once it’s fixed. The bot stays in its servers.",
+    "rejected": "{{name}}’s verification was rejected. We’ve told its owner in their inbox.",
+    "reason": "Reason",
+    "note": "Note for the owner (optional)",
+    "notePlaceholder": "The privacy page answers 404…",
+    "noteHelp": "The owner reads it exactly as written.",
+    "adminsOnly": "Only admins verify bots.",
+    "verifiedTag": "Verified",
+    "intentsOnly": "Intents review",
+    "intentsOnlyText": "Already verified. It asks for the review of the intents marked as new.",
+    "newIntent": "New",
+    "approveIntents": "Approve intents",
+    "approvedIntents": "{{name}}’s intents are reviewed. We’ve told its owner in their inbox.",
+    "rejectedIntents": "{{name}}’s intents review was rejected. We’ve told its owner in their inbox.",
+    "reasons": {
+      "privacy_policy": {
+        "name": "Privacy policy",
+        "owner": "Missing, doesn’t open or doesn’t cover the bot."
+      },
+      "terms_of_service": {
+        "name": "Terms of service",
+        "owner": "Missing, don’t open or don’t cover the bot."
+      },
+      "intents_not_justified": {
+        "name": "Intents not justified",
+        "owner": "The reasons don’t explain why it needs its privileged intents."
+      },
+      "unclear_purpose": {
+        "name": "Unclear purpose",
+        "owner": "The description and the request don’t say what the bot does."
+      },
+      "rules": {
+        "name": "Against the rules",
+        "owner": "The bot or its use breaks the rules (suspend it apart if needed)."
+      }
+    }
+  }
+}

@@ -1,0 +1,304 @@
+{
+  "loading": "Chargement des statistiques",
+  "column": {
+    "title": "Statistiques",
+    "shared": "Partagés",
+    "yours": "Les vôtres",
+    "createShared": "Créer un tableau de bord partagé",
+    "createPersonal": "Créer votre propre tableau de bord",
+    "noShared": "Aucun tableau de bord partagé pour l’instant.",
+    "noPersonal": "Faites-en un à votre goût : vous serez seul à le voir."
+  },
+  "header": {
+    "shared": "Partagé",
+    "onlyYou": "Vous seul",
+    "compare": "Comparer à avant",
+    "updated": "Mis à jour {{when}}",
+    "refresh": "Actualiser",
+    "edit": "Modifier",
+    "add": "Ajouter un widget",
+    "save": "Enregistrer",
+    "saved": "Tableau de bord enregistré",
+    "saveFailed": "Impossible d’enregistrer le tableau de bord. Réessayez.",
+    "backfilling": "Calcul de l’activité passée…",
+    "backfillingText": "Nous comptons l’activité des 90 derniers jours. Les chiffres se complètent d’eux-mêmes dès que c’est terminé."
+  },
+  "range": {
+    "label": "Période",
+    "7d": "7 derniers jours",
+    "30d": "30 derniers jours",
+    "90d": "90 derniers jours",
+    "365d": "Dernière année",
+    "tooShort": {
+      "7d": "7 jours",
+      "30d": "30 jours",
+      "90d": "90 jours",
+      "365d": "1 an"
+    },
+    "custom": "Personnalisée",
+    "fromTo": "Du {{from}} au {{until}}",
+    "from": "Du",
+    "until": "Au",
+    "inUtc": "Les jours sont en UTC ; la carte de chaleur, dans votre fuseau horaire.",
+    "apply": "Afficher cette période"
+  },
+  "number": {
+    "vsPrevious": "par rapport à la période précédente",
+    "before": "Avant : {{value}}",
+    "same": "Comme sur la période précédente"
+  },
+  "tooltip": {
+    "previous": "Avant : {{value}}",
+    "dayAndHour": "{{day}}, {{time}}"
+  },
+  "legend": {
+    "others": "Autres",
+    "total": "Au total",
+    "deleted": "Compte supprimé",
+    "deletedChannel": "Salon supprimé"
+  },
+  "invites": {
+    "fromWhom": "De {{name}}, vers #{{channel}}",
+    "channelOnly": "Vers #{{channel}}",
+    "custom": "Lien d’invitation personnalisé du serveur",
+    "uses_one": "{{uses}} utilisation",
+    "uses_many": "{{uses}} d’utilisations",
+    "uses_other": "{{uses}} utilisations",
+    "usesOf": "{{uses}} sur {{max}}"
+  },
+  "widget": {
+    "options": "Options de « {{title}} »",
+    "ownPeriod": "Du {{from}} au {{until}}",
+    "edit": "Modifier le widget",
+    "duplicate": "Dupliquer",
+    "export": "Télécharger en CSV",
+    "remove": "Retirer du tableau de bord"
+  },
+  "grid": {
+    "announcePosition": "Colonne {{column}}, ligne {{row}}",
+    "announceSize": "{{width}} colonnes sur {{height}} lignes",
+    "canceled": "Remis à sa place"
+  },
+  "empty": {
+    "noData": "Rien à compter sur cette période.",
+    "newServer": "Les statistiques comptent à partir de leur activation : d’ici peu, avec un peu de discussion, des chiffres apparaîtront ici.",
+    "emptyDashboard": "Ce tableau de bord est vide",
+    "emptyDashboardText": "Ajoutez un widget depuis le catalogue : messages, membres, vocal, invitations et plus encore.",
+    "emptyDashboardNoPermission": "Les personnes qui gèrent le serveur peuvent y ajouter des widgets.",
+    "noDashboards": "Aucun tableau de bord",
+    "noDashboardsText": "Créez le vôtre depuis la colonne de gauche."
+  },
+  "error": {
+    "text": "Impossible de charger les statistiques.",
+    "retry": "Réessayer"
+  },
+  "noPermission": {
+    "title": "Vous ne pouvez pas voir les statistiques de ce serveur",
+    "text": "Il faut la permission « Voir les statistiques ». Demandez-la à quelqu’un qui gère le serveur.",
+    "back": "Revenir au serveur"
+  },
+  "editor": {
+    "addTitle": "Ajouter un widget",
+    "editTitle": "Modifier le widget",
+    "catalog": "Métriques",
+    "chart": "Graphique",
+    "groupBy": "Regrouper par",
+    "stackBy": "Empiler par",
+    "period": "Période",
+    "dashboardPeriod": "Celle du tableau de bord",
+    "rows": "Lignes",
+    "filters": "Filtres",
+    "channels": "Seulement ces salons",
+    "role": "Seulement le rôle",
+    "anyRole": "N’importe quel rôle",
+    "people": "Seulement ces personnes",
+    "searchPerson": "Chercher quelqu’un",
+    "removePerson": "Retirer {{name}} du filtre",
+    "title": "Titre",
+    "preview": "Aperçu",
+    "invalid": "Cette combinaison ne peut pas être affichée. Essayez un autre graphique.",
+    "cancel": "Annuler",
+    "add": "Ajouter au tableau de bord",
+    "save": "Enregistrer le widget",
+    "help": "Faites glisser un widget par son en-tête pour le déplacer, et par son coin pour le redimensionner. Au clavier : les flèches le déplacent, et Maj avec les flèches le redimensionne. Échap le remet à sa place."
+  },
+  "create": {
+    "title": "Créer un tableau de bord",
+    "name": "Nom",
+    "whoCanSee": "Qui le voit",
+    "shared": "Partagé",
+    "sharedText": "Visible par tous ceux qui peuvent voir les statistiques du serveur.",
+    "personal": "Vous seul",
+    "personalText": "Personne d’autre ne le voit, pas même qui s’occupe du serveur.",
+    "template": "Commencer avec",
+    "button": "Créer le tableau de bord",
+    "error": "Impossible de créer le tableau de bord. Réessayez."
+  },
+  "templates": {
+    "overview": {
+      "name": "Vue d’ensemble",
+      "text": "L’essentiel en un coup d’œil."
+    },
+    "growth": {
+      "name": "Croissance",
+      "text": "Arrivées, départs et invitations."
+    },
+    "conversation": {
+      "name": "Conversation",
+      "text": "Messages, salons et qui écrit."
+    },
+    "voice": {
+      "name": "Vocal",
+      "text": "Minutes, pics et qui parle."
+    },
+    "activity": {
+      "name": "Activité",
+      "text": "Membres actifs, en ligne et jeux."
+    },
+    "blank": {
+      "name": "Vierge",
+      "text": "Rien du tout : c’est vous qui le montez."
+    }
+  },
+  "rename": {
+    "title": "Renommer le tableau de bord",
+    "button": "Enregistrer le nom",
+    "error": "Impossible de renommer le tableau de bord. Réessayez."
+  },
+  "delete": {
+    "title": "Supprimer « {{name}} » ?",
+    "text": "Le tableau de bord disparaît. Pas les données : elles restent dans les statistiques du serveur.",
+    "sharedText": "Il disparaît pour tous ceux qui le voient. Pas les données : elles restent dans les statistiques du serveur.",
+    "button": "Supprimer le tableau de bord",
+    "error": "Impossible de supprimer le tableau de bord. Réessayez."
+  },
+  "menu": {
+    "options": "Options de « {{name}} »",
+    "rename": "Renommer",
+    "duplicate": "Dupliquer dans les vôtres",
+    "duplicated": "Tableau de bord dupliqué dans les vôtres",
+    "copyOf": "{{name}} (copie)",
+    "upload": "Monter",
+    "moveDown": "Descendre",
+    "delete": "Supprimer le tableau de bord"
+  },
+  "groups": {
+    "messages": "Messages",
+    "members": "Membres",
+    "voice": "Vocal",
+    "invites": "Invitations",
+    "activity": "Activité",
+    "games": "Jeux"
+  },
+  "types": {
+    "number": "Nombre",
+    "line": "Courbe",
+    "area": "Aire",
+    "bar": "Barres",
+    "stacked_bar": "Empilées",
+    "donut": "Anneau",
+    "ranking": "Classement",
+    "heatmap": "Carte de chaleur",
+    "list": "Liste"
+  },
+  "groupings": {
+    "none": "Sans regroupement",
+    "hour": "Heure",
+    "day": "Jour",
+    "week": "Semaine",
+    "month": "Mois",
+    "channel": "Salon",
+    "member": "Personne",
+    "game": "Jeu",
+    "weekday_hour": "Jour et heure"
+  },
+  "title": {
+    "none": "{{metric}}",
+    "hour": "{{metric}} par heure",
+    "day": "{{metric}} par jour",
+    "week": "{{metric}} par semaine",
+    "month": "{{metric}} par mois",
+    "channel": "{{metric}} par salon",
+    "member": "{{metric}} par personne",
+    "game": "{{metric}} par jeu",
+    "weekday_hour": "{{metric}} par jour et heure"
+  },
+  "metrics": {
+    "messages": {
+      "name": "Messages",
+      "description": "Les messages envoyés, sans les notifications de la conversation."
+    },
+    "attachments": {
+      "name": "Messages avec pièces jointes",
+      "description": "Les messages qui contiennent une image, une vidéo ou un fichier."
+    },
+    "reactions": {
+      "name": "Réactions",
+      "description": "Les réactions ajoutées aux messages."
+    },
+    "active_writers": {
+      "name": "Personnes qui écrivent",
+      "description": "Combien de personnes différentes ont écrit quelque chose."
+    },
+    "voice_minutes": {
+      "name": "Temps en vocal",
+      "description": "Le temps passé dans les salons vocaux, tout le monde confondu."
+    },
+    "voice_users": {
+      "name": "Personnes en vocal",
+      "description": "Combien de personnes différentes sont venues en vocal."
+    },
+    "voice_peak": {
+      "name": "Pic en vocal",
+      "description": "Le plus grand nombre de personnes en même temps dans les salons vocaux."
+    },
+    "member_joins": {
+      "name": "Arrivées",
+      "description": "Qui a rejoint le serveur : avec une invitation, depuis Découvrir ou en le créant."
+    },
+    "member_leaves": {
+      "name": "Départs",
+      "description": "Qui est parti de lui-même."
+    },
+    "member_kicks": {
+      "name": "Expulsions",
+      "description": "Les expulsions et, par personne, qui les a faites."
+    },
+    "member_bans": {
+      "name": "Bannissements",
+      "description": "Les bannissements et, par personne, qui les a faits."
+    },
+    "member_net": {
+      "name": "Croissance nette",
+      "description": "Les arrivées moins les départs, expulsions et bannissements."
+    },
+    "member_total": {
+      "name": "Membres",
+      "description": "Le nombre de membres à la fin de chaque jour."
+    },
+    "recent_joins": {
+      "name": "Dernières arrivées",
+      "description": "Qui est arrivé le plus récemment, et quand."
+    },
+    "invite_uses": {
+      "name": "Arrivées par invitation",
+      "description": "Qui est arrivé avec une invitation et, par personne, qui invite le plus."
+    },
+    "top_invites": {
+      "name": "Invitations les plus utilisées",
+      "description": "Les invitations encore valides, de la plus utilisée à la moins utilisée."
+    },
+    "active_members": {
+      "name": "Membres actifs",
+      "description": "Combien de personnes ont écrit ou sont passées en vocal. Par jour, les actifs quotidiens ; par semaine, les hebdomadaires."
+    },
+    "online_peak": {
+      "name": "Pic en ligne",
+      "description": "Le plus grand nombre de personnes en ligne en même temps. Mesuré depuis que quelqu’un a ouvert les statistiques pour la première fois."
+    },
+    "game_hours": {
+      "name": "Heures de jeu",
+      "description": "À quoi jouent les gens du serveur, en heures cumulées. Seulement pour ceux qui affichent à quoi ils jouent."
+    }
+  }
+}

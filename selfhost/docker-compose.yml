@@ -1,0 +1,378 @@
+# Klang, self-hosted: everything on one machine with Docker Compose.
+#
+#   cp .env.example .env && sh init-env.sh    # fill the secrets (or edit .env by hand)
+#   docker compose pull && docker compose up -d # this release's images (or up -d --build)
+#   docker compose exec api node dist/cli/create-admin.js <username or email>
+#
+# Only Caddy (80 and 443) and LiveKit's media ports are published. Caddy serves four
+# hostnames, all pointing at this machine (.env):
+#
+#   KLANG_DOMAIN         the app: the web, /api, /gateway and /bot-gateway
+#   KLANG_ADMIN_DOMAIN   the staff panel, on its own origin
+#   KLANG_FILES_DOMAIN   attachments, avatars and emojis: never the app's origin, so a file
+#                        someone uploads can't run as the app
+#   KLANG_VOICE_DOMAIN   LiveKit's signalling (voice, video and screen sharing)
+#
+# Your own changes to this file go in compose.override.yml, next to it: Compose reads it by
+# itself, git ignores it, and an update never touches it. The guide has examples.
+#
+# The guide: https://docs.klang.gg/self-hosting/
+
+# Not `klang`: that is the development compose's (infra/), and the volumes would be shared.
+name: klang-server
+
+# What the API, the gateways and the migrations read: one environment for all of them, so the
+# gateway tells the web the same limits the API applies.
+x-klang-env: &klang-env
+  NODE_ENV: production
+  KLANG_EDITION: self
+  LOG_LEVEL: ${LOG_LEVEL:-info}
+  DATABASE_URL: postgres://klang:${POSTGRES_PASSWORD}@postgres:5432/klang
+  # Valkey asks for its password even inside this network (init-env.sh makes it hex: safe in a URL).
+  VALKEY_URL: redis://:${VALKEY_PASSWORD?VALKEY_PASSWORD is missing from .env (see .env.example)}@valkey:6379
+  # The proxies in front of the API and the gateways: Caddy alone, 1. Behind your own reverse
+  # proxy too, 2 (and CADDY_TRUSTED_PROXIES): the guide's "Behind your own reverse proxy".
+  TRUST_PROXY_HOPS: ${TRUST_PROXY_HOPS:-1}
+  # Each address below gets ":<HTTPS_PORT>" whenever HTTPS_PORT is set, even to 443 (Compose
+  # can't compare values): leave it unset for 443.
+  WEB_ORIGIN: https://${KLANG_DOMAIN}${HTTPS_PORT:+:${HTTPS_PORT}}
+  ADMIN_ORIGIN: https://${KLANG_ADMIN_DOMAIN}${HTTPS_PORT:+:${HTTPS_PORT}}
+  # Klang Cloud's landing page doesn't exist here: the app's origin, so nothing else is allowed.
+  LANDING_ORIGIN: https://${KLANG_DOMAIN}${HTTPS_PORT:+:${HTTPS_PORT}}
+  BETTER_AUTH_URL: https://${KLANG_DOMAIN}${HTTPS_PORT:+:${HTTPS_PORT}}
+  BETTER_AUTH_SECRET: ${BETTER_AUTH_SECRET}
+  GATEWAY_PUBLIC_URL: wss://${KLANG_DOMAIN}${HTTPS_PORT:+:${HTTPS_PORT}}/gateway
+  BOT_GATEWAY_PUBLIC_URL: wss://${KLANG_DOMAIN}${HTTPS_PORT:+:${HTTPS_PORT}}/bot-gateway
+  LIVEKIT_URL: wss://${KLANG_VOICE_DOMAIN}${HTTPS_PORT:+:${HTTPS_PORT}}
+  LIVEKIT_API_KEY: ${LIVEKIT_API_KEY}
+  LIVEKIT_API_SECRET: ${LIVEKIT_API_SECRET}
+  # The S3 store, through Caddy on the files name: the browser uploads there with a signed URL,
+  # and the API reaches the same name inside this network (Caddy's aliases, below).
+  R2_ENDPOINT: https://${KLANG_FILES_DOMAIN}${HTTPS_PORT:+:${HTTPS_PORT}}
+  R2_ACCOUNT_ID: self
+  R2_ACCESS_KEY_ID: ${S3_API_ACCESS_KEY}
+  R2_SECRET_ACCESS_KEY: ${S3_API_SECRET_KEY}
+  R2_BUCKET: klang-attachments
+  # Private, never public (s3-init.sh): what the staff keeps of restricted decisions.
+  R2_EVIDENCE_BUCKET: klang-private-evidence
+  R2_PUBLIC_BASE_URL: https://${KLANG_FILES_DOMAIN}${HTTPS_PORT:+:${HTTPS_PORT}}/klang-attachments
+  WEBHOOK_TOKEN_KEY: ${WEBHOOK_TOKEN_KEY}
+  APP_SIGNING_KEY_KEY: ${APP_SIGNING_KEY_KEY}
+  # The image proxy, served by the API: other sites never see who's looking at their images.
+  IMAGE_PROXY_URL: https://${KLANG_DOMAIN}${HTTPS_PORT:+:${HTTPS_PORT}}/api/image-proxy
+  IMAGE_PROXY_KEY: ${IMAGE_PROXY_KEY}
+  # Email (optional): SMTP, or Resend. Without either, nobody verifies an email or resets a
+  # password, and the web doesn't offer it.
+  SMTP_URL: ${SMTP_URL:-}
+  RESEND_API_KEY: ${RESEND_API_KEY:-}
+  EMAIL_FROM: ${EMAIL_FROM:-}
+  CONTACT_EMAIL: ${CONTACT_EMAIL:-}
+  TERMS_URL: ${TERMS_URL:-}
+  PRIVACY_URL: ${PRIVACY_URL:-}
+  # What's optional, all off by default (bots too: unset, a self install has them off).
+  BETA_CLOSED: ${BETA_CLOSED:-false}
+  DISCOVERY_ENABLED: ${DISCOVERY_ENABLED:-}
+  BOTS_ENABLED: ${BOTS_ENABLED:-}
+  BOTS_BETA: ${BOTS_BETA:-}
+  KLIPY_API_KEY: ${KLIPY_API_KEY:-}
+  IGDB_CLIENT_ID: ${IGDB_CLIENT_ID:-}
+  IGDB_CLIENT_SECRET: ${IGDB_CLIENT_SECRET:-}
+  GAMES_CATALOG_URL: ${GAMES_CATALOG_URL:-}
+  # The limits that cost bandwidth and disk. Unset: 500 MB per file, 100 GB per person, and
+  # the best quality for screens, cameras and microphones (packages/shared/src/env.ts).
+  LIMIT_UPLOAD_MB: ${LIMIT_UPLOAD_MB:-}
+  LIMIT_STORAGE_GB: ${LIMIT_STORAGE_GB:-}
+  LIMIT_SCREEN_SHARE: ${LIMIT_SCREEN_SHARE:-}
+  LIMIT_CAMERA: ${LIMIT_CAMERA:-}
+  LIMIT_VOICE_KBPS: ${LIMIT_VOICE_KBPS:-}
+  LIMIT_STREAMS_PER_CHANNEL: ${LIMIT_STREAMS_PER_CHANNEL:-}
+  # Against abuse. Unset: 10 guest accounts per IP and hour, and 60 new gateway connections per IP
+  # every 5 minutes (a self install's default: Klang Cloud's is 10).
+  ANONYMOUS_SIGNUPS_PER_HOUR: ${ANONYMOUS_SIGNUPS_PER_HOUR:-10}
+  GATEWAY_CONNECTIONS_PER_5_MIN: ${GATEWAY_CONNECTIONS_PER_5_MIN:-}
+  SIGNUP_SHARED_IP_MIN_DEVICES: ${SIGNUP_SHARED_IP_MIN_DEVICES:-3}
+  SIGNUP_SHARED_IP_WINDOW_DAYS: ${SIGNUP_SHARED_IP_WINDOW_DAYS:-30}
+
+# The hosts the web and the panel are built for, swapped in when their containers start
+# (packages/shared/src/self-runtime.ts).
+x-static-env: &static-env
+  KLANG_APP_HOST: ${KLANG_DOMAIN}${HTTPS_PORT:+:${HTTPS_PORT}}
+  KLANG_FILES_HOST: ${KLANG_FILES_DOMAIN}${HTTPS_PORT:+:${HTTPS_PORT}}
+  KLANG_VOICE_HOST: ${KLANG_VOICE_DOMAIN}${HTTPS_PORT:+:${HTTPS_PORT}}
+
+x-node-health: &node-health
+  interval: 10s
+  timeout: 5s
+  retries: 6
+  start_period: 30s
+
+services:
+  caddy:
+    image: caddy:2.11.9-alpine
+    restart: unless-stopped
+    # Not root (nobody), and without a single capability: inside a container any user may bind
+    # 80 and 443 (Docker sets net.ipv4.ip_unprivileged_port_start to 0 there). Its certificates
+    # go in /data/caddy and /config/caddy, which the image leaves writable by any user.
+    user: '65534:65534'
+    cap_drop: [ALL]
+    depends_on:
+      web: { condition: service_healthy }
+      admin: { condition: service_healthy }
+      api: { condition: service_healthy }
+      gateway: { condition: service_healthy }
+      bot-gateway: { condition: service_healthy }
+      s3: { condition: service_healthy }
+      livekit: { condition: service_started }
+    environment:
+      KLANG_DOMAIN: ${KLANG_DOMAIN}
+      KLANG_ADMIN_DOMAIN: ${KLANG_ADMIN_DOMAIN}
+      KLANG_FILES_DOMAIN: ${KLANG_FILES_DOMAIN}
+      KLANG_VOICE_DOMAIN: ${KLANG_VOICE_DOMAIN}
+      HTTP_PORT: ${HTTP_PORT:-80}
+      HTTPS_PORT: ${HTTPS_PORT:-443}
+      CADDY_GLOBAL_OPTIONS: ${CADDY_GLOBAL_OPTIONS:-}
+      # Your own reverse proxy's addresses, whose X-Forwarded-For Caddy keeps. Unset, none.
+      CADDY_TRUSTED_PROXIES: ${CADDY_TRUSTED_PROXIES:-}
+    ports:
+      - '${HTTP_PORT:-80}:${HTTP_PORT:-80}'
+      - '${HTTPS_PORT:-443}:${HTTPS_PORT:-443}'
+      - '${HTTPS_PORT:-443}:${HTTPS_PORT:-443}/udp' # HTTP/3
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+      - caddy-config:/config
+    networks:
+      default:
+        # The API reaches the files and LiveKit by their public names (signed URLs carry the
+        # name they were signed for): inside this network those names are Caddy itself, so it
+        # works without the machine reaching its own public IP.
+        aliases:
+          - ${KLANG_DOMAIN}
+          - ${KLANG_FILES_DOMAIN}
+          - ${KLANG_VOICE_DOMAIN}
+
+  postgres:
+    image: postgres:17.12-alpine
+    restart: unless-stopped
+    # The image's own user: its entrypoint would switch to it anyway, but then `docker compose
+    # exec` (and anything started that way) would still be root.
+    user: postgres
+    environment:
+      POSTGRES_USER: klang
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: klang
+      # A deterministic collation: the indexes keep their order whatever the host's locale.
+      POSTGRES_INITDB_ARGS: '--locale-provider=icu --icu-locale=und-x-icu --encoding=UTF8'
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U klang -d klang']
+      interval: 5s
+      timeout: 5s
+      retries: 12
+      start_period: 20s
+
+  valkey:
+    image: valkey/valkey:8.1.12-alpine
+    restart: unless-stopped
+    # The image's own user, like Postgres.
+    user: valkey
+    environment:
+      VALKEY_PASSWORD: ${VALKEY_PASSWORD?VALKEY_PASSWORD is missing from .env (see .env.example)}
+    # Cache and transport, never the source of truth: kept on disk only so sessions' tickets and
+    # rate limits survive a restart. With a password, even inside this network: it goes in as
+    # configuration on stdin, never as an argument (the host's `ps` shows arguments). The same
+    # characters as a URL allows unescaped, and never the change-me of .env.example.
+    command:
+      - sh
+      - -c
+      - |
+        case "$$VALKEY_PASSWORD" in
+          '' | change-me | *[!A-Za-z0-9._~-]*)
+            echo 'valkey: VALKEY_PASSWORD must be set (run init-env.sh), with letters, digits, ".", "_", "~" or "-"' >&2
+            exit 1 ;;
+        esac
+        printf 'requirepass %s\n' "$$VALKEY_PASSWORD" | exec valkey-server - --appendonly yes
+    volumes:
+      - valkey-data:/data
+    healthcheck:
+      test: ['CMD-SHELL', 'REDISCLI_AUTH="$$VALKEY_PASSWORD" valkey-cli ping | grep -q PONG']
+      interval: 5s
+      timeout: 3s
+      retries: 12
+      start_period: 5s
+
+  # The S3 store: Silo, the community fork of MinIO (AGPL-3.0, pgsty/silo), since MinIO stopped
+  # publishing images and archived its repository. It speaks the same S3 API as Cloudflare R2.
+  s3:
+    # Not root (nobody). The image has no /data of its own, so a new volume there would belong to
+    # root; a new volume takes the owner of the folder it's mounted on, and this two-line build,
+    # made here from the pinned image, makes that folder nobody's. No image of ours to publish or
+    # pull: `up` builds it every time (from its cache, in a second), so a release that moves
+    # Silo's version gets it without `--build`.
+    build:
+      dockerfile_inline: |
+        FROM pgsty/silo:RELEASE.2026-11-12T00-00-00Z
+        RUN mkdir -p /data && chown 65534:65534 /data
+    pull_policy: build
+    restart: unless-stopped
+    user: '65534:65534'
+    command: ['server', '/data']
+    environment:
+      MINIO_ROOT_USER: ${S3_ROOT_USER}
+      MINIO_ROOT_PASSWORD: ${S3_ROOT_PASSWORD}
+      # Browsers upload straight here with a signed URL, only from the app.
+      MINIO_API_CORS_ALLOW_ORIGIN: https://${KLANG_DOMAIN}${HTTPS_PORT:+:${HTTPS_PORT}}
+      MINIO_BROWSER: 'off'
+    volumes:
+      - s3-data:/data
+    healthcheck:
+      test: ['CMD', 'silo', 'healthcheck']
+      interval: 5s
+      timeout: 5s
+      retries: 12
+      start_period: 10s
+
+  # Once, at every start: the bucket (public reads, like R2's public domain), the rule that
+  # deletes uploads never confirmed after a day, and the API's own key, limited to that bucket.
+  s3-init:
+    image: pgsty/mc:RELEASE.2026-11-12T00-00-00Z
+    restart: 'no'
+    user: '65534:65534'
+    depends_on:
+      s3: { condition: service_healthy }
+    environment:
+      # nobody's home is /: mc keeps its configuration in /tmp instead.
+      MC_CONFIG_DIR: /tmp/.mc
+      S3_ROOT_USER: ${S3_ROOT_USER}
+      S3_ROOT_PASSWORD: ${S3_ROOT_PASSWORD}
+      S3_API_ACCESS_KEY: ${S3_API_ACCESS_KEY}
+      S3_API_SECRET_KEY: ${S3_API_SECRET_KEY}
+    volumes:
+      - ./s3-init.sh:/s3-init.sh:ro
+    entrypoint: ['/bin/sh', '/s3-init.sh']
+
+  # The migrations, before the API starts (and before every update).
+  migrate:
+    image: ${KLANG_IMAGES:-ghcr.io/klang-gg/klang-}api:${KLANG_VERSION:-0.0.31}
+    build: { context: .., dockerfile: apps/api/Dockerfile }
+    restart: 'no'
+    depends_on:
+      postgres: { condition: service_healthy }
+    environment:
+      DATABASE_URL: postgres://klang:${POSTGRES_PASSWORD}@postgres:5432/klang
+    command: ['node', '/app/packages/db/dist/migrate.js']
+
+  api:
+    image: ${KLANG_IMAGES:-ghcr.io/klang-gg/klang-}api:${KLANG_VERSION:-0.0.31}
+    build: { context: .., dockerfile: apps/api/Dockerfile }
+    restart: unless-stopped
+    depends_on:
+      migrate: { condition: service_completed_successfully }
+      s3-init: { condition: service_completed_successfully }
+      valkey: { condition: service_healthy }
+    environment:
+      <<: *klang-env
+    healthcheck:
+      test:
+        - CMD
+        - node
+        - -e
+        - "fetch('http://127.0.0.1:3001/health').then((r) => process.exit(r.ok ? 0 : 1), () => process.exit(1))"
+      <<: *node-health
+
+  gateway:
+    image: ${KLANG_IMAGES:-ghcr.io/klang-gg/klang-}gateway:${KLANG_VERSION:-0.0.31}
+    build: { context: .., dockerfile: apps/gateway/Dockerfile }
+    restart: unless-stopped
+    depends_on:
+      migrate: { condition: service_completed_successfully }
+      valkey: { condition: service_healthy }
+    environment:
+      <<: *klang-env
+    healthcheck:
+      test:
+        - CMD
+        - node
+        - -e
+        - "fetch('http://127.0.0.1:3002/health').then((r) => process.exit(r.ok ? 0 : 1), () => process.exit(1))"
+      <<: *node-health
+
+  bot-gateway:
+    image: ${KLANG_IMAGES:-ghcr.io/klang-gg/klang-}bot-gateway:${KLANG_VERSION:-0.0.31}
+    build: { context: .., dockerfile: apps/bot-gateway/Dockerfile }
+    restart: unless-stopped
+    depends_on:
+      migrate: { condition: service_completed_successfully }
+      valkey: { condition: service_healthy }
+    environment:
+      <<: *klang-env
+    healthcheck:
+      test:
+        - CMD
+        - node
+        - -e
+        - "fetch('http://127.0.0.1:3003/health').then((r) => process.exit(r.ok ? 0 : 1), () => process.exit(1))"
+      <<: *node-health
+
+  web:
+    image: ${KLANG_IMAGES:-ghcr.io/klang-gg/klang-}web:${KLANG_VERSION:-0.0.31}
+    build: { context: .., dockerfile: apps/web/Dockerfile }
+    restart: unless-stopped
+    environment:
+      <<: *static-env
+    healthcheck: &static-health
+      test: ['CMD', 'wget', '-q', '--spider', 'http://127.0.0.1:8080/']
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 5s
+
+  admin:
+    image: ${KLANG_IMAGES:-ghcr.io/klang-gg/klang-}admin:${KLANG_VERSION:-0.0.31}
+    build: { context: .., dockerfile: apps/admin/Dockerfile }
+    restart: unless-stopped
+    environment:
+      <<: *static-env
+    healthcheck: *static-health
+
+  # Voice, video and screen sharing. Its signalling goes through Caddy (KLANG_VOICE_DOMAIN); the
+  # media can't: UDP 7882 (all calls on one port), TCP 7881 when UDP is blocked, and the TURN
+  # relay on UDP 3478 for those behind strict NATs. Open the three in the firewall. Each is the
+  # same number inside and out: LiveKit tells browsers the port it listens on.
+  livekit:
+    image: livekit/livekit-server:v1.13.11
+    restart: unless-stopped
+    # Not root (nobody): its ports are all above 1024 and it writes nothing.
+    user: '65534:65534'
+    environment:
+      LIVEKIT_CONFIG: |
+        port: 7880
+        rtc:
+          tcp_port: ${LIVEKIT_TCP_PORT:-7881}
+          udp_port: ${LIVEKIT_UDP_PORT:-7882}
+          use_external_ip: ${LIVEKIT_USE_EXTERNAL_IP:-true}
+          ${LIVEKIT_NODE_IP:+node_ip: ${LIVEKIT_NODE_IP}}
+        turn:
+          enabled: true
+          domain: ${KLANG_VOICE_DOMAIN}
+          udp_port: ${LIVEKIT_TURN_PORT:-3478}
+        keys:
+          ${LIVEKIT_API_KEY}: ${LIVEKIT_API_SECRET}
+        webhook:
+          api_key: ${LIVEKIT_API_KEY}
+          urls:
+            - http://api:3001/webhooks/livekit
+        logging:
+          level: info
+    ports:
+      - '${LIVEKIT_TCP_PORT:-7881}:${LIVEKIT_TCP_PORT:-7881}'
+      - '${LIVEKIT_UDP_PORT:-7882}:${LIVEKIT_UDP_PORT:-7882}/udp'
+      - '${LIVEKIT_TURN_PORT:-3478}:${LIVEKIT_TURN_PORT:-3478}/udp'
+
+volumes:
+  caddy-data:
+  caddy-config:
+  postgres-data:
+  valkey-data:
+  s3-data:

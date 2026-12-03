@@ -1,0 +1,299 @@
+{
+  "title": "Geliştiriciler",
+  "failed": "Bir şeyler ters gitti. Bağlantını kontrol edip tekrar dene.",
+  "unsaved": "Kaydedilmemiş değişikliklerin var.",
+  "unavailable": "Bu sitede botlar kullanılamıyor.",
+  "beta": {
+    "closedTitle": "Botlar kapalı betada",
+    "closedText": "Şimdilik yalnızca beta listesindeki hesaplar uygulama oluşturup bot ekleyebiliyor. Belgeler herkese açık.",
+    "readDocs": "Bot belgelerini oku",
+    "off": "Botlar şu anda Klang’da kapalı. Uygulamaların duruyor ama botlar yeniden açılana kadar bağlanmıyor."
+  },
+  "request": {
+    "action": "Erişim iste",
+    "title": "Betaya erişim iste",
+    "intro": "Botlarla ne yapmak istediğini anlat. Klang ekibi her başvuruyu okur ve gelen kutunda yanıt verir.",
+    "what": "Ne yapmak istiyorsun",
+    "whatPlaceholder": "Oyunun yeni yaması çıktığında sunucumda haber veren bir bot…",
+    "whatHint": "En az 20 karakter.",
+    "tooShort": "Biraz daha anlat: en az 20 karakter.",
+    "link": "Bağlantı (isteğe bağlı)",
+    "linkHint": "Bir web sitesi, bir depo ya da bir sunucu.",
+    "linkInvalid": "http:// ya da https:// ile başlayan bir bağlantı olmalı.",
+    "consent": "Klang ekibinin bu başvuru hakkında bana <email>{{email}}</email> adresinden yazmasını kabul ediyorum.",
+    "send": "Başvuruyu gönder",
+    "sending": "Gönderiliyor…",
+    "pending": "Başvuru {{date}} tarihinde gönderildi · bekliyor",
+    "pendingText": "Ekip baktığı anda gelen kutunda haber vereceğiz.",
+    "rejected": "Bu sefer sana erişim veremedik",
+    "retry": "{{date}} tarihinden itibaren yeniden başvurabilirsin.",
+    "guest": "Erişim istemek için e-postası onaylanmış kayıtlı bir hesap gerekir.",
+    "unverified": "Erişim istemek için önce e-postanı onayla.",
+    "openAccount": "Ayarlar › Hesap’a git"
+  },
+  "name": {
+    "label": "Ad",
+    "hint": "Bu aynı zamanda botunun adı. Sonra değiştirebilirsin.",
+    "errors": {
+      "empty": "Bir ad ver.",
+      "too_short": "Ad en az 2 karakter olmalı.",
+      "too_long": "Ad en fazla 32 karakter olabilir.",
+      "reserved": "Bu ad kullanılamaz.",
+      "impersonation": "Bir uygulamanın adı “Klang” içeremez."
+    }
+  },
+  "create": {
+    "title": "Yeni uygulama",
+    "text": "Her uygulamanın kendi botu olur. Ona bir ad ver, token’ını hemen ardından alırsın.",
+    "action": "Uygulama oluştur",
+    "creating": "Oluşturuluyor…",
+    "terms": "<terms>Geliştirici koşullarını</terms> okudum ve kabul ediyorum."
+  },
+  "list": {
+    "new": "Yeni uygulama",
+    "intro": "Bir uygulamayla sunucularına ekleyebileceğin bir botun olur. Zaten bildiğin bot kütüphaneleriyle çalışır: çoğu durumda temel URL’yi ve token’ı değiştirmek yeterli.",
+    "docs": "Nasıl çalışır",
+    "title": "Uygulamaların",
+    "counter": "{{used}} / {{max}}",
+    "suspended": "Askıya alındı",
+    "noServers": "Henüz hiçbir sunucuda değil",
+    "servers_one": "{{count}} sunucuda",
+    "servers_other": "{{count, number}} sunucuda",
+    "emptyTitle": "İlk uygulamanı oluştur",
+    "emptyText": "Botu, verdiğin izinlerle sunucularında yanıt verebilir, mesaj gönderebilir ve tepki bırakabilir.",
+    "full": "Betadaki 10 uygulama sınırına ulaştın. Yenisini oluşturmak için birini sil."
+  },
+  "page": {
+    "back": "Uygulamalarına dön",
+    "sections": "Uygulama bölümleri",
+    "general": "Genel",
+    "bot": "Bot",
+    "install": "Kurulum",
+    "notFound": "Bu uygulama yok ya da senin değil",
+    "backToList": "Uygulamalarına git",
+    "suspended": "Klang ekibi bu uygulamayı askıya aldı. Token’ı çalışmıyor ve botu, bulunduğu sunucularda hiçbir şey yapmadan duruyor. Nedenini gelen kutuna gönderdik.",
+    "verification": "Doğrulama"
+  },
+  "general": {
+    "icon": {
+      "change": "Simgeyi değiştir",
+      "uploading": "Yükleniyor…",
+      "remove": "Kaldır",
+      "hint": "PNG, JPG veya WebP. Aynı zamanda botunun profil resmi olur.",
+      "failed": "Simge yüklenemedi. Başka bir görselle dene."
+    },
+    "description": {
+      "label": "Açıklama",
+      "hint": "Botunun profilinde ve biri onu eklerken görünür."
+    },
+    "id": {
+      "label": "Uygulama kimliği",
+      "hint": "Aynı zamanda botunun kullanıcı kimliği. Bot kütüphaneleri ve kurulum bağlantıları bunu kullanır."
+    },
+    "publicKey": {
+      "label": "Açık anahtar",
+      "hint": "Botun bir etkileşim uç noktası URL’si kullanıyorsa, her isteğin Klang’den geldiğini bu anahtarla doğrular."
+    },
+    "endpoint": {
+      "label": "Etkileşim uç noktası URL’si",
+      "hint": "İsteğe bağlı. Klang komutlarını botunun gateway bağlantısı yerine bu URL’ye gönderir: Cloudflare Workers veya AWS Lambda üzerindeki botlar için. Kaydetmeden önce Klang yanıt verip vermediğini kontrol eder.",
+      "save": "URL’yi kaydet",
+      "checking": "Kontrol ediliyor…",
+      "remove": "Kullanmayı bırak",
+      "saved": "Kaydedildi. Etkileşimler artık bu URL’ye gidiyor.",
+      "removed": "Kaldırıldı. Etkileşimler yeniden gateway üzerinden gidiyor.",
+      "errors": {
+        "invalid_url": "Kullanıcı adı ve parola içermeyen, olağan portta bir https adresi kullan.",
+        "closed_address": "Bu adres özel bir ağda. İnternetten erişilebilen bir adres kullan.",
+        "unreachable": "Klang bu adrese ulaşamadı. Adresin doğru olduğunu ve botunun çalıştığını kontrol et.",
+        "timeout": "Botunun yanıt vermesi 5 saniyeden uzun sürdü.",
+        "ping": "Botun imzalı bir PING’e 200 ve bir PONG (type 1) ile yanıt vermeli. {{status}} ile yanıt verdi.",
+        "bad_signature": "Botun hatalı imzalı bir isteği kabul etti ({{status}} ile yanıt verdi). Her isteği açık anahtarla doğrulamalı ve eşleşmediğinde 401 ile yanıt vermeli."
+      }
+    },
+    "delete": {
+      "title": "Uygulamayı sil",
+      "text": "Botu, rolüyle birlikte bulunduğu tüm sunuculardan çıkar ve token’ı çalışmaz olur. Bu geri alınamaz.",
+      "action": "Uygulamayı sil",
+      "confirmTitle": "{{name}} uygulamasını sil",
+      "confirmText": "Botu tüm sunuculardan çıkacak ve token’ı anında çalışmaz olacak. Bu geri alınamaz."
+    }
+  },
+  "bot": {
+    "profile": {
+      "title": "Botun",
+      "text": "İnsanlar onu böyle görür: uygulamanın adı ve simgesi, yanında her zaman bot etiketiyle."
+    },
+    "username": {
+      "label": "Kullanıcı adı",
+      "hint": "Herkesle aynı kurallar: harf, rakam, nokta ve alt çizgi.",
+      "save": "Kullanıcı adını kaydet"
+    },
+    "token": {
+      "title": "Token",
+      "text": "Botunun şifresidir: kimde olursa onun adına konuşabilir. Kimseyle paylaşma ve bir depoya koyma.",
+      "createdOn": "{{date}} tarihinde oluşturuldu",
+      "neverUsed": "Henüz kullanılmadı.",
+      "lastUsed": "Son kullanım: {{when}}.",
+      "none": "Bu botun token’ı yok. Bir tane almak için sıfırla.",
+      "reset": "Token’ı sıfırla",
+      "onceWarning": "Şimdi kopyala ve güvenli bir yerde sakla. Bir daha gösterilmeyecek: kaybedersen sıfırla.",
+      "copy": "Token’ı kopyala",
+      "saved": "Kaydettim",
+      "resetTitle": "Token’ı sıfırla",
+      "resetText": "Mevcut token hemen çalışmayı bırakacak ve botunun bağlantısı kesilecek. Yenisini yalnızca bir kez göreceksin."
+    },
+    "intents": {
+      "title": "Ayrıcalıklı intent’ler",
+      "text": "Botunun temel bilgilerin ötesinde aldıkları. Bot en fazla {{servers}} sunucudayken bunları serbestçe açabilirsin.",
+      "later": "Daha sonra",
+      "reviewed": "İncelendi",
+      "reviewNeeded": "İnceleme gerekli",
+      "reviewNeededText": "Botun {{servers}} sunucudan fazlasında, bu yüzden bu intent’i açabilmen için önce Klang ekibinin incelemesi gerekiyor.",
+      "askReview": "İnceleme iste",
+      "members": {
+        "title": "Sunucu üyeleri",
+        "text": "Kimin katıldığı, ayrıldığı ya da değiştiği ve üye listesinin tamamı."
+      },
+      "content": {
+        "title": "Mesaj içeriği",
+        "text": "Mesajların metni. Bu olmadan mesajlar boş gelir; botundan bahsedenler ve botunun özel mesajları hariç."
+      },
+      "presences": {
+        "title": "Çevrimiçi durumu",
+        "text": "Kimin çevrimiçi olduğu. İleriki bir sürümde gelecek."
+      }
+    }
+  },
+  "verification": {
+    "title": "Doğrulama",
+    "text": "Doğrulanmadan botun en fazla {{servers}} sunucuda olabilir. Klang ekibi onu doğruladığında {{verified}} sunucuya kadar girebilir ve Bot etiketinin yanında bir onay işareti görünür.",
+    "servers_one": "{{max}} sunucudan {{used}} tanesinde",
+    "servers_other": "{{max}} sunucudan {{used}} tanesinde",
+    "verified": "{{date}} tarihinde doğrulandı",
+    "verifiedText": "Botun en fazla {{servers}} sunucuda olabilir ve açıkladığın ayrıcalıklı intent’ler 100’ün üstünde de çalışmaya devam eder.",
+    "markLooks": "Şöyle görünür:",
+    "pending": "{{date}} tarihinde gönderildi · inceleme bekliyor",
+    "pendingText": "Klang ekibi elle inceliyor. Yanıtı gelen kutunda göreceksin.",
+    "rejected": "Bu sefer doğrulayamadık",
+    "rejectedAgain": "Belirttiğimiz şeyleri düzeltip yeniden gönder.",
+    "review": {
+      "title": "Ayrıcalıklı intent incelemesi",
+      "text": "{{servers}} sunucunun üstünde yalnızca Klang ekibinin incelediği ayrıcalıklı intent’ler çalışmaya devam eder. Botunun diğerlerini ne için kullandığını anlat.",
+      "allReviewed": "Klang ekibi botunun tüm ayrıcalıklı intent’lerini inceledi.",
+      "hint": "Botunun ihtiyaç duyduklarını aç ve ne için kullandığını anlat.",
+      "pending": "Intent incelemesi {{date}} tarihinde gönderildi · bekliyor",
+      "rejected": "Bu sefer bu intent’leri onaylayamadık"
+    },
+    "askTitle": "Doğrulama iste",
+    "askText": "Botun arkasında kimin olduğu ve verilerle ne yaptığı bilinsin diye birkaç şey istiyoruz. Kimlik belgesi yok.",
+    "requirements": {
+      "email_verified": "Hesabının e-postası onaylı",
+      "two_factor": "Hesabında iki adımlı doğrulama açık",
+      "description": "Uygulamanın bir açıklaması var",
+      "done": "tamam",
+      "missing": "eksik",
+      "fix": {
+        "email_verified": "E-postayı onayla",
+        "two_factor": "Aç",
+        "description": "Yaz"
+      }
+    },
+    "form": {
+      "privacy": "Gizlilik politikası URL’si",
+      "terms": "Hizmet şartları URL’si",
+      "urlInvalid": "https://ornek.com/gizlilik gibi tam bir https adresi kullan.",
+      "intents": "Ayrıcalıklı intent’ler",
+      "intentsHint": "Botunun {{servers}} sunucunun üstünde ihtiyaç duyduklarını aç ve ne için kullandığını anlat.",
+      "why": {
+        "guildMembers": "Botun üye listesini ne için kullanıyor?",
+        "messageContent": "Botun mesajları ne için okuyor?"
+      },
+      "whyPlaceholder": {
+        "guildMembers": "Her yeni kişiyi karşılıyor ve ona bir rol veriyor…",
+        "messageContent": "!zar gibi önekle yazılan komutlara yanıt veriyor…"
+      },
+      "reasonShort": "Biraz daha anlat: en az {{min}} karakter.",
+      "send": "İncelemeye gönder",
+      "sending": "Gönderiliyor…",
+      "notReady": "Önce yukarıdaki listeyi tamamla."
+    },
+    "reasons": {
+      "privacy_policy": "Gizlilik politikası yok, açılmıyor ya da botunu kapsamıyor.",
+      "terms_of_service": "Hizmet şartları yok, açılmıyor ya da botunu kapsamıyor.",
+      "intents_not_justified": "Yazdıkların, botunun ayrıcalıklı intent’lere neden ihtiyaç duyduğunu açıklamıyor.",
+      "unclear_purpose": "Açıklamadan ve talepten botunun ne yaptığını anlayamadık.",
+      "rules": "Botun ya da kullanılma şekli Klang’ın kurallarına aykırı."
+    }
+  },
+  "install": {
+    "link": {
+      "title": "Kurulum bağlantısı",
+      "text": "Botunu eklemek için paylaş. Bağlantıyı açan kişi kendi sunucularından birini seçer ve eklemeden önce bu izinleri görür.",
+      "copy": "Bağlantıyı kopyala",
+      "where_one": "{{max}} sunucunun {{used}} tanesinde",
+      "where_other": "{{max}} sunucunun {{used}} tanesinde"
+    },
+    "permissions": {
+      "title": "İstediği izinler",
+      "text": "Bağlantıya dahildir. Botu ekleyen kişi istediğinin işaretini kaldırabilir, ama kendinde olmayan bir izni asla veremez."
+    }
+  },
+  "permissions": {
+    "stream": {
+      "name": "Kamera ve ekran",
+      "explanation": "Ses kanallarında kamerayı açma ve ekran paylaşma."
+    }
+  },
+  "authorize": {
+    "label": "Bot ekle",
+    "wantsToJoin": "Bir sunucuya ekle",
+    "madeBy": "Yapan: {{name}}",
+    "server": "Sunucu",
+    "noServers": "Onu ekleyebileceğin, yönettiğin bir sunucu yok. “Sunucuyu yönet” iznine ihtiyacın var.",
+    "serverFullOption": "{{name}} (bot sınırı dolu)",
+    "alreadyThereOption": "{{name}} (zaten orada)",
+    "alreadyThere": "Bu sunucuda zaten var: yeniden yetkilendirmek yalnızca izinlerini günceller.",
+    "permissions": "{{server}} sunucusunda neler yapabilecek",
+    "noPermissions": "Hiç izin istemiyor: yalnızca herkesin gördüğünü görecek.",
+    "notYours": "Bu sunucuda sende bu izin yok, o yüzden veremezsin.",
+    "withoutEquivalent_one": "Ayrıca Klang’da olmayan {{number}} izin daha istiyor. Bu izin ona hiçbir şey kazandırmaz.",
+    "withoutEquivalent_other": "Ayrıca Klang’da olmayan {{number}} izin daha istiyor. Bu izinler ona hiçbir şey kazandırmaz.",
+    "removeAnytime": "İstediğin zaman Sunucu ayarları › Entegrasyonlar’dan kaldırabilirsin.",
+    "action": "Yetkilendir",
+    "authorizing": "Yetkilendiriliyor…",
+    "errors": {
+      "botFull": "Bu bot girebileceği bütün sunuculara zaten girmiş.",
+      "serverFull": "Bu sunucuda zaten {{max}} bot var. Yenisini eklemek için birini çıkar.",
+      "needsVerification": "Bu bot zaten {{max}} sunucuda; Klang ekibi onu doğrulayana kadar daha fazlasına giremez."
+    },
+    "beta": {
+      "title": "Bot ekleme kapalı betada",
+      "text": "Şimdilik yalnızca beta listesindeki hesaplar bot ekleyebiliyor. Beta açıldığında bu bağlantı senin için olduğu gibi çalışacak."
+    },
+    "suspended": {
+      "title": "Bu bot eklenemez",
+      "text": "Klang ekibi uygulamasını askıya aldı."
+    },
+    "invalid": {
+      "title": "Bu bağlantı hiçbir bota gitmiyor",
+      "text": "Eksik olabilir ya da uygulama silinmiş olabilir. Bağlantıyı paylaşan kişiden tekrar iste."
+    },
+    "failed": {
+      "title": "Bu bot açılamadı"
+    },
+    "done": {
+      "title": "{{name}} artık {{server}} sunucusunda",
+      "text": "Rolü listenin en altında: başka rolleri yönetmesi gerekiyorsa yukarı taşı.",
+      "go": "Sunucuya git"
+    }
+  },
+  "settings": {
+    "text": "Botlarıyla birlikte uygulamalar oluştur, token’larını gör ve onları bir sunucuya eklemek için bağlantıyı al.",
+    "about": "Botlar, bir uygulamanın yönettiği otomatik hesaplardır: sunucunda yeni gelenleri karşılar, moderasyon yapar, başka yerlerden haberler getirir ya da komutlara yanıt verir. Her uygulama geliştirici portalında oluşturulur; botu, token’ı ve onu bir sunucuya eklemek için bağlantısıyla birlikte.",
+    "count": "{{used}} / {{max}} uygulama",
+    "open": "Portalı aç",
+    "beta": "Botların kapalı betasındasın.",
+    "terms": "Geliştirici koşulları"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "suspended": "Suspendu",
+  "list": {
+    "title": "Serveurs",
+    "description": "Tous, du plus récent au plus ancien.",
+    "filtersLabel": "Lesquels",
+    "filters": {
+      "all": {
+        "label": "Tous",
+        "empty": "Aucun ne correspond."
+      },
+      "listed": {
+        "label": "Dans Découvrir",
+        "empty": "Aucun serveur ne s’est inscrit."
+      },
+      "featured": {
+        "label": "À la une",
+        "empty": "Aucun n’est à la une."
+      },
+      "hidden": {
+        "label": "Retirés",
+        "empty": "L’équipe n’en a retiré aucun."
+      }
+    },
+    "search": "Rechercher par nom",
+    "ownedBy": "appartient à {{name}}",
+    "noOwner": "Sans propriétaire",
+    "hidden": "Retiré de Découvrir",
+    "listed": "Dans Découvrir",
+    "inVoice_one": "{{count, number}} en vocal",
+    "inVoice_many": "{{count, number}} en vocal",
+    "inVoice_other": "{{count, number}} en vocal"
+  },
+  "billing": {
+    "title": "Facturation",
+    "giveTier": "Donner un tier",
+    "free": "Offre gratuite.",
+    "tierUntil": "<b>{{tier}}</b> jusqu’au {{date}}.",
+    "tierNoEnd": "<b>{{tier}}</b>, sans date de fin.",
+    "boostedBy": "Le Tier 1 de leur Pro lui est appliqué par : {{names}}.",
+    "noSubscriptions": "Personne ne paie pour ce serveur."
+  },
+  "page": {
+    "suspensionLiftedReason": "Suspension levée",
+    "bannerHidden": "Enregistrée : invisible sans tier",
+    "summary": "{{members}} · créé le {{date}}",
+    "liftSuspension": "Lever la suspension",
+    "suspend": "Suspendre le serveur",
+    "server": "Le serveur",
+    "owner": "Propriétaire",
+    "inVoiceNow": "En vocal maintenant",
+    "roles": "Rôles",
+    "channels": "Salons ({{n}})",
+    "sanctionsAndReports": "Sanctions et signalements",
+    "lifted": "levée",
+    "auditLog": "Son journal d’audit"
+  },
+  "discovery": {
+    "title": "Découvrir",
+    "feature": "Mettre à la une",
+    "unfeature": "Retirer de la une",
+    "hide": "Retirer de Découvrir",
+    "unhide": "Remettre dans Découvrir",
+    "hideTitle": "Retirer {{name}} de Découvrir",
+    "unhideTitle": "Remettre {{name}} dans Découvrir",
+    "hideText": "Il cesse d’apparaître et personne ne peut le rejoindre sans invitation. Ce que le propriétaire a écrit est conservé, et il verra dans ses paramètres que l’équipe l’a retiré. Le motif reste dans le journal d’audit de l’équipe ; le propriétaire ne le voit pas.",
+    "unhideText": "Il réapparaît s’il remplit les autres conditions (inscrit, 10 membres ou à la une, aucun salon réservé aux adultes). Le motif reste dans le journal d’audit de l’équipe.",
+    "reason": "Motif",
+    "hidePlaceholder": "Par exemple : « Description avec du spam. »",
+    "unhidePlaceholder": "Par exemple : « C’est déjà corrigé. »",
+    "visible": "Visible maintenant",
+    "notVisible": "Non visible",
+    "featured": "À la une",
+    "hiddenByStaff": "Retiré par l’équipe",
+    "whyNot": {
+      "notListed": "Le propriétaire ne l’a pas inscrit (ou il manque la description ou la catégorie).",
+      "fewMembers": "Il a moins de 10 membres avec un compte (les invités ne comptent pas).",
+      "hiddenByStaff": "L’équipe l’a retiré.",
+      "adultChannels": "Il a des salons réservés aux adultes.",
+      "suspended": "Il est suspendu."
+    },
+    "featuredNotListed": "Il est à la une, mais le propriétaire ne l’a pas inscrit : il n’apparaîtra pas tant que ce ne sera pas fait dans ses paramètres.",
+    "description": "Description",
+    "noDescription": "Aucune description",
+    "categoryAndTags": "Catégorie et tags",
+    "noCategory": "Aucune catégorie",
+    "categories": {
+      "gaming": "Jeux vidéo",
+      "music": "Musique",
+      "entertainment": "Divertissement",
+      "tech": "Tech",
+      "study": "Études",
+      "anime": "Anime et manga",
+      "art": "Art",
+      "community": "Communauté"
+    },
+    "featuredSince": "À la une depuis",
+    "hiddenSince": "Retiré depuis"
+  }
+}

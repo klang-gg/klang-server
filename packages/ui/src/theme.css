@@ -1,0 +1,759 @@
+/*
+ * Tailwind v4 theme built on the tokens in `tokens.css`.
+ *
+ * The names inside `@theme` are the ones Tailwind turns into utilities:
+ * `--color-surface-base` generates `bg-surface-base`, `text-surface-base` and so on. That's
+ * why the type scale and the radii live here and not in `tokens.css`: if they were in both
+ * places with the same name, the reference would be circular.
+ */
+@import '@fontsource-variable/geist/wght.css';
+@import '@fontsource-variable/geist-mono/wght.css';
+@import './tokens.css';
+
+@theme {
+  --color-surface-ground: var(--surface-ground);
+  --color-surface-base: var(--surface-base);
+  --color-surface-raised: var(--surface-raised);
+  --color-surface-overlay: var(--surface-overlay);
+  --color-surface-hover: var(--surface-hover);
+  --color-surface-selected: var(--surface-selected);
+
+  --color-primary: var(--text-primary);
+  --color-secondary: var(--text-secondary);
+  --color-muted: var(--text-muted);
+
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-accent-text: var(--accent-text);
+  --color-accent-soft: var(--accent-soft);
+
+  --color-online: var(--online);
+  --color-idle: var(--idle);
+  --color-dnd: var(--dnd);
+
+  --color-danger: var(--danger);
+  --color-danger-text: var(--danger-text);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+
+  --color-line: var(--border);
+  --color-line-strong: var(--border-strong);
+
+  --color-on-accent: var(--on-accent);
+  --color-on-danger: var(--on-danger);
+  --color-counter: var(--counter);
+  --color-on-counter: var(--on-counter);
+  --color-success-fill: var(--success-fill);
+  --color-on-success: var(--on-success);
+
+  --shadow-panel: var(--shadow-panel);
+  --shadow-raised: var(--shadow-raised);
+  --shadow-overlay: var(--shadow-overlay);
+  --shadow-highlight: var(--highlight);
+
+  --font-sans: 'Geist Variable', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'Geist Mono Variable', ui-monospace, 'Cascadia Code', 'Courier New', monospace;
+
+  /*
+   * The interface is at 14 px and messages at 15, which is what's read the most. Line
+   * height goes down as size goes up, and so does letter spacing: from 20 px on, letters
+   * look spread out unless they're tightened a bit.
+   *
+   * Everything times `--text-scale` (Settings › Appearance, "Text size": from
+   * 0.85 to 1.3), which only exists if someone changes it. Same for the radii with
+   * `--radius-scale`.
+   */
+  --text-2xs: calc(11px * var(--text-scale, 1));
+  --text-2xs--line-height: calc(14px * var(--text-scale, 1));
+  --text-xs: calc(12px * var(--text-scale, 1));
+  --text-xs--line-height: calc(16px * var(--text-scale, 1));
+  --text-sm: calc(13px * var(--text-scale, 1));
+  --text-sm--line-height: calc(18px * var(--text-scale, 1));
+  --text-base: calc(14px * var(--text-scale, 1));
+  --text-base--line-height: calc(20px * var(--text-scale, 1));
+  --text-message: calc(15px * var(--text-scale, 1));
+  --text-message--line-height: calc(22px * var(--text-scale, 1));
+  --text-lg: calc(16px * var(--text-scale, 1));
+  --text-lg--line-height: calc(24px * var(--text-scale, 1));
+  --text-xl: calc(20px * var(--text-scale, 1));
+  --text-xl--line-height: calc(28px * var(--text-scale, 1));
+  --text-xl--letter-spacing: -0.01em;
+  --text-2xl: calc(24px * var(--text-scale, 1));
+  --text-2xl--line-height: calc(30px * var(--text-scale, 1));
+  --text-2xl--letter-spacing: -0.015em;
+  --text-3xl: calc(30px * var(--text-scale, 1));
+  --text-3xl--line-height: calc(36px * var(--text-scale, 1));
+  --text-3xl--letter-spacing: -0.02em;
+  --text-4xl: calc(44px * var(--text-scale, 1));
+  --text-4xl--line-height: calc(48px * var(--text-scale, 1));
+  --text-4xl--letter-spacing: -0.03em;
+
+  /*
+   * Concentric radii: the inner one always tighter than the outer one, so the curves run
+   * parallel. An 8 button inside a 12 card with 4 of padding fits; a 12 inside another
+   * 12, doesn't.
+   */
+  --radius-ui: calc(8px * var(--radius-scale, 1));
+  --radius-card: calc(12px * var(--radius-scale, 1));
+  --radius-panel: calc(14px * var(--radius-scale, 1));
+  --radius-overlay: calc(16px * var(--radius-scale, 1));
+
+  --spacing-rail: 72px;
+  --spacing-sidebar: 264px;
+  --spacing-members: 248px;
+  /* The profile in a DM's right column: the 5:2 banner needs some width. */
+  --spacing-profile: 304px;
+  /* Search results: a message reads in full without breaking at every word. */
+  --spacing-search: 400px;
+  /* "Active now", to the right of Friends: cards with the game or the call and their buttons. */
+  --spacing-active-now: 320px;
+
+  /*
+   * Curves with character. The browser's defaults are soft and make everything seem to
+   * arrive late; these start fast and brake at the end, which is what reads as
+   * "responsive".
+   */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+}
+
+/*
+ * Entrances and exits. Short on purpose: what's repeated a hundred times a day can't go
+ * over 200 ms, and exits are faster than entrances because when something closes you've
+ * already decided.
+ */
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes fade-out {
+  to {
+    opacity: 0;
+  }
+}
+
+/*
+ * Nothing appears out of nothing: it starts from 0.96 and not from 0.
+ *
+ * Only `scale`, never `translate`. The dialog is centred with `-translate-x-1/2`, which in
+ * Tailwind v4 is the `translate` property and not `transform`: the two add up, so
+ * repeating `translate(-50%, -50%)` here moved it twice as far and the modal seemed to
+ * come out of the top left corner.
+ */
+@keyframes dialog-in {
+  from {
+    opacity: 0;
+    scale: 0.96;
+  }
+}
+
+@keyframes dialog-out {
+  to {
+    opacity: 0;
+    scale: 0.97;
+  }
+}
+
+/* Menus and tooltips grow from their trigger, not from their centre. */
+@keyframes pop-in {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+}
+
+/*
+ * What enters the rail (an unread conversation): it opens its gap while growing, so what's
+ * below moves aside instead of jumping.
+ */
+@keyframes rail-in {
+  from {
+    height: 0;
+    opacity: 0;
+    scale: 0.6;
+  }
+}
+
+/*
+ * What appears in a line when its data arrives ("12 online" in a server's tooltip): it
+ * opens its gap horizontally, and what's next to it moves aside instead of jumping. The
+ * negative margin eats the gap between the two while there's nothing.
+ */
+@keyframes grow-width-in {
+  from {
+    max-width: 0;
+    margin-right: -0.75rem;
+    opacity: 0;
+  }
+  to {
+    max-width: 12rem;
+    margin-right: 0;
+    opacity: 1;
+  }
+}
+
+/* An arriving message rises four pixels. Just enough for the eye to find it. */
+@keyframes message-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+}
+
+/* The message you jump to from a reply: it lights up and fades out slowly. */
+@keyframes flash {
+  0%,
+  35% {
+    background-color: var(--accent-soft);
+  }
+  100% {
+    background-color: transparent;
+  }
+}
+
+/* Staggered entrance of lists, only the first time they're painted. */
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+    filter: blur(2px);
+  }
+}
+
+/* A floating toast ("ID copied"): it rises a bit from below, where the stack comes from. */
+@keyframes toast-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.96);
+  }
+}
+
+/*
+ * Switching view inside a dialog (create a server → crop the icon → join): the new one
+ * enters from the side you're going towards, `--from` (12px forward, -12px back).
+ */
+@keyframes view-in {
+  from {
+    opacity: 0;
+    transform: translateX(var(--from, 12px));
+  }
+}
+
+/*
+ * A side panel (`SideDialog`): it enters from the left and leaves towards it. With
+ * "reduce motion" it doesn't slide: it only fades.
+ */
+@keyframes side-in {
+  from {
+    transform: translateX(-100%);
+  }
+}
+
+@keyframes side-out {
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  @keyframes side-in {
+    from {
+      opacity: 0;
+    }
+  }
+
+  @keyframes side-out {
+    to {
+      opacity: 0;
+    }
+  }
+}
+
+/* The three dots of "is typing". */
+@keyframes typing-dot {
+  0%,
+  60%,
+  100% {
+    opacity: 0.35;
+    transform: translateY(0);
+  }
+  30% {
+    opacity: 1;
+    transform: translateY(-2px);
+  }
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--surface-ground);
+    color: var(--text-primary);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    font-size: var(--text-base);
+    line-height: var(--text-base--line-height);
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  /* Numbers that don't jiggle when they update. */
+  time,
+  output,
+  [data-tabular] {
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Keyboard focus is always visible. Never `outline: none` without a replacement. */
+  :focus-visible {
+    outline: 2px solid var(--accent-hover);
+    outline-offset: 2px;
+  }
+
+  ::selection {
+    background-color: color-mix(in oklab, var(--accent) 40%, transparent);
+  }
+
+  /*
+   * What can be clicked gets the hand (docs/08, cursor). Tailwind v4's preflight left
+   * buttons with the arrow, like the system's, and with that half the app didn't look
+   * clickable: add a server, voice channels, tabs, menus. Links already get it from the
+   * browser. What's disabled says it can't be done, and nothing more: no hand.
+   */
+  button:not(:disabled),
+  [role='button']:not([aria-disabled='true']),
+  [role='tab']:not([aria-disabled='true']),
+  [role='option']:not([aria-disabled='true']),
+  [role='menuitem']:not([data-disabled]),
+  [role='menuitemradio']:not([data-disabled]),
+  [role='menuitemcheckbox']:not([data-disabled]),
+  summary,
+  select:not(:disabled),
+  input:is([type='checkbox'], [type='radio'], [type='color'], [type='file']):not(:disabled) {
+    cursor: pointer;
+  }
+
+  :is(button, select, input, textarea):disabled,
+  [aria-disabled='true'] {
+    cursor: not-allowed;
+  }
+
+  /*
+   * Scrollbars, the interface's and not the system's.
+   *
+   * Windows' is wide, light grey and with two arrows at the ends: on a dark panel it looks
+   * like a patch from another program. This one is narrow and **only shows when needed**:
+   * at rest it fades out, and it appears when hovering the panel that has it.
+   *
+   * The standard properties, only where there's no `::-webkit-scrollbar` (Firefox): since
+   * Chrome 121, if they're set they take precedence over the WebKit ones, and Windows'
+   * standard thin bar comes with the arrows, which are removed down here.
+   */
+  @supports not selector(::-webkit-scrollbar) {
+    * {
+      scrollbar-width: thin;
+      scrollbar-color: transparent transparent;
+    }
+
+    *:hover {
+      scrollbar-color: var(--border-strong) transparent;
+    }
+  }
+
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+
+  ::-webkit-scrollbar-track,
+  ::-webkit-scrollbar-corner {
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    /* The transparent border with `background-clip` is what keeps the bar thin and apart
+       from the panel's edge without having to reserve a whole lane for it. */
+    background-color: transparent;
+    background-clip: padding-box;
+    border: 3px solid transparent;
+    border-radius: 999px;
+  }
+
+  :hover > ::-webkit-scrollbar-thumb,
+  *:hover::-webkit-scrollbar-thumb {
+    background-color: color-mix(in oklab, var(--text-muted) 45%, transparent);
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background-color: var(--text-muted);
+  }
+
+  ::-webkit-scrollbar-button {
+    display: none;
+  }
+
+  /*
+   * Reduced motion isn't zero: what moves is removed and what fades is kept, because an
+   * opacity change helps understanding without making you dizzy.
+   */
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    ::before,
+    ::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-property: opacity, color, background-color, border-color !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+/*
+ * What appears on hover (a row's actions, a category's +…).
+ *
+ * `.reveal` goes on the row; `.revealable` on what appears: it enters fading in and
+ * growing a bit, instead of jumping into view. `.revealable-width` is for what takes up
+ * space in the row: it also opens in width, so what's next to it moves aside little by
+ * little instead of jumping. With focus inside (keyboard) it also appears.
+ */
+@layer components {
+  /*
+   * The app's frame (rail, list and your card), which in a community theme can carry a
+   * gradient or a background image (docs/08, themes). It goes in a layer below
+   * everything so the image can be blurred without blurring what's on top; what's blurred
+   * spills past the edges, so the borders don't look light. Without a theme with a
+   * background, `--frame-image` doesn't exist and the layer paints nothing.
+   */
+  .frame-background {
+    isolation: isolate;
+  }
+
+  .frame-background::before {
+    content: '';
+    position: absolute;
+    inset: calc(var(--frame-blur, 0px) * -2);
+    z-index: -1;
+    pointer-events: none;
+    background-image: var(--frame-image, none);
+    background-position: center;
+    background-size: cover;
+    filter: blur(var(--frame-blur, 0px));
+  }
+
+  /*
+   * A slider (`<input type="range">`) of the interface and not the system's: the browser's
+   * has a white track, which in dark is the lightest thing on the screen. Here the track
+   * is a hairline of the surface with the covered part in the accent (`--fill`, in %, set
+   * by whoever uses it) and the thumb, a circle in the text colour with its shadow.
+   */
+  .slider {
+    appearance: none;
+    height: 20px;
+    background: transparent;
+    cursor: pointer;
+  }
+
+  .slider::-webkit-slider-runnable-track {
+    height: 4px;
+    border-radius: 999px;
+    background: linear-gradient(
+      to right,
+      var(--accent) var(--fill, 0%),
+      var(--surface-hover) var(--fill, 0%)
+    );
+  }
+
+  .slider::-moz-range-track {
+    height: 4px;
+    border-radius: 999px;
+    background: var(--surface-hover);
+  }
+
+  .slider::-moz-range-progress {
+    height: 4px;
+    border-radius: 999px;
+    background: var(--accent);
+  }
+
+  .slider::-webkit-slider-thumb {
+    appearance: none;
+    margin-top: -6px;
+    width: 16px;
+    height: 16px;
+    border-radius: 999px;
+    background: var(--text-primary);
+    box-shadow: var(--shadow-raised);
+    transition: scale 150ms var(--ease-out);
+  }
+
+  .slider::-moz-range-thumb {
+    width: 16px;
+    height: 16px;
+    border: 0;
+    border-radius: 999px;
+    background: var(--text-primary);
+    box-shadow: var(--shadow-raised);
+  }
+
+  .slider:active::-webkit-slider-thumb {
+    scale: 1.15;
+  }
+
+  .slider:focus-visible {
+    outline: none;
+  }
+
+  .slider:focus-visible::-webkit-slider-thumb {
+    outline: 2px solid var(--accent-hover);
+    outline-offset: 2px;
+  }
+
+  .slider:focus-visible::-moz-range-thumb {
+    outline: 2px solid var(--accent-hover);
+    outline-offset: 2px;
+  }
+
+  .revealable {
+    opacity: 0;
+    scale: 0.85;
+    pointer-events: none;
+    transition:
+      opacity 150ms var(--ease-out),
+      scale 200ms var(--ease-out);
+  }
+
+  .revealable-width {
+    display: grid;
+    grid-template-columns: 0fr;
+    opacity: 0;
+    transition:
+      grid-template-columns 200ms var(--ease-out),
+      opacity 150ms var(--ease-out);
+  }
+
+  .revealable-width > * {
+    min-width: 0;
+    overflow: hidden;
+  }
+
+  .reveal:hover .revealable,
+  .reveal:focus-within .revealable,
+  .revealable:focus-visible,
+  .revealable[data-state='open'] {
+    opacity: 1;
+    scale: 1;
+    pointer-events: auto;
+  }
+
+  /*
+   * Animated things, still until hovered (docs/08, animated media). The GIF of an avatar or
+   * an icon is hidden over its first frame (`AnimatedImage`) and shown with the pointer
+   * or focus on what contains it: a link, a button, a menu or list item (also the one
+   * chosen with the arrows), a tab or whatever carries `data-animates-images` (a row that's
+   * none of those, like a message). An unpainted GIF is neither decoded nor animated.
+   */
+  [data-animated-image] {
+    display: none;
+  }
+
+  :is(a, button, [role='menuitem'], [role='option'], [role='tab'], [data-animates-images]):is(
+      :hover,
+      :focus-visible
+    )
+    [data-animated-image],
+  :is([role='option'][aria-selected='true'], [role='menuitem'][data-highlighted])
+    [data-animated-image],
+  [data-animates-images]:has(:focus-visible) [data-animated-image] {
+    display: block;
+  }
+
+  /*
+   * An open profile (the card, the full profile, a DM's column, the previews in Settings)
+   * moves its own avatar and banner always (`animate="always"`). With "reduce motion" those
+   * are still too, and they move with the pointer or the focus anywhere on that profile, not
+   * only on the image itself. The lists inside it (mutual friends) keep their own rule.
+   */
+  [data-profile-media]:is(:hover, :has(:focus-visible))
+    [data-animate='always']
+    [data-animated-image] {
+    display: block;
+  }
+
+  .reveal:hover .revealable-width,
+  .reveal:focus-within .revealable-width,
+  .revealable-width[data-open] {
+    grid-template-columns: 1fr;
+    opacity: 1;
+  }
+
+  /*
+   * Micro-animations of icon buttons on hover: brief, noticeable without distracting.
+   * Each icon does what its gesture suggests. The `@klang/ui/icons` ones (class
+   * `own-icon`) bring their own animation, or none, and are left out.
+   */
+  .animated-icon svg:not(.own-icon) {
+    transition: transform 220ms var(--ease-out);
+  }
+
+  /* By default, a slight growth. */
+  .animated-icon:hover svg:not(.own-icon) {
+    transform: scale(1.1);
+  }
+
+  /* The gear spins. */
+  .icon-spin:hover svg:not(.own-icon) {
+    transform: rotate(60deg);
+  }
+
+  /* Microphone, headphones: a little jump. */
+  .icon-jolt:hover svg:not(.own-icon) {
+    transform: none;
+    animation: jolt 360ms var(--ease-out);
+  }
+
+  /* Hang up tilts, like putting the handset down. */
+  .icon-tilt:hover svg:not(.own-icon) {
+    transform: rotate(-14deg) scale(1.05);
+  }
+
+  /* Screen share: the arrow goes up. */
+  .icon-rise:hover svg:not(.own-icon) {
+    transform: translateY(-2px);
+  }
+
+  /* The noise suppression wave pulses. */
+  .icon-beat:hover svg:not(.own-icon) {
+    transform: none;
+    animation: heartbeat 500ms var(--ease-out);
+  }
+}
+
+@keyframes jolt {
+  0% {
+    transform: none;
+  }
+  35% {
+    transform: translateY(-2px) scale(1.1);
+  }
+  70% {
+    transform: translateY(0.5px) scale(0.98);
+  }
+  100% {
+    transform: none;
+  }
+}
+
+@keyframes heartbeat {
+  0%,
+  100% {
+    transform: none;
+  }
+  30% {
+    transform: scaleY(1.25);
+  }
+  60% {
+    transform: scaleY(0.9);
+  }
+}
+
+/*
+ * Reactions (docs/08, motion). A new chip enters with a small hop; the number rolls
+ * like a mechanical counter (the old one leaves at the top and the new one enters from
+ * below when going up, the other way round when going down); and the chip gives a little
+ * jump when someone joins and another, deeper one, when you press it. Only `transform`
+ * and `opacity`, and never on mount: the component decides. With "reduce motion" the rule
+ * above leaves them on their last frame, and the number just changes.
+ *
+ * The jumps come in pairs (`-a`, `-b`) with the same body: changing the name is what makes
+ * the animation restart without unmounting the button (which would lose focus).
+ */
+@keyframes reaction-in {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  55% {
+    opacity: 1;
+    transform: scale(1.08);
+  }
+  to {
+    transform: none;
+  }
+}
+
+@keyframes reaction-join-a {
+  40% {
+    transform: scale(1.06);
+  }
+}
+
+@keyframes reaction-join-b {
+  40% {
+    transform: scale(1.06);
+  }
+}
+
+@keyframes reaction-own-a {
+  0% {
+    transform: scale(0.92);
+  }
+  45% {
+    transform: scale(1.1);
+  }
+  75% {
+    transform: scale(0.98);
+  }
+}
+
+@keyframes reaction-own-b {
+  0% {
+    transform: scale(0.92);
+  }
+  45% {
+    transform: scale(1.1);
+  }
+  75% {
+    transform: scale(0.98);
+  }
+}
+
+@keyframes number-in-from-below {
+  from {
+    opacity: 0;
+    transform: translateY(85%);
+  }
+}
+
+@keyframes number-in-from-above {
+  from {
+    opacity: 0;
+    transform: translateY(-85%);
+  }
+}
+
+@keyframes number-out-above {
+  to {
+    opacity: 0;
+    transform: translateY(-85%);
+  }
+}
+
+@keyframes number-out-below {
+  to {
+    opacity: 0;
+    transform: translateY(85%);
+  }
+}

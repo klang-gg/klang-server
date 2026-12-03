@@ -1,0 +1,66 @@
+{
+  "name": "@klang/shared",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./env": {
+      "types": "./dist/env.d.ts",
+      "default": "./dist/env.js"
+    },
+    "./server-only": {
+      "types": "./dist/server-only.d.ts",
+      "default": "./dist/server-only.js"
+    },
+    "./desktop-links": {
+      "types": "./dist/desktop-links.d.ts",
+      "default": "./dist/desktop-links.js"
+    },
+    "./images": {
+      "types": "./dist/images.d.ts",
+      "default": "./dist/images.js"
+    },
+    "./image-proxy": {
+      "types": "./dist/image-proxy.d.ts",
+      "default": "./dist/image-proxy.js"
+    },
+    "./image-proxy-handler": {
+      "types": "./dist/image-proxy-handler.d.ts",
+      "default": "./dist/image-proxy-handler.js"
+    },
+    "./overture-rules": {
+      "types": "./dist/overture-rules.d.ts",
+      "default": "./dist/overture-rules.js"
+    },
+    "./snowflake": {
+      "types": "./dist/snowflake.d.ts",
+      "default": "./dist/snowflake.js"
+    },
+    "./stripe-testing": {
+      "types": "./dist/stripe-testing.d.ts",
+      "default": "./dist/stripe-testing.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.18.0",
+    "typescript": "^5.9.0",
+    "vitest": "^3.2.0"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "suspended": "Gesperrt",
+  "list": {
+    "title": "Server",
+    "description": "Alle, vom neuesten zum ältesten.",
+    "filtersLabel": "Welche",
+    "filters": {
+      "all": {
+        "label": "Alle",
+        "empty": "Keine Treffer."
+      },
+      "listed": {
+        "label": "In Entdecken",
+        "empty": "Kein Server hat sich eingetragen."
+      },
+      "featured": {
+        "label": "Empfohlen",
+        "empty": "Keiner wird empfohlen."
+      },
+      "hidden": {
+        "label": "Entfernt",
+        "empty": "Das Team hat keinen entfernt."
+      }
+    },
+    "search": "Nach Name suchen",
+    "ownedBy": "gehört {{name}}",
+    "noOwner": "Ohne Eigentümer",
+    "hidden": "Aus Entdecken entfernt",
+    "listed": "In Entdecken",
+    "inVoice_one": "{{count, number}} im Sprachkanal",
+    "inVoice_other": "{{count, number}} im Sprachkanal"
+  },
+  "billing": {
+    "title": "Zahlungen",
+    "giveTier": "Tier schenken",
+    "free": "Kostenloser Plan.",
+    "tierUntil": "<b>{{tier}}</b> bis {{date}}.",
+    "tierNoEnd": "<b>{{tier}}</b>, ohne Enddatum.",
+    "boostedBy": "Wenden ihr Tier 1 aus Pro darauf an: {{names}}.",
+    "noSubscriptions": "Niemand bezahlt für diesen Server."
+  },
+  "page": {
+    "suspensionLiftedReason": "Sperre aufgehoben",
+    "bannerHidden": "Gespeichert: ohne Tier nicht sichtbar",
+    "summary": "{{members}} · erstellt am {{date}}",
+    "liftSuspension": "Sperre aufheben",
+    "suspend": "Server sperren",
+    "server": "Der Server",
+    "owner": "Eigentümer",
+    "inVoiceNow": "Jetzt im Sprachkanal",
+    "roles": "Rollen",
+    "channels": "Kanäle ({{n}})",
+    "sanctionsAndReports": "Sanktionen und Meldungen",
+    "lifted": "aufgehoben",
+    "auditLog": "Sein Audit-Log"
+  },
+  "discovery": {
+    "title": "Entdecken",
+    "feature": "Empfehlen",
+    "unfeature": "Nicht mehr empfehlen",
+    "hide": "Aus Entdecken entfernen",
+    "unhide": "Wieder in Entdecken aufnehmen",
+    "hideTitle": "{{name}} aus Entdecken entfernen",
+    "unhideTitle": "{{name}} wieder in Entdecken aufnehmen",
+    "hideText": "Er erscheint nicht mehr, und niemand kann ohne Einladung beitreten. Was der Eigentümer eingetragen hat, bleibt erhalten, und in den Einstellungen sieht er, dass das Team ihn entfernt hat. Der Grund bleibt im Team-Protokoll; der Eigentümer sieht ihn nicht.",
+    "unhideText": "Er erscheint wieder, wenn er den Rest erfüllt (eingetragen, 10 Mitglieder oder empfohlen, keine Kanäle mit Altersbeschränkung). Der Grund bleibt im Team-Protokoll.",
+    "reason": "Grund",
+    "hidePlaceholder": "Zum Beispiel: „Beschreibung mit Spam.“",
+    "unhidePlaceholder": "Zum Beispiel: „Sie haben es schon geändert.“",
+    "visible": "Wird jetzt angezeigt",
+    "notVisible": "Wird nicht angezeigt",
+    "featured": "Empfohlen",
+    "hiddenByStaff": "Vom Team entfernt",
+    "whyNot": {
+      "notListed": "Der Eigentümer hat ihn nicht eingetragen (oder es fehlen Beschreibung oder Kategorie).",
+      "fewMembers": "Er hat weniger als 10 Mitglieder mit Konto (Gäste zählen nicht).",
+      "hiddenByStaff": "Das Team hat ihn entfernt.",
+      "adultChannels": "Er hat Kanäle mit Altersbeschränkung.",
+      "suspended": "Er ist gesperrt."
+    },
+    "featuredNotListed": "Er wird empfohlen, aber der Eigentümer hat ihn nicht eingetragen: Er erscheint erst, wenn das in den Einstellungen geschieht.",
+    "description": "Beschreibung",
+    "noDescription": "Keine Beschreibung",
+    "categoryAndTags": "Kategorie und Tags",
+    "noCategory": "Keine Kategorie",
+    "categories": {
+      "gaming": "Gaming",
+      "music": "Musik",
+      "entertainment": "Unterhaltung",
+      "tech": "Technik",
+      "study": "Lernen",
+      "anime": "Anime & Manga",
+      "art": "Kunst",
+      "community": "Community"
+    },
+    "featuredSince": "Empfohlen seit",
+    "hiddenSince": "Entfernt seit"
+  }
+}

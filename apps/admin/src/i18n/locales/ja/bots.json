@@ -1,0 +1,185 @@
+{
+  "tag": "BOT",
+  "developers": {
+    "title": "開発者（ベータ）",
+    "description": "ボットのベータに参加しているアカウントです。設定の「開発者」を表示し、アプリケーションを作成し、ボットを導入できるのはこれらのアカウントだけです。外すと、そのアプリケーションはすぐに停止されます。",
+    "addTitle": "アカウントを追加",
+    "who": "ユーザー名またはID",
+    "whoPlaceholder": "@ユーザー名",
+    "note": "メモ",
+    "noteHelp": "チームだけが見られます。",
+    "notePlaceholder": "参加する理由：作っているボット、どんな人か…",
+    "add": "ベータに追加",
+    "adding": "追加しています…",
+    "added": "{{name}}がベータに参加しました。設定に「開発者」が表示されます。",
+    "notFound": "そのユーザー名またはIDのアカウントはありません。",
+    "list": "ベータのアカウント",
+    "empty": "まだ誰もベータに参加していません。",
+    "applications_other": "アプリケーション{{count, number}}件",
+    "termsAccepted": "規約に同意済み",
+    "termsPending": "規約にまだ同意していません",
+    "noNote": "メモなし",
+    "addedBy": "{{date}}に{{name}}が追加",
+    "addedOn": "{{date}}に追加",
+    "remove": "外す",
+    "removeTitle": "{{name}}をベータから外す",
+    "removeText_other": "{{count, number}}件のアプリケーションがすぐに停止されます。トークンは無効になり、ボットはサーバーに残ったまま何もしません。ベータに戻すと、再び有効になります。",
+    "removeTextNone": "設定の「開発者」が表示されなくなります。アプリケーションはありません。",
+    "removeAction": "ベータから外す"
+  },
+  "requests": {
+    "tabsLabel": "ボットのベータ",
+    "tabList": "アカウント",
+    "tab": "申請",
+    "intro": "アプリの「開発者」から届いた申請です。承認すると、作りたいものをメモにしてアカウントをベータに追加します。見送ると、30日後にもう一度申請できます。どちらの場合も本人の受信箱に通知が届きます。",
+    "list": "確認待ちの申請",
+    "empty": "確認待ちの申請はありません。",
+    "sentOn": "{{date}}に送信",
+    "approve": "承認",
+    "approving": "承認中…",
+    "approved": "{{name}}さんがベータに参加しました。受信箱でお知らせしました。",
+    "reject": "見送る",
+    "rejectTitle": "{{name}}さんの申請を見送る",
+    "rejectText": "30日後にもう一度申請できます。本人の受信箱に通知が届きます。",
+    "reason": "理由（任意）",
+    "reasonHelp": "書いたとおりに本人が読みます。",
+    "reasonPlaceholder": "ボットが何をするのか、もう少し詳しく教えてください…",
+    "rejectAction": "見送る",
+    "rejected": "{{name}}さんの申請を見送りました。受信箱でお知らせしました。"
+  },
+  "application": {
+    "subtitle": "ボットは@{{username}}です",
+    "states": {
+      "active": "有効",
+      "suspended": "停止中",
+      "betaRemoved": "停止中：オーナーがベータ外",
+      "ownerBlocked": "停止中：オーナーのアカウントが停止中",
+      "deleted": "削除済み"
+    },
+    "suspend": "停止する",
+    "owner": "オーナー",
+    "botAccount": "ボットのアカウント",
+    "installs": "サーバー",
+    "installsOf": "{{n}} / {{limit}}",
+    "created": "作成日",
+    "tokenUsed": "トークンの最終使用",
+    "tokenCreated": "トークンの作成日",
+    "never": "なし",
+    "noToken": "トークンなし",
+    "intents": "特権インテント",
+    "intentNames": {
+      "guildMembers": "サーバーメンバー",
+      "messageContent": "メッセージの内容"
+    },
+    "noIntents": "なし",
+    "compatId": "アプリケーションID",
+    "internalId": "内部ID",
+    "ownerOutOfBeta": "オーナーはもうベータに参加していません。",
+    "deleted": "{{date}}にオーナーが削除しました。ボットはすべてのサーバーから退出しました。",
+    "betaRemoved": "{{date}}から停止中：オーナーがベータを抜けました。ベータに戻すと、再び有効になります。",
+    "ownerBlocked": "{{date}}から停止中：オーナーのアカウントが追放・停止・削除手続き中です。それが終わると再び動きます。",
+    "suspendedSince": "{{date}}から停止中",
+    "noReason": "理由の記録なし",
+    "suspendedEffect": "トークンは無効で、ボットはサーバーに残ったまま何もしません。オーナーには通知が届いています。",
+    "openDecision": "決定を見る",
+    "reactivate": "再開する",
+    "reactivateTitle": "{{name}}を再開",
+    "reactivateText": "決定を取り消し、オーナーに通知します。同じトークンが再び使えます。",
+    "reactivatePlaceholder": "理由：異議申し立てが正しかった、誤りだった…",
+    "liftedFromPage": "アプリケーションのページから取り消し",
+    "servers": "導入先",
+    "noServers": "どのサーバーにも入っていません。",
+    "installedBy": "{{date}}に{{name}}が導入",
+    "installedOn": "{{date}}に導入"
+  },
+  "account": {
+    "inBeta": "ボットのベータ",
+    "openApplication": "アプリケーションを開く",
+    "botNotice": "このアカウントはアプリケーションのボットです",
+    "ownedBy": "オーナー：",
+    "rowDetail": "サーバー{{servers}}件 · {{date}}に作成",
+    "tab": "アプリケーション",
+    "empty": "このアカウントにはアプリケーションがありません。"
+  },
+  "report": {
+    "openApplication": "アプリケーションを開く",
+    "suspend": "アプリケーションを停止",
+    "application": "アプリケーション：{{name}}",
+    "noDescription": "説明はありません。"
+  },
+  "audit": {
+    "actions": {
+      "bot_developer_add": "ボットのベータに追加",
+      "bot_developer_remove": "ボットのベータから除外",
+      "application_view": "アプリケーションを閲覧",
+      "application_suspend": "アプリケーションを停止",
+      "application_unsuspend": "アプリケーションを再開",
+      "bot_beta_request_approve": "ボットのベータ申請を承認",
+      "bot_beta_request_reject": "ボットのベータ申請を見送り",
+      "application_verification_approve": "アプリケーションを認証",
+      "application_verification_reject": "アプリケーションの認証を見送り"
+    }
+  },
+  "verification": {
+    "tab": "認証",
+    "intro": "アプリの「認証」タブから、100個を超えるサーバーへの参加を申請したボットです。2つのページが開き、ボットについて書かれているか、各特権インテントが本当に必要かを確認してください。承認すると最大2,500個のサーバーに参加でき、ボットラベルにチェックマークが付きます。見送ると、所有者は直して再申請できます。どちらの場合も受信箱でお知らせします。",
+    "list": "審査待ちの認証",
+    "empty": "審査待ちの認証はありません。",
+    "title": "認証",
+    "states": {
+      "pending": "審査待ち",
+      "verified": "認証済み",
+      "rejected": "見送り",
+      "none": "未申請"
+    },
+    "askedOn": "{{date}}に申請",
+    "verifiedOn": "{{date}}に認証",
+    "rejectedBy": "{{reason}} · {{date}} · {{name}}",
+    "servers": "{{limit}}個中{{n}}個のサーバー",
+    "privacy": "プライバシーポリシー",
+    "terms": "利用規約",
+    "why": "{{intent}}の用途",
+    "noIntents": "特権インテントの維持は申請していません。",
+    "approve": "認証する",
+    "approving": "認証中…",
+    "approved": "{{name}}を認証しました。所有者に受信箱でお知らせしました。",
+    "reject": "見送る",
+    "rejectTitle": "{{name}}の認証を見送る",
+    "rejectText": "所有者は理由とメモを読み、直したあとで再申請できます。ボットは今のサーバーに残ります。",
+    "rejected": "{{name}}の認証を見送りました。所有者に受信箱でお知らせしました。",
+    "reason": "理由",
+    "note": "所有者へのメモ（任意）",
+    "notePlaceholder": "プライバシーのページが404になります…",
+    "noteHelp": "所有者には書いたとおりに表示されます。",
+    "adminsOnly": "ボットを認証できるのは管理者だけです。",
+    "verifiedTag": "認証済み",
+    "intentsOnly": "インテントの審査",
+    "intentsOnlyText": "認証済みです。「新規」の付いたインテントの審査を申請しています。",
+    "newIntent": "新規",
+    "approveIntents": "インテントを承認",
+    "approvedIntents": "{{name}}のインテントを審査しました。所有者の受信箱に通知しました。",
+    "rejectedIntents": "{{name}}のインテントの審査を却下しました。所有者の受信箱に通知しました。",
+    "reasons": {
+      "privacy_policy": {
+        "name": "プライバシーポリシー",
+        "owner": "ない、開けない、またはボットについて書かれていない。"
+      },
+      "terms_of_service": {
+        "name": "利用規約",
+        "owner": "ない、開けない、またはボットについて書かれていない。"
+      },
+      "intents_not_justified": {
+        "name": "インテントの理由が不十分",
+        "owner": "特権インテントが必要な理由が説明されていない。"
+      },
+      "unclear_purpose": {
+        "name": "目的が不明確",
+        "owner": "説明と申請から、ボットが何をするのかわからない。"
+      },
+      "rules": {
+        "name": "ルール違反",
+        "owner": "ボットまたはその使い方がルールに反している（必要なら別途停止）。"
+      }
+    }
+  }
+}

@@ -1,0 +1,457 @@
+{
+  "status": {
+    "creating": "Wird erstellt",
+    "joining": "Wird beigetreten"
+  },
+  "sidebar": {
+    "channels": "Kanäle von {{name}}",
+    "voice": {
+      "label": "{{name}}, Sprachkanal",
+      "fullLabel": "{{name}}, Sprachkanal, voll",
+      "edit": "{{name}} bearbeiten",
+      "invite": "In {{name}} einladen",
+      "openChat": "Chat von {{name}} öffnen"
+    },
+    "channel": {
+      "unread": "Ungelesen",
+      "mentions_one": "{{count}} Erwähnung",
+      "mentions_other": "{{count, number}} Erwähnungen",
+      "invite": "In #{{name}} einladen",
+      "edit": "#{{name}} bearbeiten",
+      "ticket": {
+        "closed": "Geschlossenes Ticket",
+        "handledByYou": "Du betreust es",
+        "handledBy": "Betreut von {{name}}",
+        "handledBySomeone": "Betreut von jemandem aus dem Team"
+      }
+    },
+    "category": {
+      "edit": "Kategorie {{name}} bearbeiten",
+      "createChannel": "Kanal in {{name}} erstellen"
+    },
+    "tier": {
+      "label": "Tier {{tier}}",
+      "labelUntil": "Tier {{tier}} bis {{date}}"
+    },
+    "menu": {
+      "invite": "Leute einladen",
+      "upgrade": "Server upgraden",
+      "settings": "Servereinstellungen",
+      "createChannel": "Kanal erstellen",
+      "createCategory": "Kategorie erstellen",
+      "logOut": "Server verlassen",
+      "report": "Server melden",
+      "stats": "Statistiken",
+      "nickname": "Nickname ändern",
+      "serverProfile": "Serverprofil bearbeiten"
+    },
+    "logOut": {
+      "title": "{{name}} verlassen",
+      "text": "Um wieder beizutreten, muss dich jemand erneut einladen."
+    },
+    "pause": {
+      "paused": "Beitritte pausiert",
+      "byAlert": "Raid-Alarm: Beitritte pausiert",
+      "resume": "Fortsetzen"
+    }
+  },
+  "createServer": {
+    "title": "Erstell deinen Server",
+    "description": "Ein Ort für deine Leute. Ändern kannst du später alles.",
+    "cropTitle": "Symbol zuschneiden",
+    "cropDescription": "Zieh den Ausschnitt zurecht und zoom heran, so weit du willst.",
+    "guest": "Um einen Server zu erstellen, musst du dein Konto registrieren: Ein Server gehört jemandem, und ein nicht registriertes Konto lebt nur in diesem Browser. Beitreten kannst du, wo du willst, auch ohne Registrierung.",
+    "claim": "Mein Konto registrieren",
+    "name": "Servername",
+    "nameTooShort": "Mindestens zwei Zeichen.",
+    "defaultName": "Server von {{name}}",
+    "defaultNameAnonymous": "Server von jemandem",
+    "create": "Server erstellen",
+    "joinWithInvite": "Mit Einladung beitreten",
+    "back": "Zurück",
+    "startWith": "Starte mit",
+    "comesWith": "Wird erstellt mit",
+    "channelsCreated": "Kanäle, die erstellt werden",
+    "templates": {
+      "blank": {
+        "title": "Von Grund auf",
+        "text": "Nur ein #general"
+      },
+      "friends": {
+        "title": "Freunde",
+        "text": "Treffen, zocken, quatschen"
+      },
+      "study": {
+        "title": "Lernen",
+        "text": "Notizen, Fragen und Lernraum"
+      },
+      "community": {
+        "title": "Community",
+        "text": "Ankündigungen und Plaudern"
+      }
+    },
+    "icon": {
+      "change": "Symbol ändern",
+      "upload": "Symbol hochladen",
+      "changeShort": "Ändern",
+      "icon": "Symbol",
+      "remove": "Symbol entfernen",
+      "choose": "Bild für das Symbol wählen",
+      "invalid": "Dieses Bild funktioniert nicht. Verwende PNG, JPEG, WebP oder GIF."
+    }
+  },
+  "join": {
+    "title": "Einem Server beitreten",
+    "description": "Füg den Einladungslink oder -code ein, den du bekommen hast.",
+    "code": "Einladungslink oder -code",
+    "hint": "Der ganze Link geht, oder nur der Code am Ende, etwa ab3k9xyz.",
+    "invalid": "Diese Einladung funktioniert nicht: Vielleicht ist sie abgelaufen oder schon aufgebraucht.",
+    "join": "Beitreten"
+  },
+  "import": {
+    "entry": {
+      "title": "Aus Discord importieren",
+      "text": "Kanäle, Rollen und Berechtigungen deines Servers"
+    },
+    "title": "Hol deinen Discord-Server rüber",
+    "description": "Füg den Link zu einer Vorlage deines Servers ein. Es entsteht ein neuer Server mit seinen Kanälen, Rollen und Berechtigungen.",
+    "link": "Link zur Vorlage",
+    "hint": "In Discord: Servereinstellungen › Servervorlage. Erstell sie und kopier den Link.",
+    "whatComesOver": "Bevor etwas erstellt wird, siehst du, was übernommen wird und was nicht. Nachrichten und Mitglieder nicht: Eine Vorlage enthält sie nicht.",
+    "notALink": "Das ist kein Link zu einer Discord-Vorlage. Er sieht so aus: discord.new/code.",
+    "seeWhatComesOver": "Ansehen, was übernommen wird",
+    "reading": "Vorlage wird gelesen",
+    "tooManyAttempts": "Zu viele Versuche hintereinander. Warte ein paar Minuten und versuch es noch mal.",
+    "previewTitle": "Das wird übernommen",
+    "previewDescription": "Aus der Vorlage „{{template}}“. Du kannst später alles ändern.",
+    "channels": "Kanäle",
+    "roles": "Rollen",
+    "noChannels": "Keine Kanäle: Der Server startet leer.",
+    "noRoles": "Keine außer @everyone, die mit ihren Berechtigungen übernommen wird.",
+    "rolesCreated": "Rollen, die erstellt werden",
+    "private": "Privat",
+    "review": "Berechtigungen prüfen",
+    "administrator": "Administrator",
+    "nsfw": "Altersbeschränkt",
+    "slowmode": "Slowmode",
+    "converted": {
+      "announcement": "war ein Ankündigungskanal",
+      "stage": "war eine Stage",
+      "forum": "war ein Forum",
+      "media": "war ein Medienkanal"
+    },
+    "approximated_one": "In {{count}} Kanal sind die Berechtigungen etwas strenger als auf Discord, nie lockerer. Er ist markiert: Prüf ihn, wenn du drin bist.",
+    "approximated_other": "In {{count, number}} Kanälen sind die Berechtigungen etwas strenger als auf Discord, nie lockerer. Sie sind markiert: Prüf sie, wenn du drin bist.",
+    "whatDoesNotComeOver": "Was nicht übernommen wird",
+    "alwaysLeftOut": "Nachrichten, Mitglieder, Emojis, Sticker und Bots: Eine Discord-Vorlage enthält sie nicht. Das Symbol kannst du danach hinzufügen.",
+    "typesLeftOut_one": "{{count}} Kanal einer Art, die Klang nicht hat, etwa Threads oder Verzeichnisse:",
+    "typesLeftOut_other": "{{count, number}} Kanäle von Arten, die Klang nicht hat, etwa Threads oder Verzeichnisse:",
+    "channelsWithoutRoom_one": "{{count}} Kanal passt nicht: Ein neuer Server hat höchstens {{max}}. Der letzte in der Liste bleibt draußen:",
+    "channelsWithoutRoom_other": "{{count, number}} Kanäle passen nicht: Ein neuer Server hat höchstens {{max}}. Die letzten in der Liste bleiben draußen:",
+    "rolesWithoutRoom_one": "{{count}} Rolle passt nicht: Es gibt höchstens {{max}}. Die unterste bleibt draußen:",
+    "rolesWithoutRoom_other": "{{count, number}} Rollen passen nicht: Es gibt höchstens {{max}}. Die untersten bleiben draußen:",
+    "permissions": "Manche Discord-Berechtigungen gibt es hier nicht (Nachrichtenverlauf lesen, Links einbetten, Threads, Events und andere), deshalb werden sie nicht übernommen.",
+    "people_one": "{{count}} Berechtigung für eine bestimmte Person: Auf dem neuen Server ist noch niemand.",
+    "people_other": "{{count, number}} Berechtigungen für bestimmte Personen: Auf dem neuen Server ist noch niemand.",
+    "andMore_one": "und {{count}} weitere",
+    "andMore_other": "und {{count, number}} weitere",
+    "level": "Auf Discord war zum Schreiben „{{level}}“ nötig. Hier startet der Server ohne Stufe, damit deine Community während des Umzugs als Gast beitreten und schreiben kann; erhöhe sie unter Servereinstellungen › Sicherheit, wann immer du willst."
+  },
+  "errors": {
+    "create": {
+      "dailyLimitHours_one": "Du hast heute schon fünf Server erstellt, das Maximum. Den nächsten kannst du in {{count}} Stunde erstellen.",
+      "dailyLimitHours_other": "Du hast heute schon fünf Server erstellt, das Maximum. Den nächsten kannst du in {{count, number}} Stunden erstellen.",
+      "dailyLimitMinutes_one": "Du hast heute schon fünf Server erstellt, das Maximum. Den nächsten kannst du in {{count}} Minute erstellen.",
+      "dailyLimitMinutes_other": "Du hast heute schon fünf Server erstellt, das Maximum. Den nächsten kannst du in {{count, number}} Minuten erstellen.",
+      "tooManyServers": "Du bist schon auf {{max}} Servern, das Maximum. Verlass einen, um einen neuen zu erstellen.",
+      "other": "Der Server konnte nicht erstellt werden. Versuch es noch mal."
+    },
+    "connect": {
+      "tooManyServers": "Du bist schon auf {{max}} Servern, das Maximum. Verlass einen, um diesem beizutreten.",
+      "banned": "Du kannst nicht beitreten: Du wurdest von diesem Server gebannt.",
+      "tooManyAttempts": "Zu viele Versuche hintereinander. Warte kurz und versuch es noch mal."
+    }
+  },
+  "invite": {
+    "title": "In {{name}} einladen",
+    "description": "Schick sie deinen Freunden oder teil den Link.",
+    "noFriends": "Sobald du Freunde hast, kannst du sie hier mit einem Klick einladen. Bis dahin teil einfach den Link.",
+    "searchLabel": "Deine Freunde und Gruppen durchsuchen",
+    "searchPlaceholder": "Freunde suchen",
+    "noResults": "Niemand mit diesem Namen unter deinen Freunden und Gruppen.",
+    "friendsAndGroups": "Freunde und Gruppen",
+    "row": {
+      "alreadyIn": "Schon auf dem Server",
+      "group_one": "Gruppe, {{count}} Person",
+      "group_other": "Gruppe, {{count}} Personen",
+      "sent": "Gesendet",
+      "inviteUser": "{{name}} einladen",
+      "sending": "Wird gesendet",
+      "invite": "Einladen"
+    },
+    "sending": {
+      "tooManyInARow": "Du hast viele hintereinander geschickt. Warte kurz.",
+      "noLongerAllowed": "Du kannst nicht mehr auf diesen Server einladen.",
+      "error": "Senden fehlgeschlagen."
+    },
+    "shareLink": "Oder teil den Link",
+    "overview": {
+      "expiresUnlimited": "Läuft ab nach {{duration}}, unbegrenzt nutzbar.",
+      "expiresWithUses_one": "Läuft ab nach {{duration}}, {{count}}-mal nutzbar.",
+      "expiresWithUses_other": "Läuft ab nach {{duration}}, {{count, number}}-mal nutzbar.",
+      "neverExpiresUnlimited": "Läuft nie ab, unbegrenzt nutzbar.",
+      "neverExpiresWithUses_one": "Läuft nie ab, {{count}}-mal nutzbar.",
+      "neverExpiresWithUses_other": "Läuft nie ab, {{count, number}}-mal nutzbar.",
+      "custom": "Das ist der Link des Servers: läuft nie ab, unbegrenzt nutzbar."
+    },
+    "keepAsIs": "So lassen",
+    "change": "Ändern",
+    "createAnother": "Einen mit Ablauf oder Limit erstellen",
+    "useCustom": "Link des Servers verwenden",
+    "creatingLink": "Link wird erstellt…",
+    "link": "Einladungslink",
+    "error": "Der Link konnte nicht erstellt werden. Vielleicht darfst du hier nicht einladen.",
+    "tooManyError": "In diesem Server wurden gerade viele Links erstellt. Versuch es in ein paar Minuten noch einmal.",
+    "expiresAfter": "Läuft ab nach",
+    "expiry": {
+      "thirtyMinutes": "30 Minuten",
+      "oneHour": "1 Stunde",
+      "sixHours": "6 Stunden",
+      "oneDay": "1 Tag",
+      "sevenDays": "7 Tagen",
+      "never": "Nie"
+    },
+    "uses": "Nutzungen",
+    "unlimited": "Unbegrenzt",
+    "usesCount_one": "{{count}} Nutzung",
+    "usesCount_other": "{{count, number}} Nutzungen",
+    "createWithThis": "Link damit erstellen",
+    "titleVoice": "In {{channel}} einladen",
+    "descriptionVoice": "Wer annimmt, kommt direkt in den Sprachkanal {{channel}} auf {{name}}.",
+    "pause": "Beitritte sind pausiert. {{until}} Wer eine Einladung nutzt, kann bis dahin nicht beitreten."
+  },
+  "card": {
+    "labelMine": "Du hast eine Einladung zu einem Server geschickt",
+    "labelOthers": "Du wurdest eingeladen, einem Server beizutreten",
+    "loading": "Einladung wird geladen",
+    "invalid": "Ungültige Einladung",
+    "notLoaded": "Einladung nicht geladen",
+    "loadFailed": "Konnte nicht geladen werden",
+    "expiredMine": "Sie ist abgelaufen oder wurde widerrufen. Erstell eine neue.",
+    "expiredOthers": "Sie ist abgelaufen oder wurde widerrufen. Frag nach einer neuen.",
+    "checkConnection": "Prüf deine Verbindung.",
+    "inviteTo": "Einladung zu {{name}}",
+    "online_one": "{{count, number}} online",
+    "online_other": "{{count, number}} online",
+    "members_one": "{{count, number}} Mitglied",
+    "members_other": "{{count, number}} Mitglieder",
+    "joinedGoTo": "Beigetreten: zu {{name}} wechseln",
+    "joined": "Beigetreten",
+    "joining": "Wird beigetreten",
+    "join": "Beitreten",
+    "labelFrom": "{{name}} hat dich auf einen Server eingeladen",
+    "voice": {
+      "labelMine": "Du hast eine Einladung in einen Sprachkanal geschickt",
+      "labelOthers": "Du wurdest in einen Sprachkanal eingeladen",
+      "labelFrom": "{{name}} hat dich in einen Sprachkanal eingeladen",
+      "privateChannel": "Ein Sprachkanal",
+      "inside_one": "{{count, number}} Person drin",
+      "inside_other": "{{count, number}} Personen drin",
+      "inviteTo": "Einladung in {{channel}} auf {{name}}",
+      "joinServer": "{{channel}} beitreten",
+      "youAreIn": "Du bist drin"
+    }
+  },
+  "createChannel": {
+    "channelTitle": "Kanal erstellen",
+    "categoryTitle": "Kategorie erstellen",
+    "type": "Typ",
+    "text": "Text",
+    "textDetail": "Nachrichten, Fotos, Dateien und Erwähnungen",
+    "voice": "Sprache",
+    "voiceDetail": "Reden, Bildschirm teilen und nebenbei chatten",
+    "categoryName": "Kategoriename",
+    "channelName": "Kanalname",
+    "categoryExample": "projekte",
+    "channelExample": "neuer-kanal",
+    "nameHint": "Ohne Leerzeichen und Großbuchstaben: Bindestriche kommen von selbst.",
+    "inCategory": "In",
+    "noCategory": "Keine Kategorie",
+    "error": "Konnte nicht erstellt werden. Prüf den Namen und versuch es noch mal."
+  },
+  "members": {
+    "panel": "Servermitglieder",
+    "loading": "Mitglieder werden geladen…",
+    "online": "Online",
+    "offline": "Offline",
+    "owner": "Servereigentümer",
+    "options": "Optionen für {{name}}",
+    "kick": {
+      "action": "Kicken",
+      "title": "{{name}} kicken",
+      "error": "Kicken fehlgeschlagen. Vielleicht hat die Person eine gleich hohe oder höhere Rolle als du.",
+      "text": "Die Person verlässt den Server, kann aber zurückkommen, wenn jemand sie wieder einlädt."
+    },
+    "ban": {
+      "action": "Bannen",
+      "title": "{{name}} bannen",
+      "error": "Bannen fehlgeschlagen. Vielleicht hat die Person eine gleich hohe oder höhere Rolle als du.",
+      "text": "Die Person verlässt den Server und kann nicht mehr beitreten, auch nicht mit einer neuen Einladung, bis jemand den Bann in den Einstellungen aufhebt."
+    },
+    "timedOut": "Im Timeout bis {{time}}"
+  },
+  "sort": {
+    "name": {
+      "category": "Kategorie {{name}}",
+      "channel": "#{{name}}",
+      "end": "Ende",
+      "role": "Rolle"
+    },
+    "move": "{{name}} verschieben",
+    "moveCategory": "Kategorie {{name}} verschieben",
+    "announcement": {
+      "pickedUp": "{{name}} aufgenommen.",
+      "over": "{{name}} ist über {{destination}}.",
+      "overNothing": "{{name}} ist über keinem Ziel mehr.",
+      "droppedOver": "{{name}} auf {{destination}} abgelegt.",
+      "dropped": "{{name}} abgelegt.",
+      "canceled": "Abgebrochen: {{name}} ist wieder an seinem Platz."
+    },
+    "instructions": {
+      "list": "Zum Verschieben drück die Leertaste, bring das Element mit den Pfeiltasten an seinen Platz und drück erneut die Leertaste, um es abzulegen. Escape bricht ab.",
+      "tree": "Zum Verschieben drück die Leertaste. Mit den Pfeiltasten nach oben und unten wählst du den Platz; am Rand einer Kategorie wählst du mit links und rechts, ob es außerhalb oder darin landet. Die Leertaste legt ab, Escape bricht ab."
+    },
+    "target": {
+      "atEnd": "{{name}} kommt ans Ende.",
+      "before": "{{name}} kommt vor {{destination}}.",
+      "insideAtEnd": "{{name}} kommt in {{category}}, ans Ende.",
+      "insideBefore": "{{name}} kommt in {{category}}, vor {{destination}}.",
+      "outsideAtEnd": "{{name}} kommt außerhalb der Kategorien ans Ende.",
+      "outsideBefore": "{{name}} kommt außerhalb der Kategorien vor {{destination}}.",
+      "hintLeaveOutside": "Pfeil nach links, um es außerhalb zu lassen.",
+      "hintPutInside": "Pfeil nach rechts, um es in die Kategorie zu legen."
+    },
+    "chip": {
+      "noCategory": "Ohne Kategorie",
+      "in": "In {{category}}"
+    }
+  },
+  "channel": {
+    "back": "Zurück zu den Kanälen",
+    "hideMembers": "Mitgliederliste ausblenden",
+    "showMembers": "Mitgliederliste anzeigen",
+    "messageIn": "Nachricht an #{{name}}",
+    "messageInVoice": "Nachricht an {{name}}",
+    "searchIn": "{{name}} durchsuchen",
+    "joinVoice": "Sprachkanal beitreten",
+    "welcome": "Willkommen in #{{name}}",
+    "welcomeVoice": "Willkommen in {{name}}",
+    "beginning": "Das ist der Anfang von #{{name}}.",
+    "beginningVoice": "Das ist der Anfang des Chats von {{name}}. Was du hier schreibst, bleibt, auch wenn niemand im Sprachkanal ist.",
+    "someone": "Jemand",
+    "notifiesEveryone": "Benachrichtigt den ganzen Server",
+    "nothingToRead": {
+      "title": "Hier gibt es nichts, was du lesen kannst",
+      "text": "Dieser Server hat keine Textkanäle, die für dich offen sind. Wenn du das für einen Fehler hältst, frag die Leute, die ihn verwalten."
+    }
+  },
+  "invitePage": {
+    "signedOut": {
+      "description": "Steig jetzt ein und du trittst im selben Schritt bei. Wenn du das Konto später behalten willst, registrierst du es, ohne etwas zu verlieren.",
+      "haveAccount": "Schon ein Konto? <anchor>Melde dich an</anchor>, dann geht es hier mit der Einladung weiter.",
+      "continueAndJoin": "Ohne Registrierung beitreten",
+      "logInFailed": "Anmeldung fehlgeschlagen. Versuch es noch mal.",
+      "error": "Das ging nicht: Vielleicht ist die Einladung abgelaufen.",
+      "logIn": "Mit meinem Konto anmelden"
+    },
+    "checking": "Einladung wird geprüft…",
+    "invalid": {
+      "title": "Diese Einladung funktioniert nicht",
+      "text": "Vielleicht ist sie abgelaufen, aufgebraucht oder wurde widerrufen. Bitte die Person, die sie dir geschickt hat, um einen neuen Link.",
+      "goToMessages": "Zu meinen Nachrichten",
+      "goToKlang": "Zu Klang"
+    },
+    "youAreInvited": "Du wurdest eingeladen, folgendem Server beizutreten",
+    "accept": "Einladung annehmen",
+    "invitesYou": "<name>{{name}}</name> hat dich eingeladen, folgendem Server beizutreten",
+    "goToServer": "Zum Server",
+    "app": {
+      "label": "In der Desktop-App öffnen",
+      "question": "Hast du Klang auf deinem Computer?",
+      "opening": "Die Einladung wird in der App geöffnet. Falls nichts passiert, mach hier weiter.",
+      "open": "In der App öffnen",
+      "continue": "Im Browser fortfahren"
+    },
+    "voice": {
+      "leadsTo": "Bringt dich in den Sprachkanal",
+      "join": "Sprachkanal beitreten",
+      "accept": "Annehmen und Sprachkanal beitreten"
+    },
+    "raids": {
+      "pause": "Dieser Server hat Beitritte pausiert. Du kannst in {{timeLeft}} beitreten.",
+      "pauseIndefinite": "Dieser Server hat Beitritte vorerst pausiert. Versuch es später noch einmal.",
+      "accountAge": "Dieser Server verlangt Konten, die mindestens {{accountAge}} alt sind – ein neues Gastkonto könnte also noch nicht beitreten. Wenn du schon ein Konto hast, melde dich an."
+    }
+  },
+  "preview": {
+    "title": "Tritt {{name}} auf Klang bei",
+    "description": "Du wurdest zu {{name}} eingeladen: {{members}}, {{online}}.",
+    "online_one": "{{count, number}} online",
+    "online_other": "{{count, number}} online",
+    "members_one": "{{count, number}} Mitglied",
+    "members_other": "{{count, number}} Mitglieder",
+    "titleVoice": "Tritt {{channel}} auf {{name}} bei Klang bei",
+    "descriptionVoice": "Du wurdest in den Sprachkanal {{channel}} auf {{name}} eingeladen: {{members}}, {{online}}."
+  },
+  "timeout": {
+    "timeout": "Timeout geben",
+    "howLong": "Für wie lange",
+    "remove": "Timeout aufheben",
+    "done": "Du hast {{name}} für {{duration}} einen Timeout gegeben.",
+    "removed": "Du hast den Timeout von {{name}} aufgehoben.",
+    "error": "Der Timeout hat nicht geklappt. Versuch es noch einmal.",
+    "timedOutNotice": "Du hast auf {{server}} einen Timeout für {{duration}} bekommen. Du kannst lesen, aber nicht schreiben, reagieren oder Sprachkanälen beitreten.",
+    "releasedNotice": "Dein Timeout auf {{server}} wurde aufgehoben."
+  },
+  "nickname": {
+    "titleOwn": "Nickname ändern",
+    "titleOther": "Nickname von {{name}} ändern",
+    "descriptionOwn": "Nur in {{server}} sichtbar. Überall sonst behältst du deinen Namen.",
+    "descriptionOther": "Nur in {{server}} sichtbar. Außerhalb bleibt der Name gleich.",
+    "label": "Nickname",
+    "helpOwn": "Lass es leer, um als {{name}} angezeigt zu werden.",
+    "helpOther": "Lass es leer, damit die Person als {{name}} angezeigt wird.",
+    "preview": "Vorschau",
+    "remove": "Nickname entfernen",
+    "tooLong": "Höchstens {{max}} Zeichen.",
+    "oneLine": "Ein Nickname steht in einer Zeile und braucht etwas Sichtbares.",
+    "locked": "Dieser Server erlaubt diesen Nickname nicht (Regel „{{rule}}“). Versuch einen anderen.",
+    "noPermission": "Du kannst diesen Nickname nicht mehr ändern: Dir wurde die Berechtigung entzogen oder die Hierarchie hat sich geändert."
+  },
+  "serverProfile": {
+    "title": "Serverprofil bearbeiten",
+    "description": "So sieht man dich auf {{server}}. Überall sonst dein normales Profil.",
+    "avatar": "Avatar",
+    "banner": "Banner",
+    "changeAvatar": "Avatar ändern",
+    "addBanner": "Banner hinzufügen",
+    "changeBanner": "Banner ändern",
+    "useGlobal": "Den aus dem Profil nehmen",
+    "uploading": "Wird hochgeladen …",
+    "removing": "Wird entfernt …",
+    "formats": "PNG, JPEG oder WebP, bis {{size}}.",
+    "formatsWithAnimated": "PNG, JPEG, WebP oder animiertes GIF, bis {{size}}.",
+    "animatedIsPaid": "Animierte Avatare und Banner gibt es mit Plus und Pro.",
+    "animatedUpsell": "Animierte Avatare und Banner gibt es mit Plus oder Pro.",
+    "seePlans": "Pläne ansehen",
+    "guestBanner": "Mit einem registrierten Konto kannst du hier auch ein Banner setzen.",
+    "bio": "Über mich",
+    "bioHint": "Lass es leer, dann wird dein normales „Über mich“ angezeigt.",
+    "preview": "Auf {{server}}",
+    "elsewhere": "Überall sonst dein normales Profil",
+    "saved": "Gespeichert"
+  },
+  "raids": {
+    "notice": "Raid-Alarm auf {{server}}: Beitritte für {{pause}} pausiert."
+  }
+}

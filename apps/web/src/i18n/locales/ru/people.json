@@ -1,0 +1,330 @@
+{
+  "friends": {
+    "title": "Друзья",
+    "tabs": {
+      "whatToShow": "Что показать",
+      "everyone": "Все",
+      "requests": "Запросы",
+      "newGroup": "Новая группа",
+      "blocked": "Заблокированные",
+      "addFriend": "Добавить в друзья"
+    },
+    "allFriends": "Все ваши друзья",
+    "messageTo": "Написать пользователю {{name}}",
+    "empty": {
+      "title": "Вы пока ни с кем не общаетесь",
+      "text": "Узнайте имя пользователя у того, с кем хотите общаться, и отправьте запрос в друзья."
+    },
+    "requests": {
+      "emptyTitle": "Нет ожидающих запросов",
+      "emptyText": "Здесь появляются входящие запросы в друзья и те, что отправили вы.",
+      "incoming": "Входящие",
+      "outgoing": "Ожидают ответа",
+      "pending": "Ожидает",
+      "acceptUser": "Принять запрос: {{name}}",
+      "declineUser": "Отклонить запрос: {{name}}"
+    },
+    "groupWithoutFriends": {
+      "title": "Для группы нужны друзья",
+      "text": "Добавьте в друзья хотя бы одного человека, и вы сможете собраться в группу."
+    },
+    "blocked": {
+      "emptyTitle": "Вы никого не заблокировали",
+      "emptyText": "Заблокировать можно из профиля пользователя: он не сможет писать вам и отправлять запросы, и уведомления об этом не получит.",
+      "unblock": "Разблокировать"
+    }
+  },
+  "add": {
+    "title": "Добавить в друзья",
+    "explanation": "Введите имя пользователя точно, без пробелов. Запрос придёт сразу.",
+    "label": "Имя пользователя",
+    "placeholder": "ivan.petrov",
+    "send": "Отправить запрос",
+    "sending": "Отправка",
+    "sent": "Запрос отправлен: {{username}}",
+    "error": "Не удалось отправить запрос. Попробуйте ещё раз."
+  },
+  "newGroup": {
+    "title": "Новая группа",
+    "explanation": "Выберите, кого позвать. Добавить ещё людей можно будет потом.",
+    "whoIsIn": "Участники",
+    "selected_one": "Выбрано: {{count, number}}",
+    "selected_few": "Выбрано: {{count, number}}",
+    "selected_many": "Выбрано: {{count, number}}",
+    "selected_other": "Выбрано: {{count, number}}",
+    "name": "Название группы",
+    "optionalName": "Название группы (необязательно)",
+    "nameRequired": "С одним человеком группе нужно название, иначе это личные сообщения.",
+    "create": "Создать группу",
+    "creating": "Создание",
+    "startOver": "Начать заново",
+    "error": "Не удалось создать группу."
+  },
+  "list": {
+    "title": "Сообщения",
+    "conversations": "Беседы",
+    "friends": "Друзья",
+    "upgradeToPlus": "Перейти на Plus",
+    "yourPro": "Ваш Pro",
+    "yourPlus": "Ваш Plus",
+    "directMessages": "Личные сообщения",
+    "pinned": "Закреплённые",
+    "pinnedOne": "Закреплена",
+    "empty": "Здесь появятся ваши беседы, как только вы начнёте первую.",
+    "people_one": "{{count, number}} человек",
+    "people_few": "{{count, number}} человека",
+    "people_many": "{{count, number}} человек",
+    "people_other": "{{count, number}} человека",
+    "unread": "Не прочитано"
+  },
+  "rail": {
+    "servers": "Серверы",
+    "directMessages": "Личные сообщения",
+    "addServer": "Добавить сервер",
+    "download": "Скачать приложение",
+    "mentions_one": "{{count, number}} упоминание",
+    "mentions_few": "{{count, number}} упоминания",
+    "mentions_many": "{{count, number}} упоминаний",
+    "mentions_other": "{{count, number}} упоминания",
+    "unreadMessages_one": "{{count, number}} непрочитанное сообщение",
+    "unreadMessages_few": "{{count, number}} непрочитанных сообщения",
+    "unreadMessages_many": "{{count, number}} непрочитанных сообщений",
+    "unreadMessages_other": "{{count, number}} непрочитанного сообщения",
+    "online_one": "{{count, number}} в сети",
+    "online_few": "{{count, number}} в сети",
+    "online_many": "{{count, number}} в сети",
+    "online_other": "{{count, number}} в сети",
+    "members_one": "{{count, number}} участник",
+    "members_few": "{{count, number}} участника",
+    "members_many": "{{count, number}} участников",
+    "members_other": "{{count, number}} участника"
+  },
+  "card": {
+    "yourStatusAndProfile": "Ваш статус и профиль",
+    "status": {
+      "online": "В сети",
+      "idle": "Неактивен",
+      "dnd": "Не беспокоить",
+      "invisible": "Невидимка"
+    },
+    "explanation": {
+      "dnd": "Без уведомлений и звонков.",
+      "invisible": "Для других вы не в сети."
+    },
+    "editProfile": "Изменить профиль",
+    "editServerProfile": "Изменить профиль на сервере",
+    "settings": "Настройки",
+    "setCustomStatus": "Задать свой статус",
+    "editCustomStatus": "Изменить свой статус",
+    "clearCustomStatus": "Убрать свой статус"
+  },
+  "profile": {
+    "subscriber": "Подписчик Klang",
+    "rolesIn": "Роли на сервере {{server}}",
+    "moreOptions": "Ещё",
+    "block": "Заблокировать",
+    "unblock": "Разблокировать",
+    "report": "Пожаловаться",
+    "avatarOf": "Аватар: {{name}}",
+    "memberSinceDate": "Участник с {{date}}",
+    "friendsSinceDate": "Друзья с {{date}}",
+    "note": "Заметка",
+    "noteHelp": "Нажмите, чтобы добавить заметку",
+    "notePrivate": "Её видите только вы.",
+    "noteSaveFailed": "Не удалось сохранить заметку. Попробуйте ещё раз.",
+    "noteCharactersLeft_one": "Остался {{count}} символ.",
+    "noteCharactersLeft_few": "Осталось {{count, number}} символа.",
+    "noteCharactersLeft_many": "Осталось {{count, number}} символов.",
+    "noteCharactersLeft_other": "Осталось {{count, number}} символа.",
+    "sendMessage": "Написать сообщение",
+    "tabs": {
+      "activity": "Активность",
+      "friends_one": "{{count}} общий друг",
+      "friends_few": "{{count, number}} общих друга",
+      "friends_many": "{{count, number}} общих друзей",
+      "friends_other": "{{count, number}} общего друга",
+      "servers_one": "{{count}} общий сервер",
+      "servers_few": "{{count, number}} общих сервера",
+      "servers_many": "{{count, number}} общих серверов",
+      "servers_other": "{{count, number}} общего сервера"
+    },
+    "noActivity": "Сейчас ни во что не играет, и недавних игр нет.",
+    "noActivityOwn": "Когда вы начнёте играть, это появится здесь.",
+    "noMutualFriends": "У вас нет общих друзей.",
+    "noMutualServers": "У вас нет общих серверов.",
+    "links": "Ссылки"
+  },
+  "dmProfilePanel": {
+    "profileOf": "Профиль пользователя {{name}}",
+    "mutualError": "Не удалось узнать, что у вас общего.",
+    "mutualServers": "Общие серверы",
+    "mutualFriends": "Общие друзья",
+    "viewFullProfile": "Открыть полный профиль"
+  },
+  "friendship": {
+    "add": "Добавить в друзья",
+    "sent": "Заявка отправлена",
+    "cancel": "Отменить заявку",
+    "sentYouRequest": "{{name}} хочет добавить вас в друзья",
+    "accept": "Принять",
+    "dmClosed": {
+      "blocked": "Вы не можете писать пользователю {{name}}.",
+      "friendsOnly": "{{name}} принимает личные сообщения только от друзей. Отправьте заявку в друзья, чтобы написать.",
+      "friendsOnlyPending": "{{name}} принимает личные сообщения только от друзей. Вы сможете общаться, когда заявку примут.",
+      "mutualServer": "{{name}} принимает личные сообщения только от друзей и от тех, с кем есть общий сервер. Отправьте заявку в друзья, чтобы написать.",
+      "mutualServerPending": "{{name}} принимает личные сообщения только от друзей и от тех, с кем есть общий сервер. Вы сможете общаться, когда заявку примут.",
+      "alreadyFriends": "Теперь вы друзья. Отправьте ещё раз."
+    }
+  },
+  "connection": {
+    "connecting": "Подключение",
+    "recovering": "Восстановление соединения",
+    "retrying": "Нет соединения. Повторная попытка",
+    "offline": "Нет соединения"
+  },
+  "desktop": {
+    "screenShare": "Демонстрация экрана",
+    "withAudio": "Транслировать и звук",
+    "share": "Показать",
+    "macPermission": "Чтобы показывать экран, macOS должна разрешить Klang записывать его. Без разрешения экран будет чёрным. После этого закройте и снова откройте приложение.",
+    "openSystemSettings": "Открыть Системные настройки",
+    "whatToShare": "Что показать",
+    "screens": "Экраны",
+    "windows": "Окна",
+    "nothingToShare": "Здесь нечего показать.",
+    "update": "Обновить",
+    "updateReady": "Версия {{version}} готова. Перезапустите Klang, чтобы установить её.",
+    "restart": "Перезапустить и обновить",
+    "startup": "Открывать Klang при запуске компьютера",
+    "startupExplanation": "Запускается свёрнутым в трей, чтобы сообщения приходили.",
+    "closeWindow": "Закрытие окна",
+    "closeWindowExplanation": "Окно сворачивается в трей, а вы остаётесь в сети. Чтобы выйти полностью, выберите «Выйти из Klang» в значке в трее.",
+    "notifications": "Уведомления",
+    "notificationsExplanation": "О чём уведомляет система, от кого и выводит ли звонок Klang поверх окон.",
+    "configureNotifications": "Настроить",
+    "version": "Версия {{version}} · обновляется автоматически.",
+    "updates": "Обновления",
+    "checkForUpdates": "Проверить обновления",
+    "checkingForUpdates": "Проверка обновлений…",
+    "upToDate": "Версия {{version}} · у вас последняя версия.",
+    "checkFailed": "Не удалось проверить. Проверьте подключение и попробуйте ещё раз.",
+    "downloading": "Загрузка версии {{version}} · {{percent}} %",
+    "ready": "Версия {{version}} готова.",
+    "pinnedAMessage": "Закреплено новое сообщение."
+  },
+  "modifiedClient": {
+    "text": "Эта копия Klang изменена. Скачайте официальное приложение с klang.gg, чтобы пользоваться им безопасно и получать обновления.",
+    "download": "Скачать Klang",
+    "close": "Закрыть"
+  },
+  "forcedUpdate": {
+    "title": "Klang нужно обновить",
+    "explanation": "Эта версия приложения слишком старая и больше не работает. Ваш аккаунт и настройки останутся как есть.",
+    "checking": "Поиск новой версии…",
+    "downloading": "Загрузка версии {{version}}",
+    "percent": "{{percent}} %",
+    "progress": "Загрузка новой версии",
+    "manual": "Не удалось обновиться автоматически. Скачайте приложение заново и установите его поверх этого.",
+    "versions": "У вас версия {{current}}, а нужна {{minimum}} или новее."
+  },
+  "confirm": {
+    "typeToConfirm": "Для подтверждения введите <strong>{{text}}</strong>"
+  },
+  "crop": {
+    "framing": "Кадрирование изображения. Перетаскивайте его или двигайте стрелками, а клавишами + и − меняйте масштаб.",
+    "zoomOut": "Отдалить",
+    "zoomIn": "Приблизить",
+    "zoomInMore": "Приблизить ещё",
+    "cropping": "Обрезка",
+    "apply": "Применить",
+    "failed": "Не удалось обрезать изображение.",
+    "cannotOpen": "Это изображение не открывается. Попробуйте PNG, JPEG или WebP."
+  },
+  "image": {
+    "invalid": "Это изображение не подходит. Используйте PNG, JPEG или WebP.",
+    "uploadFailed": "Не удалось загрузить изображение. Попробуйте ещё раз.",
+    "bannerTooBig": "Баннер должен быть не больше {{size}}.",
+    "tooBig": "Это изображение не может быть больше {{size}}."
+  },
+  "activeNow": {
+    "title": "Сейчас активны",
+    "list": "Чем заняты ваши друзья",
+    "empty": {
+      "title": "Пока всё спокойно",
+      "text": "Когда кто-то из друзей начнёт играть или зайдёт в звонок, вы увидите это здесь.",
+      "noFriends": "Добавьте друзей, чтобы видеть, во что они играют и где общаются."
+    },
+    "game": {
+      "label": "{{name}} играет в {{game}}"
+    },
+    "call": {
+      "label": "Звонок: {{place}}",
+      "dmLabel": "Звонок: {{name}}",
+      "withYou": "Звонок с вами",
+      "group": "Групповой звонок",
+      "whoIsIn_one": "{{count, number}} человек в звонке",
+      "whoIsIn_few": "{{count, number}} человека в звонке",
+      "whoIsIn_many": "{{count, number}} человек в звонке",
+      "whoIsIn_other": "{{count, number}} человека в звонке",
+      "more_one": "И ещё {{count, number}} человек",
+      "more_few": "И ещё {{count, number}} человека",
+      "more_many": "И ещё {{count, number}} человек",
+      "more_other": "И ещё {{count, number}} человека",
+      "watchScreen": "Смотреть экран",
+      "watchScreenOf": "Смотреть экран: {{name}}",
+      "live": "В эфире",
+      "youAreIn": "Вы в звонке",
+      "full": "Мест нет",
+      "noPermission": "Вход закрыт",
+      "join": "Войти"
+    }
+  },
+  "streamer": {
+    "banner": "Режим стримера",
+    "byProgram": "{{program}} открыт",
+    "disable": "Выключить",
+    "enableMode": "Включить режим стримера",
+    "disableMode": "Выключить режим стримера"
+  },
+  "bot": {
+    "label": "Бот",
+    "explanation": "Автоматический аккаунт, которым управляет приложение, а не человек.",
+    "about": "О приложении",
+    "verified": "Проверен",
+    "verifiedExplanation": "Автоматический аккаунт, которым управляет приложение, проверенное командой Klang."
+  },
+  "customStatus": {
+    "title": "Задать свой статус",
+    "editTitle": "Изменить свой статус",
+    "label": "Чем вы заняты?",
+    "placeholder": "В отпуске",
+    "chooseEmoji": "Выбрать эмодзи",
+    "changeEmoji": "Сменить эмодзи",
+    "clear": "Очистить",
+    "clearAfter": "Убрать через",
+    "remove": "Убрать статус",
+    "expiry": {
+      "30m": "30 минут",
+      "1h": "1 час",
+      "4h": "4 часа",
+      "today": "Сегодня",
+      "never": "Не убирать"
+    }
+  },
+  "messageRequests": {
+    "title": "Запросы на сообщения",
+    "explanation": "Первые сообщения от тех, кто не у вас в друзьях, ждут здесь без уведомлений. Примите запрос, чтобы перенести беседу в ваши сообщения. Никто не узнает, что вы выбрали.",
+    "waiting": "Ждут ответа",
+    "emptyTitle": "Запросов на сообщения нет",
+    "emptyText": "Когда кто-то не из ваших друзей впервые напишет вам, беседа будет ждать здесь.",
+    "accept": "Принять",
+    "ignore": "Игнорировать",
+    "block": "Заблокировать",
+    "acceptUser": "Принять запрос от {{name}}",
+    "ignoreUser": "Игнорировать запрос от {{name}}",
+    "blockUser": "Заблокировать {{name}}",
+    "barLabel": "Запрос на сообщения",
+    "bar": "{{name}} не у вас в друзьях. Эта беседа — запрос на сообщения: уведомлений не будет, пока вы его не примете или не ответите.",
+    "failed": "Не удалось обновить запрос. Попробуйте ещё раз."
+  }
+}

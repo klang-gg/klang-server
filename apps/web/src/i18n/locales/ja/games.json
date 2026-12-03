@@ -1,0 +1,60 @@
+{
+  "elapsed": {
+    "justNow": "プレイを開始したところ",
+    "minutes_other": "{{count, number}}分前から",
+    "hours_other": "{{count, number}}時間前から",
+    "hoursAndMinutes": "{{hours, number}}時間{{minutes}}分前から"
+  },
+  "activity": {
+    "playingGame": "<hidden>プレイ中：</hidden>{{name}}",
+    "playing": "プレイ中",
+    "playingNow": "プレイ中",
+    "shareInCall": "通話で{{name}}を共有"
+  },
+  "settings": {
+    "saving": "保存中",
+    "name": {
+      "nameLabel": "名前",
+      "hint": "プレイ中にほかの人に表示されます。{{executable}}で識別されます。"
+    },
+    "add": {
+      "title": "ゲームを追加",
+      "description": "起動中のプログラムからゲームを選んでください。見つからない場合は、ゲームを起動してからもう一度確認してください。",
+      "checkAgain": "もう一度確認",
+      "searchLabel": "起動中のプログラムを検索",
+      "searchPlaceholder": "検索",
+      "nothingOpen": "ウィンドウのあるプログラムが起動していません。ゲームを起動してから、もう一度確認してください。",
+      "nothingMatches": "「{{query}}」に一致するものはありません。",
+      "openPrograms": "起動中のプログラム",
+      "alreadyAdded": "自分のゲームに追加済み",
+      "error": "追加できませんでした。"
+    },
+    "now": {
+      "title": "現在",
+      "download": "アプリをダウンロード",
+      "browser": "ブラウザからは、プレイ中のゲームを検出できません。デスクトップアプリなら自動で検出して、ほかの人に表示します。",
+      "goToPrivacy": "プライバシーへ移動",
+      "off": "プライバシーの「プレイ中のゲームを表示」がオフのため、ゲームは検出されません。",
+      "nothing": "何も起動していません。ゲームを起動するとここに表示されます。認識されない場合は、自分のゲームに追加してください。"
+    },
+    "rename": "名前を変更",
+    "renameGame": "{{name}}の名前を変更",
+    "couldNotSave": "保存できませんでした。",
+    "remove": {
+      "label": "{{name}}を削除",
+      "error": "削除できませんでした。もう一度お試しください。",
+      "own": "起動しても認識されなくなります。いつでも追加し直せます。",
+      "fromCatalog": "カタログの名前に戻ります。"
+    },
+    "yourGames": {
+      "title": "自分のゲーム",
+      "description": "追加したゲームや名前を変更したゲームです。アカウントに保存されます。",
+      "emptyDesktop": "自動で検出されないゲームは、起動してからここで追加してください。",
+      "emptyBrowser": "まだ何も追加していません。ゲームはデスクトップアプリから追加できます。"
+    },
+    "attribution": "ゲームデータ：<anchor>IGDB.com</anchor>"
+  },
+  "recent": {
+    "title": "最近プレイしたゲーム"
+  }
+}

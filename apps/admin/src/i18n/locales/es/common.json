@@ -1,0 +1,114 @@
+{
+  "documentTitle": "Klang · Panel del equipo",
+  "brand": {
+    "title": "Panel del equipo",
+    "subtitle": "Moderación de la plataforma"
+  },
+  "nav": {
+    "label": "Secciones",
+    "overview": "Resumen",
+    "reports": "Reportes",
+    "users": "Usuarios",
+    "servers": "Servidores",
+    "administration": "Administración",
+    "business": "Negocio",
+    "subscriptions": "Suscripciones",
+    "overture": "Overture Pass",
+    "games": "Juegos",
+    "staff": "Equipo",
+    "auditLog": "Registro del equipo",
+    "beta": "Beta cerrada",
+    "developers": "Desarrolladores (beta)",
+    "conversation": "Conversación",
+    "application": "Aplicación",
+    "openMenu": "Abrir el menú",
+    "menu": "Menú del panel",
+    "openReports": "Reportes abiertos: {{n}}",
+    "banners": "Banner global"
+  },
+  "roles": {
+    "admin": "Admin",
+    "moderator": "Moderador"
+  },
+  "plans": {
+    "free": "Gratis",
+    "plus": "Plus",
+    "pro": "Pro"
+  },
+  "tier": "Tier {{n}}",
+  "signOut": "Cerrar sesión",
+  "language": "Idioma",
+  "notStaff": {
+    "title": "Esto es solo para el equipo",
+    "text": "Tu cuenta no tiene rol en el equipo de la plataforma.",
+    "otherAccount": "Entrar con otra cuenta"
+  },
+  "reauth": {
+    "title": "Vuelve a entrar",
+    "text": "Esta sesión se abrió sin tu código de verificación en dos pasos. Vuelve a entrar e introdúcelo para usar el panel.",
+    "signIn": "Volver a entrar"
+  },
+  "overview": {
+    "description": "Cómo está la plataforma ahora mismo.",
+    "refresh": "Actualizar",
+    "openReports": "Reportes abiertos",
+    "onlineNow": "Conectados ahora",
+    "onlineDetail": "Con la app abierta",
+    "inVoiceNow": "En voz ahora",
+    "inVoiceDetail": "En canales y llamadas",
+    "activeSanctions": "Sanciones en vigor",
+    "usersDetail": "{{registered}} registrados · {{today}} nuevos hoy",
+    "messages": "Mensajes",
+    "messagesDetail": "Últimas 24 horas",
+    "toHandle": "Por atender",
+    "openQueue": "Abrir la cola",
+    "nothingPending": "No hay nada pendiente.",
+    "seeAll": "Ver todos",
+    "nobodyOnline": "No hay nadie conectado."
+  },
+  "presence": {
+    "online": "En línea",
+    "idle": "Ausente",
+    "dnd": "No molestar",
+    "invisible": "Conectado, invisible",
+    "offline": "Desconectado",
+    "inVoice": "en voz"
+  },
+  "time": {
+    "justNow": "ahora mismo",
+    "hoursLeft_one": "Queda {{count, number}} h",
+    "hoursLeft_many": "Quedan {{count, number}} h",
+    "hoursLeft_other": "Quedan {{count, number}} h",
+    "minutesLeft_one": "Queda {{count, number}} min",
+    "minutesLeft_many": "Quedan {{count, number}} min",
+    "minutesLeft_other": "Quedan {{count, number}} min"
+  },
+  "members_one": "{{count, number}} miembro",
+  "members_many": "{{count, number}} miembros",
+  "members_other": "{{count, number}} miembros",
+  "quoted": "«{{text}}»",
+  "close": "Cerrar",
+  "characterCount_one": "{{written}} de {{count, number}} carácter",
+  "characterCount_many": "{{written}} de {{count, number}} caracteres",
+  "characterCount_other": "{{written}} de {{count, number}} caracteres",
+  "loading": "Cargando…",
+  "loadFailed": "No se ha podido cargar.",
+  "loadMore": "Cargar más",
+  "deletedUser": "Usuario eliminado",
+  "back": "Volver",
+  "cancel": "Cancelar",
+  "add": "Añadir",
+  "remove": "Quitar",
+  "lift": "Levantar",
+  "investigate": "Investigar",
+  "empty": "Vacío.",
+  "nothing": "Nada.",
+  "yes": "Sí",
+  "no": "No",
+  "id": "Id",
+  "renderFailed": {
+    "title": "No se ha podido mostrar esta pantalla",
+    "text": "Una parte no se ha podido mostrar. Inténtalo otra vez y, si se repite, recarga el panel.",
+    "retry": "Reintentar"
+  }
+}

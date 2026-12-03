@@ -1,0 +1,30 @@
+{
+  "name": "@klang/gateway",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch --env-file-if-exists=../../.env src/index.ts",
+    "build": "tsc -p tsconfig.build.json",
+    "start": "node --env-file-if-exists=../../.env dist/index.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@klang/db": "workspace:*",
+    "@klang/gateway-core": "workspace:*",
+    "@klang/protocol": "workspace:*",
+    "@klang/shared": "workspace:*",
+    "@sentry/node": "^11.6.0",
+    "iovalkey": "^0.4.0",
+    "livekit-server-sdk": "^2.19.1",
+    "pino": "^9.13.0",
+    "uWebSockets.js": "github:uNetworking/uWebSockets.js#v20.69.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.18.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0",
+    "vitest": "^3.2.0"
+  }
+}

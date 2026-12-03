@@ -1,0 +1,200 @@
+{
+  "hidden": "Ausgeblendet",
+  "platform": "Betriebssystem",
+  "igdbId": "IGDB-ID",
+  "list": {
+    "title": "Spiele",
+    "description": "Der Katalog, den die Desktop-App erkennt, mit den Covern aus IGDB.",
+    "filtersLabel": "Welche",
+    "filters": {
+      "all": {
+        "label": "Alle",
+        "empty": "Der Katalog ist leer. Synchronisier ihn mit Discord."
+      },
+      "withCover": {
+        "label": "Mit Cover",
+        "empty": "Noch keins hat ein Cover."
+      },
+      "withoutCover": {
+        "label": "Ohne Cover",
+        "empty": "Alle in IGDB geprüften haben ein Cover."
+      },
+      "unchecked": {
+        "label": "Nicht geprüft",
+        "empty": "Alle wurden in IGDB geprüft."
+      },
+      "discord": {
+        "label": "Von Discord",
+        "empty": "Es gibt keine aus der Liste von Discord."
+      },
+      "staff": {
+        "label": "Vom Team",
+        "empty": "Das Team hat noch keine hinzugefügt."
+      },
+      "hidden": {
+        "label": "Ausgeblendet",
+        "empty": "Keins ist ausgeblendet."
+      }
+    },
+    "search": "Nach Name, Programmdatei oder ID suchen",
+    "noMatch": "Keine Treffer.",
+    "andMore_one": "und {{count, number}} weitere",
+    "andMore_other": "und {{count, number}} weitere",
+    "byStaff": "Vom Team",
+    "edited": "Bearbeitet",
+    "coverSetByStaff": "Vom Team festgelegt",
+    "checkedInIgdb": "In IGDB geprüft",
+    "notChecked": "Nicht geprüft"
+  },
+  "stats": {
+    "inCatalog": "Im Katalog",
+    "inCatalogDetail": "{{byStaff}} vom Team, {{hidden}}",
+    "hidden_one": "{{count, number}} ausgeblendet",
+    "hidden_other": "{{count, number}} ausgeblendet",
+    "games_one": "{{count, number}} Spiel",
+    "games_other": "{{count, number}} Spiele",
+    "withoutCoverDetail": "In IGDB geprüft, nicht gefunden",
+    "uncheckedDetail": "Warten auf die Suche in IGDB"
+  },
+  "tasks": {
+    "names": {
+      "sync": "Mit Discord synchronisieren",
+      "missingCovers": "Fehlende Cover suchen",
+      "renewCovers": "Alle Cover erneuern",
+      "sweep": "Automatischer Durchlauf"
+    },
+    "phases": {
+      "catalog": "Liste von Discord wird heruntergeladen",
+      "covers": "Cover werden in IGDB gesucht"
+    },
+    "running": "Läuft",
+    "savingList": "Liste von Discord wird gespeichert",
+    "starting": "Wird gestartet",
+    "progress": "{{phase}}: {{done}} von {{total}}.",
+    "phaseOnly": "{{phase}}…",
+    "startedByAgo": "Gestartet von {{name}}, {{when}}.",
+    "progressLabel": "Fortschritt",
+    "noneYet": "Noch ist keine Aufgabe abgeschlossen. Der automatische Durchlauf prüft alle sechs Stunden, ob er fällig ist, und lädt einmal pro Woche die Liste von Discord herunter.",
+    "last": "Die letzte: {{task}}",
+    "failed": "Fehlgeschlagen",
+    "done": "Fertig",
+    "finished": "Abgeschlossen {{when}}, Dauer: {{duration}}.",
+    "finishedNoDate": "Abgeschlossen.",
+    "startedBy": "Gestartet von {{name}}.",
+    "failures": {
+      "steps": {
+        "catalog": "Liste von Discord",
+        "covers": "IGDB"
+      },
+      "inStep": "{{step}}: {{text}}",
+      "cutOff": "Mittendrin abgebrochen: Die API wurde gestoppt, während die Aufgabe lief. Was bis dahin erledigt war, bleibt; starte sie erneut, um sie abzuschließen.",
+      "unreachable": "Keine Verbindung: Keine Antwort oder es dauert zu lange.",
+      "noIgdbKeys": "Ohne IGDB-Schlüssel (IGDB_CLIENT_ID und IGDB_CLIENT_SECRET) gibt es keine Cover.",
+      "failed": "Fehlgeschlagen."
+    },
+    "result": {
+      "discordList": "Liste von Discord",
+      "games": "Spiele",
+      "unchanged": "Unverändert",
+      "added": "Neu",
+      "removed": "Entfernt",
+      "igdbCovers": "Cover aus IGDB",
+      "checked": "Geprüft",
+      "found": "Gefunden",
+      "renewed": "Erneuert",
+      "notFound": "Nicht gefunden",
+      "fromPeople": "Von Personen"
+    }
+  },
+  "maintenance": {
+    "title": "Wartung",
+    "sync": "Jetzt synchronisieren",
+    "syncText": "Dasselbe wie der wöchentliche Durchlauf: Lädt die Liste von Discord herunter, fügt die neuen Spiele hinzu und sucht die fälligen Cover.",
+    "missingCovers": "Fehlende Cover suchen",
+    "missingCoversText": "Sucht in IGDB die Spiele ohne Cover, auch wenn sie kürzlich geprüft wurden. Nicht die, die das Team absichtlich ohne Cover gelassen hat.",
+    "noIgdb": "Ohne IGDB-Schlüssel in dieser Umgebung lässt sich nicht suchen.",
+    "renewCovers": "Alle Cover erneuern",
+    "renewCoversText": "Fragt IGDB noch mal nach den Covern des ganzen Katalogs. Das dauert etwa eine Minute.",
+    "renewConfirmText": "IGDB wird noch mal nach dem Cover jedes Spiels gefragt, auch nach den kürzlich geprüften. Das sind etwa 90 Anfragen und dauert etwa eine Minute; solange lässt sich keine andere Aufgabe starten.",
+    "renewAll": "Alle erneuern",
+    "renewConfirmNote": "Die vom Team von Hand gewählten werden über ihre IGDB-ID erneuert: Sie wechseln nicht das Spiel."
+  },
+  "newGame": {
+    "title": "Spiel hinzufügen",
+    "description": "Eines, das nicht in der Liste von Discord steht. Der Durchlauf ändert und löscht es nicht.",
+    "add": "Spiel hinzufügen",
+    "adding": "Wird hinzugefügt…",
+    "name": "Name",
+    "namePlaceholder": "So, wie die Leute es kennen",
+    "executable": "Programmdatei",
+    "executablePlaceholder": "game.exe",
+    "executableHelp": "Der Prozessname oder das Ende seines Pfads. Der Rest auf seiner Seite."
+  },
+  "cover": {
+    "title": "Cover",
+    "removedByStaff": "Das Team hat es {{when}} entfernt. Der Durchlauf sucht nicht danach.",
+    "chosenByStaff": "{{when}} vom Team gewählt. Der Durchlauf erneuert es nur.",
+    "notChecked": "Noch nicht in IGDB geprüft.",
+    "foundBySweep": "{{when}} vom Durchlauf gefunden.",
+    "notFoundBySweep": "Der Durchlauf hat es {{when}} nicht gefunden.",
+    "noYearOrPlatforms": "Ohne Jahr oder Plattformen",
+    "current": "Aktuelles",
+    "noCoverInIgdb": "Es hat in IGDB kein Cover.",
+    "useThis": "Dieses verwenden",
+    "remove": "Cover entfernen",
+    "automatic": "Zurück zum automatischen",
+    "set": "Festgelegt",
+    "search": "In IGDB suchen",
+    "searchPlaceholder": "Der Name in IGDB",
+    "searching": "Wird gesucht…",
+    "nothingFound": "IGDB hat nichts namens „{{name}}“. Versuch es mit dem englischen Namen oder ohne die Edition.",
+    "candidates": "Treffer in IGDB"
+  },
+  "page": {
+    "nameAndAliases": "Name und Alternativnamen",
+    "aliases": "Alternativnamen",
+    "removeAlias": "Alternativnamen {{alias}} entfernen",
+    "aliasPlaceholder": "Ein anderer Name, unter dem es bekannt ist",
+    "aliasesHelp": "Sie helfen, das Cover in IGDB zu finden. Zum Erkennen werden sie nicht verwendet.",
+    "undo": "Rückgängig",
+    "saving": "Wird gespeichert…",
+    "save": "Änderungen speichern",
+    "executables": "Programmdateien ({{n}})",
+    "removeExecutable": "{{name}} entfernen",
+    "onlyExecutable": "Das ist die einzige: Füg eine weitere hinzu, bevor du sie entfernst.",
+    "newExecutable": "Neue Programmdatei",
+    "newExecutablePlaceholder": "game.exe oder win64/game.exe",
+    "executablesHelp": "Der Prozessname oder das Ende seines Pfads. Gespeichert wird in Kleinbuchstaben.",
+    "fromDiscord": "Aus der Liste von Discord",
+    "addedByStaff": "Vom Team hinzugefügt",
+    "editedByHand": "Von Hand bearbeitet",
+    "coverSet": "Cover festgelegt",
+    "backToDiscordHint": "Die nächste Synchronisierung stellt Name, Alternativnamen und Programmdateien von Discord wieder her.",
+    "backToDiscord": "Auf Discord zurücksetzen",
+    "hide": "Ausblenden",
+    "unhide": "Wieder einblenden",
+    "hiddenNote": "Ausgeblendet {{when}}: Es ist nicht im Katalog der Desktop-App, wird also weder erkannt noch in der Präsenz angezeigt.",
+    "data": "Daten",
+    "discordId": "Discord-ID",
+    "steamId": "Steam-ID",
+    "seenInList": "In der Liste gesehen",
+    "added": "Hinzugefügt",
+    "staffLog": "Was das Team daran geändert hat",
+    "staffLogEmpty": "Nichts: Es ist so, wie der Durchlauf es gebracht hat.",
+    "someone": "Jemand",
+    "log": {
+      "game_create": "Hat es hinzugefügt",
+      "game_update": "Hat es geändert",
+      "changedWhat": "Hat es geändert: {{what}}"
+    },
+    "changed": {
+      "name": "den Namen",
+      "aliases": "die Alternativnamen",
+      "executables": "die Programmdateien",
+      "cover": "das Cover",
+      "hid": "ausgeblendet",
+      "unhid": "wieder eingeblendet",
+      "backToDiscord": "auf Discord zurückgesetzt"
+    }
+  }
+}

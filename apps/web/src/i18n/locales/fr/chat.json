@@ -1,0 +1,752 @@
+{
+  "message": {
+    "deleted": "Ce message a été supprimé",
+    "removeTombstone": "Retirer",
+    "edited": "(modifié)",
+    "spoiler": "Spoiler : cliquez pour voir",
+    "deletedUser": "Utilisateur supprimé",
+    "viewProfileOf": "Voir le profil de {{name}}",
+    "pinned": "Épinglé",
+    "optionsFor": "Options du message de {{name}}",
+    "markUnreadFailed": "Impossible de marquer comme non lu. Réessayez.",
+    "editing": {
+      "label": "Modifier le message",
+      "keybinds": "<key>Entrée</key> pour enregistrer, <key>Maj+Entrée</key> pour une nouvelle ligne, <key>Échap</key> pour annuler.",
+      "noFiles": "On ne peut pas ajouter de fichiers en modifiant un message"
+    },
+    "actions": {
+      "removeReaction": "Retirer {{emoji}}",
+      "reactWith": "Réagir avec {{emoji}}",
+      "reactWithOther": "Réagir avec un autre emoji",
+      "reply": "Répondre",
+      "more": "Plus d’actions",
+      "edit": "Modifier le message",
+      "removeEmbeds": "Retirer les aperçus",
+      "pin": "Épingler le message",
+      "unpin": "Désépingler le message",
+      "copyText": "Copier le texte",
+      "delete": "Supprimer le message",
+      "report": "Signaler le message"
+    },
+    "reaction": {
+      "label_one": "{{emoji}} {{count}}",
+      "label_many": "{{emoji}} {{count, number}}",
+      "label_other": "{{emoji}} {{count}}",
+      "labelWithYours_one": "{{emoji}} {{count}}, la vôtre",
+      "labelWithYours_many": "{{emoji}} {{count, number}}, dont la vôtre",
+      "labelWithYours_other": "{{emoji}} {{count}}, dont la vôtre",
+      "who": {
+        "you": "Vous",
+        "more_one": "{{count}} autre personne",
+        "more_many": "{{count, number}} autres personnes",
+        "more_other": "{{count}} autres personnes",
+        "people_one": "{{names}} a réagi avec {{emoji}}",
+        "people_many": "{{names}} ont réagi avec {{emoji}}",
+        "people_other": "{{names}} ont réagi avec {{emoji}}",
+        "withYou_one": "Vous avez réagi avec {{emoji}}",
+        "withYou_many": "{{names}} avez réagi avec {{emoji}}",
+        "withYou_other": "{{names}} avez réagi avec {{emoji}}",
+        "loading": "Chargement des réactions…"
+      },
+      "failed": "Impossible d’enregistrer votre réaction. Réessayez.",
+      "view": {
+        "title": "Réactions",
+        "emojis": "Émojis",
+        "error": "Impossible de charger les réactions. Réessayez.",
+        "nobody": "Plus personne n’a cette réaction."
+      },
+      "remove": {
+        "one": "Retirer",
+        "fromSomeone": "Retirer la réaction de {{name}}",
+        "overview_one": "{{count}} réaction {{emoji}}",
+        "overview_many": "{{count, number}} de réactions {{emoji}}",
+        "overview_other": "{{count, number}} réactions {{emoji}}",
+        "all": "Tout retirer",
+        "ofEmoji": {
+          "title": "Retirer les réactions {{emoji}}",
+          "text_one": "La réaction {{emoji}} sera retirée de ce message. C’est définitif.",
+          "text_many": "Les {{count, number}} de réactions {{emoji}} seront retirées de ce message. C’est définitif.",
+          "text_other": "Les {{count, number}} réactions {{emoji}} seront retirées de ce message. C’est définitif.",
+          "action": "Tout retirer"
+        },
+        "ofMessage": {
+          "title": "Retirer toutes les réactions",
+          "text_one": "La seule réaction de ce message sera retirée. C’est définitif.",
+          "text_many": "Les {{count, number}} de réactions de ce message seront retirées, tous émojis confondus. C’est définitif.",
+          "text_other": "Les {{count, number}} réactions de ce message seront retirées, tous émojis confondus. C’est définitif.",
+          "action": "Tout retirer"
+        },
+        "failed": "Impossible de retirer la réaction. Réessayez.",
+        "failedMany": "Impossible de retirer les réactions. Réessayez."
+      }
+    }
+  },
+  "poll": {
+    "inline": "Sondage : {{question}}",
+    "chooseOne": "Choisissez une réponse",
+    "chooseMany": "Choisissez une ou plusieurs réponses",
+    "vote": "Voter",
+    "showResults": "Voir les résultats",
+    "backToVoting": "Revenir au vote",
+    "keepVote": "Annuler",
+    "changeVote": "Changer de vote",
+    "removeVote": "Retirer mon vote",
+    "viewVotes": "Voir les votes",
+    "close": "Clore maintenant",
+    "ended": "Terminé",
+    "votes_one": "{{count}} vote",
+    "votes_many": "{{count, number}} de votes",
+    "votes_other": "{{count, number}} votes",
+    "daysLeft_one": "Encore {{count}} jour",
+    "daysLeft_many": "Encore {{count, number}} de jours",
+    "daysLeft_other": "Encore {{count}} jours",
+    "hoursLeft_one": "Encore {{count}} heure",
+    "hoursLeft_many": "Encore {{count, number}} d’heures",
+    "hoursLeft_other": "Encore {{count}} heures",
+    "minutesLeft_one": "Encore {{count}} minute",
+    "minutesLeft_many": "Encore {{count, number}} de minutes",
+    "minutesLeft_other": "Encore {{count}} minutes",
+    "lessThanAMinuteLeft": "Moins d’une minute restante",
+    "result_one": "{{answer}} : {{count}} vote, {{percent}}.",
+    "result_many": "{{answer}} : {{count, number}} de votes, {{percent}}.",
+    "result_other": "{{answer}} : {{count, number}} votes, {{percent}}.",
+    "isYourVote": "C’est votre vote.",
+    "isWinner": "C’est la réponse gagnante.",
+    "voteFailed": "Impossible de voter. Réessayez.",
+    "endFailed": "Impossible de clore le sondage. Réessayez.",
+    "end": {
+      "title": "Clore le sondage",
+      "text": "Il se termine maintenant pour tout le monde, avec les votes actuels. Il ne pourra pas être rouvert.",
+      "action": "Clore le sondage"
+    },
+    "votesOf": {
+      "title": "Votes",
+      "replies": "Réponses",
+      "loading": "Chargement des votants…",
+      "error": "Impossible de charger les votants. Réessayez.",
+      "nobody": "Personne n’a encore voté pour cette réponse."
+    },
+    "create": {
+      "open": "Créer un sondage",
+      "title": "Créer un sondage",
+      "question": "Question",
+      "questionPlaceholder": "Que voulez-vous demander ?",
+      "charactersLeft_one": "Encore {{count}} caractère",
+      "charactersLeft_many": "Encore {{count, number}} de caractères",
+      "charactersLeft_other": "Encore {{count}} caractères",
+      "replies": "Réponses",
+      "answerPlaceholder": "Écrivez une réponse",
+      "answerN": "Réponse {{number}}",
+      "emojiOf": "Choisir un emoji pour la réponse {{number}}",
+      "removeEmoji": "Retirer l’emoji",
+      "removeAnswer": "Retirer la réponse {{number}}",
+      "add": "Ajouter une réponse",
+      "duration": "Durée",
+      "durations": {
+        "h1": "1 heure",
+        "h4": "4 heures",
+        "h8": "8 heures",
+        "h24": "24 heures",
+        "h72": "3 jours",
+        "h168": "1 semaine"
+      },
+      "multiple": "Autoriser plusieurs réponses",
+      "multipleHelp": "Chaque personne peut en choisir plusieurs.",
+      "publish": "Publier"
+    }
+  },
+  "pollResult": {
+    "ended": "Le sondage <question>{{question}}</question> est terminé.",
+    "endedWithoutVotes": "Le sondage <question>{{question}}</question> s’est terminé sans aucun vote.",
+    "winner_one": "Gagnante : <answers>{{answers}}</answers> ({{count}} vote, {{percent}}).",
+    "winner_many": "Gagnante : <answers>{{answers}}</answers> ({{count, number}} de votes, {{percent}}).",
+    "winner_other": "Gagnante : <answers>{{answers}}</answers> ({{count, number}} votes, {{percent}}).",
+    "tie_one": "Égalité entre <answers>{{answers}}</answers> ({{count}} vote chacune, {{percent}}).",
+    "tie_many": "Égalité entre <answers>{{answers}}</answers> ({{count, number}} de votes chacune, {{percent}}).",
+    "tie_other": "Égalité entre <answers>{{answers}}</answers> ({{count, number}} votes chacune, {{percent}}).",
+    "unknown": "Un sondage est terminé.",
+    "viewPoll": "Voir le sondage",
+    "pollDeleted": "Le sondage a été supprimé.",
+    "delete": "Supprimer l’avis"
+  },
+  "mention": {
+    "deletedRole": "rôle supprimé",
+    "someone": "quelqu’un",
+    "unknownChannel": "salon-inconnu"
+  },
+  "quote": {
+    "viewOriginal": "Voir le message d’origine",
+    "originalDeleted": "Le message d’origine a été supprimé",
+    "someone": "Quelqu’un",
+    "viewAttachment": "Voir la pièce jointe",
+    "gif": "GIF",
+    "jumpToOriginal": "Aller au message auquel il répond",
+    "jumpToOriginalOf": "Aller au message auquel il répond (de {{author}})"
+  },
+  "day": {
+    "today": "Aujourd’hui",
+    "yesterday": "Hier"
+  },
+  "shortDate": {
+    "today": "Aujourd’hui à {{time}}",
+    "yesterday": "Hier à {{time}}",
+    "otherDay": "{{day}} à {{time}}"
+  },
+  "typing": {
+    "people_one": "<strong>{{names}}</strong> est en train d’écrire",
+    "people_many": "<strong>{{names}}</strong> sont en train d’écrire",
+    "people_other": "<strong>{{names}}</strong> sont en train d’écrire",
+    "multiple": "Plusieurs personnes sont en train d’écrire"
+  },
+  "conversation": {
+    "dropToAttach": "Déposez pour joindre à {{title}}",
+    "cannotAttach": "Vous ne pouvez pas joindre de fichiers dans {{title}}",
+    "addedToMessage": "Ils sont ajoutés au message : vous pouvez écrire quelque chose avant d’envoyer.",
+    "messagesIn": "Messages de {{title}}",
+    "loadingEarlier": "Chargement des messages précédents",
+    "empty": "Rien ici pour l’instant. Dites quelque chose.",
+    "emptyReadOnly": "Rien ici pour l’instant.",
+    "jumpToPresent": "Aller aux plus récents",
+    "newMessages": "Nouveau",
+    "noSendPermission": "Vous n’avez pas la permission d’écrire dans ce salon.",
+    "someone": "quelqu’un",
+    "timedOut": "Vous êtes exclu temporairement : vous pouvez lire, mais pas écrire, réagir ni rejoindre un salon vocal. Il reste {{timeLeft}}.",
+    "timedOutInTicket": "Vous êtes exclu temporairement, mais vous pouvez écrire à l’équipe dans votre ticket. Ailleurs sur le serveur, vous pouvez seulement lire. Il reste {{timeLeft}}.",
+    "verification": {
+      "registered": "Ce serveur demande un compte inscrit pour écrire. Tu peux tout lire.",
+      "email": "Ce serveur demande un e-mail vérifié pour écrire. Ouvre le lien qu’on t’a envoyé.",
+      "account_age": "Ce serveur demande des comptes de plus de 10 minutes pour écrire. Il reste {{timeLeft}}.",
+      "member_age": "Ce serveur demande d’être là depuis 10 minutes pour écrire. Il reste {{timeLeft}}.",
+      "verifyEmail": "Vérifier l’e-mail"
+    }
+  },
+  "composer": {
+    "whoToMention": "Qui mentionner",
+    "replyingTo": "Vous répondez à <strong>{{name}}</strong>",
+    "cancelReply": "Ne plus répondre",
+    "seePlans": "Voir les offres",
+    "attach": "Joindre un fichier",
+    "add": "Joindre un fichier ou créer un sondage",
+    "addWithThread": "Joindre un fichier, créer un sondage ou un fil",
+    "uploadFile": "Envoyer un fichier",
+    "label": "Écrivez un message",
+    "gifs": "GIF",
+    "gif": "GIF",
+    "stickers": "Autocollants",
+    "emojis": "Emojis",
+    "whichEmoji": "Quel émoji ajouter",
+    "cannotAttach": "Vous ne pouvez pas joindre de fichiers ici",
+    "tooLong_one": "{{count}} caractère de trop : un message peut en contenir {{max, number}} au maximum. Raccourcissez-le pour l’envoyer.",
+    "tooLong_many": "{{count, number}} de caractères de trop : un message peut en contenir {{max, number}} au maximum. Raccourcissez-le pour l’envoyer.",
+    "tooLong_other": "{{count, number}} caractères de trop : un message peut en contenir {{max, number}} au maximum. Raccourcissez-le pour l’envoyer.",
+    "tooLongSent": "Un message peut contenir {{max, number}} caractères au maximum. Raccourcissez-le et réessayez.",
+    "slowmode": {
+      "enabled": "Mode lent activé",
+      "every": "Chacun peut envoyer un message toutes les {{duration}}.",
+      "waitToSend": "Vous pourrez envoyer un autre message dans"
+    }
+  },
+  "attachments": {
+    "gif": "GIF",
+    "view": "Voir {{name}}",
+    "expandVideo": "Agrandir la vidéo",
+    "remove": "Retirer {{name}}",
+    "error": {
+      "size": "Votre offre permet des fichiers jusqu’à {{size}}.",
+      "storage": "Vos pièces jointes occupent déjà les {{size}} de votre offre.",
+      "sizeHere": "Ici, les fichiers peuvent faire jusqu’à {{size}}.",
+      "storageHere": "Vos pièces jointes occupent déjà les {{size}} dont vous disposez ici.",
+      "uploadFailed": "Impossible d’envoyer le fichier.",
+      "uploadFailedRetry": "Impossible d’envoyer le fichier. Réessayez."
+    }
+  },
+  "viewer": {
+    "couldNotOpen": "Impossible d’ouvrir le fichier.",
+    "opening": "Ouverture…",
+    "cannotPreview": "Ce fichier ne peut pas être affiché ici.",
+    "download": "Télécharger",
+    "position": "{{current}} sur {{total}}",
+    "openInNewTab": "Ouvrir dans un nouvel onglet",
+    "previous": "Précédent",
+    "next": "Suivant"
+  },
+  "emojis": {
+    "loading": "Chargement des emojis…",
+    "search": "Rechercher un emoji",
+    "skinTone": "Changer la couleur de peau",
+    "empty": "Aucun emoji ne porte ce nom.",
+    "hint": "Maj + clic pour en ajouter plusieurs à la suite",
+    "servers": "Émojis par serveur",
+    "standard": "Émojis",
+    "searchIn": "Rechercher dans {{server}}",
+    "fromYourServers": "De vos serveurs"
+  },
+  "gifs": {
+    "placeholder": "Rechercher sur KLIPY",
+    "search": "Rechercher un GIF",
+    "unavailable": "Les GIF ne sont pas disponibles pour le moment.",
+    "error": "Impossible de charger les GIF. Réessayez dans un instant.",
+    "empty": "Aucun GIF ne correspond.",
+    "list": "GIF",
+    "sendThis": "Envoyer ce GIF",
+    "sendTitle": "Envoyer « {{title}} »",
+    "poweredByKlipy": "Avec KLIPY",
+    "saved": "GIF enregistrés",
+    "removeFromSaved": "Retirer des enregistrés",
+    "noLongerLoads": "Ce GIF ne se charge plus",
+    "savedError": "Impossible de charger vos GIF enregistrés. Réessayez dans un instant.",
+    "savedEmpty": "Enregistrez les GIF que vous utilisez le plus avec le cœur qui apparaît au survol.",
+    "savedFull_one": "Vous en avez déjà {{count}} enregistré. Retirez-en un pour enregistrer celui-ci.",
+    "savedFull_many": "Vous en avez déjà {{count, number}} d’enregistrés. Retirez-en un pour enregistrer celui-ci.",
+    "savedFull_other": "Vous en avez déjà {{count, number}} enregistrés. Retirez-en un pour enregistrer celui-ci."
+  },
+  "stickers": {
+    "deleted": "Autocollant supprimé",
+    "inline": "Autocollant : {{name}}",
+    "search": "Rechercher un autocollant",
+    "searchIn": "Rechercher dans {{server}}",
+    "servers": "Autocollants par serveur",
+    "everyone": "Tous vos autocollants",
+    "empty": "Aucun autocollant ne correspond.",
+    "none": "Vos serveurs n’ont pas encore d’autocollants",
+    "noneHint": "Les personnes qui gèrent un serveur les ajoutent dans ses paramètres, dans Autocollants.",
+    "send": "Envoyer {{name}}",
+    "hint": "Choisissez-en un pour l’envoyer"
+  },
+  "embeds": {
+    "label": "Aperçu",
+    "videoFrom": "Vidéo {{site}}",
+    "webVideo": "Vidéo du web",
+    "play": "Lire « {{name}} »",
+    "openImage": "Ouvrir l’image",
+    "linkedImage": "Image liée",
+    "remove": {
+      "title": "Retirer les aperçus",
+      "action": "Retirer les aperçus",
+      "text": "Ils disparaissent pour tout le monde et ne reviennent pas, même si vous modifiez le message. Les liens restent."
+    }
+  },
+  "private": {
+    "avatarOf": "Avatar de {{title}}",
+    "groupBeginning_one": "C’est le début du groupe <strong>{{title}}</strong>, qui compte {{count}} personne.",
+    "groupBeginning_many": "C’est le début du groupe <strong>{{title}}</strong>, qui compte {{count, number}} de personnes.",
+    "groupBeginning_other": "C’est le début du groupe <strong>{{title}}</strong>, qui compte {{count}} personnes.",
+    "dmBeginning": "C’est le début de votre conversation avec <strong>{{name}}</strong>.",
+    "thisPerson": "cette personne",
+    "viewProfile": "Voir son profil",
+    "viewProfileOf": "Voir le profil de {{name}}",
+    "groupOptions": "Options du groupe",
+    "group": "Groupe",
+    "nameGroup": "Donner un nom",
+    "rename": "Changer le nom",
+    "changeIcon": "Changer l’icône",
+    "leaveGroup": "Quitter le groupe",
+    "closeDm": "Fermer la conversation",
+    "logOut": {
+      "title": "Quitter {{name}} ?",
+      "text": "Vous ne verrez plus ses messages. Pour revenir, quelqu’un du groupe devra vous ajouter.",
+      "passesTo": "Le groupe passera à {{name}}, la personne présente depuis le plus longtemps.",
+      "leftEmpty": "Il n’y a plus personne d’autre : le groupe restera vide.",
+      "error": "Impossible de quitter le groupe. Réessayez."
+    },
+    "close": {
+      "title": "Fermer la conversation avec {{name}} ?",
+      "text": "Elle disparaît de votre liste. Les messages restent, et elle revient dès que quelqu’un écrit.",
+      "error": "Impossible de fermer la conversation. Réessayez."
+    },
+    "owner": "Créateur",
+    "removeFromGroup": "Retirer {{name}} du groupe",
+    "peopleInConversation": "Personnes dans la conversation",
+    "online": "En ligne",
+    "offline": "Hors ligne",
+    "groupFull_one": "Le groupe est complet : {{count}} personne.",
+    "groupFull_many": "Le groupe est complet : {{count, number}} de personnes.",
+    "groupFull_other": "Le groupe est complet : {{count}} personnes.",
+    "allInside": "Tous vos amis sont déjà dans le groupe.",
+    "addSomeone": "Ajouter quelqu’un",
+    "yourFriends": "Vos amis",
+    "addFailed": "Impossible d’ajouter cette personne.",
+    "backToList": "Retour à la liste",
+    "groupName": "Nom du groupe",
+    "emptyRemovesName": "Laissez vide pour retirer le nom",
+    "showMembers": "Voir qui est là",
+    "hideMembers": "Masquer qui est là",
+    "showProfile": "Afficher son profil",
+    "hideProfile": "Masquer son profil",
+    "people_one": "{{count}} personne",
+    "people_many": "{{count, number}} de personnes",
+    "people_other": "{{count}} personnes",
+    "messageTo": "Écrire à {{title}}",
+    "messageConversation": "Écrire dans la conversation",
+    "someone": "Quelqu’un"
+  },
+  "automod": {
+    "locked": "AutoMod a bloqué un message de <author>{{name}}</author> dans <channel>{{channel}}</channel>",
+    "flagged": "AutoMod a signalé un message de <author>{{name}}</author> dans <channel>{{channel}}</channel>",
+    "rule": "Règle : <rule>{{rule}}</rule>",
+    "match": {
+      "keyword": "Mot : {{match}}",
+      "links": "Lien : {{match}}",
+      "invites": "Invitation : {{match}}",
+      "mention_spam": "Mentions : {{match}}"
+    },
+    "someone": "quelqu’un",
+    "hiddenChannel": "un salon que tu ne vois pas",
+    "delete": "Supprimer l’alerte",
+    "blockedStatus": "AutoMod a bloqué un statut de salon de <author>{{name}}</author> dans <channel>{{channel}}</channel>",
+    "flaggedStatus": "AutoMod a signalé un statut de salon de <author>{{name}}</author> dans <channel>{{channel}}</channel>"
+  },
+  "welcome": {
+    "phrases": {
+      "0": "<name>{{name}}</name> vient d’arriver ! Faites de la place sur le canapé.",
+      "1": "<name>{{name}}</name> vient d’atterrir !",
+      "2": "<name>{{name}}</name> est là ! Que la partie commence.",
+      "3": "<name>{{name}}</name> a rejoint le serveur ! Faites comme si de rien n’était.",
+      "4": "Salut, <name>{{name}}</name> ! On espère que tu as apporté de quoi grignoter.",
+      "5": "On applaudit <name>{{name}}</name>, qui vient d’entrer !",
+      "6": "Voici <name>{{name}}</name> ! Vite, quelqu’un met de la musique.",
+      "7": "Attention : <name>{{name}}</name> est sur le serveur !",
+      "8": "<name>{{name}}</name> se joint à la fête !",
+      "9": "Bienvenue, <name>{{name}}</name> !",
+      "10": "<name>{{name}}</name> débarque pour discuter !",
+      "11": "Regardez qui est là : <name>{{name}}</name> !"
+    },
+    "someone": "Quelqu’un",
+    "delete": "Supprimer le message de bienvenue"
+  },
+  "rolePanel": {
+    "inline": "Panneau de rôles : {{title}}",
+    "chooseMany": "Choisissez autant de rôles que vous voulez",
+    "chooseOne": "Choisissez-en un",
+    "deletedRole": "Rôle supprimé",
+    "noLongerCan": "Ce panneau ne peut plus donner ce rôle.",
+    "someCannot": "Les boutons avec un cadenas ne peuvent plus donner leur rôle.",
+    "failed": "Impossible de modifier votre rôle. Réessayez.",
+    "reasons": {
+      "roleDeleted": "Ce panneau ne peut plus donner ce rôle : il a été supprimé.",
+      "everyone": "Ce panneau ne peut pas donner @everyone : tout le monde l’a déjà.",
+      "dangerous": "Ce panneau ne peut plus donner ce rôle : il donne des permissions de gestion ou de modération.",
+      "aboveModeration": "Ce panneau ne peut plus donner ce rôle : il est au niveau d’un rôle de modération ou au-dessus, et qui le prendrait serait hors de portée de la modération.",
+      "noOwner": "Ce panneau ne peut plus donner ce rôle : la personne qui l’a publié n’est plus sur le serveur.",
+      "noPermission": "Ce panneau ne peut plus donner ce rôle : la personne qui l’a publié ne peut plus gérer les rôles.",
+      "aboveYou": "Ce panneau ne peut plus donner ce rôle : il est au niveau de la personne qui l’a publié ou au-dessus."
+    }
+  },
+  "ticketPanel": {
+    "inline": "Panneau de tickets : {{title}}",
+    "cannotOpen": "Ce bouton ne peut pas ouvrir de ticket pour le moment.",
+    "someCannotOpen": "Les boutons avec un cadenas ne peuvent pas ouvrir de ticket pour le moment.",
+    "failed": "Impossible d’ouvrir le ticket. Réessayez.",
+    "reasons": {
+      "categoryDeleted": "Ce bouton ne peut pas ouvrir de ticket pour le moment : sa catégorie a été supprimée.",
+      "noOwner": "Ce bouton ne peut pas ouvrir de ticket pour le moment : la personne qui a publié le panneau n’est plus sur le serveur.",
+      "noPermission": "Ce bouton ne peut pas ouvrir de ticket pour le moment : la personne qui a publié le panneau ne peut plus gérer le serveur."
+    },
+    "form": {
+      "description": "L’équipe verra vos réponses dans votre ticket.",
+      "optional": "Facultatif",
+      "open": "Ouvrir le ticket"
+    }
+  },
+  "ticket": {
+    "someone": "Quelqu’un",
+    "number": "Ticket {{number}}",
+    "open": "Ouvert",
+    "closed": "Fermé",
+    "openedBy": "Ouvert par",
+    "handledBy": "Pris en charge par",
+    "nobody": "Personne pour l’instant",
+    "lines": {
+      "opened": "<name>{{name}}</name> a ouvert un ticket",
+      "claimed": "<name>{{name}}</name> a pris en charge le ticket",
+      "closed": "<name>{{name}}</name> a fermé le ticket",
+      "reopened": "<name>{{name}}</name> a rouvert le ticket",
+      "added": "<name>{{name}}</name> a ajouté <person>{{person}}</person> au ticket",
+      "removed": "<name>{{name}}</name> a retiré <person>{{person}}</person> du ticket",
+      "transferred": "<name>{{name}}</name> a transmis le ticket à <person>{{person}}</person>",
+      "opener_left": "Le ticket a été fermé, car <name>{{name}}</name> n’est plus sur le serveur"
+    },
+    "actions": {
+      "claim": "Prendre en charge",
+      "close": "Fermer le ticket",
+      "reopen": "Rouvrir",
+      "delete": "Supprimer le ticket",
+      "people": "Ajouter quelqu’un",
+      "transfer": "Transmettre à…"
+    },
+    "closeTitle": "Fermer le ticket {{number}}",
+    "closeTextStaff": "La personne qui l’a ouvert et celles qui ont été ajoutées ne le verront plus. L’équipe pourra le rouvrir ou le supprimer.",
+    "closeTextOwn": "Vous ne verrez plus ce salon. Si vous avez besoin d’autre chose, ouvrez un autre ticket.",
+    "deleteTitle": "Supprimer le ticket {{number}}",
+    "deleteText": "Le salon est supprimé avec tous ses messages. C’est définitif.",
+    "deleteLine": "Supprimer l’avis",
+    "failed": "Impossible de le faire. Réessayez.",
+    "people": {
+      "title": "Personnes du ticket {{number}}",
+      "description": "Les personnes que vous ajoutez verront le ticket et pourront y écrire, comme celle qui l’a ouvert.",
+      "added": "Ajoutées",
+      "noneAdded": "Personne n’a encore été ajouté.",
+      "remove": "Retirer {{name}}",
+      "search": "Cherchez quelqu’un du serveur",
+      "noResults": "Personne ne porte ce nom sur le serveur.",
+      "add": "Ajouter {{name}}",
+      "canSee": "Le voit déjà"
+    },
+    "transfer": {
+      "title": "Transmettre le ticket {{number}}",
+      "description": "Choisissez quelqu’un de l’équipe : cette personne le prendra en charge et recevra une notification.",
+      "search": "Cherchez quelqu’un de l’équipe",
+      "noResults": "Personne dans l’équipe ne porte ce nom.",
+      "nobody": "Il n’y a personne d’autre dans l’équipe à qui le transmettre.",
+      "to": "Le transmettre à {{name}}",
+      "reasons": {
+        "alreadyHandling": "Cette personne le prend déjà en charge.",
+        "isYou": "Pour le prendre vous-même, utilisez « Prendre en charge ».",
+        "notInServer": "Cette personne n’est plus sur le serveur.",
+        "notInTeam": "Cette personne ne fait pas partie de l’équipe de ce ticket.",
+        "timedOut": "Cette personne est exclue temporairement et ne peut pas le prendre en charge pour l’instant."
+      }
+    }
+  },
+  "webhook": {
+    "label": "Webhook",
+    "explanation": "Publié par un service via un webhook, pas par une personne."
+  },
+  "richEmbeds": {
+    "label": "Contenu intégré"
+  },
+  "threads": {
+    "create": "Créer un fil",
+    "open": "Ouvrir le fil",
+    "locked": "Verrouillé",
+    "chip": {
+      "open": "Ouvrir le fil",
+      "replies_one": "{{count}} réponse",
+      "replies_many": "{{count, number}} de réponses",
+      "replies_other": "{{count, number}} réponses",
+      "last": "Dernière réponse {{time}}"
+    },
+    "notice": {
+      "yours": "Vous avez ouvert un fil : <thread>{{thread}}</thread>",
+      "fromOther": "<author>{{name}}</author> a ouvert un fil : <thread>{{thread}}</thread>",
+      "someone": "Quelqu’un",
+      "delete": "Supprimer l’avis"
+    },
+    "dialog": {
+      "titleFromMessage": "Créer un fil",
+      "titleStandalone": "Nouveau fil",
+      "description": "Toute personne qui voit #{{channel}} peut le lire et le suivre.",
+      "name": "Nom du fil",
+      "namePlaceholder": "De quoi parle-t-il ?",
+      "firstMessage": "Premier message",
+      "firstMessageHint": "Facultatif. Vous pouvez aussi l’écrire dans le fil.",
+      "create": "Créer le fil",
+      "failed": "Impossible de créer le fil. Réessayez."
+    },
+    "list": {
+      "title": "Fils",
+      "active": "Actifs",
+      "inactive": "Inactifs",
+      "new": "Nouveau fil",
+      "loadError": "Impossible de charger les fils. Fermez la liste et réessayez.",
+      "emptyActive": "Aucun fil actif ici. Lancez-en un depuis un message ou avec « Nouveau fil ».",
+      "emptyInactive": "Les fils restés 7 jours sans message attendent ici que quelqu’un écrive.",
+      "more": "Voir plus",
+      "following": "Suivi"
+    },
+    "panel": {
+      "label": "Fil {{name}}",
+      "back": "Retour au salon",
+      "close": "Fermer le fil",
+      "more": "Options du fil",
+      "follow": "Suivre",
+      "unfollow": "Ne plus suivre",
+      "rename": "Renommer le fil",
+      "lock": "Verrouiller le fil",
+      "unlock": "Déverrouiller le fil",
+      "delete": "Supprimer le fil",
+      "copyId": "Copier l’identifiant du fil",
+      "deleteTitle": "Supprimer « {{name}} » ?",
+      "deleteText": "Ses réponses sont supprimées pour tout le monde. Le message dont il est né reste dans le salon.",
+      "beginning": "Le fil commence ici.",
+      "originalDeleted": "Le message d’origine a été supprimé",
+      "placeholder": "Écrire dans {{name}}",
+      "renamed": "Fil renommé",
+      "lockedDone": "Fil verrouillé",
+      "unlocked": "Fil déverrouillé",
+      "deleted": "Fil supprimé",
+      "failed": "Ça n’a pas marché. Réessayez."
+    },
+    "sidebar": {
+      "label": "Fil {{name}}",
+      "unread": "Non lu",
+      "mentions_one": "{{count}} mention",
+      "mentions_many": "{{count, number}} de mentions",
+      "mentions_other": "{{count, number}} mentions"
+    },
+    "search": {
+      "inThread": "fil {{thread}}"
+    }
+  },
+  "commands": {
+    "picker": {
+      "label": "Commandes",
+      "empty": "Aucune commande ici pour l’instant. Elles arrivent avec les bots ajoutés au serveur.",
+      "nothing": "Aucune commande pour « {{query}} ».",
+      "failed": "Impossible de charger les commandes. Vérifiez votre connexion et tapez / à nouveau.",
+      "needsFile": "Elle demande un fichier, et les commandes ne peuvent pas encore en envoyer.",
+      "keys": {
+        "choose": "choisir",
+        "use": "utiliser",
+        "enterKey": "Entrée"
+      }
+    },
+    "editor": {
+      "label": "Commande /{{command}}",
+      "remove": "Retirer la commande",
+      "add": "Ajouter {{name}}",
+      "removeOption": "Retirer {{name}}",
+      "required": "Obligatoire",
+      "optional": "Facultative",
+      "fieldRequired": "{{name}} (obligatoire)",
+      "fieldOptional": "{{name}} (facultative)",
+      "yes": "Oui",
+      "no": "Non",
+      "searching": "Recherche de suggestions…",
+      "noSuggestions": "Aucune suggestion. Vous pouvez écrire ce que vous voulez.",
+      "nothing": "Rien pour « {{query}} ».",
+      "nothingHere": "Rien à choisir ici.",
+      "suggestions": "Choix pour {{name}}",
+      "keys": {
+        "tab": "Tab",
+        "next": "option suivante",
+        "enterKey": "Entrée",
+        "send": "envoyer"
+      }
+    },
+    "hint": {
+      "text": "Texte",
+      "textMax_one": "Texte, {{count, number}} caractère au maximum",
+      "textMax_many": "Texte, {{count, number}} caractères au maximum",
+      "textMax_other": "Texte, {{count, number}} caractères au maximum",
+      "textMin_one": "Texte, {{count, number}} caractère au minimum",
+      "textMin_many": "Texte, {{count, number}} caractères au minimum",
+      "textMin_other": "Texte, {{count, number}} caractères au minimum",
+      "textRange": "Texte, entre {{min}} et {{max}} caractères",
+      "integer": "Un nombre entier",
+      "integerRange": "Un nombre entier entre {{min}} et {{max}}",
+      "integerMin": "Un nombre entier, {{min}} ou plus",
+      "integerMax": "Un nombre entier, {{max}} ou moins",
+      "number": "Un nombre",
+      "numberRange": "Un nombre entre {{min}} et {{max}}",
+      "numberMin": "Un nombre, {{min}} ou plus",
+      "numberMax": "Un nombre, {{max}} ou moins",
+      "boolean": "Oui ou non",
+      "user": "Une personne",
+      "channel": "Un salon",
+      "role": "Un rôle",
+      "mentionable": "Une personne ou un rôle",
+      "choice": "Un choix de la liste"
+    },
+    "problem": {
+      "missing": "Il manque « {{name}} ».",
+      "integer": "« {{name}} » doit être un nombre entier.",
+      "number": "« {{name}} » doit être un nombre.",
+      "range": "« {{name}} » doit être compris entre {{min}} et {{max}}.",
+      "min": "« {{name}} » doit être supérieur ou égal à {{min}}.",
+      "max": "« {{name}} » doit être inférieur ou égal à {{max}}.",
+      "tooShort_one": "« {{name}} » doit contenir au moins {{count, number}} caractère.",
+      "tooShort_many": "« {{name}} » doit contenir au moins {{count, number}} caractères.",
+      "tooShort_other": "« {{name}} » doit contenir au moins {{count, number}} caractères.",
+      "tooLong_one": "« {{name}} » peut contenir {{count, number}} caractère au maximum.",
+      "tooLong_many": "« {{name}} » peut contenir {{count, number}} caractères au maximum.",
+      "tooLong_other": "« {{name}} » peut contenir {{count, number}} caractères au maximum.",
+      "pick": "Choisissez « {{name}} » dans la liste.",
+      "unknownReference": "Ce que vous avez mis dans « {{name}} » n’est plus disponible ici. Choisissez-le à nouveau.",
+      "other": "Vérifiez « {{name}} ».",
+      "command": "Cette commande ne peut pas être utilisée ainsi. Choisissez-la à nouveau."
+    },
+    "row": {
+      "sending": "Envoi de /{{command}}…",
+      "thinking": "{{name}} réfléchit…",
+      "failed": "L’application n’a pas répondu.",
+      "dismiss": "Ignorer",
+      "sendingContextMenu": "Envoi de « {{command}} »…"
+    },
+    "ephemeral": {
+      "onlyYou": "Visible uniquement par vous.",
+      "dismiss": "Ignorer",
+      "dismissLabel": "Ignorer ce message"
+    },
+    "used": {
+      "slash": "<user>{{name}}</user> a utilisé <command>/{{command}}</command>",
+      "contextMenu": "<user>{{name}}</user> a utilisé <command>« {{command}} »</command>"
+    },
+    "apps": {
+      "failed": "Impossible d’utiliser « {{name}} ». Réessayez."
+    }
+  },
+  "components": {
+    "preview": "Voir le message",
+    "viewImage": "Voir l’image",
+    "spoiler": "Spoiler",
+    "failed": "Impossible d’envoyer ça à l’application. Réessayez.",
+    "select": {
+      "placeholder": "Faites un choix",
+      "search": "Rechercher"
+    }
+  },
+  "modals": {
+    "submit": "Envoyer",
+    "cancel": "Annuler",
+    "sending": "Envoi…",
+    "optional": "Facultatif",
+    "gone": "Ce formulaire n’est plus ouvert : il a expiré ou a déjà été envoyé. Utilise de nouveau la commande ou le bouton.",
+    "failed": "Le formulaire n’a pas pu être envoyé. Réessaie.",
+    "problem": {
+      "requiredText": "Remplis ce champ.",
+      "requiredSelect": "Choisis une option.",
+      "tooShort_one": "Écris au moins {{count}} caractère.",
+      "tooShort_many": "Écris au moins {{count}} caractères.",
+      "tooShort_other": "Écris au moins {{count}} caractères.",
+      "tooLong_one": "{{count}} caractère au maximum.",
+      "tooLong_many": "{{count}} caractères au maximum.",
+      "tooLong_other": "{{count}} caractères au maximum.",
+      "tooFew_one": "Choisis-en au moins {{count}}.",
+      "tooFew_many": "Choisis-en au moins {{count}}.",
+      "tooFew_other": "Choisis-en au moins {{count}}.",
+      "tooMany_one": "Choisis-en {{count}} au maximum.",
+      "tooMany_many": "Choisis-en {{count}} au maximum.",
+      "tooMany_other": "Choisis-en {{count}} au maximum.",
+      "unavailable": "Une partie de ton choix n’est plus disponible ici. Choisis autre chose.",
+      "invalid": "L’application n’accepte pas ce champ. Vérifie-le.",
+      "requiredFiles": "Ajoute un fichier.",
+      "fileType": "L’application n’accepte pas ce type de fichier.",
+      "fileTooLarge": "Un fichier dépasse la taille que ton offre permet ici.",
+      "unknownFile": "Un fichier n’est plus disponible. Retire-le et ajoute-le à nouveau.",
+      "tooFewFiles_one": "Ajoute au moins {{count}} fichier.",
+      "tooFewFiles_many": "Ajoute au moins {{count}} fichiers.",
+      "tooFewFiles_other": "Ajoute au moins {{count}} fichiers.",
+      "tooManyFiles_one": "{{count}} fichier au maximum.",
+      "tooManyFiles_many": "{{count}} fichiers au maximum.",
+      "tooManyFiles_other": "{{count}} fichiers au maximum."
+    },
+    "files": {
+      "chooseOne": "Choisis un fichier",
+      "chooseMany": "Choisis des fichiers",
+      "dropOne": "ou dépose-le ici",
+      "dropMany": "ou dépose-les ici",
+      "only": "uniquement {{types}}",
+      "group": {
+        "image": "images",
+        "video": "vidéos",
+        "audio": "fichiers audio"
+      },
+      "uploading": "Envoi…",
+      "waiting": "Envoi des fichiers…",
+      "limit_one": "Jusqu’à {{count}} fichier",
+      "limit_many": "Jusqu’à {{count}} fichiers",
+      "limit_other": "Jusqu’à {{count}} fichiers"
+    }
+  }
+}

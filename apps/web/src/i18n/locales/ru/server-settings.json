@@ -1,0 +1,960 @@
+{
+  "sections": {
+    "serverSettings": "Настройки сервера",
+    "name": "Разделы",
+    "overview": "Обзор",
+    "roles": "Роли",
+    "members": "Участники",
+    "invites": "Приглашения",
+    "bans": "Баны",
+    "auditLog": "Журнал",
+    "emojis": "Эмодзи",
+    "stickers": "Стикеры",
+    "automod": "AutoMod",
+    "rolePanels": "Панели ролей",
+    "tickets": "Тикеты",
+    "safety": "Безопасность",
+    "integrations": "Интеграции"
+  },
+  "status": {
+    "loading": "Загрузка…",
+    "loadMore": "Загрузить ещё",
+    "saving": "Сохранение",
+    "saved": "Сохранено",
+    "uploading": "Загрузка",
+    "removing": "Удаление"
+  },
+  "banner": {
+    "title": "Баннер",
+    "noBanner": "Без баннера",
+    "add": "Добавить баннер",
+    "change": "Сменить баннер",
+    "help": "Показывается над списком каналов и обрезается до 16:9; лучше всего 960 × 540. PNG, JPEG, WebP или анимированный GIF, до {{size}}.",
+    "noTier": "Картинка над списком каналов, которую видят все, кто заходит. Доступна серверам с Tier 1 и выше.",
+    "savedWithoutTier": "Баннер сохранён, но не показывается: он вернётся, как только у сервера снова будет Tier 1 или выше.",
+    "upgrade": "Улучшить сервер",
+    "planLimit": "Баннер доступен серверам с Tier 1 и выше."
+  },
+  "overview": {
+    "changeIcon": "Сменить значок",
+    "animatedIcon": "Квадратный, PNG, JPEG, WebP или анимированный GIF.",
+    "staticIcon": "Квадратный, PNG, JPEG или WebP. Анимированный — с Tier 1 и выше.",
+    "iconError": "Не удалось загрузить значок.",
+    "cropTitle": "Обрежьте значок",
+    "cropText": "Перетащите, чтобы выбрать кадр, и приблизьте то, что должно быть видно.",
+    "name": "Название сервера",
+    "welcome": "Канал приветствия",
+    "none": "Нет",
+    "delete": {
+      "title": "Удаление сервера",
+      "text": "Сервер исчезнет для всех вместе с каналами и сообщениями. Это нельзя отменить.",
+      "button": "Удалить сервер",
+      "confirmTitle": "Удалить «{{name}}»",
+      "confirmAction": "Удалить навсегда",
+      "confirmText": "Все каналы и всё, что в них писали, будут удалены для всех."
+    },
+    "autoWelcome": {
+      "title": "Приветствовать новых участников",
+      "description": "Случайное сообщение в канале приветствий каждый раз, когда кто-то заходит на сервер.",
+      "noChannel": "Выберите канал приветствий, чтобы оно появлялось."
+    },
+    "transfer": {
+      "title": "Передать права владельца",
+      "text": "Передайте сервер кому-то из его участников. Ваши роли сохранятся.",
+      "button": "Передать права владельца"
+    }
+  },
+  "roles": {
+    "newRoleName": "новая роль",
+    "create": "Создать роль",
+    "locked": "Нельзя изменить",
+    "aboveYou": "Эта роль на одном уровне с вашей или выше: изменить её может только тот, у кого роль выше.",
+    "everyone": "То, что разрешено здесь, есть у всех на сервере — просто потому, что они в нём состоят.",
+    "name": "Название роли",
+    "color": "Цвет",
+    "noColor": "Без цвета",
+    "colorHex": "Цвет {{hex}}",
+    "customColor": "Другой цвет",
+    "hoist": "Показывать отдельно",
+    "hoistHelp": "Участники с этой ролью выводятся отдельной группой в списке участников.",
+    "mentionable": "Можно упоминать",
+    "mentionableHelp": "Любой может написать @{{name}}, чтобы оповестить всех с этой ролью.",
+    "unnamedRole": "роль",
+    "delete": "Удалить роль",
+    "unsaved": "Есть несохранённые изменения.",
+    "saveError": "Не удалось сохранить. Возможно, вы выдаёте права, которых нет у вас самих.",
+    "confirmDeleteTitle": "Удалить роль {{name}}",
+    "confirmDeleteText": "Все, у кого она есть, потеряют её вместе с правами, которые она давала.",
+    "managed": {
+      "title": "Это роль бота",
+      "text": "Она появилась вместе с ботом. Пока бот на сервере, её нельзя выдать или удалить, но её разрешения можно менять.",
+      "locked": "Роль бота: нельзя выдать или удалить"
+    }
+  },
+  "members": {
+    "search_one": "Поиск среди {{count, number}} участника",
+    "search_few": "Поиск среди {{count, number}} участников",
+    "search_many": "Поиск среди {{count, number}} участников",
+    "search_other": "Поиск среди {{count, number}} участника",
+    "searchMembers": "Поиск участников",
+    "removeRole": "Снять роль {{role}} с участника {{name}}",
+    "giveRoleTo": "Выдать роль участнику {{name}}",
+    "addRole": "Выдать роль",
+    "optionsFor": "Действия: {{name}}",
+    "kick": "Выгнать",
+    "ban": "Забанить",
+    "transfer": "Передать права владельца",
+    "kickUser": "Выгнать участника {{name}}",
+    "banUser": "Забанить участника {{name}}",
+    "hierarchyError": "Не получилось: возможно, у этого участника роль такая же, как у вас, или выше.",
+    "kickText": "Участник покинет сервер, но сможет вернуться, если его снова пригласят.",
+    "banText": "Участник не сможет вернуться, даже по новому приглашению, пока бан не снимут."
+  },
+  "invites": {
+    "empty": "Активных приглашений нет. Их можно создать через «Пригласить людей» в меню сервера.",
+    "deletedChannel": "удалённый канал",
+    "placeAndAuthor": "{{place}} · автор: {{author}}",
+    "uses_one": "{{count, number}}/{{max}} использований",
+    "uses_few": "{{count, number}}/{{max}} использований",
+    "uses_many": "{{count, number}}/{{max}} использований",
+    "uses_other": "{{count, number}}/{{max}} использований",
+    "neverExpires": "Бессрочно",
+    "until": "До {{date}}",
+    "revoke": "Отозвать {{code}}",
+    "active": "Активные приглашения"
+  },
+  "customInvite": {
+    "title": "Своя ссылка-приглашение",
+    "placeholder": "your-server",
+    "help": "Кто её откроет, попадёт на сервер. Она не истекает и не ограничена по числу использований. От 3 до 32 строчных латинских букв, цифр и дефисов.",
+    "copy": "Копировать ссылку",
+    "uses_zero": "По ней ещё никто не зашёл",
+    "uses_one": "По ней зашёл {{count}} человек",
+    "uses_few": "По ней зашли {{count, number}} человека",
+    "uses_many": "По ней зашли {{count, number}} человек",
+    "uses_other": "По ней зашли {{count, number}} человека",
+    "noTier": "Ссылка с названием вашего сервера, которая никогда не истекает. Доступна серверам с Tier 2.",
+    "savedWithoutTier": "Ссылка сохранена, и никто другой не может её занять, но сейчас она никуда не ведёт: она снова заработает, как только у сервера будет Tier 2.",
+    "upgrade": "Улучшить сервер",
+    "planLimit": "Своя ссылка-приглашение доступна серверам с Tier 2.",
+    "error": {
+      "length": "Нужно от 3 до 32 символов.",
+      "characters": "Только строчные латинские буквы, цифры и дефисы.",
+      "hyphens": "Без дефиса в начале или в конце и без двух дефисов подряд.",
+      "reserved": "Эта ссылка зарезервирована. Попробуйте другую.",
+      "looksGenerated": "Слишком похоже на обычный код приглашения. Добавьте дефис или измените длину.",
+      "taken": "Эта ссылка уже есть у другого сервера. Попробуйте другую."
+    }
+  },
+  "bans": {
+    "empty": "Забаненных нет.",
+    "noReason": "Без причины",
+    "remove": "Снять бан"
+  },
+  "auditLog": {
+    "empty": "Пока ничего не происходило.",
+    "someone": "Кто-то",
+    "actions": {
+      "guildUpdate": "<actor>{{actor}}</actor>: <action>изменены настройки сервера</action> <target>{{target}}</target>",
+      "channelCreate": "<actor>{{actor}}</actor>: <action>создан канал</action> <target>{{target}}</target>",
+      "channelUpdate": "<actor>{{actor}}</actor>: <action>изменён канал</action> <target>{{target}}</target>",
+      "channelDelete": "<actor>{{actor}}</actor>: <action>удалён канал</action> <target>{{target}}</target>",
+      "overwriteUpdate": "<actor>{{actor}}</actor>: <action>изменены права для</action> <target>{{target}}</target>",
+      "roleCreate": "<actor>{{actor}}</actor>: <action>создана роль</action> <target>{{target}}</target>",
+      "roleUpdate": "<actor>{{actor}}</actor>: <action>изменена роль</action> <target>{{target}}</target>",
+      "roleDelete": "<actor>{{actor}}</actor>: <action>удалена роль</action> <target>{{target}}</target>",
+      "memberRoleUpdate": "<actor>{{actor}}</actor>: <action>изменены роли участника</action> <target>{{target}}</target>",
+      "memberKick": "<actor>{{actor}}</actor>: <action>выгнан участник</action> <target>{{target}}</target>",
+      "memberBan": "<actor>{{actor}}</actor>: <action>забанен участник</action> <target>{{target}}</target>",
+      "memberUnban": "<actor>{{actor}}</actor>: <action>снят бан с участника</action> <target>{{target}}</target>",
+      "inviteCreate": "<actor>{{actor}}</actor>: <action>создано приглашение</action> <target>{{target}}</target>",
+      "inviteDelete": "<actor>{{actor}}</actor>: <action>отозвано приглашение</action> <target>{{target}}</target>",
+      "other": "<actor>{{actor}}</actor>: <action>{{action}}</action> <target>{{target}}</target>",
+      "emojiCreate": "<actor>{{actor}}</actor>: <action>загружен эмодзи</action> <target>{{target}}</target>",
+      "emojiUpdate": "<actor>{{actor}}</actor>: <action>переименован эмодзи</action> <target>{{target}}</target>",
+      "emojiDelete": "<actor>{{actor}}</actor>: <action>удалён эмодзи</action> <target>{{target}}</target>",
+      "stickerCreate": "<actor>{{actor}}</actor>: <action>загружен стикер</action> <target>{{target}}</target>",
+      "stickerUpdate": "<actor>{{actor}}</actor>: <action>изменён стикер</action> <target>{{target}}</target>",
+      "stickerDelete": "<actor>{{actor}}</actor>: <action>удалён стикер</action> <target>{{target}}</target>",
+      "memberTimeout": "<actor>{{actor}}</actor>: <action>тайм-аут для</action> <target>{{target}}</target>",
+      "memberTimeoutRemove": "<actor>{{actor}}</actor>: <action>снят тайм-аут для</action> <target>{{target}}</target>",
+      "memberTimeoutAutomod": "<action>AutoMod: тайм-аут для</action> <target>{{target}}</target><action>, по правилу</action> <rule>{{rule}}</rule>",
+      "automodRuleCreate": "<actor>{{actor}}</actor> <action>создаёт правило AutoMod</action> <rule>{{rule}}</rule>",
+      "automodRuleUpdate": "<actor>{{actor}}</actor> <action>изменяет правило AutoMod</action> <rule>{{rule}}</rule>",
+      "automodRuleDelete": "<actor>{{actor}}</actor> <action>удаляет правило AutoMod</action> <rule>{{rule}}</rule>",
+      "automodBlock": "<action>AutoMod заблокировал сообщение от</action> <actor>{{actor}}</actor> <action>в</action> <target>{{target}}</target><action>, по правилу</action> <rule>{{rule}}</rule>",
+      "guildImport": "<actor>{{actor}}</actor>: <action>сервер импортирован из Discord</action> <target>{{target}}</target>",
+      "rolePanelCreate": "<actor>{{actor}}</actor> <action>публикует панель ролей</action> <rule>{{rule}}</rule>",
+      "rolePanelUpdate": "<actor>{{actor}}</actor> <action>меняет панель ролей</action> <rule>{{rule}}</rule>",
+      "rolePanelDelete": "<actor>{{actor}}</actor> <action>удаляет панель ролей</action> <rule>{{rule}}</rule>",
+      "memberRolePanelAdd": "<actor>{{actor}}</actor> <action>берёт роль</action> <role>{{role}}</role> <action>через панель ролей</action>",
+      "memberRolePanelRemove": "<actor>{{actor}}</actor> <action>снимает роль</action> <role>{{role}}</role> <action>через панель ролей</action>",
+      "voiceChannelStatusUpdate": "<actor>{{actor}}</actor>: <action>изменён статус канала</action> <target>{{target}}</target>",
+      "voiceChannelStatusRemove": "<actor>{{actor}}</actor>: <action>удалён статус канала</action> <target>{{target}}</target>",
+      "automodBlockStatus": "<action>AutoMod заблокировал статус от</action> <actor>{{actor}}</actor> <action>в</action> <target>{{target}}</target><action>, по правилу</action> <rule>{{rule}}</rule>",
+      "ticketPanelCreate": "<actor>{{actor}}</actor> <action>публикует панель тикетов</action> <rule>{{rule}}</rule>",
+      "ticketPanelUpdate": "<actor>{{actor}}</actor> <action>меняет панель тикетов</action> <rule>{{rule}}</rule>",
+      "ticketPanelDelete": "<actor>{{actor}}</actor> <action>удаляет панель тикетов</action> <rule>{{rule}}</rule>",
+      "ticketOpen": "<actor>{{actor}}</actor> <action>открывает тикет</action> <target>{{target}}</target>",
+      "ticketClaim": "<actor>{{actor}}</actor> <action>берёт тикет</action> <target>{{target}}</target>",
+      "ticketClose": "<actor>{{actor}}</actor> <action>закрывает тикет</action> <target>{{target}}</target>",
+      "ticketCloseOpenerLeft": "<actor>{{actor}}</actor> <action>больше не на сервере, тикет закрыт</action> <target>{{target}}</target>",
+      "ticketReopen": "<actor>{{actor}}</actor> <action>снова открывает тикет</action> <target>{{target}}</target>",
+      "ticketDelete": "<actor>{{actor}}</actor> <action>удаляет тикет</action> <target>{{target}}</target>",
+      "ticketMemberAdd": "<actor>{{actor}}</actor> <action>добавляет</action> <person>{{person}}</person> <action>в тикет</action> <target>{{target}}</target>",
+      "ticketMemberRemove": "<actor>{{actor}}</actor> <action>убирает</action> <person>{{person}}</person> <action>из тикета</action> <target>{{target}}</target>",
+      "ticketTransfer": "<actor>{{actor}}</actor> <action>передаёт тикет</action> <target>{{target}}</target> <action>участнику</action> <person>{{person}}</person>",
+      "memberUpdate": "<actor>{{actor}}</actor> <action>меняет никнейм</action> <target>{{target}}</target> <action>на</action> <nickname>{{nickname}}</nickname>",
+      "memberUpdateRemove": "<actor>{{actor}}</actor> <action>убирает никнейм</action> <target>{{target}}</target>",
+      "memberUpdateSelf": "<actor>{{actor}}</actor> <action>ставит себе никнейм</action> <nickname>{{nickname}}</nickname>",
+      "memberUpdateSelfRemove": "<actor>{{actor}}</actor> <action>убирает свой никнейм</action>",
+      "automodBlockNickname": "<action>AutoMod заблокировал никнейм, который</action> <actor>{{actor}}</actor> <action>хотел дать участнику</action> <target>{{target}}</target><action>, по правилу</action> <rule>{{rule}}</rule>",
+      "automodBlockNicknameSelf": "<action>AutoMod заблокировал никнейм, который</action> <actor>{{actor}}</actor> <action>хотел поставить себе, по правилу</action> <rule>{{rule}}</rule>",
+      "guildSafetyUpdate": "<actor>{{actor}}</actor> <action>изменил(а) безопасность сервера</action>",
+      "guildJoinsPause": "<actor>{{actor}}</actor> <action>приостановил(а) входы до</action> <until>{{until}}</until>",
+      "guildJoinsPauseIndefinite": "<actor>{{actor}}</actor> <action>приостановил(а) входы до возобновления</action>",
+      "guildJoinsResume": "<actor>{{actor}}</actor> <action>возобновил(а) входы</action>",
+      "guildRaidAlert": "<action>Сигнал рейда приостановил входы до</action> <until>{{until}}</until><action>: за {{window}} зашло {{joins}} человек</action>",
+      "guildOwnerTransfer": "<actor>{{actor}}</actor>: <action>права владельца сервера переданы</action> <target>{{target}}</target>",
+      "webhookCreate": "<actor>{{actor}}</actor>: <action>создан вебхук</action> <webhook>{{webhook}}</webhook> <action>в</action> <target>{{target}}</target>",
+      "webhookUpdate": "<actor>{{actor}}</actor>: <action>изменён вебхук</action> <webhook>{{webhook}}</webhook>",
+      "webhookToken": "<actor>{{actor}}</actor>: <action>новый URL вебхука</action> <webhook>{{webhook}}</webhook>",
+      "webhookDelete": "<actor>{{actor}}</actor>: <action>удалён вебхук</action> <webhook>{{webhook}}</webhook>",
+      "automodBlockWebhook": "<action>AutoMod заблокировал сообщение вебхука</action> <webhook>{{webhook}}</webhook> <action>в</action> <target>{{target}}</target><action>, по правилу</action> <rule>{{rule}}</rule>",
+      "threadRename": "<actor>{{actor}}</actor> <action>переименовывает ветку</action> <thread>{{before}}</thread> <action>в</action> <thread>{{thread}}</thread>",
+      "threadLock": "<actor>{{actor}}</actor> <action>блокирует ветку</action> <thread>{{thread}}</thread>",
+      "threadUnlock": "<actor>{{actor}}</actor> <action>разблокирует ветку</action> <thread>{{thread}}</thread>",
+      "threadDelete": "<actor>{{actor}}</actor> <action>удаляет ветку</action> <thread>{{thread}}</thread>",
+      "botAdd": "<actor>{{actor}}</actor>: <action>добавлен бот</action> <target>{{target}}</target>",
+      "botRemove": "<actor>{{actor}}</actor>: <action>удалён бот</action> <target>{{target}}</target>",
+      "commandPermissionsUpdate": "<actor>{{actor}}</actor>: <action>изменено, кто может использовать</action> <command>{{command}}</command> <action>бота</action> <target>{{target}}</target>",
+      "commandPermissionsUpdateAll": "<actor>{{actor}}</actor>: <action>изменено, кто может использовать команды бота</action> <target>{{target}}</target>"
+    },
+    "unknown": "(уже удалено)",
+    "webhook": {
+      "renamed": "Переименован: {{before}} → {{after}}",
+      "moved": "Перемещён в {{channel}}",
+      "everyoneOn": "Теперь может упоминать @everyone",
+      "everyoneOff": "Больше не может упоминать @everyone",
+      "avatarSet": "Новый аватар",
+      "avatarRemoved": "Аватар убран"
+    },
+    "safety": {
+      "level": "Уровень проверки: {{level}}",
+      "accountAge": "Возраст аккаунта для входа: {{accountAge}}",
+      "alertOn": "Сигнал рейда: включён",
+      "alertOff": "Сигнал рейда: выключен"
+    }
+  },
+  "channel": {
+    "category": "Категория",
+    "channel": "Канал",
+    "overview": "Обзор",
+    "permissions": "Права",
+    "permissionsHelp": "Настройки здесь важнее настроек роли, но только в этом канале. Чтобы сделать канал приватным, запретите «{{permission}}» для @everyone и разрешите нужной роли.",
+    "inheritsFromCategory": "Этот канал наследует права категории «{{category}}». Настройки здесь важнее унаследованных.",
+    "permissionsHelpCategory": "Каналы этой категории наследуют настройки отсюда, если в самом канале не задано иное.",
+    "categoryName": "Название категории",
+    "channelName": "Название канала",
+    "topic": "Тема",
+    "topicPlaceholder": "О чём этот канал. Показывается рядом с названием.",
+    "parentCategory": "Категория",
+    "none": "Нет",
+    "deleteCategory": "Удалить категорию",
+    "deleteChannel": "Удалить канал",
+    "deleteCategoryText": "Каналы из неё останутся и окажутся в самом верху, вне категорий.",
+    "deleteChannelText": "Канал удаляется со всеми сообщениями. Это нельзя отменить.",
+    "confirmCategoryTitle": "Удалить «{{name}}»",
+    "confirmChannelTitle": "Удалить #{{name}}",
+    "confirmCategoryText": "Категория исчезнет, а её каналы останутся без категории — с правами, которые они наследовали.",
+    "confirmChannelText": "Канал и всё, что в нём писали, исчезнут для всех.",
+    "rolesAndMembers": "Роли и участники",
+    "addRole": "Добавить роль",
+    "someone": "Кто-то",
+    "removeRole": "Убрать эту роль из канала",
+    "saveError": "Не удалось сохранить. Возможно, вы меняете право, которого нет у вас самих.",
+    "triState": {
+      "deny": "Запретить",
+      "neutral": "Как у роли",
+      "allow": "Разрешить"
+    },
+    "slowmode": "Медленный режим",
+    "slowmodeOff": "Выключен",
+    "slowmodeHelp": "Сколько каждый ждёт между сообщениями. Те, кто управляет сообщениями или каналом, не ждут.",
+    "integrations": "Интеграции"
+  },
+  "permissions": {
+    "groups": {
+      "general": "Общие",
+      "moderation": "Модерация",
+      "text": "Текст",
+      "voice": "Голос",
+      "advanced": "Дополнительно"
+    },
+    "viewChannels": {
+      "name": "Просмотр каналов",
+      "explanation": "Без этого права канала для них не существует: они его не видят и ничего из него не получают."
+    },
+    "manageChannels": {
+      "name": "Управление каналами",
+      "explanation": "Создавать, изменять, упорядочивать и удалять каналы и категории."
+    },
+    "manageRoles": {
+      "name": "Управление ролями",
+      "explanation": "Создавать и изменять роли ниже своей и менять права каналов."
+    },
+    "manageServer": {
+      "name": "Управление сервером",
+      "explanation": "Менять название, значок и приглашения сервера."
+    },
+    "viewAuditLog": {
+      "name": "Просмотр журнала",
+      "explanation": "Видеть, кто и что изменил на сервере."
+    },
+    "createInvites": {
+      "name": "Приглашать людей",
+      "explanation": "Создавать ссылки-приглашения."
+    },
+    "kickMembers": {
+      "name": "Выгонять участников",
+      "explanation": "Удалять людей с сервера. Они смогут вернуться по приглашению."
+    },
+    "banMembers": {
+      "name": "Банить участников",
+      "explanation": "Удалять людей с сервера без возможности вернуться, даже по приглашению."
+    },
+    "manageMessages": {
+      "name": "Управление сообщениями",
+      "explanation": "Удалять чужие сообщения."
+    },
+    "manageThreads": {
+      "name": "Управление ветками",
+      "explanation": "Переименовывать, блокировать и удалять чужие ветки и писать в заблокированных."
+    },
+    "sendMessages": {
+      "name": "Отправка сообщений",
+      "explanation": "Писать в текстовых каналах."
+    },
+    "createThreads": {
+      "name": "Создание веток",
+      "explanation": "Открывать ветки из сообщения или отдельно."
+    },
+    "sendMessagesInThreads": {
+      "name": "Отправка сообщений в ветках",
+      "explanation": "Писать в ветках, даже если в сам канал писать нельзя."
+    },
+    "attachFiles": {
+      "name": "Прикрепление файлов",
+      "explanation": "Загружать изображения, видео и файлы."
+    },
+    "addReactions": {
+      "name": "Реакции",
+      "explanation": "Ставить реакции на сообщения."
+    },
+    "pinMessages": {
+      "name": "Закрепление сообщений",
+      "explanation": "Закреплять и откреплять сообщения в канале, без права удалять чужие."
+    },
+    "mentionEveryone": {
+      "name": "Упоминать всех",
+      "explanation": "Использовать @everyone и упоминать роли, которые обычно упомянуть нельзя."
+    },
+    "useApplicationCommands": {
+      "name": "Использование команд приложений",
+      "explanation": "Использовать команды ботов: те, что вводятся через /, и те, что в меню человека или сообщения."
+    },
+    "connect": {
+      "name": "Подключение",
+      "explanation": "Заходить в голосовые каналы."
+    },
+    "speak": {
+      "name": "Говорить",
+      "explanation": "Чтобы другие их слышали."
+    },
+    "video": {
+      "name": "Видео",
+      "explanation": "Включать камеру."
+    },
+    "screenShare": {
+      "name": "Демонстрация экрана",
+      "explanation": "Показывать свой экран или окно."
+    },
+    "muteMembers": {
+      "name": "Отключать микрофон другим",
+      "explanation": "Выключать микрофон тому, кто говорит."
+    },
+    "moveMembers": {
+      "name": "Перемещать участников",
+      "explanation": "Переводить людей из одного голосового канала в другой."
+    },
+    "administrator": {
+      "name": "Администратор",
+      "explanation": "Все права во всех каналах, поверх любых ограничений. Давайте его только тем, кому полностью доверяете."
+    },
+    "manageEmojis": {
+      "name": "Управление эмодзи",
+      "explanation": "Загружать, переименовывать и удалять эмодзи сервера."
+    },
+    "manageWebhooks": {
+      "name": "Управлять вебхуками",
+      "explanation": "Создавать, изменять и удалять вебхуки и копировать их URL. С URL вебхука сервис может публиковать сообщения в его канале."
+    },
+    "viewStats": {
+      "name": "Просмотр статистики",
+      "explanation": "Открывать статистику сервера и создавать свои панели. Общие панели могут менять только те, кто ещё и управляет сервером."
+    },
+    "timeoutMembers": {
+      "name": "Давать тайм-аут",
+      "explanation": "Оставлять участникам ниже вас на время только чтение: без сообщений, реакций, голоса и приглашений."
+    },
+    "changeNickname": {
+      "name": "Изменение никнейма",
+      "explanation": "Ставить себе никнейм на этом сервере или убирать его."
+    },
+    "manageNicknames": {
+      "name": "Управление никнеймами",
+      "explanation": "Менять или убирать никнейм тем, у кого роль ниже."
+    }
+  },
+  "emojis": {
+    "explanation": "Участники сервера могут использовать их где угодно: на других серверах и в личных сообщениях. Анимированные тоже.",
+    "drag": "Перетащите сюда изображения",
+    "drop": "Отпустите, чтобы загрузить",
+    "uploading": "Загрузка {{done}} из {{total}}…",
+    "formats": "PNG, JPEG, WebP или GIF, до {{size}}. Лучше квадратные, 128 × 128. Название берётся из файла, его можно изменить в списке.",
+    "upload": "Загрузить эмодзи",
+    "notUploaded": "<file>{{file}}</file>: {{reason}}",
+    "list": "Эмодзи сервера",
+    "counter": "{{used}} / {{max}}",
+    "full": "На сервере уже столько эмодзи, сколько позволяет его уровень. Удалите какой-нибудь или улучшите сервер, чтобы загрузить ещё.",
+    "aboveYou": "На сервере больше эмодзи, чем сейчас позволяет его уровень ({{max}}). Все они продолжают работать; чтобы загрузить новый, удалите лишние или улучшите сервер.",
+    "hardLimit": "Заняты все 100 мест — это максимум. Удалите какой-нибудь эмодзи, чтобы загрузить новый.",
+    "upgrade": "Улучшить сервер",
+    "empty": "На этом сервере пока нет эмодзи. Загрузите первый.",
+    "nameOf": "Название {{name}}",
+    "nameRule": "От 2 до 32 латинских букв, цифр или подчёркиваний.",
+    "delete": "Удалить {{name}}",
+    "deleteTitle": "Удалить :{{name}}:?",
+    "deleteAction": "Удалить эмодзи",
+    "deleteExplanation": "Там, где он уже использовался, вместо изображения будет видно его название. Это нельзя отменить.",
+    "errors": {
+      "format": "Этот файл не подходит. Попробуйте PNG, JPEG, WebP или GIF.",
+      "tooBig": "Слишком большой файл: эмодзи может весить до {{size}}.",
+      "upload": "Не удалось загрузить. Проверьте соединение и попробуйте ещё раз."
+    },
+    "columns": {
+      "image": "Изображение",
+      "name": "Название",
+      "author": "Загрузил"
+    }
+  },
+  "stickers": {
+    "explanation": "Участники сервера могут отправлять их где угодно: на других серверах и в личных сообщениях. Анимированные тоже.",
+    "drag": "Перетащите сюда изображение",
+    "drop": "Отпустите, чтобы подготовить",
+    "preparing": "Подготовка изображения…",
+    "formats": "PNG, APNG, WebP или GIF, до {{size}} и не больше {{side}} × {{side}}. Статичное изображение покрупнее уменьшится само, а анимированное нужно сразу подготовить нужного размера.",
+    "choose": "Выбрать изображение",
+    "new": {
+      "title": "Новый стикер",
+      "name": "Название",
+      "emoji": "Связанный эмодзи",
+      "chooseEmoji": "Выбрать связанный эмодзи",
+      "emojiHelp": "По нему стикер находится при поиске в панели выбора.",
+      "description": "Описание",
+      "descriptionPlaceholder": "Что на изображении",
+      "descriptionHelp": "Необязательно. Это услышат через программу чтения с экрана те, кто не видит изображение.",
+      "scaledDown": "Уменьшено до {{width}} × {{height}}, чтобы поместилось.",
+      "missingEmoji": "Выберите эмодзи для стикера.",
+      "upload": "Загрузить стикер",
+      "uploading": "Загрузка…",
+      "cancel": "Отмена"
+    },
+    "list": "Стикеры сервера",
+    "counter": "{{used}} / {{max}}",
+    "full": "На сервере уже столько стикеров, сколько позволяет его уровень. Удалите какой-нибудь или улучшите сервер, чтобы загрузить ещё.",
+    "aboveYou": "На сервере больше стикеров, чем сейчас позволяет его уровень ({{max}}). Их все по-прежнему можно отправлять; чтобы загрузить новый, удалите лишние или улучшите сервер.",
+    "hardLimit": "Заняты все 30 мест — это максимум. Удалите какой-нибудь стикер, чтобы загрузить новый.",
+    "upgrade": "Улучшить сервер",
+    "empty": "На этом сервере пока нет стикеров. Загрузите первый.",
+    "nameOf": "Название {{name}}",
+    "emojiOf": "Сменить эмодзи для {{name}}",
+    "descriptionOf": "Описание {{name}}",
+    "noDescription": "Без описания",
+    "nameRule": "От 2 до 30 символов.",
+    "delete": "Удалить {{name}}",
+    "deleteTitle": "Удалить «{{name}}»?",
+    "deleteAction": "Удалить стикер",
+    "deleteExplanation": "Там, где его уже отправили, вместо него будет надпись «Стикер удалён». Это нельзя отменить.",
+    "errors": {
+      "format": "Этот файл не подходит для стикера. Попробуйте PNG, APNG, WebP или GIF.",
+      "tooBig": "Слишком большой файл: стикер может весить до {{size}}.",
+      "animatedTooBig": "Анимированный стикер может быть не больше {{side}} × {{side}}, а этот не уменьшить без потери анимации. Уменьшите его перед загрузкой.",
+      "scaleDown": "Не удалось уменьшить изображение. Попробуйте другое.",
+      "upload": "Не удалось загрузить. Проверьте соединение и попробуйте ещё раз."
+    },
+    "columns": {
+      "image": "Изображение",
+      "name": "Название и описание",
+      "emoji": "Эмодзи",
+      "author": "Загрузил"
+    }
+  },
+  "automod": {
+    "explanation": "Правила, которые проверяют каждое сообщение до публикации: слова, ссылки, приглашения и слишком много упоминаний. На владельца и администраторов они не действуют.",
+    "list_one": "{{count, number}} правило",
+    "list_few": "{{count, number}} правила",
+    "list_many": "{{count, number}} правил",
+    "list_other": "{{count, number}} правила",
+    "counter": "{{used}} / {{max}}",
+    "empty": "Правил пока нет. Добавьте первое ниже.",
+    "add": "Добавить правило",
+    "full": "Правил уже {{max}}, это максимум. Удалите одно, чтобы добавить другое.",
+    "edit": "Изменить «{{name}}»",
+    "enabled": "«{{name}}» включено",
+    "deletedChannel": "удалённый канал",
+    "deleted": "(больше нет)",
+    "overview": {
+      "keyword_one": "{{count, number}} слово или фраза.",
+      "keyword_few": "{{count, number}} слова или фразы.",
+      "keyword_many": "{{count, number}} слов или фраз.",
+      "keyword_other": "{{count, number}} слова или фразы.",
+      "linksAll": "Все ссылки.",
+      "linksExcept_one": "Все ссылки, кроме ссылок с {{count, number}} домена.",
+      "linksExcept_few": "Все ссылки, кроме ссылок с {{count, number}} доменов.",
+      "linksExcept_many": "Все ссылки, кроме ссылок с {{count, number}} доменов.",
+      "linksExcept_other": "Все ссылки, кроме ссылок с {{count, number}} домена.",
+      "invites": "Приглашения на другие серверы.",
+      "mention_spam_one": "Больше {{count, number}} упоминания в сообщении.",
+      "mention_spam_few": "Больше {{count, number}} упоминаний в сообщении.",
+      "mention_spam_many": "Больше {{count, number}} упоминаний в сообщении.",
+      "mention_spam_other": "Больше {{count, number}} упоминания в сообщении.",
+      "blocks": "Блокирует сообщение.",
+      "blocksAndAlerts": "Блокирует сообщение и сообщает в {{channel}}.",
+      "alerts": "Сообщает в {{channel}}.",
+      "timesOut": "Тайм-аут на {{duration}}."
+    },
+    "types": {
+      "keyword": {
+        "name": "Запрещённые слова",
+        "description": "Слова или фразы, целиком или с подстановкой, без учёта регистра и диакритики."
+      },
+      "links": {
+        "name": "Ссылки",
+        "description": "Все или все, кроме некоторых доменов."
+      },
+      "invites": {
+        "name": "Приглашения",
+        "description": "На другие серверы Klang и на любые серверы Discord."
+      },
+      "mention_spam": {
+        "name": "Спам упоминаниями",
+        "description": "Слишком много людей или ролей в одном сообщении."
+      }
+    },
+    "back": "Назад к правилам",
+    "new": "Новое правило",
+    "name": "Название правила",
+    "whatItChecks": "Что проверяет",
+    "words": "Слова или фразы",
+    "wordsHint_one": "По одному в строке или через запятую. Со * в начале или в конце: «кот*» находит «котёнок». Без учёта регистра и диакритики. {{count, number}} из {{max}}.",
+    "wordsHint_few": "По одному в строке или через запятую. Со * в начале или в конце: «кот*» находит «котёнок». Без учёта регистра и диакритики. {{count, number}} из {{max}}.",
+    "wordsHint_many": "По одному в строке или через запятую. Со * в начале или в конце: «кот*» находит «котёнок». Без учёта регистра и диакритики. {{count, number}} из {{max}}.",
+    "wordsHint_other": "По одному в строке или через запятую. Со * в начале или в конце: «кот*» находит «котёнок». Без учёта регистра и диакритики. {{count, number}} из {{max}}.",
+    "wordsExample": "ругательство\nзапрещённая фраза\nкот*",
+    "exceptions": "Исключения",
+    "exceptionsHint": "Что проходит, даже если совпадает: с «*бля*» и исключением «рубля» слово «рубля» проходит.",
+    "allowSomeDomains": "Разрешить ссылки с некоторых доменов",
+    "allowSomeDomainsHint": "Если выключено, блокируются все ссылки.",
+    "domains": "Разрешённые домены",
+    "domainsHint": "По одному в строке. Поддомены тоже считаются: «youtube.com» разрешает «m.youtube.com».",
+    "invitesText": "Блокирует приглашения на другие серверы Klang и на любые серверы Discord. Приглашения на этот сервер проходят.",
+    "maxMentions": "Упоминаний не больше",
+    "maxMentionsHint": "Разные люди и роли в одном сообщении; @everyone тоже считается. От 1 до {{max}}.",
+    "whatItDoes": "Что делает",
+    "block": "Блокировать сообщение",
+    "blockHint": "Оно не публикуется, а отправитель видит причину.",
+    "alert": "Сообщать в канал",
+    "alertHint": "Кто, где, какое правило и текст — для модераторов.",
+    "alertChannel": "Канал для оповещений",
+    "timeout": "Дать тайм-аут отправителю",
+    "timeoutHint": "Всё это время можно читать, но нельзя писать, ставить реакции и говорить в голосовых.",
+    "timeoutDuration": "На сколько",
+    "chooseChannel": "Выберите канал",
+    "atLeastOneAction": "Выберите хотя бы одно.",
+    "exemptions": "Исключения для ролей и каналов",
+    "exemptionsHint": "На владельца и администраторов AutoMod не действует никогда.",
+    "exemptRoles": "Роли-исключения",
+    "addRole": "Добавить роль",
+    "exemptChannels": "Каналы-исключения",
+    "addChannel": "Добавить канал или категорию",
+    "removeExempt": "Убрать {{name}}",
+    "save": "Сохранить правило",
+    "delete": "Удалить правило",
+    "deleteTitle": "Удалить «{{name}}»",
+    "deleteText": "Сразу после удаления оно перестаёт проверять сообщения. Уже заблокированное остаётся в журнале."
+  },
+  "rolePanels": {
+    "explanation": "Сообщение с кнопками, которыми каждый сам берёт или снимает роль, без ботов. В него можно добавить только роли ниже вашей и ниже ролей модерации, без прав управления или модерации.",
+    "list_one": "{{count, number}} панель",
+    "list_few": "{{count, number}} панели",
+    "list_many": "{{count, number}} панелей",
+    "list_other": "{{count, number}} панели",
+    "counter": "{{used}} / {{max}}",
+    "empty": "Пока ни одной. Создайте панель, чтобы все выбирали себе роли в один клик.",
+    "create": "Создать панель",
+    "full": "Панелей уже {{max}}, это максимум. Удалите одну, чтобы создать новую.",
+    "noChannels": "Чтобы опубликовать панель, нужен текстовый канал, где вы можете писать.",
+    "overview": {
+      "channel": "В {{channel}}.",
+      "roles_one": "{{count, number}} роль.",
+      "roles_few": "{{count, number}} роли.",
+      "roles_many": "{{count, number}} ролей.",
+      "roles_other": "{{count, number}} роли.",
+      "one": "Выбирают одну.",
+      "multiple": "Выбирают сколько угодно."
+    },
+    "disabled_one": "{{count, number}} кнопка больше не может выдавать свою роль.",
+    "disabled_few": "{{count, number}} кнопки больше не могут выдавать свою роль.",
+    "disabled_many": "{{count, number}} кнопок больше не могут выдавать свою роль.",
+    "disabled_other": "{{count, number}} кнопки больше не могут выдавать свою роль.",
+    "deletedChannel": "удалённом канале",
+    "edit": "Изменить панель {{title}}",
+    "locked": "В ней есть роли на вашем уровне или выше, поэтому её нельзя изменить",
+    "back": "Назад к панелям",
+    "new": "Новая панель",
+    "channel": "Канал",
+    "fixedChannel": "Опубликованная панель остаётся в своём канале. Для другого канала создайте новую панель.",
+    "title": "Заголовок",
+    "titleExample": "Платформа",
+    "description": "Описание",
+    "descriptionHint": "Необязательно. Работает форматирование сообщений.",
+    "mode": "Как выбирают",
+    "modeMultiple": "Несколько",
+    "modeMultipleHint": "Каждая кнопка работает сама по себе: можно взять несколько ролей.",
+    "modeOne": "Одну",
+    "modeOneHint": "Выбор одной снимает остальные роли этой панели, как с регионом.",
+    "buttons": "Кнопки",
+    "buttonsHint": "Одна кнопка на роль. Без своего текста она показывает название роли.",
+    "emojiOf": "Эмодзи кнопки {{role}}",
+    "removeEmoji": "Убрать эмодзи",
+    "labelFor": "Текст кнопки {{role}}",
+    "removeRole": "Убрать {{role}} из панели",
+    "addRole": "Добавить роль",
+    "noRoles": "Нет ролей, которые вы можете добавить в панель. Создайте в разделе «Роли» роль ниже вашей и ниже ролей модерации, без прав управления или модерации.",
+    "preview": "Предпросмотр",
+    "previewEmpty": "Добавьте заголовок и роль, чтобы увидеть, как это выглядит.",
+    "publish": "Опубликовать панель",
+    "save": "Сохранить изменения",
+    "delete": "Удалить панель",
+    "deleteTitle": "Удалить {{title}}",
+    "deleteText": "Её сообщение удаляется из канала, а кнопки перестают выдавать роли. У кого роли уже есть, тот их сохраняет.",
+    "notAllowed": {
+      "dangerous": "{{role}} даёт права управления или модерации, а панель их не выдаёт.",
+      "aboveYou": "{{role}} на вашем уровне или выше: в панель можно добавить только роли ниже вашей.",
+      "everyone": "@everyone уже есть у всех, поэтому её нет смысла добавлять в панель.",
+      "noPermission": "Чтобы добавить {{role}} в панель, нужно право управлять ролями.",
+      "roleDeleted": "Этой роли больше нет: уберите её из панели.",
+      "aboveModeration": "{{role}} на уровне роли модерации или выше: тот, кто её возьмёт, окажется вне досягаемости модерации. Опустите её в разделе «Роли»."
+    }
+  },
+  "tickets": {
+    "explanation": "Сообщение с кнопками, через которое любой может открыть приватный канал с командой поддержки, без ботов. Каждая кнопка — это тип тикета со своей командой и вопросами.",
+    "list_one": "{{count, number}} панель",
+    "list_few": "{{count, number}} панели",
+    "list_many": "{{count, number}} панелей",
+    "list_other": "{{count, number}} панели",
+    "counter": "{{used}} / {{max}}",
+    "empty": "Пока ни одной. Создайте панель, чтобы люди могли попросить команду о помощи.",
+    "create": "Создать панель",
+    "full": "На сервере уже столько панелей тикетов, сколько позволяет его план. Удалите какую-нибудь или улучшите сервер, чтобы создать ещё.",
+    "hardLimit": "Панелей уже {{max}}, это максимум. Удалите одну, чтобы создать новую.",
+    "aboveYou": "На сервере больше панелей, чем позволяет его план сейчас ({{max}}). Они по-прежнему открывают тикеты; чтобы создать новую, удалите какую-нибудь или улучшите сервер.",
+    "upgrade": "Улучшить сервер",
+    "noChannels": "Чтобы опубликовать панель, нужен текстовый канал, в котором вы можете писать.",
+    "overview": {
+      "channel": "В {{channel}}.",
+      "types_one": "{{count, number}} тип тикета.",
+      "types_few": "{{count, number}} типа тикетов.",
+      "types_many": "{{count, number}} типов тикетов.",
+      "types_other": "{{count, number}} типа тикетов."
+    },
+    "disabled_one": "{{count, number}} кнопка сейчас не открывает тикеты.",
+    "disabled_few": "{{count, number}} кнопки сейчас не открывают тикеты.",
+    "disabled_many": "{{count, number}} кнопок сейчас не открывают тикеты.",
+    "disabled_other": "{{count, number}} кнопки сейчас не открывают тикеты.",
+    "deletedChannel": "удалённом канале",
+    "edit": "Изменить панель {{title}}",
+    "back": "Назад к панелям",
+    "new": "Новая панель",
+    "channel": "Канал",
+    "fixedChannel": "Опубликованная панель остаётся в своём канале. Для другого канала создайте новую панель.",
+    "title": "Заголовок",
+    "titleExample": "Поддержка",
+    "description": "Описание",
+    "descriptionHint": "Необязательно. Работает форматирование сообщений.",
+    "types": "Типы тикетов",
+    "typesHint": "Каждый тип — это кнопка панели со своей командой и вопросами.",
+    "label": "Текст кнопки",
+    "labelExample": "Попросить помощи",
+    "emojiOf": "Эмодзи кнопки {{type}}",
+    "removeEmoji": "Убрать эмодзи",
+    "removeType": "Убрать тип {{type}}",
+    "addType": "Добавить тип",
+    "category": "Категория тикетов",
+    "noCategory": "Без категории",
+    "deletedCategory": "Удалённая категория",
+    "max": "Открытых одновременно на человека",
+    "maxOption_one": "{{count, number}} одновременно",
+    "maxOption_few": "{{count, number}} одновременно",
+    "maxOption_many": "{{count, number}} одновременно",
+    "maxOption_other": "{{count, number}} одновременно",
+    "team": "Команда поддержки",
+    "teamHint": "Она будет видеть тикеты этого типа и сможет брать, закрывать, снова открывать и удалять их. Как и все, кто может управлять каналами.",
+    "deletedRole": "Удалённая роль",
+    "removeRole": "Убрать {{role}} из команды",
+    "addRole": "Добавить роль",
+    "problems": {
+      "category": "Этой категории больше нет: выберите другую.",
+      "role": "Какой-то роли команды больше нет: уберите её."
+    },
+    "questions": "Вопросы при открытии",
+    "questionsHint": "Необязательно. Тот, кто открывает тикет, сначала отвечает на них, а ответы появляются в приветствии тикета.",
+    "question": "Вопрос",
+    "questionExample": "Что случилось?",
+    "removeQuestion": "Убрать вопрос {{question}}",
+    "hint": "Пример ответа",
+    "hintHelp": "Необязательно. Виден серым в поле, пока ничего не введено.",
+    "answerStyle": "Как отвечать",
+    "short": "Короткий ответ",
+    "long": "Длинный ответ",
+    "required": "Обязательный",
+    "addQuestion": "Добавить вопрос",
+    "preview": "Предпросмотр",
+    "previewEmpty": "Добавьте заголовок и кнопку, чтобы увидеть, как это выглядит.",
+    "publish": "Опубликовать панель",
+    "save": "Сохранить изменения",
+    "delete": "Удалить панель",
+    "deleteTitle": "Удалить {{title}}",
+    "deleteText": "Её сообщение удаляется из канала, и она перестаёт открывать тикеты. Уже открытые тикеты остаются как есть."
+  },
+  "safety": {
+    "explanation": "Защита сервера от рейда: массовые входы и только что созданные аккаунты. Бесплатно на любом сервере.",
+    "pause": {
+      "title": "Входы",
+      "explanation": "Во время рейда приостановите входы: никто новый не сможет зайти, а приглашения останутся действительными на потом.",
+      "pause": "Приостановить входы",
+      "forDuration": "На {{duration}}",
+      "untilResumed": "Пока я не возобновлю",
+      "paused": "Входы приостановлены",
+      "byAlert": "Сигнал рейда приостановил входы",
+      "resume": "Возобновить входы",
+      "invitesRemain": "Приглашения остаются; до тех пор никто новый зайти не сможет.",
+      "indefinite": "Пока кто-нибудь их не возобновит.",
+      "untilTime": "До {{time}}.",
+      "untilDate": "До {{date}}."
+    },
+    "alert": {
+      "title": "Сигнал рейда",
+      "description": "Если за {{window}} зайдут {{min}} человек или больше (или {{percent}} участников, но не больше {{max}}), входы приостановятся на {{pause}}, а те, кто управляет сервером, получат уведомление. Сигнал не срабатывает, пока серверу меньше {{grace}}: в это время переезжающее сообщество заходит разом."
+    },
+    "level": {
+      "title": "Уровень проверки",
+      "description": "Что нужно, чтобы писать, ставить реакции и открывать тикеты. Заходить и читать он не мешает. Каждый уровень включает предыдущие.",
+      "exempt": "Владельца, администраторов и всех, у кого есть роль, уровень не касается.",
+      "options": {
+        "none": {
+          "title": "Нет",
+          "description": "Писать может любой, кто зашёл."
+        },
+        "registered": {
+          "title": "Зарегистрированный аккаунт",
+          "description": "Гости без аккаунта могут читать, но не писать."
+        },
+        "email": {
+          "title": "Подтверждённая почта",
+          "description": "Зарегистрированный аккаунт с подтверждённой почтой."
+        },
+        "account_age": {
+          "title": "Аккаунту больше 10 минут",
+          "description": "Кроме того, аккаунту должно быть больше 10 минут."
+        },
+        "member_age": {
+          "title": "На сервере больше 10 минут",
+          "description": "Кроме того, нужно быть на сервере больше 10 минут."
+        }
+      }
+    },
+    "accountAge": {
+      "title": "Возраст аккаунта для входа",
+      "description": "Более новые аккаунты не смогут зайти ни по приглашению, ни через «Обзор», и им скажут, когда смогут.",
+      "label": "Минимальный возраст",
+      "noMinimum": "Без ограничения",
+      "atLeast": "Не меньше {{duration}}"
+    }
+  },
+  "transfer": {
+    "title": "Передать права владельца сервера {{server}}",
+    "pick": "Выберите, кому передать: участнику сервера с зарегистрированным аккаунтом.",
+    "search": "Искать участников",
+    "candidates": "Кому передать",
+    "nobody": "На сервере больше нет никого с зарегистрированным аккаунтом.",
+    "nobodyHint": "Пригласите того, кто будет им управлять: когда он войдёт с зарегистрированным аккаунтом, вы сможете передать ему сервер.",
+    "noMatch": "Никого с таким именем нет.",
+    "consequences": {
+      "owner": "Сервер перейдёт к {{name}}: этот участник сможет удалить его или передать другому.",
+      "you": "Вы останетесь на сервере со своими ролями.",
+      "tier": "Tier не изменится: тот, кто за него платит, продолжит платить со своей подписки.",
+      "undo": "Чтобы вернуть сервер, {{name}} придётся передать его вам обратно."
+    },
+    "button": "Передать права владельца",
+    "transferring": "Передаём…",
+    "done": "Вы передали сервер {{server}} участнику {{name}}.",
+    "refused": {
+      "self": "Этот сервер уже ваш.",
+      "not_member": "{{name}} больше нет на сервере.",
+      "anonymous": "У {{name}} гостевой аккаунт: сначала его нужно зарегистрировать.",
+      "bot": "Бот не может владеть сервером.",
+      "unavailable": "Аккаунт {{name}} сейчас не может владеть сервером."
+    }
+  },
+  "integrations": {
+    "title": "Интеграции",
+    "explanation": "Вебхук позволяет сервису публиковать сообщения в канале без аккаунта: GitHub, CI, игровой сервер или что угодно, что умеет отправлять в вебхук Discord. Создайте вебхук и вставьте туда его URL.",
+    "learnMore": "Подробнее о вебхуках",
+    "create": {
+      "title": "Создать вебхук",
+      "action": "Создать вебхук",
+      "creating": "Создаём…"
+    },
+    "created": "Вебхук создан. Скопируйте его URL в свой сервис.",
+    "name": {
+      "label": "Название",
+      "placeholder": "Например, GitHub",
+      "hint": "До 80 символов и без «Klang»: вебхук не может выдавать себя за команду.",
+      "errors": {
+        "empty": "Дайте ему название.",
+        "too_long": "Название может быть не длиннее 80 символов.",
+        "reserved": "Вебхук нельзя назвать «everyone» или «here».",
+        "impersonation": "Название вебхука не может содержать «Klang»."
+      }
+    },
+    "channel": {
+      "label": "Канал"
+    },
+    "list": "Вебхуки",
+    "counter": "{{used}} / {{max}}",
+    "full": {
+      "guild": "На этом сервере 50 вебхуков — это максимум. Удалите один, чтобы создать другой.",
+      "channel": "В этом канале 15 вебхуков — это максимум. Удалите один, чтобы создать другой."
+    },
+    "empty": {
+      "guild": "Вебхуков пока нет. Создайте вебхук выше и вставьте его URL в сервис, который должен публиковать здесь.",
+      "channel": "В этом канале пока нет вебхуков. Создайте вебхук выше и вставьте его URL в сервис, который должен публиковать здесь."
+    },
+    "createdBy": "Создал {{name}} {{date}}",
+    "createdOn": "Создан {{date}}",
+    "copyUrl": "Копировать URL",
+    "urlCopied": "URL вебхука скопирован",
+    "secret": "Любой, у кого есть URL, может публиковать от имени этого вебхука. Держите его в секрете и создайте новый, если он утёк.",
+    "edit": {
+      "label": "Изменить {{name}}",
+      "title": "Изменить вебхук"
+    },
+    "avatar": {
+      "change": "Сменить аватар",
+      "remove": "Убрать аватар",
+      "hint": "PNG, JPEG или WebP. Показывается на его сообщениях, если сообщение не задаёт свой.",
+      "failed": "Не удалось загрузить аватар. Попробуйте ещё раз."
+    },
+    "everyone": {
+      "title": "Может упоминать @everyone",
+      "description": "Его @everyone уведомляет весь канал. Если выключено, он виден как текст и никого не уведомляет.",
+      "noPermission": "Чтобы включить, нужно право «{{permission}}» в этом канале."
+    },
+    "regenerate": {
+      "action": "Создать новый URL",
+      "title": "Создать новый URL?",
+      "text": "Текущий URL сразу перестанет работать. Вставьте новый во все сервисы, которые им пользуются.",
+      "done": "Новый URL готов. Скопируйте его в свои сервисы."
+    },
+    "delete": {
+      "action": "Удалить вебхук",
+      "title": "Удалить {{name}}?",
+      "text": "Его URL перестанет работать. Уже опубликованные сообщения останутся."
+    },
+    "github": "Для GitHub добавьте <code>/github</code> в конец URL и выберите <code>application/json</code> как тип содержимого.",
+    "githubLink": "Подключить GitHub",
+    "failed": "Не получилось. Попробуйте ещё раз.",
+    "webhooksTitle": "Вебхуки"
+  },
+  "bots": {
+    "title": "Боты",
+    "explanation": "Боты на этом сервере, кто их добавил и что им позволяет их роль. Если удалить бота, он уйдёт с сервера вместе со своей ролью.",
+    "learnMore": "О ботах",
+    "list": "Боты сервера",
+    "addedBy": "Добавил(а) {{name}} {{date}}",
+    "addedOn": "Добавлен {{date}}",
+    "suspended": "Заблокирован командой Klang: остаётся на сервере, но молчит.",
+    "permissionsOf": "Что может {{name}}",
+    "noPermissions": "Своих разрешений нет.",
+    "morePermissions_one": "и ещё {{count}}",
+    "morePermissions_few": "и ещё {{count}}",
+    "morePermissions_many": "и ещё {{count, number}}",
+    "morePermissions_other": "и ещё {{count, number}}",
+    "empty": "На этом сервере нет ботов. Бот добавляется по своей ссылке установки.",
+    "failed": "Не удалось загрузить ботов. Попробуйте ещё раз.",
+    "remove": {
+      "action": "Удалить",
+      "label": "Удалить {{name}}",
+      "title": "Удалить {{name}}",
+      "confirm": "Удалить бота",
+      "text": "{{name}} покинет сервер, а его роль будет удалена. Его можно добавить снова по ссылке установки."
+    },
+    "commands": {
+      "open": "Команды",
+      "openLabel": "Команды бота {{name}}",
+      "title": "Команды",
+      "back": "Назад к интеграциям",
+      "backToList": "Назад к командам бота {{name}}",
+      "explanation": "Выберите, кто и где на этом сервере может использовать команды бота {{name}}. То, что вы не меняете, следует требованиям каждой команды.",
+      "all": "Все команды",
+      "allDescription": "Для команд без собственных настроек.",
+      "allExplanation": "То, что вы зададите здесь, действует для всех команд этого бота, кроме тех, у которых есть свои настройки.",
+      "empty": "У бота {{name}} пока нет команд на этом сервере.",
+      "failed": "Не удалось загрузить команды. Попробуйте ещё раз.",
+      "saveFailed": "Не удалось сохранить. Попробуйте ещё раз.",
+      "custom": "Изменено",
+      "locked": "Чтобы изменить это, вам нужно самим иметь возможность использовать команду.",
+      "edit": "Кто может использовать {{command}}",
+      "kinds": {
+        "user": "Правый клик по человеку, раздел «Приложения»",
+        "message": "Правый клик по сообщению, раздел «Приложения»"
+      },
+      "default": {
+        "everyone": "По умолчанию: все",
+        "admins": "По умолчанию: только администраторы",
+        "permissions": "По умолчанию: те, у кого есть права: {{permissions}}",
+        "special": "По умолчанию: те, у кого есть нужные права"
+      },
+      "editor": {
+        "explanation": "То, что вы зададите здесь, имеет приоритет.",
+        "roles": "Роли",
+        "rolesHint": "Кто может её использовать. Если ролей несколько, достаточно одной, которая разрешает. Администраторы могут всегда.",
+        "channels": "Каналы",
+        "channelsHint": "Где её можно использовать. В ветке действуют настройки её канала.",
+        "addRole": "Добавить роль",
+        "addChannel": "Добавить канал",
+        "allChannels": "Все каналы",
+        "noRoles": "Без изменений: действует значение по умолчанию.",
+        "noChannels": "Без изменений: можно использовать во всех каналах.",
+        "allow": "Разрешить",
+        "deny": "Запретить",
+        "remove": "Убрать {{name}}",
+        "unknownChannel": "Канал, который вы не видите",
+        "save": "Сохранить изменения",
+        "reset": "Вернуть по умолчанию"
+      }
+    }
+  }
+}

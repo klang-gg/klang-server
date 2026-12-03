@@ -1,0 +1,35 @@
+# What never enters the build context of the API and gateway images (apps/*/Dockerfile).
+# They're built from the root: `turbo prune` needs to see the monorepo, but not this.
+
+# Secrets: the hosting platform sets the variables, never a file inside the image. At any depth:
+# a pattern without `**/` only matches at the root, and the kit's selfhost/.env would enter the
+# prune stage (`COPY . .`) of a local `docker compose build`.
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+
+# Dependencies and outputs: they're installed and compiled inside, for Linux.
+**/node_modules
+**/dist
+**/out
+**/build
+!apps/desktop/build
+**/release
+**/.turbo
+**/coverage
+**/*.tsbuildinfo
+playwright-report
+test-results
+
+# No git, no local data.
+.git
+infra/.data
+infra/.bin
+infra/.backups
+infra/load/.state.json
+infra/load/results
+.DS_Store
+Thumbs.db

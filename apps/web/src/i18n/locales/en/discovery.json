@@ -1,0 +1,99 @@
+{
+  "title": "Discover",
+  "rail": "Discover servers",
+  "landing": {
+    "title": "Find your community",
+    "text": "Open servers you can join without an invite."
+  },
+  "search": {
+    "label": "Search servers",
+    "placeholder": "Search by name or tag",
+    "clear": "Clear search"
+  },
+  "categories": {
+    "title": "Categories",
+    "all": "All",
+    "gaming": "Gaming",
+    "music": "Music",
+    "entertainment": "Entertainment",
+    "tech": "Tech",
+    "study": "Study",
+    "anime": "Anime & manga",
+    "art": "Art",
+    "community": "Community"
+  },
+  "sort": {
+    "label": "Sort",
+    "members": "Most members",
+    "activity": "Most active"
+  },
+  "sections": {
+    "featured": "Featured",
+    "everyone": "All servers",
+    "results": "Results for “{{search}}”"
+  },
+  "card": {
+    "featured": "Featured",
+    "online_one": "{{count}} online",
+    "online_other": "{{count, number}} online",
+    "members_one": "{{count}} member",
+    "members_other": "{{count, number}} members",
+    "tags": "Tags",
+    "join": "Join",
+    "joinServer": "Join {{name}}",
+    "joining": "Joining…",
+    "joined": "Joined",
+    "goTo": "Go to {{name}}",
+    "report": "Report {{name}}"
+  },
+  "loadMore": "Load more",
+  "loading": "Loading servers…",
+  "empty": {
+    "title": "Nothing here for that",
+    "text": "Try another word or look in all categories.",
+    "seeAll": "See all servers",
+    "noneTitle": "No servers in Discover yet",
+    "noneText": "If you have one with 10 or more people, list it from its settings."
+  },
+  "error": {
+    "title": "Couldn’t load Discover",
+    "text": "Check your connection and try again.",
+    "retry": "Try again"
+  },
+  "signedOut": {
+    "connect": "Log in",
+    "signUp": "Sign up"
+  },
+  "joiningServer": "Joining the server…",
+  "errors": {
+    "noLongerListed": "This server is no longer in Discover.",
+    "banned": "You’ve been banned from this server.",
+    "tooManyServers": "You’re already in {{max}} servers, which is the limit. Leave one to join another.",
+    "tooManyAttempts": "You’ve tried to join a lot of servers in a row. Wait a few minutes.",
+    "other": "Couldn’t join. Try again."
+  },
+  "settings": {
+    "section": "Discover",
+    "explanation": "Anyone will be able to find the server in Discover and join without an invite, even without a Klang account.",
+    "toggle": "Show in Discover",
+    "description": "Description",
+    "descriptionHint": "What happens here, in a sentence or two. Between 10 and {{max}} characters.",
+    "category": "Category",
+    "chooseOne": "Choose one",
+    "tags": "Tags",
+    "tagsHint": "Up to {{max}}, separated by commas. They help people find it.",
+    "preview": "How it will look",
+    "requirements": "To show up it needs a description and a category.",
+    "saved": "Saved",
+    "error": "Couldn’t save. Check the description and the tags.",
+    "status": {
+      "visible": "It’s in Discover.",
+      "off": "It’s not in Discover.",
+      "tooFewMembers_one": "It will show up once it has {{min}} members with an account (guests don’t count). It has {{count}} now.",
+      "tooFewMembers_other": "It will show up once it has {{min}} members with an account (guests don’t count). It has {{count, number}} now.",
+      "hiddenByStaff": "The Klang team has removed it from Discover. What you set here is saved, but it won’t show up.",
+      "nsfw": "It doesn’t show up because it has age-restricted channels.",
+      "suspended": "It doesn’t show up: the server is suspended."
+    }
+  }
+}

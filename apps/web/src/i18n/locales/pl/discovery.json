@@ -1,0 +1,105 @@
+{
+  "title": "Odkrywaj",
+  "rail": "Odkrywaj serwery",
+  "landing": {
+    "title": "Znajdź swoją społeczność",
+    "text": "Otwarte serwery, do których dołączysz bez zaproszenia."
+  },
+  "search": {
+    "label": "Szukaj serwerów",
+    "placeholder": "Szukaj po nazwie lub tagu",
+    "clear": "Wyczyść wyszukiwanie"
+  },
+  "categories": {
+    "title": "Kategorie",
+    "all": "Wszystkie",
+    "gaming": "Gry",
+    "music": "Muzyka",
+    "entertainment": "Rozrywka",
+    "tech": "Technologia",
+    "study": "Nauka",
+    "anime": "Anime i manga",
+    "art": "Sztuka",
+    "community": "Społeczność"
+  },
+  "sort": {
+    "label": "Sortuj",
+    "members": "Najwięcej członków",
+    "activity": "Najaktywniejsze"
+  },
+  "sections": {
+    "featured": "Polecane",
+    "everyone": "Wszystkie serwery",
+    "results": "Wyniki dla „{{search}}”"
+  },
+  "card": {
+    "featured": "Polecany",
+    "online_one": "{{count, number}} online",
+    "online_few": "{{count, number}} online",
+    "online_many": "{{count, number}} online",
+    "online_other": "{{count, number}} online",
+    "members_one": "{{count, number}} członek",
+    "members_few": "{{count, number}} członków",
+    "members_many": "{{count, number}} członków",
+    "members_other": "{{count, number}} członka",
+    "tags": "Tagi",
+    "join": "Dołącz",
+    "joinServer": "Dołącz do {{name}}",
+    "joining": "Dołączanie…",
+    "joined": "Jesteś na serwerze",
+    "goTo": "Przejdź do {{name}}",
+    "report": "Zgłoś {{name}}"
+  },
+  "loadMore": "Wczytaj więcej",
+  "loading": "Wczytywanie serwerów…",
+  "empty": {
+    "title": "Nic tu nie ma dla tego hasła",
+    "text": "Spróbuj innego słowa albo przejrzyj wszystkie kategorie.",
+    "seeAll": "Zobacz wszystkie serwery",
+    "noneTitle": "W Odkrywaj nie ma jeszcze serwerów",
+    "noneText": "Jeśli masz serwer z 10 lub więcej osobami, dodaj go w jego ustawieniach."
+  },
+  "error": {
+    "title": "Nie udało się wczytać Odkrywaj",
+    "text": "Sprawdź połączenie i spróbuj ponownie.",
+    "retry": "Spróbuj ponownie"
+  },
+  "signedOut": {
+    "connect": "Zaloguj się",
+    "signUp": "Załóż konto"
+  },
+  "joiningServer": "Dołączanie do serwera…",
+  "errors": {
+    "noLongerListed": "Tego serwera nie ma już w Odkrywaj.",
+    "banned": "Masz bana na tym serwerze.",
+    "tooManyServers": "Jesteś już na {{max}} serwerach, a to maksimum. Opuść któryś, żeby dołączyć do innego.",
+    "tooManyAttempts": "Próbujesz dołączyć do wielu serwerów pod rząd. Odczekaj kilka minut.",
+    "other": "Nie udało się dołączyć. Spróbuj ponownie."
+  },
+  "settings": {
+    "section": "Odkrywaj",
+    "explanation": "Każdy znajdzie serwer w Odkrywaj i dołączy bez zaproszenia, nawet bez konta w Klangu.",
+    "toggle": "Pokazuj w Odkrywaj",
+    "description": "Opis",
+    "descriptionHint": "Czym się tu zajmujecie, w jednym lub dwóch zdaniach. Od 10 do {{max}} znaków.",
+    "category": "Kategoria",
+    "chooseOne": "Wybierz",
+    "tags": "Tagi",
+    "tagsHint": "Do {{max}}, oddzielone przecinkami. Pomagają go znaleźć.",
+    "preview": "Tak będzie wyglądać",
+    "requirements": "Żeby się pojawił, potrzebny jest opis i kategoria.",
+    "saved": "Zapisano",
+    "error": "Nie udało się zapisać. Sprawdź opis i tagi.",
+    "status": {
+      "visible": "Jest w Odkrywaj.",
+      "off": "Nie ma go w Odkrywaj.",
+      "tooFewMembers_one": "Pojawi się, gdy będzie miał {{min}} członków z kontem (goście się nie liczą). Teraz ma {{count, number}}.",
+      "tooFewMembers_few": "Pojawi się, gdy będzie miał {{min}} członków z kontem (goście się nie liczą). Teraz ma {{count, number}}.",
+      "tooFewMembers_many": "Pojawi się, gdy będzie miał {{min}} członków z kontem (goście się nie liczą). Teraz ma {{count, number}}.",
+      "tooFewMembers_other": "Pojawi się, gdy będzie miał {{min}} członków z kontem (goście się nie liczą). Teraz ma {{count, number}}.",
+      "hiddenByStaff": "Zespół Klanga usunął go z Odkrywaj. To, co tu ustawisz, zostanie zapisane, ale serwer się nie pojawi.",
+      "nsfw": "Nie pojawia się, bo ma kanały dla dorosłych.",
+      "suspended": "Nie pojawia się: serwer jest zawieszony."
+    }
+  }
+}

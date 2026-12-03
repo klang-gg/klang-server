@@ -1,0 +1,99 @@
+{
+  "title": "Keşfet",
+  "rail": "Sunucuları keşfet",
+  "landing": {
+    "title": "Topluluğunu bul",
+    "text": "Davet olmadan katılabileceğin açık sunucular."
+  },
+  "search": {
+    "label": "Sunucu ara",
+    "placeholder": "Ada veya etikete göre ara",
+    "clear": "Aramayı temizle"
+  },
+  "categories": {
+    "title": "Kategoriler",
+    "all": "Tümü",
+    "gaming": "Oyun",
+    "music": "Müzik",
+    "entertainment": "Eğlence",
+    "tech": "Teknoloji",
+    "study": "Ders çalışma",
+    "anime": "Anime ve manga",
+    "art": "Sanat",
+    "community": "Topluluk"
+  },
+  "sort": {
+    "label": "Sırala",
+    "members": "En çok üye",
+    "activity": "En aktif"
+  },
+  "sections": {
+    "featured": "Öne çıkanlar",
+    "everyone": "Tüm sunucular",
+    "results": "“{{search}}” için sonuçlar"
+  },
+  "card": {
+    "featured": "Öne çıkan",
+    "online_one": "{{count, number}} çevrimiçi",
+    "online_other": "{{count, number}} çevrimiçi",
+    "members_one": "{{count, number}} üye",
+    "members_other": "{{count, number}} üye",
+    "tags": "Etiketler",
+    "join": "Katıl",
+    "joinServer": "{{name}} sunucusuna katıl",
+    "joining": "Katılınıyor…",
+    "joined": "Katıldın",
+    "goTo": "{{name}} sunucusuna git",
+    "report": "{{name}} sunucusunu bildir"
+  },
+  "loadMore": "Daha fazla yükle",
+  "loading": "Sunucular yükleniyor…",
+  "empty": {
+    "title": "Bununla ilgili bir şey yok",
+    "text": "Başka bir kelime dene ya da tüm kategorilere bak.",
+    "seeAll": "Tüm sunucuları gör",
+    "noneTitle": "Keşfet'te henüz sunucu yok",
+    "noneText": "10 veya daha fazla kişilik bir sunucun varsa ayarlarından ekleyebilirsin."
+  },
+  "error": {
+    "title": "Keşfet yüklenemedi",
+    "text": "Bağlantını kontrol et ve tekrar dene.",
+    "retry": "Tekrar dene"
+  },
+  "signedOut": {
+    "connect": "Giriş yap",
+    "signUp": "Kaydol"
+  },
+  "joiningServer": "Sunucuya katılınıyor…",
+  "errors": {
+    "noLongerListed": "Bu sunucu artık Keşfet'te değil.",
+    "banned": "Bu sunucudan yasaklandın.",
+    "tooManyServers": "Zaten sınır olan {{max}} sunucudasın. Başka birine katılmak için birinden ayrıl.",
+    "tooManyAttempts": "Art arda çok fazla sunucuya katılmayı denedin. Birkaç dakika bekle.",
+    "other": "Katılınamadı. Tekrar dene."
+  },
+  "settings": {
+    "section": "Keşfet",
+    "explanation": "Herkes sunucuyu Keşfet'te bulup davetsiz katılabilecek, Klang hesabı olmasa bile.",
+    "toggle": "Keşfet'te göster",
+    "description": "Açıklama",
+    "descriptionHint": "Burada ne yapıldığını bir iki cümleyle anlat. 10 ile {{max}} karakter arası.",
+    "category": "Kategori",
+    "chooseOne": "Birini seç",
+    "tags": "Etiketler",
+    "tagsHint": "En fazla {{max}} tane, virgülle ayrılmış. Bulunmasına yardımcı olur.",
+    "preview": "Böyle görünecek",
+    "requirements": "Görünmesi için bir açıklama ve bir kategori gerekir.",
+    "saved": "Kaydedildi",
+    "error": "Kaydedilemedi. Açıklamayı ve etiketleri kontrol et.",
+    "status": {
+      "visible": "Keşfet'te görünüyor.",
+      "off": "Keşfet'te görünmüyor.",
+      "tooFewMembers_one": "Hesabı olan {{min}} üyesi olduğunda görünecek (misafirler sayılmaz). Şu an {{count, number}} üyesi var.",
+      "tooFewMembers_other": "Hesabı olan {{min}} üyesi olduğunda görünecek (misafirler sayılmaz). Şu an {{count, number}} üyesi var.",
+      "hiddenByStaff": "Klang ekibi onu Keşfet'ten kaldırdı. Buraya yazdıkların kaydedilir ama görünmez.",
+      "nsfw": "Yetişkinlere yönelik kanalları olduğu için görünmüyor.",
+      "suspended": "Görünmüyor: sunucu askıya alındı."
+    }
+  }
+}

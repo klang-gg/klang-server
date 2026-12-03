@@ -1,0 +1,588 @@
+{
+  "reasons": {
+    "child_sexual_content": {
+      "name": "未成年者が関わる性的コンテンツ"
+    },
+    "child_sexualization": {
+      "name": "未成年者の性的対象化やグルーミング"
+    },
+    "terrorist_content": {
+      "name": "テロリズムに関するコンテンツ"
+    },
+    "illegal_goods": {
+      "name": "違法な物品の売買や入手"
+    },
+    "illegal_other": {
+      "name": "その他の違法なコンテンツや活動"
+    },
+    "harassment": {
+      "name": "嫌がらせ"
+    },
+    "threats": {
+      "name": "脅迫"
+    },
+    "coordinated_harassment": {
+      "name": "集団での嫌がらせやレイド"
+    },
+    "hate_speech": {
+      "name": "ヘイトスピーチ"
+    },
+    "violence_incitement": {
+      "name": "暴力の扇動"
+    },
+    "doxxing": {
+      "name": "他人の個人情報の公開"
+    },
+    "intimate_imagery": {
+      "name": "同意のない私的な画像"
+    },
+    "self_harm_promotion": {
+      "name": "自傷行為や自殺の助長"
+    },
+    "spam": {
+      "name": "スパム"
+    },
+    "scam": {
+      "name": "詐欺やフィッシング"
+    },
+    "impersonation": {
+      "name": "なりすまし"
+    },
+    "malware": {
+      "name": "マルウェアへのリンク"
+    },
+    "payment_abuse": {
+      "name": "支払いの不正利用"
+    },
+    "covert_recording": {
+      "name": "本人に知らせない録音・録画"
+    },
+    "intellectual_property": {
+      "name": "著作権や商標の侵害"
+    },
+    "service_attack": {
+      "name": "サービスへの攻撃"
+    },
+    "limit_circumvention": {
+      "name": "サービスの制限の回避"
+    },
+    "automation": {
+      "name": "アカウントの自動操作やスクレイピング"
+    },
+    "offensive_name": {
+      "name": "不快な名前やなりすましの名前"
+    },
+    "underage": {
+      "name": "最低年齢未満"
+    },
+    "report_abuse": {
+      "name": "通報の乱用"
+    },
+    "sanction_evasion": {
+      "name": "チームの判断の回避"
+    },
+    "sexual_content_public": {
+      "name": "誰もが見られる場所での露骨な性的コンテンツ"
+    },
+    "graphic_violence": {
+      "name": "露骨な暴力表現"
+    }
+  },
+  "rules": {
+    "rules-child-safety": "未成年者の安全",
+    "rules-illegal": "違法なコンテンツや活動",
+    "rules-harassment": "嫌がらせ、脅迫、ヘイト、暴力",
+    "rules-privacy": "他人の個人情報や私的な画像",
+    "rules-self-harm": "自傷行為や自殺を助長すること",
+    "rules-spam": "スパム、詐欺、なりすまし、マルウェア",
+    "rules-recording": "本人に知らせずに録音・録画すること",
+    "rules-ip": "著作権、商標、その他の権利",
+    "rules-platform": "サービスへの攻撃や制限の回避",
+    "account-names": "なりすましや不快な名前",
+    "edad": "最低年齢",
+    "rules-report-abuse": "報告の乱用",
+    "rules-sanction-evasion": "チームの判断を回避すること",
+    "rules-sexual-content": "誰もが見られる場所での露骨な性的コンテンツ",
+    "rules-graphic-violence": "露骨な暴力表現"
+  },
+  "treatments": {
+    "standard": "標準",
+    "protected": "保護",
+    "restricted": "制限付き"
+  },
+  "treatmentHelp": {
+    "standard": "通知には、いつどこで起きたかが記載されます。",
+    "protected": "保護：誰かが特定されないよう、通知にはチャンネルと日付が記載されません。コメントには誰の名前も書かないでください。",
+    "restricted": "制限付き：本人には、事実もコメントも含まない中立的な通知が届きます。判断する前に、証拠の保全と当局への通報を確認してください。"
+  },
+  "types": {
+    "warning": "警告",
+    "content_removal": "コンテンツを削除",
+    "feature_limit": "機能を制限",
+    "suspension": "一時停止",
+    "ban": "追放",
+    "guild_suspension": "サーバーを停止",
+    "application_suspension": "アプリケーションを停止"
+  },
+  "limits": {
+    "direct_messages": {
+      "name": "ダイレクトメッセージ",
+      "effect": "ダイレクトメッセージを開いたり、ダイレクトメッセージやグループで書き込んだり通話したりできません。"
+    },
+    "friend_requests": {
+      "name": "フレンドリクエスト",
+      "effect": "送ることはできません。届いたリクエストの承認はできます。"
+    },
+    "reports": {
+      "name": "通報",
+      "effect": "通報できません。この判断への異議申し立てはできます。"
+    },
+    "purchases": {
+      "name": "購入",
+      "effect": "プラン、ティア、Overture Passを購入できません。すでに持っているものはそのままです。"
+    }
+  },
+  "durations": {
+    "h1": "1時間",
+    "h12": "12時間",
+    "d1": "1日",
+    "d3": "3日",
+    "w1": "1週間",
+    "d30": "30日",
+    "d90": "90日",
+    "d365": "1年"
+  },
+  "outcomes": {
+    "content_removed": "対応済み：コンテンツを削除",
+    "warning": "対応済み：警告",
+    "restriction": "対応済み：制限",
+    "other_action": "対応済み：その他の措置",
+    "no_violation": "違反なし",
+    "duplicate": "重複",
+    "decision_upheld": "異議申し立て：判断を維持",
+    "decision_reversed": "異議申し立て：判断を取り消し"
+  },
+  "notice": {
+    "statement": "チームからのコメント"
+  },
+  "dialog": {
+    "title": "{{name}}について判断",
+    "removeTitle_other": "{{name}}のメッセージを削除",
+    "fromReport": "通報 {{id}} から",
+    "staffReview": "独自の確認：通報なし",
+    "serverReview": "サーバー全体が対象です。通知はオーナーに届きます。",
+    "applicationReview": "ボットのアプリケーションが対象です。通知はオーナーに届きます。",
+    "reason": "理由",
+    "searchReasons": "理由を検索",
+    "searchKeys": "↑ ↓ Enter",
+    "noReasons": "「{{q}}」に一致する理由はありません。どれにも当てはまらないケースには新しいコードが追加されます。「その他」はありません。",
+    "suggested": "{{rule}}。通報からの提案です。確認してください。",
+    "change": "変更",
+    "what": "内容",
+    "notAllowed": "この理由では選べません",
+    "signupBlockBan": "30日間、この人のデバイスから新しいアカウントを作成できなくなり、IPからの新しいアカウントには確認用のフラグが付きます。",
+    "signupBlockSuspension": "停止期間中、この人のデバイスから新しいアカウントを作成できなくなり、IPからの新しいアカウントには確認用のフラグが付きます。",
+    "howLong": "期間",
+    "until": "{{date}}まで",
+    "whichLimits": "できなくなること",
+    "basedOn": "根拠",
+    "toRemove": "削除するメッセージ",
+    "pickedOf": "{{picked}}／{{total}}",
+    "reported": "通報対象",
+    "basedOnHelp": "通知にはいつどこでかが記載されますが、書いた内容は記載されません。",
+    "restrictedNoFacts": "制限付きの通知には事実が記載されません。メッセージは通報のコピーに残ります。",
+    "automated": "最初に自動システムが検知",
+    "automatedHelp": "AutoMod、レイド警報、改造クライアントのシグナルなど。判断するのはあくまで人であり、通知にもそう記載されます。",
+    "statement": "{{name}}へのコメント",
+    "statementOwner": "オーナーへのコメント",
+    "statementPlaceholder": "任意。伝えたいこと。",
+    "statementHelp": "書いたとおりに表示されます。",
+    "statementProtected": "書いたとおりに表示されます。通報者やほかの誰の名前も書かないでください。このケースは保護対象です。",
+    "statementRestricted": "制限付きの判断にはコメントを付けられません。",
+    "internalNote": "内部メモ",
+    "internalPlaceholder": "確認したことと、この判断の理由。",
+    "internalHelp": "スタッフにのみ表示されます。編集できず、1年後に削除されます。理由は監査ログに残ります。",
+    "restricted": {
+      "title": "判断する前に",
+      "evidence": "証拠を保全済み",
+      "evidenceHelp": "通報のコピーと、画像がある場合は非公開のコピーです。誰も自分のパソコンには保存しません。",
+      "authority": "当局への通報",
+      "sent": "通報済み",
+      "sentHelp": "当局またはホットラインに通報しました。",
+      "not_required": "不要",
+      "not_requiredHelp": "理由を内部メモに書いてください。",
+      "reference": "先方の受付番号（ある場合）"
+    },
+    "preview": {
+      "label": "通知のプレビュー",
+      "title": "{{name}}に表示される内容",
+      "titleOwner": "オーナーに表示される内容",
+      "language": "プレビューの言語",
+      "theirs": "相手の言語",
+      "yours": "自分の言語",
+      "empty": "理由を選ぶと、届くとおりの通知が表示されます。",
+      "appealBox": "ここから1回だけ異議を申し立てられます。"
+    },
+    "missing": {
+      "reason": "理由を選んでください。",
+      "limits": "制限を1つ以上選んでください。",
+      "messages": "メッセージを1件以上選んでください。",
+      "evidence": "証拠が保全されていることを確認してください。",
+      "authority": "当局に通報したかどうかを選んでください。",
+      "internalNote": "内部メモを書いてください（10文字以上）。"
+    },
+    "shortcut": "Ctrl+Enterで判断を確定します。",
+    "actions": {
+      "warning": "警告を送信",
+      "feature_limit": "機能を制限",
+      "suspension": "{{duration}}停止",
+      "ban": "{{name}}を追放",
+      "guild_suspension": "サーバーを停止",
+      "application_suspension": "アプリケーションを停止",
+      "content_removal_other": "メッセージ{{count, number}}件を削除"
+    },
+    "toRemovePiece": "削除するもの"
+  },
+  "notes": {
+    "title": "内部メモ",
+    "empty": "まだメモはありません。次の担当者が知っておくべきことをここに書いてください。",
+    "formerStaff": "元スタッフ",
+    "label": "新しい内部メモ",
+    "placeholder": "スタッフ向けのメモを書く",
+    "help": "スタッフにのみ表示されます。編集できず、1年後に削除されます。",
+    "add": "メモを追加"
+  },
+  "close": {
+    "title": "通報を終了",
+    "subtitle": "通報者に結果が通知されます。",
+    "outcome": "結果",
+    "endings": {
+      "actioned": "対応済み",
+      "no_violation": "違反なし",
+      "duplicate": "重複",
+      "decision_upheld": "維持",
+      "decision_reversed": "取り消し"
+    },
+    "whatWasDone": "対応内容",
+    "actions": {
+      "content_removed": "コンテンツを削除",
+      "warning": "警告",
+      "restriction": "制限",
+      "other_action": "その他の措置"
+    },
+    "duplicateOf": "重複元",
+    "duplicatePlaceholder": "元の通報のID",
+    "duplicateHelp": "元の通報の結果が、今すぐ、または元の通報の終了時に適用されます。",
+    "duplicateNotFound": "そのIDの通報はありません。",
+    "comment": "{{name}}へのコメント",
+    "theReporter": "通報者",
+    "commentPlaceholder": "任意",
+    "commentHelp": "「自分の通報」で読めます。相手のことは何も書かないでください。",
+    "commentDuplicate": "元の通報のコメントが届きます。",
+    "note": "内部メモ",
+    "notePlaceholder": "対応内容とその理由。",
+    "noteHelp": "スタッフにのみ表示されます。",
+    "missing": {
+      "outcome": "結果を選んでください。",
+      "action": "対応内容を選んでください。",
+      "duplicate": "元の通報のIDを入力してください。",
+      "note": "内部メモを書いてください。"
+    },
+    "shortcut": "Ctrl+Enterで終了します。",
+    "closeAndNext": "終了して次へ",
+    "closedDuplicate": "通報 {{id}} の重複",
+    "commentSent": "通報者にコメントを送信しました"
+  },
+  "hold": {
+    "title": "法的保全",
+    "none": "保全されていません。ほかと同じく、終了から2年後に削除されます。",
+    "hold": "保全",
+    "until": "{{date}}まで保全",
+    "by": "保全した人：{{name}}",
+    "extend": "延長",
+    "lift": "解除",
+    "holdTitle": "通報を保全",
+    "holdText": "通報、その判断、非公開の証拠は、本来削除される場合でもその日まで保管されます。",
+    "liftTitle": "保全を解除",
+    "liftText": "今後はほかと同じく、期限が来たら削除されます。",
+    "untilLabel": "期限",
+    "untilHelp": "最長5年です。",
+    "reason": "理由",
+    "reasonPlaceholder": "要請の内容、その番号、要請元。",
+    "holdAction": "通報を保全",
+    "liftAction": "保全を解除",
+    "logged": "スタッフ監査ログに記録されます。"
+  },
+  "report": {
+    "decide": "{{name}}について判断",
+    "removeMessages_other": "メッセージを削除",
+    "close": "通報を終了"
+  },
+  "peek": {
+    "label": "アカウントの概要",
+    "about": "概要",
+    "joined": "{{date}}に登録",
+    "inForceUntil": "{{what}}（{{date}}まで）",
+    "reportsAbout": "通報",
+    "decisions": "判断",
+    "blockedBy": "ブロックしている人",
+    "lastDecisions": "最近の判断",
+    "noDecisions": "判断はありません。",
+    "openPage": "ページを開く"
+  },
+  "page": {
+    "decide": "判断",
+    "more": "その他",
+    "investigate": "アカウントを調査",
+    "deleteAll": "メッセージをすべて削除",
+    "investigateTitle": "{{name}}を調査",
+    "investigateText": "24時間、この人のつながりを名前付きで閲覧できます。閲覧できるのはあなただけで、すべてのページが記録されます。会話を読むには、引き続き個別の調査が必要です。",
+    "investigateAction": "調査を開く",
+    "investigatePlaceholder": "理由：通報、見られるパターンなど。",
+    "decisions": "判断",
+    "noDecisions": "判断はありません。",
+    "tabs": {
+      "relationships": "つながり",
+      "audit": "スタッフ監査ログ"
+    }
+  },
+  "decisions": {
+    "appealed": "異議申し立てあり",
+    "fromUntil": "{{from}}～{{to}}",
+    "by": "判断者：{{name}}",
+    "detailDescription": "{{reason}}。{{date}}に判断。",
+    "legacyDescription": "{{date}}に判断（0.0.22より前のため自由記述）。",
+    "asSent": "送信時の通知（{{language}}）",
+    "legacy": "本人に伝えた内容",
+    "lift": "判断を取り消す"
+  },
+  "relationships": {
+    "types": {
+      "friend": "フレンド",
+      "pending_incoming": "受け取ったリクエスト",
+      "pending_outgoing": "送ったリクエスト",
+      "blocked": "ブロック中"
+    },
+    "blockedBy": "ブロックしている人",
+    "blockedByNote": "誰がブロックしているかは表示されません。人数だけです。",
+    "moreThan": "10,000+",
+    "since": "{{date}}から",
+    "cantRemoveBlocks": "この人のブロックは削除できません",
+    "removeOne": "{{name}}を削除",
+    "locked": {
+      "title": "名前付きのリストには理由が必要です",
+      "text": "このアカウントに関する未対応の通報か、あなたによる調査があるときに開けます。上の件数はスタッフ全員が見られます。",
+      "investigate": "アカウントを調査"
+    },
+    "basis": {
+      "report": "根拠：",
+      "reportLink": "未対応の通報",
+      "investigation": "根拠：あなたの調査（{{left}}）。",
+      "logged": "閲覧したページはすべて記録されます。"
+    },
+    "empty": {
+      "friend": "{{name}}にはここにフレンドがいません。",
+      "pending_incoming": "{{name}}に保留中のリクエストはありません。",
+      "pending_outgoing": "{{name}}はリクエストを送っていません。",
+      "blocked": "{{name}}は誰もブロックしていません。"
+    },
+    "removeAll": {
+      "pending_incoming_other": "受け取ったリクエスト{{count, number}}件を削除",
+      "pending_outgoing_other": "送ったリクエスト{{count, number}}件を削除"
+    },
+    "removeTitle": {
+      "friend": "フレンドを解除",
+      "pending_incoming": "リクエストを削除",
+      "pending_outgoing": "リクエストを削除"
+    },
+    "removeText": "{{name}}には通知されません。監査ログに記録され、判断の一部であればその事実に記載されます。",
+    "removeAction": "削除",
+    "removeAllAction_other": "{{count, number}}件を削除",
+    "reason": "理由",
+    "reasonPlaceholder": "理由：スパム、大量のリクエストなど…"
+  },
+  "sessions": {
+    "count_other": "開いているセッション{{count, number}}件",
+    "closeAll": "すべてのセッションを終了",
+    "desktopApp": "Klangデスクトップ版（{{os}}）",
+    "browserOn": "{{browser}}（{{os}}）",
+    "sameIp_other": "このIPのほかのアカウント",
+    "sameDevice_other": "このデバイスのほかのアカウント",
+    "signupBlocks_other": "登録ブロック",
+    "noteModerator": "有効なセッションと登録ブロックから数えており、そのために何かを保存することはありません。IPv6では完全に一致するアドレスだけを数えるため、少なめになることがあります。どのアカウントかを見られるのは管理者だけです。",
+    "noteAdmin": "有効なセッションと登録ブロックから数えており、そのために何かを保存することはありません。IPv6では完全に一致するアドレスだけを数えるため、少なめになることがあります。数字を押すとどのアカウントかが表示され、理由は監査ログに記録されます。",
+    "closeTitle": "{{name}}のセッションを終了",
+    "closeText_other": "{{count, number}}件のセッションをすべて終了します。すべての場所でもう一度ログインが必要になります。",
+    "closeAction_other": "セッション{{count, number}}件を終了",
+    "reason": "理由",
+    "reasonPlaceholder": "理由：乗っ取られたアカウント、共有パスワードなど…",
+    "lookIpTitle": "このIPのアカウント",
+    "lookDeviceTitle": "このデバイスのアカウント",
+    "lookText": "アカウント同士を結びつけることになるため、理由を書いてください。監査ログに記録されます。",
+    "lookFound_other": "現在{{count, number}}件のアカウント",
+    "lookReason": "理由",
+    "lookReasonPlaceholder": "理由：処分の回避、レイドなど…",
+    "lookAction": "アカウントを表示",
+    "noneShared": "共有しているほかのアカウントはありません"
+  },
+  "deleteAll": {
+    "title": "{{name}}のメッセージをすべて削除",
+    "description": "サーバー、ダイレクトメッセージ、グループで書き込んだすべてのメッセージです。元に戻せません。",
+    "messages_other": "{{n}}件のメッセージ",
+    "where": "{{servers}}の{{channels}}チャンネルと、{{conversations}}。",
+    "servers_other": "{{count, number}}サーバー",
+    "conversations_other": "{{count, number}}件の非公開の会話",
+    "capped": "さらにある可能性があります。メッセージ50,000件、チャンネル500件まで数えます。",
+    "noRestricted": "制限付きの理由では使えません。その場合、証拠はメッセージごとに保全されます。",
+    "confirmLabel": "確認のため{{n}}と入力してください",
+    "howItRuns": "バックグラウンドで少しずつ実行されます。終わると、実際の件数を記載した通知が1回だけ届きます。",
+    "missingConfirm": "確認のため、メッセージの件数を入力してください。",
+    "action_other": "{{n}}件のメッセージを削除",
+    "started_other": "{{n}}件のメッセージを削除しています。終わると{{name}}に通知が届きます。"
+  },
+  "joins": {
+    "title": "参加",
+    "open": "招待があれば誰でも参加できます。",
+    "pause": "参加を一時停止",
+    "pauseAsStaff": "スタッフとして一時停止",
+    "durations": {
+      "hour": "1時間",
+      "sixHours": "6時間",
+      "day": "24時間",
+      "untilResumed": "再開するまで"
+    },
+    "pausedByStaff": "Klangチームが一時停止中",
+    "pausedByOwner": "サーバーが一時停止中",
+    "pausedByAlert": "レイド警報により一時停止中",
+    "until": "{{date}}まで",
+    "untilResumed": "スタッフが再開するまで",
+    "ownerCant": "サーバーの管理者にも表示されますが、管理者は再開できません。",
+    "resume": "参加を再開",
+    "pauseTitle": "{{name}}への参加を一時停止",
+    "pauseText": "招待からも「見つける」からも、誰も参加できなくなります。管理者には「Klangチームが一時停止中」と表示されます。判断ではないため、通知はされません。",
+    "resumeTitle": "参加を再開",
+    "resumeText": "招待はすぐにまた使えるようになります。",
+    "pauseAction": "参加を一時停止",
+    "reason": "理由",
+    "reasonPlaceholder": "理由：進行中のレイド、通報など…"
+  },
+  "serverPage": {
+    "staffLog": "スタッフ監査ログ"
+  },
+  "audit": {
+    "actions": {
+      "report_legal_hold": "法的保全を設定しました",
+      "report_legal_hold_lift": "法的保全を解除しました",
+      "staff_note_create": "内部メモを書きました",
+      "relationships_view": "つながりを閲覧しました",
+      "relationships_remove": "つながりを削除しました",
+      "messages_delete_all": "すべてのメッセージを削除しました",
+      "sessions_revoke": "セッションを終了しました",
+      "shared_accounts_view": "IPまたはデバイスを共有するアカウントを閲覧しました",
+      "guild_joins_pause": "参加を一時停止しました",
+      "guild_joins_resume": "参加を再開しました",
+      "platform_banner_create": "バナーを作成しました",
+      "platform_banner_cancel": "バナーをキャンセルしました",
+      "signup_block_lift": "登録ブロックを解除しました",
+      "webhook_remove": "Webhook を削除",
+      "signup_flag_clear": "フラグ付きの登録を確認済みにしました",
+      "signup_attempts_search": "拒否された登録を検索しました"
+    },
+    "targets": {
+      "user": "アカウント",
+      "guild": "サーバー",
+      "report": "通報",
+      "sanction": "判断",
+      "channel": "会話",
+      "webhook": "Webhook",
+      "application": "アプリケーション"
+    },
+    "count_other": "{{count, number}}",
+    "groups": {
+      "decisions": "判断とコンテンツ",
+      "reports": "通報",
+      "reading": "閲覧",
+      "accounts": "アカウント",
+      "servers": "サーバー",
+      "platform": "プラットフォーム",
+      "billing": "決済",
+      "games": "ゲーム",
+      "bots": "ボット"
+    },
+    "filters": {
+      "text": "理由を検索",
+      "textNote": "テキストは過去90日分が検索されます。",
+      "staff": "担当者",
+      "anyone": "全員",
+      "action": "操作",
+      "anyAction": "すべての操作",
+      "targetType": "対象",
+      "anyTarget": "すべての対象",
+      "targetId": "ID",
+      "clear": "クリア"
+    },
+    "noMatch": "条件に一致するものはありません。",
+    "emptyAccount": "スタッフはまだこのアカウントに対して何もしていません。",
+    "emptyServer": "スタッフはまだこのサーバーに対して何もしていません。",
+    "accountLabel": "このアカウントのスタッフ監査ログ",
+    "pieces": {
+      "pronouns": "代名詞を削除",
+      "links": "プロフィールのリンクを削除"
+    },
+    "inServer": {
+      "avatar_remove": "{{server}}でアバターを削除",
+      "banner_remove": "{{server}}でバナーを削除",
+      "bio_remove": "{{server}}で自己紹介を削除"
+    }
+  },
+  "banners": {
+    "title": "全体バナー",
+    "description": "アプリ上部に全員向けに表示するお知らせです（メンテナンス、障害など）。一度に1件、最長14日。閉じた人には、そのブラウザでは再び表示されません。",
+    "new": "新しいバナー",
+    "oneAtATime": "公開中または予約済みのバナーがあります。別のバナーを公開するには、先にそれをキャンセルしてください。",
+    "empty": "まだバナーはありません。",
+    "status": {
+      "live": "公開中",
+      "scheduled": "予約済み",
+      "ended": "終了",
+      "cancelled": "キャンセル済み"
+    },
+    "languages_other": "{{count, number}}言語",
+    "window": "{{from}}～{{to}}",
+    "by": "作成者：{{name}}",
+    "takeDown": "取り下げる",
+    "cancel": "キャンセル",
+    "editor": {
+      "title": "新しいバナー",
+      "description": "公開後は編集できません。変更するには、キャンセルして新しく作成します。",
+      "text": "テキスト",
+      "textPlaceholder": "02:00～03:00（UTC）はメンテナンスのためKlangを利用できません。",
+      "englishRequired": "必須",
+      "addLanguage": "言語を追加",
+      "removeLanguage": "{{language}}を削除",
+      "fallback": "自分の言語のテキストがない人には英語が表示されます。各280文字まで、Markdownは使えません。",
+      "link": "リンク（任意）",
+      "linkHelp": "httpsのみ。アプリにはドメインが表示されます。",
+      "linkBad": "httpsのアドレスにしてください。",
+      "when": "日時",
+      "starts": "開始",
+      "now": "今すぐ",
+      "later": "あとで",
+      "ends": "終了",
+      "lasts_other": "{{count, number}}時間表示されます。",
+      "windowBad": "開始より後に終了し、期間は最長14日にしてください。",
+      "preview": "表示例",
+      "previewLanguage": "プレビューの言語",
+      "previewHelp": "Webとデスクトップで、アプリ上部のトップバーの下に表示されます。モバイルでは必要に応じて2行になります。",
+      "missing": {
+        "english": "英語のテキストを書いてください。",
+        "empty": "追加した言語にテキストがありません。",
+        "tooLong": "280文字を超えているテキストがあります。",
+        "link": "リンクを修正してください。",
+        "window": "開始と終了の日時を修正してください。"
+      },
+      "publish": "バナーを公開",
+      "schedule": "バナーを予約"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+-- Migración inicial vacía.
+--
+-- La Fase 0 no crea ninguna tabla: el esquema del dominio
+-- (docs/02-modelo-de-datos.md) entra fase a fase, empezando por `users` y las
+-- tablas de Better Auth en la Fase 1.
+--
+-- Existe para fijar el origen del historial de migraciones y para poder verificar
+-- de punta a punta que `pnpm db:migrate` funciona contra una base recién creada.
+-- El SELECT es un no-op deliberado: deja la migración con una sentencia real que
+-- ejecutar en lugar de un fichero solo con comentarios.
+SELECT 1;

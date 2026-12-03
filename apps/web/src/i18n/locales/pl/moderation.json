@@ -1,0 +1,67 @@
+{
+  "report": {
+    "title": {
+      "message": "Zgłoś wiadomość",
+      "user": "Zgłoś tę osobę",
+      "guild": "Zgłoś serwer",
+      "application": "Zgłoś tego bota"
+    },
+    "thanks": "Dziękujemy. Zespół to sprawdzi, a my damy ci znać o decyzji. Nikt inny nie wie o twoim zgłoszeniu.",
+    "youBlocked": "Zablokowano: <strong>{{name}}</strong>. Ta osoba nie może już do ciebie pisać.",
+    "done": "Gotowe",
+    "whatsGoingOn": "Co się dzieje?",
+    "anythingElse": "Coś jeszcze (opcjonalnie)",
+    "anythingElsePlaceholder": "Wszystko, co pomoże zespołowi zrozumieć sytuację.",
+    "alsoBlock": "Zablokuj też: <strong>{{name}}</strong>",
+    "blockExplanation": "Ta osoba nie będzie mogła do ciebie pisać ani wysyłać ci zaproszeń. Nie dostanie o tym powiadomienia.",
+    "failed": "Nie udało się wysłać zgłoszenia.",
+    "send": "Wyślij zgłoszenie"
+  },
+  "reasons": {
+    "child_safety": "Wykorzystywanie lub krzywdzenie dzieci",
+    "illegal": "Treści niezgodne z prawem",
+    "self_harm": "Samookaleczenia lub samobójstwo",
+    "harassment": "Nękanie lub groźby",
+    "spam": "Spam lub oszustwo",
+    "other": "Coś innego"
+  },
+  "sanctions": {
+    "warning": "Ostrzeżenie",
+    "suspension": "Tymczasowe zawieszenie",
+    "ban": "Wykluczenie z platformy",
+    "guild_suspension": "Zawieszenie serwera"
+  },
+  "sanction": {
+    "banned": "Twoje konto zostało wykluczone z platformy",
+    "suspended": "Twoje konto jest zawieszone",
+    "when": "{{type}} · {{from}}",
+    "whenAndUntil": "{{type}} · {{from}} · do {{until}}",
+    "reason": "Powód",
+    "canComeBack": "Możesz już wrócić",
+    "noLongerInEffect": "Sankcja na twoim koncie już nie obowiązuje.",
+    "connect": "Zaloguj się",
+    "logOut": "Wyloguj się"
+  },
+  "appeal": {
+    "appealed": "Twoje odwołanie od tej decyzji zostało złożone. Zespół je rozpatrzy, a odpowiedź pojawi się tutaj.",
+    "form": "Odwołaj się",
+    "question": "Uważasz, że to pomyłka? Możesz odwołać się jeden raz.",
+    "placeholder": "Napisz nam dlaczego.",
+    "failed": "Nie udało się wysłać.",
+    "send": "Wyślij odwołanie"
+  },
+  "notice": {
+    "official": "Oficjalne ostrzeżenie od zespołu",
+    "officialOneOf_one": "Oficjalne ostrzeżenie od zespołu · 1 z {{count}}",
+    "officialOneOf_few": "Oficjalne ostrzeżenie od zespołu · 1 z {{count}}",
+    "officialOneOf_many": "Oficjalne ostrzeżenie od zespołu · 1 z {{count}}",
+    "officialOneOf_other": "Oficjalne ostrzeżenie od zespołu · 1 z {{count}}",
+    "title": "Masz ostrzeżenie",
+    "reason": "Powód",
+    "onRecord": "Zostaje zapisane na twoim koncie.",
+    "ifItHappensAgain": "Jeśli to się powtórzy, twoje konto może zostać <strong>zawieszone lub wykluczone</strong> z platformy.",
+    "cannotAppeal": "Od ostrzeżeń nie można się odwołać.",
+    "read": "Rozumiem to ostrzeżenie i wiem, co się stanie, jeśli to się powtórzy.",
+    "failed": "Nie udało się potwierdzić. Spróbuj ponownie."
+  }
+}

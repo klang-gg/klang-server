@@ -1,0 +1,189 @@
+{
+  "appearance": {
+    "ours": {
+      "midnight": "Medianoche",
+      "oled": "Negro puro",
+      "sakura": "Sakura",
+      "forest": "Bosque",
+      "ember": "Brasa",
+      "high-contrast": "Alto contraste",
+      "sand": "Arena",
+      "mist": "Niebla",
+      "overture": "Overture",
+      "overture-dawn": "Overture · Alba",
+      "overture-velvet": "Overture · Terciopelo"
+    },
+    "yours": "Tus temas",
+    "browse": "Explorar temas",
+    "create": "Crear tema",
+    "withPlus": "Con Plus o Pro",
+    "published_zero": "Publicado",
+    "published_one": "Publicado, {{count}} instalación",
+    "published_many": "Publicado, {{count, number}} instalaciones",
+    "published_other": "Publicado, {{count, number}} instalaciones",
+    "private": "Solo tuyo",
+    "from": "De {{name}}",
+    "full_one": "Ya tienes {{count}} tema, el que deja tu plan. Borra uno para crear otro.",
+    "full_many": "Ya tienes {{count, number}} temas, los que deja tu plan. Borra alguno para crear otro.",
+    "full_other": "Ya tienes {{count, number}} temas, los que deja tu plan. Borra alguno para crear otro.",
+    "noPlan": "Tus temas siguen funcionando. Para editarlos o crear otros, vuelve a Plus o Pro.",
+    "whatIsPaid": "Crear temas con tus colores, un degradado o una imagen de fondo es de Plus y Pro. Instalar los que comparte la gente es gratis.",
+    "actions": {
+      "menu": "Opciones de {{name}}",
+      "edit": "Editar",
+      "duplicate": "Duplicar",
+      "publish": "Publicar",
+      "unpublish": "Dejar de publicar",
+      "copyLink": "Copiar el enlace",
+      "delete": "Borrar",
+      "remove": "Quitar de tus temas"
+    },
+    "accent": {
+      "title": "Color de acento",
+      "hint": "El de la acción principal, el foco y lo que te reclama. Va por encima de cualquier tema.",
+      "fromTheme": "El del tema",
+      "swatch": "Acento {{color}}",
+      "other": "Otro color"
+    },
+    "fontSize": {
+      "title": "Tamaño de la letra",
+      "small": "Más pequeña",
+      "tooBig": "Más grande",
+      "example": "Así se leen los mensajes con este tamaño."
+    },
+    "corners": {
+      "title": "Esquinas",
+      "square": "Rectas",
+      "round": "Redondas"
+    },
+    "reset": {
+      "button": "Volver a la apariencia de Klang",
+      "hint": "Quita el tema, tu acento, la letra y las esquinas. Si un tema deja la app ilegible, abre Klang con <code>?theme=default</code> al final de la dirección."
+    },
+    "delete": {
+      "title": "Borrar «{{name}}»",
+      "confirm": "Borrar el tema",
+      "text": "Se borra para siempre.",
+      "textPublished_one": "Se borra para siempre y para todos: la persona que lo tiene instalado vuelve al tema de Klang.",
+      "textPublished_many": "Se borra para siempre y para todos: las {{count, number}} personas que lo tienen instalado vuelven al tema de Klang.",
+      "textPublished_other": "Se borra para siempre y para todos: las {{count, number}} personas que lo tienen instalado vuelven al tema de Klang."
+    },
+    "overture": "Temas de Overture",
+    "overtureText": "Solo para quienes tienen el Overture Pass."
+  },
+  "editor": {
+    "defaultName": "Mi tema",
+    "copy": "{{name}} (copia)",
+    "back": "Volver a Apariencia",
+    "createTitle": "Crear tema",
+    "editTitle": "Editar «{{name}}»",
+    "name": "Nombre",
+    "from": "Empezar desde",
+    "groups": {
+      "backgrounds": "Fondos",
+      "text": "Texto",
+      "accent": "Acento",
+      "states": "Estados",
+      "borders": "Bordes"
+    },
+    "derive": "Ajustar el resto solo",
+    "colors": {
+      "surfaceGround": "Marco",
+      "surfaceBase": "Panel",
+      "surfaceRaised": "Tarjetas y compositor",
+      "surfaceOverlay": "Menús y diálogos",
+      "surfaceHover": "Bajo el puntero",
+      "surfaceSelected": "Seleccionado",
+      "textPrimary": "Texto principal",
+      "textSecondary": "Texto secundario",
+      "textMuted": "Texto apagado",
+      "accent": "Acento",
+      "accentHover": "Acento bajo el puntero",
+      "accentText": "Texto en color de acento",
+      "accentSoft": "Menciones",
+      "onAccent": "Texto sobre el acento",
+      "online": "En línea",
+      "idle": "Ausente",
+      "dnd": "No molestar",
+      "danger": "Peligro",
+      "dangerText": "Texto de error",
+      "success": "Hecho",
+      "warning": "Aviso",
+      "border": "Hilos",
+      "borderStrong": "Contorno de los campos"
+    },
+    "code": "Código de {{color}}",
+    "opacity": "Opacidad de los hilos",
+    "gradient": {
+      "title": "Degradado",
+      "hint": "En el marco, detrás del raíl y de la lista, en lugar del color liso.",
+      "angle": "Ángulo",
+      "color": "Color {{n}}",
+      "remove": "Quitar este color",
+      "add": "Añadir un color"
+    },
+    "background": {
+      "title": "Imagen de fondo",
+      "hint": "En el marco, bajo un velo de su color para que se sigan leyendo los textos. PNG, JPEG o WebP de hasta {{size}}.",
+      "upload": "Subir imagen",
+      "change": "Cambiar",
+      "uploading": "Subiendo…",
+      "remove": "Quitar",
+      "visibility": "Cuánto se ve",
+      "blur": "Desenfoque",
+      "tooMuch": "Con tanta imagen, los textos del marco pueden costar de leer.",
+      "invalid": "Usa una imagen PNG, JPEG o WebP.",
+      "tooBig": "La imagen pesa más de {{size}}.",
+      "uploadFailed": "No se ha podido subir la imagen. Inténtalo otra vez."
+    },
+    "preview": "Vista previa",
+    "previewHint": "La app entera lleva el tema mientras lo editas. Si sales sin guardar, vuelve el de antes.",
+    "contrast": {
+      "title": "Legibilidad",
+      "good": "Todo se lee bien.",
+      "unreadable": "El texto principal no se lee sobre el panel, el marco o el degradado. Súbele el contraste para poder guardarlo.",
+      "pair": "{{foreground}} sobre {{background}}: {{ratio}}:1, pide {{min}}:1",
+      "more_one": "Y {{count}} más.",
+      "more_many": "Y {{count, number}} más.",
+      "more_other": "Y {{count, number}} más."
+    },
+    "create": "Crear tema",
+    "save": "Guardar cambios"
+  },
+  "gallery": {
+    "title": "Explorar temas",
+    "description": "Los que publica la gente. Pruébalos antes de instalarlos.",
+    "empty": "Aún nadie ha publicado un tema. El primero puede ser el tuyo.",
+    "more": "Ver más",
+    "byAndCount_zero": "De {{name}}",
+    "byAndCount_one": "De {{name}}, {{count}} instalación",
+    "byAndCount_many": "De {{name}}, {{count, number}} instalaciones",
+    "byAndCount_other": "De {{name}}, {{count, number}} instalaciones"
+  },
+  "shared": {
+    "title": "Tema",
+    "notFound": "Este tema no existe o ya no se comparte.",
+    "from": "De {{name}}",
+    "trying": "Lo estás probando en toda la app. Al cerrar vuelve el tuyo.",
+    "installs_zero": "Aún no lo tiene instalado nadie.",
+    "installs_one": "Lo tiene instalado {{installs}} persona.",
+    "installs_many": "Lo tienen instalado {{installs}} personas.",
+    "installs_other": "Lo tienen instalado {{installs}} personas.",
+    "test": "Probar",
+    "stopTrying": "Dejar de probar",
+    "copy": "Copiar el enlace",
+    "copied": "Enlace copiado",
+    "remove": "Quitar",
+    "inUse": "En uso",
+    "use": "Usar",
+    "installAndUse": "Instalar y usar"
+  },
+  "card": {
+    "sharedWithYou": "Te han compartido un tema",
+    "youShared": "Has compartido un tema",
+    "view": "Ver tema",
+    "label": "Tema {{name}}",
+    "loading": "Cargando el tema",
+    "unavailable": "Tema no disponible"
+  }
+}

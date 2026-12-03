@@ -1,0 +1,66 @@
+{
+  "elapsed": {
+    "justNow": "Od kilku sekund",
+    "minutes_one": "Od {{count}} min",
+    "minutes_few": "Od {{count, number}} min",
+    "minutes_many": "Od {{count, number}} min",
+    "minutes_other": "Od {{count, number}} min",
+    "hours_one": "Od {{count}} godz.",
+    "hours_few": "Od {{count, number}} godz.",
+    "hours_many": "Od {{count, number}} godz.",
+    "hours_other": "Od {{count, number}} godz.",
+    "hoursAndMinutes": "Od {{hours, number}} godz. {{minutes}} min"
+  },
+  "activity": {
+    "playingGame": "<hidden>Gra w: </hidden>{{name}}",
+    "playing": "Gra",
+    "playingNow": "Teraz w grze",
+    "shareInCall": "Udostępnij {{name}} w rozmowie"
+  },
+  "settings": {
+    "saving": "Zapisywanie",
+    "name": {
+      "nameLabel": "Nazwa",
+      "hint": "Inni widzą ją, gdy grasz. Gra jest rozpoznawana po pliku {{executable}}."
+    },
+    "add": {
+      "title": "Dodaj grę",
+      "description": "Wybierz grę spośród otwartych programów. Jeśli jej nie ma, otwórz ją i sprawdź ponownie.",
+      "checkAgain": "Sprawdź ponownie",
+      "searchLabel": "Szukaj wśród otwartych programów",
+      "searchPlaceholder": "Szukaj",
+      "nothingOpen": "Nie ma otwartych programów z oknem. Otwórz grę i sprawdź ponownie.",
+      "nothingMatches": "Nic nie pasuje do „{{query}}”.",
+      "openPrograms": "Otwarte programy",
+      "alreadyAdded": "Jest już w twoich grach",
+      "error": "Nie udało się dodać."
+    },
+    "now": {
+      "title": "Teraz",
+      "download": "Pobierz aplikację",
+      "browser": "W przeglądarce nie da się sprawdzić, w co grasz. Aplikacja na komputer wykrywa to sama i pokazuje innym.",
+      "goToPrivacy": "Przejdź do prywatności",
+      "off": "Gry nie są wykrywane: opcja „Pokazuj, w co grasz” jest wyłączona w ustawieniach prywatności.",
+      "nothing": "Nic nie jest otwarte. Otwórz grę, a pojawi się tutaj; jeśli nie zostanie rozpoznana, dodaj ją do swoich gier."
+    },
+    "rename": "Zmień nazwę",
+    "renameGame": "Zmień nazwę: {{name}}",
+    "couldNotSave": "Nie udało się zapisać.",
+    "remove": {
+      "label": "Usuń: {{name}}",
+      "error": "Nie udało się usunąć. Spróbuj ponownie.",
+      "own": "Gra przestanie być rozpoznawana po otwarciu. Możesz ją dodać ponownie w każdej chwili.",
+      "fromCatalog": "Wróci do nazwy z katalogu."
+    },
+    "yourGames": {
+      "title": "Twoje gry",
+      "description": "Gry dodane przez ciebie i te ze zmienioną nazwą. Zapisują się na twoim koncie.",
+      "emptyDesktop": "Jeśli gra nie zostanie wykryta sama, otwórz ją i dodaj tutaj.",
+      "emptyBrowser": "Nie masz jeszcze żadnych dodanych gier. Dodaje się je w aplikacji na komputer."
+    },
+    "attribution": "Dane o grach: <anchor>IGDB.com</anchor>"
+  },
+  "recent": {
+    "title": "Ostatnio grane"
+  }
+}

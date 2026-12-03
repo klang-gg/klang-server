@@ -1,0 +1,67 @@
+{
+  "inbox": {
+    "title": "Bandeja de entrada",
+    "open": "Bandeja de entrada ({{shortcut}})",
+    "new_one": "{{count}} notificación nueva",
+    "new_many": "{{count, number}} de notificaciones nuevas",
+    "new_other": "{{count, number}} notificaciones nuevas",
+    "tabs": {
+      "notifications": "Avisos",
+      "saved": "Guardados"
+    }
+  },
+  "panel": {
+    "markAllRead": "Marcar todo como leído",
+    "settings": "Ajustes de notificaciones",
+    "emptyTitle": "Nada por aquí",
+    "emptyText": "Cuando te mencionen, te respondan o te añadan, lo verás aquí.",
+    "showMore": "Ver más"
+  },
+  "row": {
+    "someone": "Alguien",
+    "now": "ahora",
+    "new": "Nueva",
+    "mentionInServer": "<strong>{{name}}</strong> te ha mencionado <place>en {{channel}} · {{server}}</place>",
+    "mentionInDm": "<strong>{{name}}</strong> te ha mencionado <place>en un mensaje directo</place>",
+    "replyInServer": "<strong>{{name}}</strong> ha respondido a tu mensaje <place>en {{channel}} · {{server}}</place>",
+    "replyInDm": "<strong>{{name}}</strong> ha respondido a tu mensaje <place>en un mensaje directo</place>",
+    "request": "<strong>{{name}}</strong> quiere ser tu amigo",
+    "requestAccepted": "<strong>{{name}}</strong> ha aceptado tu solicitud de amistad",
+    "decline": "Rechazar",
+    "staffNotice": "Aviso del equipo",
+    "appealAccepted": "Hemos revisado tu recurso y lo hemos aceptado.",
+    "appealUpheld": "Hemos revisado tu recurso y la decisión se mantiene.",
+    "reportActioned": "Hemos revisado tu reporte y hemos tomado medidas. Gracias por avisar.",
+    "reportNoViolation": "Hemos revisado tu reporte y no infringe las normas. Gracias por avisar igualmente.",
+    "betaApproved": "Ya estás en la beta de bots",
+    "betaApprovedText": "Ya puedes crear tu primera aplicación.",
+    "betaRejected": "Tu solicitud para la beta de bots no ha salido adelante",
+    "tokenLeaked": "El token de «{{application}}» apareció en público",
+    "tokenLeakedText": "Lo hemos revocado y tu bot se ha desconectado. Restablécelo para tener uno nuevo.",
+    "verificationApproved": "{{name}} está verificado",
+    "verificationApprovedText": "Ya puede entrar en más servidores, y lleva una marca junto a su etiqueta Bot.",
+    "verificationRejected": "No hemos podido verificar {{name}}",
+    "intentsOff": "{{name}} está en más de 100 servidores",
+    "intentsOffText_one": "{{intents}} queda apagado hasta que lo revise el equipo de Klang. Pide la revisión en Verificación.",
+    "intentsOffText_many": "{{intents}} quedan apagados hasta que los revise el equipo de Klang. Pide la revisión en Verificación.",
+    "intentsOffText_other": "{{intents}} quedan apagados hasta que los revise el equipo de Klang. Pide la revisión en Verificación.",
+    "intentsReviewApproved": "Los intents de {{name}} están revisados",
+    "intentsReviewApprovedText": "Funcionan en todos sus servidores.",
+    "intentsReviewRejected": "No hemos podido aprobar los intents de {{name}}"
+  },
+  "system": {
+    "titleInServer": "{{author}} en {{channel}} · {{server}}",
+    "someone": "Alguien",
+    "request": "Quiere ser tu amigo.",
+    "file": "Ha enviado un archivo.",
+    "someoneMention": "@alguien",
+    "roleMention": "@rol",
+    "channel": "#canal",
+    "hiddenMessage": "Mensaje nuevo"
+  },
+  "invite": {
+    "text": "Te han escrito con Klang en segundo plano. Activa los avisos del navegador para enterarte.",
+    "enable": "Activar avisos",
+    "notNow": "Ahora no"
+  }
+}

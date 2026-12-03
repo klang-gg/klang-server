@@ -1,0 +1,48 @@
+node_modules/
+dist/
+out/
+build/
+# Except electron-builder's resources (macOS entitlements), which do go in the repo.
+!apps/desktop/build/
+# The installers electron-builder outputs.
+release/
+.turbo/
+# The types Astro generates in the landing and the docs (apps/landing, apps/docs) on build or with `astro sync`.
+.astro/
+coverage/
+*.tsbuildinfo
+
+# Every .env, also the production ones kept by hand next to the repo (.env.production),
+# except the examples. The same as .dockerignore.
+.env
+.env.*
+!.env.example
+
+.DS_Store
+Thumbs.db
+
+# Docker compose volumes and local data
+infra/.data/
+# Downloaded binaries (native dev LiveKit and k6, see scripts/livekit.mjs and scripts/k6.mjs)
+infra/.bin/
+# Postgres backups made locally (pnpm db:backup): they hold data, never in the repo
+infra/.backups/
+# Load test: ids and sessions of the accounts created, and the results of each run
+infra/load/.state.json
+infra/load/results/
+
+# Playwright artifacts
+playwright-report/
+test-results/
+
+# wrangler dev local state (the landing, web, admin panel and docs Workers)
+.wrangler/
+
+# Production LiveKit (docs/10, step 6): the deploy key and the generated cloud-init,
+# in case they're created in the repository folder. The private key NEVER goes to git.
+klang-despliegue
+klang-despliegue.pub
+klang-deploy
+klang-deploy.pub
+cloud-init.generado.yaml
+cloud-init.generated.yaml

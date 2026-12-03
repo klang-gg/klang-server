@@ -1,0 +1,299 @@
+{
+  "title": "Developers",
+  "failed": "Something didn’t go through. Check your connection and try again.",
+  "unsaved": "You have unsaved changes.",
+  "unavailable": "Bots aren’t available on this site.",
+  "beta": {
+    "closedTitle": "Bots are in a closed beta",
+    "closedText": "Only the accounts on the beta list can create apps and add bots for now. The docs are open to everyone.",
+    "readDocs": "Read the bot docs",
+    "off": "Bots are switched off on Klang right now. Your apps are kept, but they don’t connect until they’re back on."
+  },
+  "request": {
+    "action": "Request access",
+    "title": "Request access to the beta",
+    "intro": "Tell us what you’d like to do with bots. The Klang team reads every request and answers in your inbox.",
+    "what": "What you want to build",
+    "whatPlaceholder": "A bot that posts in my server when a new game patch is out…",
+    "whatHint": "At least 20 characters.",
+    "tooShort": "Tell us a bit more: at least 20 characters.",
+    "link": "Link (optional)",
+    "linkHint": "A website, a repository or a server.",
+    "linkInvalid": "It has to be a link starting with http:// or https://.",
+    "consent": "I agree that the Klang team can write to me at <email>{{email}}</email> about this request.",
+    "send": "Send request",
+    "sending": "Sending…",
+    "pending": "Request sent on {{date}} · pending",
+    "pendingText": "We’ll let you know in your inbox as soon as the team looks at it.",
+    "rejected": "We couldn’t give you access this time",
+    "retry": "You can ask again from {{date}}.",
+    "guest": "To request access, you need a registered account with a confirmed email.",
+    "unverified": "To request access, confirm your email first.",
+    "openAccount": "Go to Settings › Account"
+  },
+  "name": {
+    "label": "Name",
+    "hint": "It’s also your bot’s name. You can change it later.",
+    "errors": {
+      "empty": "Give it a name.",
+      "too_short": "The name needs at least 2 characters.",
+      "too_long": "The name can have 32 characters at most.",
+      "reserved": "That name can’t be used.",
+      "impersonation": "An app’s name can’t contain “Klang”."
+    }
+  },
+  "create": {
+    "title": "New app",
+    "text": "An app comes with its bot. Name it, and you’ll get its token right after.",
+    "action": "Create app",
+    "creating": "Creating…",
+    "terms": "I’ve read and accept the <terms>developer terms</terms>."
+  },
+  "list": {
+    "new": "New app",
+    "intro": "An app gives you a bot to add to your servers. It works with bot libraries you already know: in most cases, changing the base URL and the token is enough.",
+    "docs": "How it works",
+    "title": "Your apps",
+    "counter": "{{used}} / {{max}}",
+    "suspended": "Suspended",
+    "noServers": "Not in any server yet",
+    "servers_one": "In {{count}} server",
+    "servers_other": "In {{count, number}} servers",
+    "emptyTitle": "Create your first app",
+    "emptyText": "Its bot can answer in your servers, post messages and react, with the permissions you give it.",
+    "full": "You’ve reached the beta’s 10 apps. Delete one to create another."
+  },
+  "page": {
+    "back": "Back to your apps",
+    "sections": "App sections",
+    "general": "General",
+    "bot": "Bot",
+    "install": "Install",
+    "notFound": "This app doesn’t exist, or it isn’t yours",
+    "backToList": "Go to your apps",
+    "suspended": "The Klang team has suspended this app. Its token doesn’t work and its bot stays in its servers without doing anything. We’ve sent you the reason in your inbox.",
+    "verification": "Verification"
+  },
+  "general": {
+    "icon": {
+      "change": "Change icon",
+      "uploading": "Uploading…",
+      "remove": "Remove",
+      "hint": "PNG, JPG or WebP. It’s also your bot’s picture.",
+      "failed": "Couldn’t upload the icon. Try with another image."
+    },
+    "description": {
+      "label": "Description",
+      "hint": "It shows on your bot’s profile and when someone adds it."
+    },
+    "id": {
+      "label": "App ID",
+      "hint": "Your bot’s user ID too. It’s the one bot libraries and install links use."
+    },
+    "publicKey": {
+      "label": "Public key",
+      "hint": "If your bot uses an interactions endpoint URL, it checks with this key that each request comes from Klang."
+    },
+    "endpoint": {
+      "label": "Interactions endpoint URL",
+      "hint": "Optional. Klang sends your commands to this URL instead of your bot’s gateway connection: for bots on Cloudflare Workers or AWS Lambda. Before saving it, Klang checks that it answers.",
+      "save": "Save URL",
+      "checking": "Checking…",
+      "remove": "Stop using it",
+      "saved": "Saved. Interactions now go to this URL.",
+      "removed": "Removed. Interactions go through the gateway again.",
+      "errors": {
+        "invalid_url": "Use an https address, without a username or password, on the usual port.",
+        "closed_address": "That address is on a private network. Use one that can be reached from the internet.",
+        "unreachable": "Klang couldn’t reach that address. Check that it’s right and that your bot is running.",
+        "timeout": "Your bot took more than 5 seconds to answer.",
+        "ping": "Your bot has to answer a signed PING with 200 and a PONG (type 1). It answered {{status}}.",
+        "bad_signature": "Your bot accepted a request with a bad signature (it answered {{status}}). It has to check every request with the public key and answer 401 when it doesn’t match."
+      }
+    },
+    "delete": {
+      "title": "Delete the app",
+      "text": "Its bot leaves every server it’s in, with its role, and its token stops working. It can’t be undone.",
+      "action": "Delete app",
+      "confirmTitle": "Delete {{name}}",
+      "confirmText": "Its bot will leave every server and its token will stop working at once. It can’t be undone."
+    }
+  },
+  "bot": {
+    "profile": {
+      "title": "Your bot",
+      "text": "This is how people see it: the app’s name and icon, with the bot tag always next to it."
+    },
+    "username": {
+      "label": "Username",
+      "hint": "The same rules as anyone’s: letters, numbers, dots and underscores.",
+      "save": "Save username"
+    },
+    "token": {
+      "title": "Token",
+      "text": "It’s your bot’s password: whoever has it can speak in its name. Don’t share it or put it in a repository.",
+      "createdOn": "Created on {{date}}",
+      "neverUsed": "Not used yet.",
+      "lastUsed": "Last used {{when}}.",
+      "none": "This bot has no token. Reset it to get one.",
+      "reset": "Reset token",
+      "onceWarning": "Copy it now and keep it somewhere safe. It won’t be shown again: if you lose it, reset it.",
+      "copy": "Copy token",
+      "saved": "I’ve saved it",
+      "resetTitle": "Reset the token",
+      "resetText": "The current token will stop working right away and your bot will disconnect. You’ll see the new one only once."
+    },
+    "intents": {
+      "title": "Privileged intents",
+      "text": "What your bot receives beyond the basics. They’re free while it’s in {{servers}} servers or fewer.",
+      "later": "Later",
+      "reviewed": "Reviewed",
+      "reviewNeeded": "Needs review",
+      "reviewNeededText": "Your bot is in more than {{servers}} servers, so the Klang team has to review this intent before it can be turned on.",
+      "askReview": "Ask for review",
+      "members": {
+        "title": "Server members",
+        "text": "Who joins, leaves or changes, and the full member list."
+      },
+      "content": {
+        "title": "Message content",
+        "text": "The text of messages. Without it they arrive empty, except the ones that mention your bot and its direct messages."
+      },
+      "presences": {
+        "title": "Presences",
+        "text": "Who’s online. It’ll come in a later version."
+      }
+    }
+  },
+  "verification": {
+    "title": "Verification",
+    "text": "Unverified, your bot can be in up to {{servers}} servers. Once the Klang team verifies it, it can join up to {{verified}} and shows a check next to its Bot tag.",
+    "servers_one": "In {{used}} of {{max}} servers",
+    "servers_other": "In {{used}} of {{max}} servers",
+    "verified": "Verified on {{date}}",
+    "verifiedText": "Your bot can be in up to {{servers}} servers, and the privileged intents you explained keep working above 100.",
+    "markLooks": "This is how it shows:",
+    "pending": "Sent on {{date}} · waiting for review",
+    "pendingText": "The Klang team reviews it by hand. You’ll get the answer in your inbox.",
+    "rejected": "We couldn’t verify it this time",
+    "rejectedAgain": "Fix what we pointed out and send it again.",
+    "review": {
+      "title": "Privileged intents review",
+      "text": "Past {{servers}} servers, only the privileged intents the Klang team has reviewed keep working. Tell us what your bot uses the others for.",
+      "allReviewed": "The Klang team has reviewed all your bot’s privileged intents.",
+      "hint": "Turn on the ones your bot needs and tell us what it uses them for.",
+      "pending": "Intents review sent on {{date}} · waiting for review",
+      "rejected": "We couldn’t approve these intents this time"
+    },
+    "askTitle": "Ask for verification",
+    "askText": "We ask for a few things so people know who’s behind the bot and what it does with their data. No identity documents.",
+    "requirements": {
+      "email_verified": "Your account’s email is confirmed",
+      "two_factor": "Your account has two-step verification on",
+      "description": "The app has a description",
+      "done": "done",
+      "missing": "missing",
+      "fix": {
+        "email_verified": "Confirm email",
+        "two_factor": "Turn it on",
+        "description": "Write it"
+      }
+    },
+    "form": {
+      "privacy": "Privacy policy URL",
+      "terms": "Terms of service URL",
+      "urlInvalid": "Use a full https address, like https://example.com/privacy.",
+      "intents": "Privileged intents",
+      "intentsHint": "Turn on the ones your bot needs above {{servers}} servers, and tell us what it uses them for.",
+      "why": {
+        "guildMembers": "What does your bot use the member list for?",
+        "messageContent": "What does your bot read messages for?"
+      },
+      "whyPlaceholder": {
+        "guildMembers": "It greets each newcomer and gives them a role…",
+        "messageContent": "It answers commands written with a prefix, like !roll…"
+      },
+      "reasonShort": "Tell us a bit more: at least {{min}} characters.",
+      "send": "Send for review",
+      "sending": "Sending…",
+      "notReady": "Complete the list above first."
+    },
+    "reasons": {
+      "privacy_policy": "The privacy policy is missing, doesn’t open or doesn’t cover your bot.",
+      "terms_of_service": "The terms of service are missing, don’t open or don’t cover your bot.",
+      "intents_not_justified": "What you wrote doesn’t explain why your bot needs its privileged intents.",
+      "unclear_purpose": "We couldn’t tell what your bot does from its description and the request.",
+      "rules": "Your bot, or the way it’s used, goes against Klang’s rules."
+    }
+  },
+  "install": {
+    "link": {
+      "title": "Install link",
+      "text": "Share it to add your bot. Whoever opens it picks one of their servers and sees these permissions before adding it.",
+      "copy": "Copy link",
+      "where_one": "In {{used}} of {{max}} servers",
+      "where_other": "In {{used}} of {{max}} servers"
+    },
+    "permissions": {
+      "title": "Permissions it asks for",
+      "text": "They go in the link. Whoever adds the bot can untick any, and can never give one they don’t have."
+    }
+  },
+  "permissions": {
+    "stream": {
+      "name": "Camera and screen",
+      "explanation": "Turn on the camera and share the screen in voice channels."
+    }
+  },
+  "authorize": {
+    "label": "Add a bot",
+    "wantsToJoin": "Add to a server",
+    "madeBy": "Made by {{name}}",
+    "server": "Server",
+    "noServers": "You don’t manage any server where you could add it. You need the “Manage server” permission.",
+    "serverFullOption": "{{name}} (full of bots)",
+    "alreadyThereOption": "{{name}} (already there)",
+    "alreadyThere": "It’s already in this server: authorizing again only updates its permissions.",
+    "permissions": "What it’ll be able to do in {{server}}",
+    "noPermissions": "It doesn’t ask for any permission: it’ll only see what everyone sees.",
+    "notYours": "You don’t have it in this server, so you can’t give it.",
+    "withoutEquivalent_one": "It also asks for {{number}} permission Klang doesn’t have. It doesn’t give it anything.",
+    "withoutEquivalent_other": "It also asks for {{number}} permissions Klang doesn’t have. They don’t give it anything.",
+    "removeAnytime": "You can remove it whenever you want in Server settings › Integrations.",
+    "action": "Authorize",
+    "authorizing": "Authorizing…",
+    "errors": {
+      "botFull": "This bot is already in as many servers as it can be in.",
+      "serverFull": "This server already has {{max}} bots. Remove one to add another.",
+      "needsVerification": "This bot is already in {{max}} servers, as many as it can be in until the Klang team verifies it."
+    },
+    "beta": {
+      "title": "Adding bots is in a closed beta",
+      "text": "Only the accounts on the beta list can add bots for now. When it opens, this link will work for you as it is."
+    },
+    "suspended": {
+      "title": "This bot can’t be added",
+      "text": "The Klang team has suspended its app."
+    },
+    "invalid": {
+      "title": "This link doesn’t lead to any bot",
+      "text": "It may be incomplete or the app may have been deleted. Ask whoever shared it for the link again."
+    },
+    "failed": {
+      "title": "Couldn’t open this bot"
+    },
+    "done": {
+      "title": "{{name}} is in {{server}}",
+      "text": "Its role is at the bottom of the list: move it up if it needs to manage other roles.",
+      "go": "Go to the server"
+    }
+  },
+  "settings": {
+    "text": "Create apps with their bot, see their token and get the link to add them to a server.",
+    "about": "Bots are automated accounts run by an app: they welcome people, moderate, bring in updates from elsewhere or answer commands in your server. Each app is created in the developer portal, with its bot, its token and the link to add it to a server.",
+    "count": "{{used}} of {{max}} apps",
+    "open": "Open the portal",
+    "beta": "You’re in the bots’ closed beta.",
+    "terms": "Developer terms"
+  }
+}

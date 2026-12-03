@@ -1,0 +1,102 @@
+{
+  "title": "Descubrir",
+  "rail": "Descubrir servidores",
+  "landing": {
+    "title": "Encuentra tu comunidad",
+    "text": "Servidores abiertos a los que puedes unirte sin invitación."
+  },
+  "search": {
+    "label": "Buscar servidores",
+    "placeholder": "Busca por nombre o etiqueta",
+    "clear": "Borrar la búsqueda"
+  },
+  "categories": {
+    "title": "Categorías",
+    "all": "Todas",
+    "gaming": "Juegos",
+    "music": "Música",
+    "entertainment": "Entretenimiento",
+    "tech": "Tecnología",
+    "study": "Estudio",
+    "anime": "Anime y manga",
+    "art": "Arte",
+    "community": "Comunidad"
+  },
+  "sort": {
+    "label": "Ordenar",
+    "members": "Más miembros",
+    "activity": "Más activos"
+  },
+  "sections": {
+    "featured": "Destacados",
+    "everyone": "Todos los servidores",
+    "results": "Resultados para «{{search}}»"
+  },
+  "card": {
+    "featured": "Destacado",
+    "online_one": "{{count}} en línea",
+    "online_many": "{{count, number}} en línea",
+    "online_other": "{{count, number}} en línea",
+    "members_one": "{{count}} miembro",
+    "members_many": "{{count, number}} de miembros",
+    "members_other": "{{count, number}} miembros",
+    "tags": "Etiquetas",
+    "join": "Unirse",
+    "joinServer": "Unirse a {{name}}",
+    "joining": "Uniéndote…",
+    "joined": "Unido",
+    "goTo": "Ir a {{name}}",
+    "report": "Reportar {{name}}"
+  },
+  "loadMore": "Cargar más",
+  "loading": "Cargando servidores…",
+  "empty": {
+    "title": "Nada por aquí con eso",
+    "text": "Prueba con otra palabra o mira en todas las categorías.",
+    "seeAll": "Ver todos los servidores",
+    "noneTitle": "Aún no hay servidores en Descubrir",
+    "noneText": "Si tienes uno con 10 personas o más, apúntalo desde sus ajustes."
+  },
+  "error": {
+    "title": "No se ha podido cargar Descubrir",
+    "text": "Comprueba tu conexión e inténtalo otra vez.",
+    "retry": "Reintentar"
+  },
+  "signedOut": {
+    "connect": "Entrar",
+    "signUp": "Crear cuenta"
+  },
+  "joiningServer": "Uniéndote al servidor…",
+  "errors": {
+    "noLongerListed": "Este servidor ya no está en Descubrir.",
+    "banned": "Te han baneado de este servidor.",
+    "tooManyServers": "Ya estás en {{max}} servidores, que es el máximo. Sal de alguno para unirte a otro.",
+    "tooManyAttempts": "Has intentado unirte a muchos servidores seguidos. Espera unos minutos.",
+    "other": "No se ha podido unirte. Inténtalo otra vez."
+  },
+  "settings": {
+    "section": "Descubrir",
+    "explanation": "Cualquiera podrá encontrar el servidor en Descubrir y unirse sin invitación, aunque no tenga cuenta de Klang.",
+    "toggle": "Aparecer en Descubrir",
+    "description": "Descripción",
+    "descriptionHint": "Qué se hace aquí, en una o dos frases. Entre 10 y {{max}} caracteres.",
+    "category": "Categoría",
+    "chooseOne": "Elige una",
+    "tags": "Etiquetas",
+    "tagsHint": "Hasta {{max}}, separadas por comas. Ayudan a encontrarlo.",
+    "preview": "Así se verá",
+    "requirements": "Para aparecer hacen falta una descripción y una categoría.",
+    "saved": "Guardado",
+    "error": "No se ha podido guardar. Revisa la descripción y las etiquetas.",
+    "status": {
+      "visible": "Sale en Descubrir.",
+      "off": "No sale en Descubrir.",
+      "tooFewMembers_one": "Saldrá cuando tenga {{min}} miembros con cuenta (los invitados no cuentan): ahora tiene {{count}}.",
+      "tooFewMembers_many": "Saldrá cuando tenga {{min}} miembros con cuenta (los invitados no cuentan): ahora tiene {{count, number}}.",
+      "tooFewMembers_other": "Saldrá cuando tenga {{min}} miembros con cuenta (los invitados no cuentan): ahora tiene {{count, number}}.",
+      "hiddenByStaff": "El equipo de Klang lo ha retirado de Descubrir. Lo que pongas aquí se guarda, pero no saldrá.",
+      "nsfw": "No sale porque tiene canales para adultos.",
+      "suspended": "No sale: el servidor está suspendido."
+    }
+  }
+}

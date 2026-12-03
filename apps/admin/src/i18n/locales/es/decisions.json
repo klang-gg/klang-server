@@ -1,0 +1,630 @@
+{
+  "reasons": {
+    "child_sexual_content": {
+      "name": "Contenido sexual con menores"
+    },
+    "child_sexualization": {
+      "name": "Sexualizar a menores o acercarse a ellos"
+    },
+    "terrorist_content": {
+      "name": "Contenido terrorista"
+    },
+    "illegal_goods": {
+      "name": "Vender o conseguir productos ilegales"
+    },
+    "illegal_other": {
+      "name": "Otro contenido o actividad ilegal"
+    },
+    "harassment": {
+      "name": "Acoso"
+    },
+    "threats": {
+      "name": "Amenazas"
+    },
+    "coordinated_harassment": {
+      "name": "Acoso en grupo o raids"
+    },
+    "hate_speech": {
+      "name": "Incitar al odio"
+    },
+    "violence_incitement": {
+      "name": "Incitar a la violencia"
+    },
+    "doxxing": {
+      "name": "Publicar datos personales de otra persona"
+    },
+    "intimate_imagery": {
+      "name": "Imágenes íntimas sin consentimiento"
+    },
+    "self_harm_promotion": {
+      "name": "Promover las autolesiones o el suicidio"
+    },
+    "spam": {
+      "name": "Spam"
+    },
+    "scam": {
+      "name": "Estafas o phishing"
+    },
+    "impersonation": {
+      "name": "Suplantación"
+    },
+    "malware": {
+      "name": "Enlaces a programas maliciosos"
+    },
+    "payment_abuse": {
+      "name": "Abuso en los pagos"
+    },
+    "covert_recording": {
+      "name": "Grabar a otros sin que lo sepan"
+    },
+    "intellectual_property": {
+      "name": "Derechos de autor o marcas"
+    },
+    "service_attack": {
+      "name": "Atacar el servicio"
+    },
+    "limit_circumvention": {
+      "name": "Saltarse los límites del servicio"
+    },
+    "automation": {
+      "name": "Automatizar cuentas o extraer datos"
+    },
+    "offensive_name": {
+      "name": "Un nombre que ofende o suplanta"
+    },
+    "underage": {
+      "name": "Por debajo de la edad mínima"
+    },
+    "report_abuse": {
+      "name": "Abusar de los reportes"
+    },
+    "sanction_evasion": {
+      "name": "Saltarse una decisión del equipo"
+    },
+    "sexual_content_public": {
+      "name": "Contenido sexual explícito a la vista de todos"
+    },
+    "graphic_violence": {
+      "name": "Violencia explícita"
+    }
+  },
+  "rules": {
+    "rules-child-safety": "Protección de menores",
+    "rules-illegal": "Contenido o actividad ilegal",
+    "rules-harassment": "Acoso, amenazas, odio o violencia",
+    "rules-privacy": "Datos personales o imágenes íntimas de otra persona",
+    "rules-self-harm": "Promover las autolesiones o el suicidio",
+    "rules-spam": "Spam, estafas, suplantaciones y programas maliciosos",
+    "rules-recording": "Grabar a otras personas sin que lo sepan",
+    "rules-ip": "Derechos de autor, marcas y otros derechos",
+    "rules-platform": "Atacar el servicio o saltarse sus límites",
+    "account-names": "Nombres que suplantan u ofenden",
+    "edad": "Edad mínima",
+    "rules-report-abuse": "Abusar de los reportes",
+    "rules-sanction-evasion": "Saltarse una decisión del equipo",
+    "rules-sexual-content": "Contenido sexual explícito a la vista de todos",
+    "rules-graphic-violence": "Violencia explícita"
+  },
+  "treatments": {
+    "standard": "Estándar",
+    "protected": "Protegido",
+    "restricted": "Restringido"
+  },
+  "treatmentHelp": {
+    "standard": "El aviso dice dónde y cuándo pasó.",
+    "protected": "Protegido: el aviso no dice el canal ni el día, para no señalar a nadie. No nombres a nadie en tu nota.",
+    "restricted": "Restringido: la persona recibe un aviso neutro, sin hechos ni nota. Antes de decidir, confirma la prueba y el aviso a la autoridad."
+  },
+  "types": {
+    "warning": "Aviso",
+    "content_removal": "Quitar contenido",
+    "feature_limit": "Limitar funciones",
+    "suspension": "Suspender",
+    "ban": "Expulsar",
+    "guild_suspension": "Suspender el servidor",
+    "application_suspension": "Suspender la aplicación"
+  },
+  "limits": {
+    "direct_messages": {
+      "name": "Mensajes directos",
+      "effect": "No puede abrir MD ni escribir o llamar en MD y grupos."
+    },
+    "friend_requests": {
+      "name": "Solicitudes de amistad",
+      "effect": "No puede mandarlas. Aceptar las que le lleguen, sí."
+    },
+    "reports": {
+      "name": "Reportar",
+      "effect": "No puede reportar. Recurrir esta decisión, sí."
+    },
+    "purchases": {
+      "name": "Compras",
+      "effect": "No puede comprar planes, tiers ni el Overture Pass. Lo que tiene, sigue."
+    }
+  },
+  "durations": {
+    "h1": "1 hora",
+    "h12": "12 horas",
+    "d1": "1 día",
+    "d3": "3 días",
+    "w1": "1 semana",
+    "d30": "30 días",
+    "d90": "90 días",
+    "d365": "1 año"
+  },
+  "outcomes": {
+    "content_removed": "Actuado: contenido quitado",
+    "warning": "Actuado: aviso",
+    "restriction": "Actuado: restricción",
+    "other_action": "Actuado: otra medida",
+    "no_violation": "Sin infracción",
+    "duplicate": "Duplicado",
+    "decision_upheld": "Recurso: se mantiene",
+    "decision_reversed": "Recurso: se revoca"
+  },
+  "notice": {
+    "statement": "Nota del equipo"
+  },
+  "dialog": {
+    "title": "Decidir sobre {{name}}",
+    "removeTitle_one": "Quitar el mensaje de {{name}}",
+    "removeTitle_many": "Quitar mensajes de {{name}}",
+    "removeTitle_other": "Quitar mensajes de {{name}}",
+    "fromReport": "Desde el reporte {{id}}",
+    "staffReview": "Revisión propia: sin reporte",
+    "serverReview": "Sobre el servidor entero. El aviso le llega a su dueño.",
+    "applicationReview": "Sobre la aplicación de un bot. Su dueño recibe el aviso.",
+    "reason": "Motivo",
+    "searchReasons": "Busca entre los motivos",
+    "searchKeys": "↑ ↓ Intro",
+    "noReasons": "Ningún motivo encaja con «{{q}}». Si un caso no cabe en ninguno, se añade un código: no hay «otro».",
+    "suggested": "{{rule}}. Lo sugiere el reporte: compruébalo.",
+    "change": "Cambiar",
+    "what": "Qué",
+    "notAllowed": "Este motivo no lo permite",
+    "signupBlockBan": "Durante 30 días no se podrán crear cuentas desde sus dispositivos, y las nuevas desde sus IP quedarán marcadas para revisar.",
+    "signupBlockSuspension": "Mientras dure, no se podrán crear cuentas desde sus dispositivos, y las nuevas desde sus IP quedarán marcadas para revisar.",
+    "howLong": "Cuánto tiempo",
+    "until": "Hasta el {{date}}",
+    "whichLimits": "Qué no podrá hacer",
+    "basedOn": "En qué se basa",
+    "toRemove": "Mensajes que se quitan",
+    "pickedOf": "{{picked}} de {{total}}",
+    "reported": "Reportado",
+    "basedOnHelp": "El aviso dice dónde y cuándo, nunca lo que escribió.",
+    "restrictedNoFacts": "Un aviso restringido no cuenta los hechos. Los mensajes siguen en la copia del reporte.",
+    "automated": "Lo detectó primero algo automático",
+    "automatedHelp": "El AutoMod, la alerta de raid o las señales de cliente modificado. La decisión sigue siendo de una persona, y el aviso lo dice.",
+    "statement": "Nota para {{name}}",
+    "statementOwner": "Nota para su dueño",
+    "statementPlaceholder": "Opcional. Lo que quieras que sepa.",
+    "statementHelp": "La leerá tal como la escribas.",
+    "statementProtected": "La leerá tal como la escribas. No nombres a quien reportó ni a nadie: este caso es protegido.",
+    "statementRestricted": "Las decisiones restringidas no llevan nota.",
+    "internalNote": "Nota interna",
+    "internalPlaceholder": "Qué has visto y por qué decides esto.",
+    "internalHelp": "Solo la ve el equipo. No se edita y se borra al año; el motivo queda en el registro.",
+    "restricted": {
+      "title": "Antes de decidir",
+      "evidence": "La prueba está guardada",
+      "evidenceHelp": "La copia del reporte y, con imágenes, la copia privada. Nadie se la guarda en su ordenador.",
+      "authority": "Aviso a la autoridad",
+      "sent": "Hecho",
+      "sentHelp": "Se ha avisado a la autoridad o a la línea de denuncia.",
+      "not_required": "No hace falta",
+      "not_requiredHelp": "Di por qué en la nota interna.",
+      "reference": "Su referencia, si la han dado"
+    },
+    "preview": {
+      "label": "Vista previa del aviso",
+      "title": "Lo que verá {{name}}",
+      "titleOwner": "Lo que verá su dueño",
+      "language": "Idioma de la vista previa",
+      "theirs": "El suyo",
+      "yours": "El tuyo",
+      "empty": "Elige un motivo y verás el aviso tal como le llegará.",
+      "appealBox": "Aquí podrá recurrir, una vez."
+    },
+    "missing": {
+      "reason": "Elige un motivo.",
+      "limits": "Elige al menos un límite.",
+      "messages": "Elige al menos un mensaje.",
+      "evidence": "Confirma que la prueba está guardada.",
+      "authority": "Di si se ha avisado a la autoridad.",
+      "internalNote": "Escribe la nota interna: 10 caracteres como poco."
+    },
+    "shortcut": "Ctrl+Intro decide.",
+    "actions": {
+      "warning": "Enviar el aviso",
+      "feature_limit": "Limitar funciones",
+      "suspension": "Suspender durante {{duration}}",
+      "ban": "Expulsar a {{name}}",
+      "guild_suspension": "Suspender el servidor",
+      "application_suspension": "Suspender la aplicación",
+      "content_removal_one": "Quitar {{count, number}} mensaje",
+      "content_removal_many": "Quitar {{count, number}} mensajes",
+      "content_removal_other": "Quitar {{count, number}} mensajes"
+    },
+    "toRemovePiece": "Lo que se quita"
+  },
+  "notes": {
+    "title": "Notas internas",
+    "empty": "Aún no hay notas. Lo que deba saber quien venga después va aquí.",
+    "formerStaff": "Exmiembro del equipo",
+    "label": "Nota interna nueva",
+    "placeholder": "Escribe una nota para el equipo",
+    "help": "Solo las ve el equipo. No se editan y se borran al año.",
+    "add": "Añadir la nota"
+  },
+  "close": {
+    "title": "Cerrar el reporte",
+    "subtitle": "A quien reportó se le dice el resultado.",
+    "outcome": "Resultado",
+    "endings": {
+      "actioned": "Actuado",
+      "no_violation": "Sin infracción",
+      "duplicate": "Duplicado",
+      "decision_upheld": "Se mantiene",
+      "decision_reversed": "Se revoca"
+    },
+    "whatWasDone": "Qué se hizo",
+    "actions": {
+      "content_removed": "Contenido quitado",
+      "warning": "Aviso",
+      "restriction": "Restricción",
+      "other_action": "Otra medida"
+    },
+    "duplicateOf": "Duplicado de",
+    "duplicatePlaceholder": "El ID del reporte original",
+    "duplicateHelp": "Toma el resultado del original, ahora o cuando se cierre.",
+    "duplicateNotFound": "No hay ningún reporte con ese ID.",
+    "comment": "Comentario para {{name}}",
+    "theReporter": "quien reportó",
+    "commentPlaceholder": "Opcional",
+    "commentHelp": "Lo lee en «Mis reportes». Nada de la otra persona.",
+    "commentDuplicate": "Le llega el comentario del original.",
+    "note": "Nota interna",
+    "notePlaceholder": "Qué se hizo y por qué.",
+    "noteHelp": "Solo la ve el equipo.",
+    "missing": {
+      "outcome": "Elige cómo acaba.",
+      "action": "Elige qué se hizo.",
+      "duplicate": "Escribe el ID del reporte original.",
+      "note": "Escribe la nota interna."
+    },
+    "shortcut": "Ctrl+Intro lo cierra.",
+    "closeAndNext": "Cerrar e ir al siguiente",
+    "closedDuplicate": "Duplicado del reporte {{id}}",
+    "commentSent": "Comentario enviado a quien reportó"
+  },
+  "hold": {
+    "title": "Retención legal",
+    "none": "Sin retener. Se borra a los dos años de cerrarse, como el resto.",
+    "hold": "Retener",
+    "until": "Retenido hasta el {{date}}",
+    "by": "Lo retuvo {{name}}",
+    "extend": "Alargar",
+    "lift": "Quitar",
+    "holdTitle": "Retener el reporte",
+    "holdText": "El reporte, sus decisiones y las pruebas privadas se guardan hasta esa fecha, aunque tocara borrarlos.",
+    "liftTitle": "Quitar la retención",
+    "liftText": "Desde ahora se borra cuando toque, como cualquier otro.",
+    "untilLabel": "Hasta",
+    "untilHelp": "Cinco años como mucho.",
+    "reason": "Motivo",
+    "reasonPlaceholder": "El requerimiento, su referencia y quién lo hace.",
+    "holdAction": "Retener el reporte",
+    "liftAction": "Quitar la retención",
+    "logged": "Queda en el registro del equipo."
+  },
+  "report": {
+    "decide": "Decidir sobre {{name}}",
+    "removeMessages_one": "Quitar el mensaje",
+    "removeMessages_many": "Quitar mensajes",
+    "removeMessages_other": "Quitar mensajes",
+    "close": "Cerrar el reporte"
+  },
+  "peek": {
+    "label": "Un vistazo a la cuenta",
+    "about": "Sobre",
+    "joined": "Llegó el {{date}}",
+    "inForceUntil": "{{what}} hasta el {{date}}",
+    "reportsAbout": "Reportes",
+    "decisions": "Decisiones",
+    "blockedBy": "Bloqueada por",
+    "lastDecisions": "Últimas decisiones",
+    "noDecisions": "Sin decisiones.",
+    "openPage": "Abrir su página"
+  },
+  "page": {
+    "decide": "Decidir",
+    "more": "Más",
+    "investigate": "Investigar la cuenta",
+    "deleteAll": "Borrar todos sus mensajes",
+    "investigateTitle": "Investigar a {{name}}",
+    "investigateText": "Durante 24 horas verás sus relaciones con nombres. Solo tú, y cada página queda registrada. Sus conversaciones siguen pidiendo su propia investigación.",
+    "investigateAction": "Abrir la investigación",
+    "investigatePlaceholder": "Por qué: el reporte, el patrón que ves.",
+    "decisions": "Decisiones",
+    "noDecisions": "Sin decisiones.",
+    "tabs": {
+      "relationships": "Relaciones",
+      "audit": "Registro del equipo"
+    }
+  },
+  "decisions": {
+    "appealed": "Recurrida",
+    "fromUntil": "{{from}} hasta el {{to}}",
+    "by": "por {{name}}",
+    "detailDescription": "{{reason}}. Decidida el {{date}}.",
+    "legacyDescription": "Decidida el {{date}}, antes de la 0.0.22: texto libre.",
+    "asSent": "El aviso tal como se envió ({{language}})",
+    "legacy": "Lo que se le dijo",
+    "lift": "Levantar la decisión"
+  },
+  "relationships": {
+    "types": {
+      "friend": "Amigos",
+      "pending_incoming": "Solicitudes recibidas",
+      "pending_outgoing": "Solicitudes enviadas",
+      "blocked": "Ha bloqueado"
+    },
+    "blockedBy": "Bloqueada por",
+    "blockedByNote": "Quién la bloquea no se enseña nunca: solo cuántos.",
+    "moreThan": "10 000+",
+    "since": "Desde el {{date}}",
+    "cantRemoveBlocks": "Sus bloqueos no se quitan nunca",
+    "removeOne": "Quitar a {{name}}",
+    "locked": {
+      "title": "La lista con nombres pide un motivo",
+      "text": "Se abre con un reporte abierto sobre esta cuenta o una investigación tuya sobre ella. Los recuentos de arriba son para todo el equipo.",
+      "investigate": "Investigar la cuenta"
+    },
+    "basis": {
+      "report": "Abierta por",
+      "reportLink": "un reporte abierto",
+      "investigation": "Abierta por tu investigación, {{left}}.",
+      "logged": "Cada página que ves queda registrada."
+    },
+    "empty": {
+      "friend": "{{name}} no tiene amigos aquí.",
+      "pending_incoming": "{{name}} no tiene solicitudes esperando.",
+      "pending_outgoing": "{{name}} no ha mandado ninguna solicitud.",
+      "blocked": "{{name}} no ha bloqueado a nadie."
+    },
+    "removeAll": {
+      "pending_incoming_one": "Quitar la solicitud recibida",
+      "pending_incoming_many": "Quitar las {{count, number}} solicitudes recibidas",
+      "pending_incoming_other": "Quitar las {{count, number}} solicitudes recibidas",
+      "pending_outgoing_one": "Quitar la solicitud enviada",
+      "pending_outgoing_many": "Quitar las {{count, number}} solicitudes enviadas",
+      "pending_outgoing_other": "Quitar las {{count, number}} solicitudes enviadas"
+    },
+    "removeTitle": {
+      "friend": "Quitar la amistad",
+      "pending_incoming": "Quitar la solicitud",
+      "pending_outgoing": "Quitar la solicitud"
+    },
+    "removeText": "No se le avisa a {{name}}: va al registro y, si es parte de una decisión, sus hechos lo cuentan.",
+    "removeAction": "Quitar",
+    "removeAllAction_one": "Quitar {{count, number}}",
+    "removeAllAction_many": "Quitar {{count, number}}",
+    "removeAllAction_other": "Quitar {{count, number}}",
+    "reason": "Motivo",
+    "reasonPlaceholder": "Por qué: spam, una avalancha de solicitudes…"
+  },
+  "sessions": {
+    "count_one": "{{count, number}} sesión abierta",
+    "count_many": "{{count, number}} sesiones abiertas",
+    "count_other": "{{count, number}} sesiones abiertas",
+    "closeAll": "Cerrar todas las sesiones",
+    "desktopApp": "Klang para escritorio en {{os}}",
+    "browserOn": "{{browser}} en {{os}}",
+    "sameIp_one": "cuenta más en esta IP",
+    "sameIp_many": "cuentas más en esta IP",
+    "sameIp_other": "cuentas más en esta IP",
+    "sameDevice_one": "cuenta más en este dispositivo",
+    "sameDevice_many": "cuentas más en este dispositivo",
+    "sameDevice_other": "cuentas más en este dispositivo",
+    "signupBlocks_one": "bloqueo de alta",
+    "signupBlocks_many": "bloqueos de alta",
+    "signupBlocks_other": "bloqueos de alta",
+    "noteModerator": "Se cuenta con las sesiones vivas y los bloqueos de alta, sin guardar nada para ello. En IPv6 cuenta solo la dirección exacta, así que puede contar de menos. Qué cuentas son, solo los admins.",
+    "noteAdmin": "Se cuenta con las sesiones vivas y los bloqueos de alta, sin guardar nada para ello. En IPv6 cuenta solo la dirección exacta, así que puede contar de menos. Al pulsar un número ves qué cuentas, con un motivo que queda en el registro.",
+    "closeTitle": "Cerrar las sesiones de {{name}}",
+    "closeText_one": "Se cierra su única sesión: tendrá que volver a entrar.",
+    "closeText_many": "Se cierran las {{count, number}}: tendrá que volver a entrar en todas partes.",
+    "closeText_other": "Se cierran las {{count, number}}: tendrá que volver a entrar en todas partes.",
+    "closeAction_one": "Cerrar la sesión",
+    "closeAction_many": "Cerrar {{count, number}} sesiones",
+    "closeAction_other": "Cerrar {{count, number}} sesiones",
+    "reason": "Motivo",
+    "reasonPlaceholder": "Por qué: una cuenta robada, una contraseña compartida…",
+    "lookIpTitle": "Cuentas en esta IP",
+    "lookDeviceTitle": "Cuentas en este dispositivo",
+    "lookText": "Enlaza cuentas entre sí: di por qué. Queda en el registro.",
+    "lookFound_one": "{{count, number}} cuenta, ahora",
+    "lookFound_many": "{{count, number}} cuentas, ahora",
+    "lookFound_other": "{{count, number}} cuentas, ahora",
+    "lookReason": "Motivo",
+    "lookReasonPlaceholder": "Por qué: saltarse una sanción, un raid…",
+    "lookAction": "Ver las cuentas",
+    "noneShared": "Ninguna otra cuenta la comparte"
+  },
+  "deleteAll": {
+    "title": "Borrar todos los mensajes de {{name}}",
+    "description": "Todo lo que ha escrito, en servidores, MD y grupos. No se puede deshacer.",
+    "messages_one": "{{n}} mensaje",
+    "messages_many": "{{n}} mensajes",
+    "messages_other": "{{n}} mensajes",
+    "where": "En {{channels}} canales de {{servers}} y {{conversations}}.",
+    "servers_one": "{{count, number}} servidor",
+    "servers_many": "{{count, number}} servidores",
+    "servers_other": "{{count, number}} servidores",
+    "conversations_one": "{{count, number}} conversación privada",
+    "conversations_many": "{{count, number}} conversaciones privadas",
+    "conversations_other": "{{count, number}} conversaciones privadas",
+    "capped": "Puede haber más: cuenta hasta 50 000 mensajes y 500 canales.",
+    "noRestricted": "No para los motivos restringidos: ahí la prueba se guarda mensaje a mensaje.",
+    "confirmLabel": "Para confirmar, escribe {{n}}",
+    "howItRuns": "Va en segundo plano, por lotes. Recibe un solo aviso al acabar, con el recuento real.",
+    "missingConfirm": "Escribe el número de mensajes para confirmar.",
+    "action_one": "Borrar {{n}} mensaje",
+    "action_many": "Borrar {{n}} mensajes",
+    "action_other": "Borrar {{n}} mensajes",
+    "started_one": "Borrando {{n}} mensaje. {{name}} recibirá el aviso al acabar.",
+    "started_many": "Borrando {{n}} mensajes. {{name}} recibirá el aviso al acabar.",
+    "started_other": "Borrando {{n}} mensajes. {{name}} recibirá el aviso al acabar."
+  },
+  "joins": {
+    "title": "Entradas",
+    "open": "Cualquiera con una invitación puede entrar.",
+    "pause": "Pausar las entradas",
+    "pauseAsStaff": "Pausar como equipo",
+    "durations": {
+      "hour": "Durante 1 hora",
+      "sixHours": "Durante 6 horas",
+      "day": "Durante 24 horas",
+      "untilResumed": "Hasta que las reanudemos"
+    },
+    "pausedByStaff": "Pausadas por el equipo de Klang",
+    "pausedByOwner": "Pausadas por el servidor",
+    "pausedByAlert": "Pausadas por la alerta de raid",
+    "until": "Hasta el {{date}}",
+    "untilResumed": "Hasta que el equipo las reanude",
+    "ownerCant": "Quien gestiona el servidor lo ve y no las puede reanudar.",
+    "resume": "Reanudar las entradas",
+    "pauseTitle": "Pausar las entradas a {{name}}",
+    "pauseText": "Nadie podrá entrar, ni con invitación ni desde Descubrir. Quien lo gestiona verá «Pausadas por el equipo de Klang»; no es una decisión y no se le avisa.",
+    "resumeTitle": "Reanudar las entradas",
+    "resumeText": "Las invitaciones vuelven a funcionar al momento.",
+    "pauseAction": "Pausar las entradas",
+    "reason": "Motivo",
+    "reasonPlaceholder": "Por qué: un raid en marcha, un reporte…"
+  },
+  "serverPage": {
+    "staffLog": "Registro del equipo"
+  },
+  "audit": {
+    "actions": {
+      "report_legal_hold": "Puso una retención legal",
+      "report_legal_hold_lift": "Quitó una retención legal",
+      "staff_note_create": "Escribió una nota interna",
+      "relationships_view": "Vio las relaciones",
+      "relationships_remove": "Quitó relaciones",
+      "messages_delete_all": "Borró todos los mensajes",
+      "sessions_revoke": "Cerró las sesiones",
+      "shared_accounts_view": "Vio las cuentas que comparten IP o dispositivo",
+      "guild_joins_pause": "Pausó las entradas",
+      "guild_joins_resume": "Reanudó las entradas",
+      "platform_banner_create": "Creó un banner",
+      "platform_banner_cancel": "Canceló un banner",
+      "signup_block_lift": "Levantó un bloqueo de alta",
+      "webhook_remove": "Quitó un webhook",
+      "signup_flag_clear": "Marcó como revisada un alta marcada",
+      "signup_attempts_search": "Buscó en las altas rechazadas"
+    },
+    "targets": {
+      "user": "cuenta",
+      "guild": "servidor",
+      "report": "reporte",
+      "sanction": "decisión",
+      "channel": "conversación",
+      "webhook": "webhook",
+      "application": "aplicación"
+    },
+    "count_one": "{{count, number}}",
+    "count_many": "{{count, number}}",
+    "count_other": "{{count, number}}",
+    "groups": {
+      "decisions": "Decisiones y contenido",
+      "reports": "Reportes",
+      "reading": "Consultas",
+      "accounts": "Cuentas",
+      "servers": "Servidores",
+      "platform": "Plataforma",
+      "billing": "Cobro",
+      "games": "Juegos",
+      "bots": "Bots"
+    },
+    "filters": {
+      "text": "Busca en los motivos",
+      "textNote": "El texto se busca en los últimos 90 días.",
+      "staff": "Quién",
+      "anyone": "Cualquiera",
+      "action": "Qué",
+      "anyAction": "Cualquier acción",
+      "targetType": "Sobre qué",
+      "anyTarget": "Sobre cualquier cosa",
+      "targetId": "ID",
+      "clear": "Quitar filtros"
+    },
+    "noMatch": "Nada encaja con estos filtros.",
+    "emptyAccount": "El equipo aún no ha hecho nada con esta cuenta.",
+    "emptyServer": "El equipo aún no ha hecho nada con este servidor.",
+    "accountLabel": "El registro del equipo de la cuenta",
+    "pieces": {
+      "pronouns": "Quitó unos pronombres",
+      "links": "Quitó los enlaces de un perfil"
+    },
+    "inServer": {
+      "avatar_remove": "Quitó un avatar en {{server}}",
+      "banner_remove": "Quitó un banner en {{server}}",
+      "bio_remove": "Quitó una biografía en {{server}}"
+    }
+  },
+  "banners": {
+    "title": "Banner global",
+    "description": "Un aviso arriba de la app para todo el mundo: un mantenimiento, una incidencia. Uno a la vez, 14 días como mucho; quien lo cierra no lo vuelve a ver en ese navegador.",
+    "new": "Banner nuevo",
+    "oneAtATime": "Ya hay uno en marcha o programado: para publicar otro, cancélalo antes.",
+    "empty": "Aún no hay banners.",
+    "status": {
+      "live": "En marcha",
+      "scheduled": "Programado",
+      "ended": "Terminado",
+      "cancelled": "Cancelado"
+    },
+    "languages_one": "{{count, number}} idioma",
+    "languages_many": "{{count, number}} idiomas",
+    "languages_other": "{{count, number}} idiomas",
+    "window": "Del {{from}} al {{to}}",
+    "by": "por {{name}}",
+    "takeDown": "Retirar",
+    "cancel": "Cancelar",
+    "editor": {
+      "title": "Banner nuevo",
+      "description": "No se edita una vez fuera: para cambiarlo, se cancela y se hace otro.",
+      "text": "Texto",
+      "textPlaceholder": "Klang estará en mantenimiento de 02:00 a 03:00 UTC.",
+      "englishRequired": "obligatorio",
+      "addLanguage": "Añadir un idioma",
+      "removeLanguage": "Quitar {{language}}",
+      "fallback": "Quien no tenga texto en su idioma ve el inglés. 280 caracteres cada uno, sin Markdown.",
+      "link": "Enlace (opcional)",
+      "linkHelp": "Solo https. La app enseña su dominio.",
+      "linkBad": "Tiene que ser una dirección https.",
+      "when": "Cuándo",
+      "starts": "Empieza",
+      "now": "Ahora",
+      "later": "Más tarde",
+      "ends": "Acaba",
+      "lasts_one": "Se verá durante {{count, number}} hora.",
+      "lasts_many": "Se verá durante {{count, number}} horas.",
+      "lasts_other": "Se verá durante {{count, number}} horas.",
+      "windowBad": "Tiene que acabar después de empezar y durar 14 días como mucho.",
+      "preview": "Cómo se ve",
+      "previewLanguage": "Idioma de la vista previa",
+      "previewHelp": "Arriba de la app, bajo la barra de arriba, en la web y en el escritorio. En el móvil ocupa dos líneas si las necesita.",
+      "missing": {
+        "english": "Escribe el texto en inglés.",
+        "empty": "Un idioma que has añadido no tiene texto.",
+        "tooLong": "Un texto pasa de 280 caracteres.",
+        "link": "Arregla el enlace.",
+        "window": "Arregla cuándo empieza y acaba."
+      },
+      "publish": "Publicar el banner",
+      "schedule": "Programar el banner"
+    }
+  }
+}

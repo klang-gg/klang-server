@@ -1,0 +1,303 @@
+{
+  "loading": "İstatistikler yükleniyor",
+  "column": {
+    "title": "İstatistikler",
+    "shared": "Paylaşılan",
+    "yours": "Senin",
+    "createShared": "Paylaşılan pano oluştur",
+    "createPersonal": "Kendine bir pano oluştur",
+    "noShared": "Henüz paylaşılan pano yok.",
+    "noPersonal": "Kendine göre bir tane kur: yalnızca sen göreceksin."
+  },
+  "header": {
+    "shared": "Paylaşılan",
+    "onlyYou": "Yalnızca sen",
+    "compare": "Öncesiyle karşılaştır",
+    "updated": "Güncellendi: {{when}}",
+    "refresh": "Şimdi güncelle",
+    "edit": "Düzenle",
+    "add": "Widget ekle",
+    "save": "Panoyu kaydet",
+    "saved": "Pano kaydedildi",
+    "saveFailed": "Pano kaydedilemedi. Tekrar dene.",
+    "backfilling": "Önceki etkinlik hesaplanıyor…",
+    "backfillingText": "Son 90 günün etkinliği sayılıyor. Bitince sayılar kendiliğinden tamamlanır."
+  },
+  "range": {
+    "label": "Dönem",
+    "7d": "Son 7 gün",
+    "30d": "Son 30 gün",
+    "90d": "Son 90 gün",
+    "365d": "Son bir yıl",
+    "tooShort": {
+      "7d": "7 gün",
+      "30d": "30 gün",
+      "90d": "90 gün",
+      "365d": "1 yıl"
+    },
+    "custom": "Özel",
+    "fromTo": "{{from}} – {{until}}",
+    "from": "Başlangıç",
+    "until": "Bitiş",
+    "inUtc": "Günler UTC’ye göre, ısı haritası ise senin saat diliminde.",
+    "apply": "Bu dönemi göster"
+  },
+  "number": {
+    "vsPrevious": "önceki döneme göre",
+    "before": "Önce: {{value}}",
+    "same": "Önceki dönemle aynı"
+  },
+  "tooltip": {
+    "previous": "Önce: {{value}}",
+    "dayAndHour": "{{day}}, {{time}}"
+  },
+  "legend": {
+    "others": "Diğer",
+    "total": "Toplam",
+    "deleted": "Silinmiş hesap",
+    "deletedChannel": "Silinmiş kanal"
+  },
+  "invites": {
+    "fromWhom": "{{name}} tarafından, #{{channel}} kanalına",
+    "channelOnly": "#{{channel}} kanalına",
+    "custom": "Sunucunun özel davet bağlantısı",
+    "uses_one": "{{uses}} kullanım",
+    "uses_other": "{{uses}} kullanım",
+    "usesOf": "{{uses}} / {{max}}"
+  },
+  "widget": {
+    "options": "“{{title}}” seçenekleri",
+    "ownPeriod": "{{from}} – {{until}}",
+    "edit": "Widget’ı düzenle",
+    "duplicate": "Çoğalt",
+    "export": "CSV olarak indir",
+    "remove": "Panodan kaldır"
+  },
+  "grid": {
+    "announcePosition": "Sütun {{column}}, satır {{row}}",
+    "announceSize": "{{width}} sütun, {{height}} satır",
+    "canceled": "Eski yerine döndü"
+  },
+  "empty": {
+    "noData": "Bu dönemde sayılacak bir şey yok.",
+    "newServer": "İstatistikler açıldıkları andan itibaren sayılır: biraz zaman ve biraz sohbetle burada sayılar görünecek.",
+    "emptyDashboard": "Bu pano boş",
+    "emptyDashboardText": "Katalogdan bir widget ekle: mesajlar, üyeler, ses, davetler ve daha fazlası.",
+    "emptyDashboardNoPermission": "Sunucuyu yönetenler buraya widget ekleyebilir.",
+    "noDashboards": "Pano yok",
+    "noDashboardsText": "Soldaki sütundan kendine bir tane oluştur."
+  },
+  "error": {
+    "text": "İstatistikler yüklenemedi.",
+    "retry": "Tekrar dene"
+  },
+  "noPermission": {
+    "title": "Bu sunucunun istatistiklerini göremezsin",
+    "text": "“İstatistikleri görüntüle” izni gerekiyor. Sunucuyu yöneten birinden iste.",
+    "back": "Sunucuya dön"
+  },
+  "editor": {
+    "addTitle": "Widget ekle",
+    "editTitle": "Widget’ı düzenle",
+    "catalog": "Metrikler",
+    "chart": "Grafik",
+    "groupBy": "Gruplama",
+    "stackBy": "Yığınlama",
+    "period": "Dönem",
+    "dashboardPeriod": "Panonun dönemi",
+    "rows": "Satır",
+    "filters": "Filtreler",
+    "channels": "Yalnızca bu kanallar",
+    "role": "Yalnızca bu role sahip olanlar",
+    "anyRole": "Herhangi bir rol",
+    "people": "Yalnızca bu kişiler",
+    "searchPerson": "Birini ara",
+    "removePerson": "{{name}} adlı kişiyi filtreden çıkar",
+    "title": "Başlık",
+    "preview": "Önizleme",
+    "invalid": "Bu kombinasyon çizilemiyor. Başka bir grafik dene.",
+    "cancel": "İptal",
+    "add": "Panoya ekle",
+    "save": "Widget’ı kaydet",
+    "help": "Bir widget’ı taşımak için başlığından, boyutunu değiştirmek için köşesinden sürükle. Klavyeyle: oklar taşır, Shift ile oklar boyutu değiştirir. Escape eski yerine koyar."
+  },
+  "create": {
+    "title": "Pano oluştur",
+    "name": "Ad",
+    "whoCanSee": "Kimler görür",
+    "shared": "Paylaşılan",
+    "sharedText": "Sunucunun istatistiklerini görebilen herkes görür.",
+    "personal": "Yalnızca sen",
+    "personalText": "Başka kimse görmez, sunucuyu yöneten bile.",
+    "template": "Şununla başla",
+    "button": "Panoyu oluştur",
+    "error": "Pano oluşturulamadı. Tekrar dene."
+  },
+  "templates": {
+    "overview": {
+      "name": "Genel bakış",
+      "text": "Önemli olanlar tek bakışta."
+    },
+    "growth": {
+      "name": "Büyüme",
+      "text": "Katılımlar, ayrılmalar ve davetler."
+    },
+    "conversation": {
+      "name": "Sohbet",
+      "text": "Mesajlar, kanallar ve kimin yazdığı."
+    },
+    "voice": {
+      "name": "Ses",
+      "text": "Dakikalar, zirveler ve kimin konuştuğu."
+    },
+    "activity": {
+      "name": "Etkinlik",
+      "text": "Aktif üyeler, çevrimiçi olanlar ve oyunlar."
+    },
+    "blank": {
+      "name": "Boş",
+      "text": "Hiçbir şey yok: sen kurarsın."
+    }
+  },
+  "rename": {
+    "title": "Panoyu yeniden adlandır",
+    "button": "Adı kaydet",
+    "error": "Pano yeniden adlandırılamadı. Tekrar dene."
+  },
+  "delete": {
+    "title": "“{{name}}” silinsin mi?",
+    "text": "Pano kaybolur. Veriler kaybolmaz: sunucunun istatistiklerinde kalır.",
+    "sharedText": "Onu gören herkes için kaybolur. Veriler kaybolmaz: sunucunun istatistiklerinde kalır.",
+    "button": "Panoyu sil",
+    "error": "Pano silinemedi. Tekrar dene."
+  },
+  "menu": {
+    "options": "“{{name}}” seçenekleri",
+    "rename": "Yeniden adlandır",
+    "duplicate": "Kendi panolarına çoğalt",
+    "duplicated": "Pano senin panolarına çoğaltıldı",
+    "copyOf": "{{name}} (kopya)",
+    "upload": "Yukarı taşı",
+    "moveDown": "Aşağı taşı",
+    "delete": "Panoyu sil"
+  },
+  "groups": {
+    "messages": "Mesajlar",
+    "members": "Üyeler",
+    "voice": "Ses",
+    "invites": "Davetler",
+    "activity": "Etkinlik",
+    "games": "Oyunlar"
+  },
+  "types": {
+    "number": "Sayı",
+    "line": "Çizgi",
+    "area": "Alan",
+    "bar": "Çubuk",
+    "stacked_bar": "Yığılmış",
+    "donut": "Halka",
+    "ranking": "Sıralama",
+    "heatmap": "Isı haritası",
+    "list": "Liste"
+  },
+  "groupings": {
+    "none": "Gruplama yok",
+    "hour": "Saat",
+    "day": "Gün",
+    "week": "Hafta",
+    "month": "Ay",
+    "channel": "Kanal",
+    "member": "Kişi",
+    "game": "Oyun",
+    "weekday_hour": "Gün ve saat"
+  },
+  "title": {
+    "none": "{{metric}}",
+    "hour": "Saate göre {{metric}}",
+    "day": "Güne göre {{metric}}",
+    "week": "Haftaya göre {{metric}}",
+    "month": "Aya göre {{metric}}",
+    "channel": "Kanala göre {{metric}}",
+    "member": "Kişiye göre {{metric}}",
+    "game": "Oyuna göre {{metric}}",
+    "weekday_hour": "Gün ve saate göre {{metric}}"
+  },
+  "metrics": {
+    "messages": {
+      "name": "Mesajlar",
+      "description": "Gönderilen mesajlar, sohbetteki bildirimler hariç."
+    },
+    "attachments": {
+      "name": "Ekli mesajlar",
+      "description": "Görsel, video ya da dosya içeren mesajlar."
+    },
+    "reactions": {
+      "name": "Tepkiler",
+      "description": "Mesajlara verilen tepkiler."
+    },
+    "active_writers": {
+      "name": "Yazanlar",
+      "description": "Bir şey yazan farklı kişi sayısı."
+    },
+    "voice_minutes": {
+      "name": "Seste geçen süre",
+      "description": "İnsanların ses kanallarında geçirdiği toplam süre."
+    },
+    "voice_users": {
+      "name": "Sestekiler",
+      "description": "Sese katılan farklı kişi sayısı."
+    },
+    "voice_peak": {
+      "name": "Ses zirvesi",
+      "description": "Ses kanallarında aynı anda bulunan en fazla kişi."
+    },
+    "member_joins": {
+      "name": "Katılımlar",
+      "description": "Sunucuya katılanlar: bir davetle, Keşfet’ten ya da sunucuyu oluşturarak."
+    },
+    "member_leaves": {
+      "name": "Ayrılmalar",
+      "description": "Kendi isteğiyle ayrılanlar."
+    },
+    "member_kicks": {
+      "name": "Atmalar",
+      "description": "Atmalar ve kişiye göre, bunları kimin yaptığı."
+    },
+    "member_bans": {
+      "name": "Yasaklar",
+      "description": "Yasaklar ve kişiye göre, bunları kimin verdiği."
+    },
+    "member_net": {
+      "name": "Net büyüme",
+      "description": "Katılımlardan ayrılmalar, atmalar ve yasaklar çıkarılınca kalan."
+    },
+    "member_total": {
+      "name": "Üyeler",
+      "description": "Her günün sonundaki üye sayısı."
+    },
+    "recent_joins": {
+      "name": "Son katılanlar",
+      "description": "En son kimin ne zaman katıldığı."
+    },
+    "invite_uses": {
+      "name": "Davetle katılımlar",
+      "description": "Bir davetle katılanlar ve kişiye göre, en çok kimin davet ettiği."
+    },
+    "top_invites": {
+      "name": "En çok kullanılan davetler",
+      "description": "Hâlâ geçerli olan davetler, en çok kullanılandan en aza doğru."
+    },
+    "active_members": {
+      "name": "Aktif üyeler",
+      "description": "Yazan ya da seste bulunan kişi sayısı. Güne göre günlük, haftaya göre haftalık aktifler."
+    },
+    "online_peak": {
+      "name": "Çevrimiçi zirvesi",
+      "description": "Aynı anda çevrimiçi olan en fazla kişi. Biri istatistikleri ilk kez açtığı andan itibaren ölçülür."
+    },
+    "game_hours": {
+      "name": "Oyun saatleri",
+      "description": "Sunucudakilerin ne oynadığı, herkesin toplam saatiyle. Yalnızca ne oynadığını gösterenler sayılır."
+    }
+  }
+}

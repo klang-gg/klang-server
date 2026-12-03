@@ -1,0 +1,5 @@
+# What belongs to your install and never goes into git: its settings (the root .gitignore
+# already keeps .env out), your local changes to the kit, and backups made in this folder.
+compose.override.yml
+backups/
+*.env

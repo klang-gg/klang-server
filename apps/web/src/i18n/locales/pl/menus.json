@@ -1,0 +1,103 @@
+{
+  "person": {
+    "label": "Opcje: {{name}}",
+    "profile": "Zobacz profil",
+    "mention": "Wspomnij",
+    "message": "Wyślij wiadomość",
+    "add": "Dodaj do znajomych",
+    "accept": "Akceptuj zaproszenie do znajomych",
+    "cancel": "Anuluj zaproszenie do znajomych",
+    "remove": "Usuń ze znajomych",
+    "roles": "Role",
+    "changeNickname": "Zmień pseudonim",
+    "transferOwnership": "Przekaż własność",
+    "copyUsername": "Kopiuj nazwę użytkownika",
+    "copyId": "Kopiuj ID użytkownika",
+    "removeFriend": {
+      "title": "Usuń ze znajomych: {{name}}",
+      "text": "Żeby znów być znajomymi, jedno z was będzie musiało wysłać nowe zaproszenie."
+    },
+    "invite": "Zaproś na serwer"
+  },
+  "channel": {
+    "label": "Opcje: {{name}}",
+    "openChat": "Otwórz czat",
+    "markRead": "Oznacz jako przeczytane",
+    "copyLink": "Kopiuj link",
+    "edit": "Edytuj kanał",
+    "editCategory": "Edytuj kategorię",
+    "collapse": "Zwiń kategorię",
+    "expand": "Rozwiń kategorię",
+    "copyId": "Kopiuj ID"
+  },
+  "server": {
+    "label": "Opcje: {{name}}",
+    "markRead": "Oznacz jako przeczytane",
+    "copyId": "Kopiuj ID serwera"
+  },
+  "role": {
+    "label": "Opcje: {{name}}",
+    "copyId": "Kopiuj ID roli"
+  },
+  "message": {
+    "addReactions": "Dodaj reakcję",
+    "save": "Zapisz wiadomość",
+    "removeFromSaved": "Usuń z zapisanych",
+    "markUnread": "Oznacz jako nieprzeczytane",
+    "copyId": "Kopiuj ID wiadomości",
+    "viewReactions": "Pokaż reakcje",
+    "removeReactions": "Usuń wszystkie reakcje"
+  },
+  "conversation": {
+    "label": "Opcje: {{name}}",
+    "markRead": "Oznacz jako przeczytane",
+    "pin": "Przypnij rozmowę",
+    "unpin": "Odepnij rozmowę",
+    "pinFailed": "Nie udało się przypiąć rozmowy. Spróbuj ponownie.",
+    "unpinFailed": "Nie udało się odpiąć rozmowy. Spróbuj ponownie.",
+    "copyId": "Kopiuj ID rozmowy"
+  },
+  "mute": {
+    "mute": {
+      "server": "Wycisz serwer",
+      "channel": "Wycisz kanał",
+      "conversation": "Wycisz rozmowę",
+      "category": "Wycisz kategorię"
+    },
+    "remove": {
+      "server": "Wyłącz wyciszenie serwera",
+      "channel": "Wyłącz wyciszenie kanału",
+      "conversation": "Wyłącz wyciszenie rozmowy",
+      "category": "Wyłącz wyciszenie kategorii"
+    },
+    "forDuration": {
+      "fifteenMinutes": "Na 15 minut",
+      "oneHour": "Na 1 godzinę",
+      "eightHours": "Na 8 godzin",
+      "oneDay": "Na 24 godziny"
+    },
+    "untilTurnedOn": "Dopóki go nie wyłączę",
+    "untilToday": "Wyciszenie do {{time}}",
+    "untilTomorrow": "Wyciszenie do jutra, {{time}}",
+    "indefinite": "Wyciszenie, dopóki go nie wyłączysz",
+    "failed": "Nie udało się zmienić wyciszenia. Spróbuj ponownie."
+  },
+  "notificationLevel": {
+    "title": "Powiadomienia",
+    "all": "Wszystkie wiadomości",
+    "allDetail": "Każda wiadomość z dźwiękiem i powiadomieniem",
+    "mentions": "Tylko wzmianki",
+    "mentionsDetail": "Twoja nazwa, twoje role i @everyone",
+    "nothing": "Nic",
+    "nothingDetail": "Cisza nawet przy wzmiankach; ich liczba zostaje",
+    "failed": "Nie udało się zmienić powiadomień. Spróbuj ponownie."
+  },
+  "apps": {
+    "label": "Aplikacje"
+  },
+  "privacy": {
+    "title": "Prywatność",
+    "allowDms": "Zezwalaj na wiadomości prywatne od członków serwera",
+    "failed": "Nie udało się zapisać. Spróbuj ponownie."
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "person": {
+    "label": "{{name}} seçenekleri",
+    "profile": "Profili gör",
+    "mention": "Bahset",
+    "message": "Mesaj gönder",
+    "add": "Arkadaş ekle",
+    "accept": "Arkadaşlık isteğini kabul et",
+    "cancel": "Arkadaşlık isteğini iptal et",
+    "remove": "Arkadaşlıktan çıkar",
+    "roles": "Roller",
+    "changeNickname": "Takma adı değiştir",
+    "transferOwnership": "Sahipliği aktar",
+    "copyUsername": "Kullanıcı adını kopyala",
+    "copyId": "Kullanıcı kimliğini kopyala",
+    "removeFriend": {
+      "title": "Arkadaşlarından çıkar: {{name}}",
+      "text": "Yeniden arkadaş olmak için birinizin yeni bir istek göndermesi gerekecek."
+    },
+    "invite": "Sunucuya davet et"
+  },
+  "channel": {
+    "label": "{{name}} seçenekleri",
+    "openChat": "Sohbeti aç",
+    "markRead": "Okundu olarak işaretle",
+    "copyLink": "Bağlantıyı kopyala",
+    "edit": "Kanalı düzenle",
+    "editCategory": "Kategoriyi düzenle",
+    "collapse": "Kategoriyi daralt",
+    "expand": "Kategoriyi genişlet",
+    "copyId": "Kimliği kopyala"
+  },
+  "server": {
+    "label": "{{name}} seçenekleri",
+    "markRead": "Okundu olarak işaretle",
+    "copyId": "Sunucu kimliğini kopyala"
+  },
+  "role": {
+    "label": "{{name}} seçenekleri",
+    "copyId": "Rol kimliğini kopyala"
+  },
+  "message": {
+    "addReactions": "Tepki ekle",
+    "save": "Mesajı kaydet",
+    "removeFromSaved": "Kaydedilenlerden çıkar",
+    "markUnread": "Okunmadı olarak işaretle",
+    "copyId": "Mesaj kimliğini kopyala",
+    "viewReactions": "Tepkileri gör",
+    "removeReactions": "Tüm tepkileri kaldır"
+  },
+  "conversation": {
+    "label": "{{name}} seçenekleri",
+    "markRead": "Okundu olarak işaretle",
+    "pin": "Sohbeti sabitle",
+    "unpin": "Sohbetin sabitlemesini kaldır",
+    "pinFailed": "Sohbet sabitlenemedi. Tekrar dene.",
+    "unpinFailed": "Sohbetin sabitlemesi kaldırılamadı. Tekrar dene.",
+    "copyId": "Sohbet kimliğini kopyala"
+  },
+  "mute": {
+    "mute": {
+      "server": "Sunucuyu sessize al",
+      "channel": "Kanalı sessize al",
+      "conversation": "Sohbeti sessize al",
+      "category": "Kategoriyi sessize al"
+    },
+    "remove": {
+      "server": "Sunucunun sesini aç",
+      "channel": "Kanalın sesini aç",
+      "conversation": "Sohbetin sesini aç",
+      "category": "Kategorinin sesini aç"
+    },
+    "forDuration": {
+      "fifteenMinutes": "15 dakika",
+      "oneHour": "1 saat",
+      "eightHours": "8 saat",
+      "oneDay": "24 saat"
+    },
+    "untilTurnedOn": "Ben tekrar açana kadar",
+    "untilToday": "Saat {{time}} itibarıyla sesi açılacak",
+    "untilTomorrow": "Yarın saat {{time}} itibarıyla sesi açılacak",
+    "indefinite": "Sen tekrar açana kadar sessizde",
+    "failed": "Sessiz ayarı değiştirilemedi. Tekrar dene."
+  },
+  "notificationLevel": {
+    "title": "Bildirimler",
+    "all": "Tüm mesajlar",
+    "allDetail": "Her mesajda ses ve bildirim",
+    "mentions": "Yalnızca bahsetmeler",
+    "mentionsDetail": "Adın, rollerin ve @everyone",
+    "nothing": "Hiçbiri",
+    "nothingDetail": "Bahsetmelerde bile sessiz; sayıları görünür kalır",
+    "failed": "Bildirim ayarı değiştirilemedi. Tekrar dene."
+  },
+  "apps": {
+    "label": "Uygulamalar"
+  },
+  "privacy": {
+    "title": "Gizlilik",
+    "allowDms": "Sunucu üyelerinden doğrudan mesajlara izin ver",
+    "failed": "Kaydedilemedi. Tekrar dene."
+  }
+}

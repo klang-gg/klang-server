@@ -1,0 +1,280 @@
+{
+  "tokens": {
+    "from": "od",
+    "mentions": "wspomina",
+    "has": "ma",
+    "before": "przed",
+    "after": "po",
+    "during": "podczas",
+    "in": "w",
+    "pinned": "przypięte"
+  },
+  "content": {
+    "link": "link",
+    "image": "obraz",
+    "video": "wideo",
+    "file": "plik",
+    "embed": "osadzenie"
+  },
+  "values": {
+    "yes": "tak",
+    "no": "nie",
+    "today": "dzisiaj",
+    "yesterday": "wczoraj"
+  },
+  "box": {
+    "search": "Szukaj",
+    "searchIn": "Szukaj w grupie {{title}}",
+    "searchMessages": "Szukaj wiadomości",
+    "clear": "Wyczyść wyszukiwanie",
+    "suggestions": "Podpowiedzi wyszukiwania",
+    "removeFilter": "Usuń filtr {{label}}: {{value}}",
+    "editFilter": "Edytuj filtr {{label}}: {{value}}"
+  },
+  "chips": {
+    "withColon": "{{label}}:",
+    "from": "Od",
+    "mentions": "Wspomina",
+    "has": "Ma",
+    "before": "Przed",
+    "after": "Po",
+    "during": "Podczas",
+    "in": "W",
+    "pinned": "Przypięte"
+  },
+  "sections": {
+    "search": "Szukaj",
+    "filters": "Filtry",
+    "history": "Historia"
+  },
+  "filters": {
+    "from": {
+      "title": "Od konkretnego użytkownika",
+      "detail": "{{key}}: użytkownik"
+    },
+    "has": {
+      "title": "Zawiera określony rodzaj danych",
+      "detail": "{{key}}: {{link}}, {{embed}} lub {{file}}"
+    },
+    "mentions": {
+      "title": "Wspomina konkretnego użytkownika",
+      "detail": "{{key}}: użytkownik"
+    },
+    "before": {
+      "title": "Przed datą",
+      "detail": "{{key}}: data"
+    },
+    "after": {
+      "title": "Po dacie",
+      "detail": "{{key}}: data"
+    },
+    "during": {
+      "title": "W danym dniu lub miesiącu",
+      "detail": "{{key}}: data"
+    },
+    "in": {
+      "title": "Na kanale",
+      "detail": "{{key}}: kanał"
+    },
+    "pinned": {
+      "title": "Tylko przypięte",
+      "detail": "{{key}}: {{yes}}"
+    },
+    "more": {
+      "title": "Więcej filtrów",
+      "detail": "daty i przypięte",
+      "detailWithChannel": "daty, kanał i przypięte"
+    }
+  },
+  "suggestions": {
+    "title": {
+      "from": "Od użytkownika",
+      "mentions": "Wspomina",
+      "has": "Ma",
+      "before": "Przed",
+      "after": "Po",
+      "during": "Podczas",
+      "in": "Na kanale",
+      "pinned": "Przypięte"
+    },
+    "searchText": "Szukaj <strong>„{{text}}”</strong>",
+    "onlyPinned": "Tak, tylko przypięte",
+    "withoutPinned": "Nie, bez przypiętych"
+  },
+  "notes": {
+    "people": "Nikt tu się tak nie nazywa.",
+    "date": "Wpisz datę: 31.12.2026, 31.12 albo miesiąc, np. 2026-12.",
+    "inSingle": "Jest tu tylko jedna rozmowa, więc ten filtr nie jest potrzebny.",
+    "inNone": "Żaden kanał, który możesz czytać, tak się nie nazywa."
+  },
+  "errors": {
+    "content": "Nie da się wyszukać „{{value}}”. Spróbuj: link, obraz, wideo, plik lub osadzenie.",
+    "date": "„{{value}}” to nie data. Spróbuj: dzisiaj, wczoraj, 31.12.2026 lub 2026-12.",
+    "pinned": "„{{value}}” nie pasuje do {{key}}: wpisz {{yes}} lub {{no}}.",
+    "channel": "Nie ma tu kanału „{{value}}”, który możesz czytać.",
+    "person": "Nikt tu się nie nazywa „{{value}}”."
+  },
+  "history": {
+    "delete": "Wyczyść historię"
+  },
+  "keybinds": {
+    "text": "<key>Enter</key> wyszukuje, <key>↑ ↓</key> wybierają.",
+    "choose": "<key>Enter</key> lub <key>Tab</key> wybierają, <key>Esc</key> zamyka.",
+    "onlyHere": "Tylko w tej rozmowie."
+  },
+  "results": {
+    "label": "Wyniki wyszukiwania",
+    "searching": "Wyszukiwanie…",
+    "none": "Brak wyników",
+    "total_one": "{{count}} wynik",
+    "total_few": "{{count, number}} wyniki",
+    "total_many": "{{count, number}} wyników",
+    "total_other": "{{count, number}} wyniku",
+    "moreThan_one": "Ponad {{count, number}} wynik",
+    "moreThan_few": "Ponad {{count, number}} wyniki",
+    "moreThan_many": "Ponad {{count, number}} wyników",
+    "moreThan_other": "Ponad {{count, number}} wyniku",
+    "noResults": "Brak wyników",
+    "filters": "Filtry",
+    "onlyWith": "Tylko te, które mają",
+    "quick": {
+      "pinned": "Tylko przypięte",
+      "link": "Z linkiem",
+      "image": "Z obrazem",
+      "video": "Z wideo",
+      "file": "Z plikiem",
+      "embed": "Z osadzeniem"
+    },
+    "applied": "(włączone)",
+    "sort": "Sortuj",
+    "orders": {
+      "recent": {
+        "name": "Najnowsze",
+        "detail": "Od najnowszych."
+      },
+      "oldest": {
+        "name": "Najstarsze",
+        "detail": "Od samego początku."
+      },
+      "relevance": {
+        "name": "Najtrafniejsze",
+        "detail": "Najlepiej pasujące do wpisanych słów."
+      }
+    },
+    "options": "Opcje wyszukiwania",
+    "hideBlocked": "Ukryj wiadomości zablokowanych osób",
+    "clearHistory": "Wyczyść historię wyszukiwania",
+    "close": "Zamknij wyszukiwanie",
+    "errors": {
+      "tooMany": "Za dużo wyszukiwań z rzędu. Poczekaj kilka sekund i spróbuj ponownie.",
+      "offline": "Nie udało się wyszukać. Sprawdź połączenie i spróbuj ponownie."
+    },
+    "empty": {
+      "title": "Spróbuj innych słów",
+      "text": "Żadna wiadomość, którą możesz czytać, nie pasuje do tego wyszukiwania.",
+      "withFilters": "Może pomóc też usunięcie któregoś filtra.",
+      "withoutFilters": "Słowa są wyszukiwane od początku i bez znaków diakrytycznych.",
+      "removeFilters": "Usuń filtry"
+    },
+    "channel": "kanał",
+    "goToMessageOf": "Przejdź do wiadomości: {{name}}",
+    "someone": "ktoś",
+    "loadingMore": "Wczytywanie kolejnych"
+  },
+  "pinned": {
+    "title": "Przypięte wiadomości",
+    "empty": {
+      "dm": "W tej prywatnej rozmowie nie ma jeszcze przypiętych wiadomości.",
+      "group": "W tej grupie nie ma jeszcze przypiętych wiadomości.",
+      "server": "Na tym kanale nie ma jeszcze przypiętych wiadomości."
+    },
+    "loadError": "Nie udało się wczytać listy. Zamknij ją i otwórz ponownie.",
+    "listTip": "<strong>Wskazówka:</strong> wiadomość przypniesz z jej menu kontekstowego, prawym przyciskiem myszy albo przez trzy kropki na jej pasku.",
+    "jump": "Przejdź",
+    "unpin": "Odepnij",
+    "confirm": {
+      "pinTitle": "Przypnij wiadomość",
+      "unpinTitle": "Odepnij wiadomość",
+      "pin": "Przypnij",
+      "unpin": "Odepnij",
+      "pinText": {
+        "dm": "Trafi do przypiętych tej rozmowy i wszyscy będą ją widzieć.",
+        "group": "Trafi do przypiętych tej grupy i wszyscy będą ją widzieć.",
+        "server": "Trafi do przypiętych tego kanału i wszyscy będą ją widzieć."
+      },
+      "unpinText": {
+        "dm": "Zniknie z przypiętych tej rozmowy. Sama wiadomość nie zostanie usunięta.",
+        "group": "Zniknie z przypiętych tej grupy. Sama wiadomość nie zostanie usunięta.",
+        "server": "Zniknie z przypiętych tego kanału. Sama wiadomość nie zostanie usunięta."
+      },
+      "tip": "<strong>Wskazówka:</strong> z wciśniętym <key>Shift</key> nie pojawi się pytanie."
+    },
+    "notice": {
+      "yours": {
+        "dm": "Przypięto <message>wiadomość</message> w tej rozmowie.",
+        "group": "Przypięto <message>wiadomość</message> w tej grupie.",
+        "server": "Przypięto <message>wiadomość</message> na tym kanale."
+      },
+      "fromOther": {
+        "dm": "<author>{{name}}</author> przypina <message>wiadomość</message> w tej rozmowie.",
+        "group": "<author>{{name}}</author> przypina <message>wiadomość</message> w tej grupie.",
+        "server": "<author>{{name}}</author> przypina <message>wiadomość</message> na tym kanale."
+      },
+      "someone": "Ktoś",
+      "seeAll": "Zobacz wszystkie",
+      "delete": "Usuń powiadomienie"
+    },
+    "error": {
+      "offline": "Nie udało się. Sprawdź połączenie i spróbuj ponownie."
+    }
+  },
+  "saved": {
+    "title": "Zapisane wiadomości",
+    "empty": "Zapisuj wiadomości, które chcesz mieć pod ręką.",
+    "tip": "<strong>Wskazówka:</strong> wiadomość zapiszesz z jej menu kontekstowego, prawym przyciskiem myszy albo przez trzy kropki na jej pasku. Tylko ty widzisz swoje zapisane wiadomości.",
+    "loadError": "Nie udało się wczytać listy. Zamknij ją i otwórz ponownie.",
+    "jump": "Przejdź",
+    "remove": "Usuń z zapisanych",
+    "place": {
+      "server": "{{channel}} na serwerze {{server}}",
+      "dm": "Wiadomości prywatne: {{name}}",
+      "group": "Grupa {{name}}",
+      "unknown": "W rozmowie"
+    },
+    "notices": {
+      "saved": "Zapisano wiadomość",
+      "removed": "Usunięto z zapisanych",
+      "offline": "Nie udało się. Sprawdź połączenie i spróbuj ponownie."
+    }
+  },
+  "switcher": {
+    "title": "Szybkie przełączanie",
+    "open": "Przejdź do kanału lub rozmowy ({{shortcut}})",
+    "label": "Dokąd chcesz przejść",
+    "placeholder": "Dokąd chcesz przejść?",
+    "results": "Miejsca",
+    "empty": "Jeszcze nic tu nie ma. Dodaj znajomego albo dołącz do serwera.",
+    "nothing": "Nic dla „{{query}}”. Spróbuj innej nazwy.",
+    "openFailed": "Nie udało się otworzyć rozmowy z {{name}}. Spróbuj ponownie.",
+    "unread": "Nieprzeczytane",
+    "mentions_one": "{{count, number}} wzmianka",
+    "mentions_few": "{{count, number}} wzmianki",
+    "mentions_many": "{{count, number}} wzmianek",
+    "mentions_other": "{{count, number}} wzmianki",
+    "kind": {
+      "group": "Grupa",
+      "server": "Serwer"
+    },
+    "prefix": {
+      "channels": "kanały",
+      "voice": "głosowe",
+      "people": "osoby",
+      "servers": "serwery"
+    },
+    "keys": {
+      "choose": "wybierz",
+      "go": "przejdź",
+      "enterKey": "Enter"
+    }
+  }
+}

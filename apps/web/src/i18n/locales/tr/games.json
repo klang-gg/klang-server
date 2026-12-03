@@ -1,0 +1,62 @@
+{
+  "elapsed": {
+    "justNow": "Az önce başladı",
+    "minutes_one": "{{count}} dakikadır",
+    "minutes_other": "{{count, number}} dakikadır",
+    "hours_one": "{{count}} saattir",
+    "hours_other": "{{count, number}} saattir",
+    "hoursAndMinutes": "{{hours, number}} saat {{minutes}} dakikadır"
+  },
+  "activity": {
+    "playingGame": "<hidden>Oynuyor: </hidden>{{name}}",
+    "playing": "Oynuyor",
+    "playingNow": "Şimdi oynanıyor",
+    "shareInCall": "Aramada paylaş: {{name}}"
+  },
+  "settings": {
+    "saving": "Kaydediliyor",
+    "name": {
+      "nameLabel": "Adı",
+      "hint": "Sen oynarken başkaları bu adı görür. Oyun şu dosyadan tanınır: {{executable}}."
+    },
+    "add": {
+      "title": "Oyun ekle",
+      "description": "Oyunu açık olanların arasından seç. Listede yoksa oyunu aç ve tekrar bak.",
+      "checkAgain": "Tekrar bak",
+      "searchLabel": "Açık olanlarda ara",
+      "searchPlaceholder": "Ara",
+      "nothingOpen": "Pencereli açık bir program yok. Oyunu aç ve tekrar bak.",
+      "nothingMatches": "Sonuç yok: “{{query}}”.",
+      "openPrograms": "Açık programlar",
+      "alreadyAdded": "Zaten oyunlarında",
+      "error": "Eklenemedi."
+    },
+    "now": {
+      "title": "Şu an",
+      "download": "Uygulamayı indir",
+      "browser": "Tarayıcıdan ne oynadığın anlaşılamaz. Masaüstü uygulaması bunu kendisi görür ve başkalarına gösterir.",
+      "goToPrivacy": "Gizlilik’e git",
+      "off": "Ne oynadığına bakılmıyor: Gizlilik’te “Ne oynadığını göster” kapalı.",
+      "nothing": "Açık bir şey yok. Bir oyun aç, burada görünür; tanınmazsa oyunlarına ekle."
+    },
+    "rename": "Yeniden adlandır",
+    "renameGame": "Yeniden adlandır: {{name}}",
+    "couldNotSave": "Kaydedilemedi.",
+    "remove": {
+      "label": "Kaldır: {{name}}",
+      "error": "Kaldırılamadı. Tekrar dene.",
+      "own": "Açtığında artık tanınmayacak. İstediğin zaman yeniden ekleyebilirsin.",
+      "fromCatalog": "Katalogdaki adıyla yeniden görünecek."
+    },
+    "yourGames": {
+      "title": "Oyunların",
+      "description": "Eklediğin ya da yeniden adlandırdığın oyunlar. Hesabına kaydedilir.",
+      "emptyDesktop": "Bir oyun kendiliğinden tanınmıyorsa onu aç ve buradan ekle.",
+      "emptyBrowser": "Henüz hiç oyun eklemedin. Oyunlar masaüstü uygulamasından eklenir."
+    },
+    "attribution": "Oyun verileri: <anchor>IGDB.com</anchor>"
+  },
+  "recent": {
+    "title": "Son oynananlar"
+  }
+}

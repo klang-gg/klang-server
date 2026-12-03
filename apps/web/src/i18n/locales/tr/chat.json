@@ -1,0 +1,717 @@
+{
+  "message": {
+    "deleted": "Bu mesaj silindi",
+    "removeTombstone": "Kaldır",
+    "edited": "(düzenlendi)",
+    "spoiler": "Spoiler: görmek için tıkla",
+    "deletedUser": "Silinmiş kullanıcı",
+    "viewProfileOf": "Profili gör: {{name}}",
+    "pinned": "Sabitlendi",
+    "optionsFor": "Mesaj seçenekleri: {{name}}",
+    "markUnreadFailed": "Okunmadı olarak işaretlenemedi. Tekrar dene.",
+    "editing": {
+      "label": "Mesajı düzenle",
+      "keybinds": "Kaydetmek için <key>Enter</key>, yeni satır için <key>Shift+Enter</key>, iptal için <key>Esc</key>.",
+      "noFiles": "Mesaj düzenlenirken dosya eklenemez"
+    },
+    "actions": {
+      "removeReaction": "{{emoji}} tepkisini kaldır",
+      "reactWith": "{{emoji}} ile tepki ver",
+      "reactWithOther": "Başka bir emojiyle tepki ver",
+      "reply": "Yanıtla",
+      "more": "Diğer işlemler",
+      "edit": "Mesajı düzenle",
+      "removeEmbeds": "Önizlemeleri kaldır",
+      "pin": "Mesajı sabitle",
+      "unpin": "Sabitlemeyi kaldır",
+      "copyText": "Metni kopyala",
+      "delete": "Mesajı sil",
+      "report": "Mesajı şikâyet et"
+    },
+    "reaction": {
+      "label_one": "{{emoji}} {{count}}",
+      "label_other": "{{emoji}} {{count}}",
+      "labelWithYours_one": "{{emoji}} {{count}}, seninki dahil",
+      "labelWithYours_other": "{{emoji}} {{count}}, seninki dahil",
+      "who": {
+        "you": "Sen",
+        "more_one": "{{count}} kişi daha",
+        "more_other": "{{count, number}} kişi daha",
+        "people_one": "{{names}}, {{emoji}} ile tepki verdi",
+        "people_other": "{{names}}, {{emoji}} ile tepki verdi",
+        "withYou_one": "{{emoji}} ile tepki verdin",
+        "withYou_other": "{{names}}, {{emoji}} ile tepki verdiniz",
+        "loading": "Tepki verenler yükleniyor…"
+      },
+      "failed": "Tepkin kaydedilemedi. Tekrar dene.",
+      "view": {
+        "title": "Tepkiler",
+        "emojis": "Emojiler",
+        "error": "Tepki verenler yüklenemedi. Tekrar dene.",
+        "nobody": "Bu tepkiyi artık kimse vermiyor."
+      },
+      "remove": {
+        "one": "Kaldır",
+        "fromSomeone": "{{name}} adlı kişinin tepkisini kaldır",
+        "overview_one": "{{emoji}} ile {{count}} tepki",
+        "overview_other": "{{emoji}} ile {{count, number}} tepki",
+        "all": "Tümünü kaldır",
+        "ofEmoji": {
+          "title": "{{emoji}} tepkilerini kaldır",
+          "text_one": "Bu mesajdaki {{emoji}} tepkisi kaldırılacak. Bu geri alınamaz.",
+          "text_other": "Bu mesajdaki {{count, number}} {{emoji}} tepkisinin tümü kaldırılacak. Bu geri alınamaz.",
+          "action": "Tümünü kaldır"
+        },
+        "ofMessage": {
+          "title": "Tüm tepkileri kaldır",
+          "text_one": "Bu mesajdaki tek tepki kaldırılacak. Bu geri alınamaz.",
+          "text_other": "Bu mesajdaki tüm emojilerden {{count, number}} tepki kaldırılacak. Bu geri alınamaz.",
+          "action": "Tümünü kaldır"
+        },
+        "failed": "Tepki kaldırılamadı. Tekrar dene.",
+        "failedMany": "Tepkiler kaldırılamadı. Tekrar dene."
+      }
+    }
+  },
+  "poll": {
+    "inline": "Anket: {{question}}",
+    "chooseOne": "Bir yanıt seç",
+    "chooseMany": "Bir veya daha fazla yanıt seç",
+    "vote": "Oy ver",
+    "showResults": "Sonuçları gör",
+    "backToVoting": "Oylamaya dön",
+    "keepVote": "İptal",
+    "changeVote": "Oyu değiştir",
+    "removeVote": "Oyu geri çek",
+    "viewVotes": "Oyları gör",
+    "close": "Şimdi bitir",
+    "ended": "Sona erdi",
+    "votes_one": "{{count}} oy",
+    "votes_other": "{{count, number}} oy",
+    "daysLeft_one": "{{count}} gün kaldı",
+    "daysLeft_other": "{{count}} gün kaldı",
+    "hoursLeft_one": "{{count}} saat kaldı",
+    "hoursLeft_other": "{{count}} saat kaldı",
+    "minutesLeft_one": "{{count}} dakika kaldı",
+    "minutesLeft_other": "{{count}} dakika kaldı",
+    "lessThanAMinuteLeft": "Bir dakikadan az kaldı",
+    "result_one": "{{answer}}: {{count}} oy, {{percent}}.",
+    "result_other": "{{answer}}: {{count, number}} oy, {{percent}}.",
+    "isYourVote": "Bu senin oyun.",
+    "isWinner": "Kazanan yanıt bu.",
+    "voteFailed": "Oy verilemedi. Tekrar dene.",
+    "endFailed": "Anket bitirilemedi. Tekrar dene.",
+    "end": {
+      "title": "Anketi bitir",
+      "text": "Mevcut oylarla herkes için hemen biter. Yeniden açılamaz.",
+      "action": "Anketi bitir"
+    },
+    "votesOf": {
+      "title": "Oylar",
+      "replies": "Yanıtlar",
+      "loading": "Oy verenler yükleniyor…",
+      "error": "Oy verenler yüklenemedi. Tekrar dene.",
+      "nobody": "Bu yanıta henüz kimse oy vermedi."
+    },
+    "create": {
+      "open": "Anket oluştur",
+      "title": "Anket oluştur",
+      "question": "Soru",
+      "questionPlaceholder": "Ne sormak istiyorsun?",
+      "charactersLeft_one": "{{count}} karakter kaldı",
+      "charactersLeft_other": "{{count}} karakter kaldı",
+      "replies": "Yanıtlar",
+      "answerPlaceholder": "Bir yanıt yaz",
+      "answerN": "Yanıt {{number}}",
+      "emojiOf": "{{number}}. yanıt için emoji seç",
+      "removeEmoji": "Emojiyi kaldır",
+      "removeAnswer": "{{number}}. yanıtı kaldır",
+      "add": "Başka bir yanıt ekle",
+      "duration": "Süre",
+      "durations": {
+        "h1": "1 saat",
+        "h4": "4 saat",
+        "h8": "8 saat",
+        "h24": "24 saat",
+        "h72": "3 gün",
+        "h168": "1 hafta"
+      },
+      "multiple": "Birden fazla yanıta izin ver",
+      "multipleHelp": "Herkes birden fazla seçebilir.",
+      "publish": "Paylaş"
+    }
+  },
+  "pollResult": {
+    "ended": "<question>{{question}}</question> anketi sona erdi.",
+    "endedWithoutVotes": "<question>{{question}}</question> anketi hiç oy almadan sona erdi.",
+    "winner_one": "Kazanan: <answers>{{answers}}</answers> ({{count}} oy, {{percent}}).",
+    "winner_other": "Kazanan: <answers>{{answers}}</answers> ({{count, number}} oy, {{percent}}).",
+    "tie_one": "Berabere: <answers>{{answers}}</answers> (her biri {{count}} oy, {{percent}}).",
+    "tie_other": "Berabere: <answers>{{answers}}</answers> (her biri {{count, number}} oy, {{percent}}).",
+    "unknown": "Bir anket sona erdi.",
+    "viewPoll": "Anketi gör",
+    "pollDeleted": "Anket silindi.",
+    "delete": "Bildirimi sil"
+  },
+  "mention": {
+    "deletedRole": "silinmiş rol",
+    "someone": "biri",
+    "unknownChannel": "bilinmeyen-kanal"
+  },
+  "quote": {
+    "viewOriginal": "Asıl mesajı gör",
+    "originalDeleted": "Asıl mesaj silindi",
+    "someone": "Biri",
+    "viewAttachment": "Eki gör",
+    "gif": "GIF",
+    "jumpToOriginal": "Yanıtlanan mesaja git",
+    "jumpToOriginalOf": "Yanıtlanan mesaja git (yazan: {{author}})"
+  },
+  "day": {
+    "today": "Bugün",
+    "yesterday": "Dün"
+  },
+  "shortDate": {
+    "today": "Bugün, {{time}}",
+    "yesterday": "Dün, {{time}}",
+    "otherDay": "{{day}}, {{time}}"
+  },
+  "typing": {
+    "people_one": "<strong>{{names}}</strong> yazıyor",
+    "people_other": "<strong>{{names}}</strong> yazıyor",
+    "multiple": "Birkaç kişi yazıyor"
+  },
+  "conversation": {
+    "dropToAttach": "Eklemek için bırak: {{title}}",
+    "cannotAttach": "Buraya dosya ekleyemezsin: {{title}}",
+    "addedToMessage": "Mesaja eklenirler: göndermeden önce bir şeyler yazabilirsin.",
+    "messagesIn": "Mesajlar: {{title}}",
+    "loadingEarlier": "Öncekiler yükleniyor",
+    "empty": "Burada henüz bir şey yok. Bir şey yaz.",
+    "emptyReadOnly": "Burada henüz bir şey yok.",
+    "jumpToPresent": "En yeniye git",
+    "newMessages": "Yeni",
+    "noSendPermission": "Bu kanala mesaj gönderme iznin yok.",
+    "someone": "biri",
+    "timedOut": "Zaman aşımındasın: okuyabilirsin ama mesaj gönderemez, tepki veremez ve sese katılamazsın. Kalan süre: {{timeLeft}}.",
+    "timedOutInTicket": "Zaman aşımındasın ama kendi talebinde ekibe yazabilirsin. Sunucunun geri kalanında yalnızca okuyabilirsin. Kalan süre: {{timeLeft}}.",
+    "verification": {
+      "registered": "Bu sunucuda yazmak için kayıtlı bir hesap gerekiyor. Her şeyi okuyabilirsin.",
+      "email": "Bu sunucuda yazmak için doğrulanmış e-posta gerekiyor. Sana gönderdiğimiz bağlantıyı aç.",
+      "account_age": "Bu sunucuda yazmak için hesabın 10 dakikadan eski olması gerekiyor. Kalan süre: {{timeLeft}}.",
+      "member_age": "Bu sunucuda yazmak için 10 dakikadır üye olman gerekiyor. Kalan süre: {{timeLeft}}.",
+      "verifyEmail": "E-postayı doğrula"
+    }
+  },
+  "composer": {
+    "whoToMention": "Kimden bahsedilecek",
+    "replyingTo": "Yanıtlıyorsun: <strong>{{name}}</strong>",
+    "cancelReply": "Yanıtlamayı bırak",
+    "seePlans": "Planları gör",
+    "attach": "Dosya ekle",
+    "add": "Dosya ekle veya anket oluştur",
+    "addWithThread": "Dosya ekle, anket veya alt başlık oluştur",
+    "uploadFile": "Dosya yükle",
+    "label": "Bir mesaj yaz",
+    "gifs": "GIF’ler",
+    "gif": "GIF",
+    "stickers": "Çıkartmalar",
+    "emojis": "Emojiler",
+    "whichEmoji": "Hangi emoji eklenecek",
+    "cannotAttach": "Buraya dosya ekleyemezsin",
+    "tooLong_one": "{{count}} karakter fazla: Bir mesaj en fazla {{max, number}} karakter olabilir. Göndermek için kısalt.",
+    "tooLong_other": "{{count, number}} karakter fazla: Bir mesaj en fazla {{max, number}} karakter olabilir. Göndermek için kısalt.",
+    "tooLongSent": "Bir mesaj en fazla {{max, number}} karakter olabilir. Kısaltıp tekrar dene.",
+    "slowmode": {
+      "enabled": "Yavaş mod açık",
+      "every": "Herkes {{duration}} içinde bir mesaj gönderebilir.",
+      "waitToSend": "Bir sonraki mesajı gönderebilmene kalan süre"
+    }
+  },
+  "attachments": {
+    "gif": "GIF",
+    "view": "Görüntüle: {{name}}",
+    "expandVideo": "Videoyu büyüt",
+    "remove": "Kaldır: {{name}}",
+    "error": {
+      "size": "Planın en fazla {{size}} boyutunda dosyalara izin veriyor.",
+      "storage": "Eklerin planındaki {{size}} alanın tamamını kullanıyor.",
+      "sizeHere": "Burada en fazla {{size}} boyutunda dosya gönderebilirsin.",
+      "storageHere": "Eklerin burada sana ayrılan {{size}} alanın tamamını kullanıyor.",
+      "uploadFailed": "Dosya yüklenemedi.",
+      "uploadFailedRetry": "Dosya yüklenemedi. Tekrar dene."
+    }
+  },
+  "viewer": {
+    "couldNotOpen": "Dosya açılamadı.",
+    "opening": "Açılıyor…",
+    "cannotPreview": "Bu dosya burada görüntülenemiyor.",
+    "download": "İndir",
+    "position": "{{current}} / {{total}}",
+    "openInNewTab": "Yeni sekmede aç",
+    "previous": "Önceki",
+    "next": "Sonraki"
+  },
+  "emojis": {
+    "loading": "Emojiler yükleniyor…",
+    "search": "Emoji ara",
+    "skinTone": "Ten rengini değiştir",
+    "empty": "Bu adda bir emoji yok.",
+    "hint": "Arka arkaya birkaç tane eklemek için Shift + tıkla",
+    "servers": "Sunuculara göre emojiler",
+    "standard": "Emojiler",
+    "searchIn": "{{server}} içinde ara",
+    "fromYourServers": "Sunucularından"
+  },
+  "gifs": {
+    "placeholder": "KLIPY’de ara",
+    "search": "GIF ara",
+    "unavailable": "GIF’ler şu anda kullanılamıyor.",
+    "error": "GIF’ler yüklenemedi. Birazdan tekrar dene.",
+    "empty": "Bununla ilgili GIF yok.",
+    "list": "GIF’ler",
+    "sendThis": "Bu GIF’i gönder",
+    "sendTitle": "Gönder: “{{title}}”",
+    "poweredByKlipy": "KLIPY ile",
+    "saved": "Kaydedilen GIF’ler",
+    "removeFromSaved": "Kaydedilenlerden çıkar",
+    "noLongerLoads": "Bu GIF artık yüklenmiyor",
+    "savedError": "Kaydettiğin GIF’ler yüklenemedi. Birazdan tekrar dene.",
+    "savedEmpty": "En çok kullandığın GIF’leri, üzerine gelince çıkan kalple kaydet.",
+    "savedFull_one": "Zaten kaydedilmiş {{count}} GIF var. Bunu kaydetmek için birini çıkar.",
+    "savedFull_other": "Zaten kaydedilmiş {{count, number}} GIF var. Bunu kaydetmek için birini çıkar."
+  },
+  "stickers": {
+    "deleted": "Silinmiş çıkartma",
+    "inline": "Çıkartma: {{name}}",
+    "search": "Çıkartma ara",
+    "searchIn": "{{server}} içinde ara",
+    "servers": "Sunuculara göre çıkartmalar",
+    "everyone": "Tüm çıkartmaların",
+    "empty": "Bununla ilgili çıkartma yok.",
+    "none": "Sunucularında henüz çıkartma yok",
+    "noneHint": "Sunucuyu yönetenler bunları sunucu ayarlarındaki Çıkartmalar bölümünden yükler.",
+    "send": "Gönder: {{name}}",
+    "hint": "Göndermek için birini seç"
+  },
+  "embeds": {
+    "label": "Önizleme",
+    "videoFrom": "Video: {{site}}",
+    "webVideo": "Web’den video",
+    "play": "Oynat: {{name}}",
+    "openImage": "Görseli aç",
+    "linkedImage": "Bağlantılı görsel",
+    "remove": {
+      "title": "Önizlemeleri kaldır",
+      "action": "Önizlemeleri kaldır",
+      "text": "Herkes için kaldırılırlar ve mesajı düzenlesen bile geri gelmezler. Bağlantılar kalır."
+    }
+  },
+  "private": {
+    "avatarOf": "Avatar: {{title}}",
+    "groupBeginning_one": "<strong>{{title}}</strong> grubunun başlangıcı. Grupta {{count}} kişi var.",
+    "groupBeginning_other": "<strong>{{title}}</strong> grubunun başlangıcı. Grupta {{count}} kişi var.",
+    "dmBeginning": "<strong>{{name}}</strong> ile sohbetinin başlangıcı.",
+    "thisPerson": "bu kişi",
+    "viewProfile": "Profilini gör",
+    "viewProfileOf": "Profili gör: {{name}}",
+    "groupOptions": "Grup seçenekleri",
+    "group": "Grup",
+    "nameGroup": "Ad ver",
+    "rename": "Adı değiştir",
+    "changeIcon": "Simgeyi değiştir",
+    "leaveGroup": "Gruptan çık",
+    "closeDm": "Sohbeti kapat",
+    "logOut": {
+      "title": "{{name}} grubundan çıkılsın mı?",
+      "text": "Grubun mesajlarını artık görmezsin. Geri dönmek için gruptan birinin seni eklemesi gerekir.",
+      "passesTo": "Grup, en uzun süredir içinde olan kişiye geçer: {{name}}.",
+      "leftEmpty": "İçeride başka kimse kalmıyor: grup boş kalacak.",
+      "error": "Gruptan çıkılamadı. Tekrar dene."
+    },
+    "close": {
+      "title": "{{name}} ile sohbet kapatılsın mı?",
+      "text": "Listenden kaybolur. Mesajlar kalır ve biri yazdığı anda geri gelir.",
+      "error": "Sohbet kapatılamadı. Tekrar dene."
+    },
+    "owner": "Oluşturan",
+    "removeFromGroup": "Gruptan çıkar: {{name}}",
+    "peopleInConversation": "Sohbetteki kişiler",
+    "online": "Çevrimiçi",
+    "offline": "Çevrimdışı",
+    "groupFull_one": "Grup dolu: {{count}} kişi.",
+    "groupFull_other": "Grup dolu: {{count}} kişi.",
+    "allInside": "Tüm arkadaşların zaten grupta.",
+    "addSomeone": "Birini ekle",
+    "yourFriends": "Arkadaşların",
+    "addFailed": "Bu kişi eklenemedi.",
+    "backToList": "Listeye dön",
+    "groupName": "Grup adı",
+    "emptyRemovesName": "Boş bırakırsan ad kaldırılır",
+    "showMembers": "Kimlerin olduğunu gör",
+    "hideMembers": "Kimlerin olduğunu gizle",
+    "showProfile": "Profilini göster",
+    "hideProfile": "Profilini gizle",
+    "people_one": "{{count}} kişi",
+    "people_other": "{{count}} kişi",
+    "messageTo": "Mesaj gönder: {{title}}",
+    "messageConversation": "Sohbete yaz",
+    "someone": "Biri"
+  },
+  "automod": {
+    "locked": "AutoMod, <channel>{{channel}}</channel> kanalında <author>{{name}}</author> kullanıcısının bir mesajını engelledi",
+    "flagged": "AutoMod, <channel>{{channel}}</channel> kanalında <author>{{name}}</author> kullanıcısının bir mesajını işaretledi",
+    "rule": "Kural: <rule>{{rule}}</rule>",
+    "match": {
+      "keyword": "Kelime: {{match}}",
+      "links": "Bağlantı: {{match}}",
+      "invites": "Davet: {{match}}",
+      "mention_spam": "Bahsetme: {{match}}"
+    },
+    "someone": "birisi",
+    "hiddenChannel": "göremediğin bir kanal",
+    "delete": "Bildirimi sil",
+    "blockedStatus": "AutoMod, <channel>{{channel}}</channel> kanalında <author>{{name}}</author> kullanıcısının bir kanal durumunu engelledi",
+    "flaggedStatus": "AutoMod, <channel>{{channel}}</channel> kanalında <author>{{name}}</author> kullanıcısının bir kanal durumunu işaretledi"
+  },
+  "welcome": {
+    "phrases": {
+      "0": "<name>{{name}}</name> geldi! Kanepede yer açın.",
+      "1": "<name>{{name}}</name> az önce iniş yaptı!",
+      "2": "<name>{{name}}</name> burada! Oyun başlasın.",
+      "3": "<name>{{name}}</name> katıldı! Herkes doğal davransın.",
+      "4": "Selam, <name>{{name}}</name>! Umarız atıştırmalık getirmişsindir.",
+      "5": "Az önce içeri giren <name>{{name}}</name> için bir alkış!",
+      "6": "<name>{{name}}</name> ortaya çıktı! Çabuk, biri müzik açsın.",
+      "7": "Dikkat: <name>{{name}}</name> sunucuda!",
+      "8": "<name>{{name}}</name> partiye katıldı!",
+      "9": "Hoş geldin, <name>{{name}}</name>!",
+      "10": "<name>{{name}}</name> sohbet etmeye geldi!",
+      "11": "Bakın kim geldi: <name>{{name}}</name>!"
+    },
+    "someone": "Biri",
+    "delete": "Hoş geldin mesajını sil"
+  },
+  "rolePanel": {
+    "inline": "Rol paneli: {{title}}",
+    "chooseMany": "İstediğin kadar rol seç",
+    "chooseOne": "Birini seç",
+    "deletedRole": "Silinmiş rol",
+    "noLongerCan": "Bu panel artık bu rolü veremez.",
+    "someCannot": "Kilitli düğmeler artık rollerini veremez.",
+    "failed": "Rolün değiştirilemedi. Tekrar dene.",
+    "reasons": {
+      "roleDeleted": "Bu panel artık bu rolü veremez: rol silindi.",
+      "everyone": "Bu panel @everyone veremez: herkeste zaten var.",
+      "dangerous": "Bu panel artık bu rolü veremez: rol yönetim ya da moderasyon izni veriyor.",
+      "aboveModeration": "Bu panel artık bu rolü veremez: rol bir moderasyon rolüyle aynı seviyede ya da üstünde ve onu alan moderasyonun erişemeyeceği bir yere çıkar.",
+      "noOwner": "Bu panel artık bu rolü veremez: paneli yayınlayan kişi artık sunucuda değil.",
+      "noPermission": "Bu panel artık bu rolü veremez: paneli yayınlayan kişi artık rolleri yönetemiyor.",
+      "aboveYou": "Bu panel artık bu rolü veremez: rol, paneli yayınlayanın seviyesinde ya da üstünde."
+    }
+  },
+  "ticketPanel": {
+    "inline": "Destek paneli: {{title}}",
+    "cannotOpen": "Bu düğme şu anda destek talebi açamıyor.",
+    "someCannotOpen": "Kilitli düğmeler şu anda destek talebi açamıyor.",
+    "failed": "Destek talebi açılamadı. Tekrar dene.",
+    "reasons": {
+      "categoryDeleted": "Bu düğme şu anda destek talebi açamıyor: kategorisi silinmiş.",
+      "noOwner": "Bu düğme şu anda destek talebi açamıyor: paneli yayınlayan kişi artık sunucuda değil.",
+      "noPermission": "Bu düğme şu anda destek talebi açamıyor: paneli yayınlayan kişi artık sunucuyu yönetemiyor."
+    },
+    "form": {
+      "description": "Ekip, yanıtlarını talebinde görecek.",
+      "optional": "İsteğe bağlı",
+      "open": "Talebi aç"
+    }
+  },
+  "ticket": {
+    "someone": "Biri",
+    "number": "Talep {{number}}",
+    "open": "Açık",
+    "closed": "Kapalı",
+    "openedBy": "Açan",
+    "handledBy": "İlgilenen",
+    "nobody": "Henüz kimse",
+    "lines": {
+      "opened": "<name>{{name}}</name> bir destek talebi açtı",
+      "claimed": "<name>{{name}}</name> talebi üstlendi",
+      "closed": "<name>{{name}}</name> talebi kapattı",
+      "reopened": "<name>{{name}}</name> talebi yeniden açtı",
+      "added": "<name>{{name}}</name> talebe şu kişiyi ekledi: <person>{{person}}</person>",
+      "removed": "<name>{{name}}</name> talepten şu kişiyi çıkardı: <person>{{person}}</person>",
+      "transferred": "<name>{{name}}</name> talebi şu kişiye devretti: <person>{{person}}</person>",
+      "opener_left": "<name>{{name}}</name> artık sunucuda olmadığı için talep kapatıldı"
+    },
+    "actions": {
+      "claim": "Üstlen",
+      "close": "Talebi kapat",
+      "reopen": "Yeniden aç",
+      "delete": "Talebi sil",
+      "people": "Birini ekle",
+      "transfer": "Devret…"
+    },
+    "closeTitle": "{{number}} numaralı talebi kapat",
+    "closeTextStaff": "Talebi açan kişi ve eklenenler artık onu göremeyecek. Ekip talebi yeniden açabilir ya da silebilir.",
+    "closeTextOwn": "Bu kanalı artık görmeyeceksin. Başka bir şeye ihtiyacın olursa yeni bir talep aç.",
+    "deleteTitle": "{{number}} numaralı talebi sil",
+    "deleteText": "Kanal tüm mesajlarıyla birlikte silinir. Bu geri alınamaz.",
+    "deleteLine": "Bildirimi sil",
+    "failed": "Yapılamadı. Tekrar dene.",
+    "people": {
+      "title": "{{number}} numaralı taleptekiler",
+      "description": "Eklediğin kişiler, talebi açan gibi talebi görür ve yazabilir.",
+      "added": "Eklenenler",
+      "noneAdded": "Henüz kimse eklenmedi.",
+      "remove": "Çıkar: {{name}}",
+      "search": "Sunucudan birini ara",
+      "noResults": "Sunucuda bu adda kimse yok.",
+      "add": "Ekle: {{name}}",
+      "canSee": "Zaten görüyor"
+    },
+    "transfer": {
+      "title": "{{number}} numaralı talebi devret",
+      "description": "Ekipten birini seç: Talep artık onda olacak ve bir bildirim alacak.",
+      "search": "Ekipten birini ara",
+      "noResults": "Ekipte bu adda kimse yok.",
+      "nobody": "Ekipte devredebileceğin başka kimse yok.",
+      "to": "{{name}} adlı kişiye devret",
+      "reasons": {
+        "alreadyHandling": "Bu kişi zaten ilgileniyor.",
+        "isYou": "Kendin üstlenmek için “Üstlen”i kullan.",
+        "notInServer": "Bu kişi artık sunucuda değil.",
+        "notInTeam": "Bu kişi bu talebin ekibinde değil.",
+        "timedOut": "Bu kişi zaman aşımında, şu an ilgilenemez."
+      }
+    }
+  },
+  "webhook": {
+    "label": "Webhook",
+    "explanation": "Bir kişi değil, bir hizmet tarafından webhook aracılığıyla gönderildi."
+  },
+  "richEmbeds": {
+    "label": "Gömülü içerik"
+  },
+  "threads": {
+    "create": "Alt başlık oluştur",
+    "open": "Alt başlığı aç",
+    "locked": "Kilitli",
+    "chip": {
+      "open": "Alt başlığı aç",
+      "replies_one": "{{count}} yanıt",
+      "replies_other": "{{count, number}} yanıt",
+      "last": "Son yanıt {{time}}"
+    },
+    "notice": {
+      "yours": "Bir alt başlık açtın: <thread>{{thread}}</thread>",
+      "fromOther": "<author>{{name}}</author> bir alt başlık açtı: <thread>{{thread}}</thread>",
+      "someone": "Biri",
+      "delete": "Bildirimi sil"
+    },
+    "dialog": {
+      "titleFromMessage": "Alt başlık oluştur",
+      "titleStandalone": "Yeni alt başlık",
+      "description": "#{{channel}} kanalını gören herkes okuyabilir ve takip edebilir.",
+      "name": "Alt başlık adı",
+      "namePlaceholder": "Ne hakkında?",
+      "firstMessage": "İlk mesaj",
+      "firstMessageHint": "İsteğe bağlı. Alt başlığın içinde de yazabilirsin.",
+      "create": "Alt başlık oluştur",
+      "failed": "Alt başlık oluşturulamadı. Tekrar dene."
+    },
+    "list": {
+      "title": "Alt başlıklar",
+      "active": "Etkin",
+      "inactive": "Etkin değil",
+      "new": "Yeni alt başlık",
+      "loadError": "Alt başlıklar yüklenemedi. Listeyi kapatıp tekrar dene.",
+      "emptyActive": "Burada etkin alt başlık yok. Bir mesajdan ya da Yeni alt başlık ile başlat.",
+      "emptyInactive": "7 gündür mesaj gelmeyen alt başlıklar biri yazana kadar burada bekler.",
+      "more": "Daha fazla göster",
+      "following": "Takip ediliyor"
+    },
+    "panel": {
+      "label": "{{name}} alt başlığı",
+      "back": "Kanala dön",
+      "close": "Alt başlığı kapat",
+      "more": "Alt başlık seçenekleri",
+      "follow": "Takip et",
+      "unfollow": "Takibi bırak",
+      "rename": "Alt başlığı yeniden adlandır",
+      "lock": "Alt başlığı kilitle",
+      "unlock": "Kilidi aç",
+      "delete": "Alt başlığı sil",
+      "copyId": "Alt başlık kimliğini kopyala",
+      "deleteTitle": "“{{name}}” silinsin mi?",
+      "deleteText": "Yanıtları herkes için silinir. Başladığı mesaj kanalda kalır.",
+      "beginning": "Alt başlık burada başlıyor.",
+      "originalDeleted": "Asıl mesaj silindi",
+      "placeholder": "{{name}} alt başlığına yaz",
+      "renamed": "Alt başlık yeniden adlandırıldı",
+      "lockedDone": "Alt başlık kilitlendi",
+      "unlocked": "Alt başlığın kilidi açıldı",
+      "deleted": "Alt başlık silindi",
+      "failed": "Olmadı. Tekrar dene."
+    },
+    "sidebar": {
+      "label": "{{name}} alt başlığı",
+      "unread": "Okunmadı",
+      "mentions_one": "{{count}} bahsetme",
+      "mentions_other": "{{count, number}} bahsetme"
+    },
+    "search": {
+      "inThread": "{{thread}} alt başlığı"
+    }
+  },
+  "commands": {
+    "picker": {
+      "label": "Komutlar",
+      "empty": "Burada henüz komut yok. Komutlar sunucuya eklenen botlarla gelir.",
+      "nothing": "“{{query}}” ile eşleşen komut yok.",
+      "failed": "Komutlar yüklenemedi. Bağlantını kontrol et ve tekrar / yaz.",
+      "needsFile": "Bir dosya istiyor, komutlar ise henüz dosya gönderemiyor.",
+      "keys": {
+        "choose": "seç",
+        "use": "kullan",
+        "enterKey": "Enter"
+      }
+    },
+    "editor": {
+      "label": "/{{command}} kullanılıyor",
+      "remove": "Komutu kaldır",
+      "add": "{{name}} ekle",
+      "removeOption": "{{name}} kaldır",
+      "required": "Zorunlu",
+      "optional": "İsteğe bağlı",
+      "fieldRequired": "{{name}} (zorunlu)",
+      "fieldOptional": "{{name}} (isteğe bağlı)",
+      "yes": "Evet",
+      "no": "Hayır",
+      "searching": "Öneriler aranıyor…",
+      "noSuggestions": "Öneri yok. İstediğini yazabilirsin.",
+      "nothing": "“{{query}}” ile eşleşen bir şey yok.",
+      "nothingHere": "Burada seçilecek bir şey yok.",
+      "suggestions": "{{name}} seçenekleri",
+      "keys": {
+        "tab": "Tab",
+        "next": "sonraki seçenek",
+        "enterKey": "Enter",
+        "send": "gönder"
+      }
+    },
+    "hint": {
+      "text": "Metin",
+      "textMax_one": "Metin, en fazla {{count, number}} karakter",
+      "textMax_other": "Metin, en fazla {{count, number}} karakter",
+      "textMin_one": "Metin, en az {{count, number}} karakter",
+      "textMin_other": "Metin, en az {{count, number}} karakter",
+      "textRange": "Metin, {{min}} ile {{max}} karakter arası",
+      "integer": "Tam sayı",
+      "integerRange": "{{min}} ile {{max}} arasında bir tam sayı",
+      "integerMin": "Tam sayı, en az {{min}}",
+      "integerMax": "Tam sayı, en fazla {{max}}",
+      "number": "Sayı",
+      "numberRange": "{{min}} ile {{max}} arasında bir sayı",
+      "numberMin": "Sayı, en az {{min}}",
+      "numberMax": "Sayı, en fazla {{max}}",
+      "boolean": "Evet ya da hayır",
+      "user": "Bir kişi",
+      "channel": "Bir kanal",
+      "role": "Bir rol",
+      "mentionable": "Bir kişi ya da rol",
+      "choice": "Listeden bir seçenek"
+    },
+    "problem": {
+      "missing": "“{{name}}” eksik.",
+      "integer": "“{{name}}” bir tam sayı olmalı.",
+      "number": "“{{name}}” bir sayı olmalı.",
+      "range": "“{{name}}” {{min}} ile {{max}} arasında olmalı.",
+      "min": "“{{name}}” en az {{min}} olmalı.",
+      "max": "“{{name}}” en fazla {{max}} olmalı.",
+      "tooShort_one": "“{{name}}” en az {{count, number}} karakter olmalı.",
+      "tooShort_other": "“{{name}}” en az {{count, number}} karakter olmalı.",
+      "tooLong_one": "“{{name}}” en fazla {{count, number}} karakter olabilir.",
+      "tooLong_other": "“{{name}}” en fazla {{count, number}} karakter olabilir.",
+      "pick": "“{{name}}” için listeden seç.",
+      "unknownReference": "“{{name}}” içine koyduğun şey artık burada yok. Yeniden seç.",
+      "other": "“{{name}}” alanını kontrol et.",
+      "command": "Bu komut bu şekilde kullanılamaz. Yeniden seç."
+    },
+    "row": {
+      "sending": "/{{command}} gönderiliyor…",
+      "thinking": "{{name}} düşünüyor…",
+      "failed": "Uygulama yanıt vermedi.",
+      "dismiss": "Kapat",
+      "sendingContextMenu": "“{{command}}” gönderiliyor…"
+    },
+    "ephemeral": {
+      "onlyYou": "Bunu yalnızca sen görebilirsin.",
+      "dismiss": "Kapat",
+      "dismissLabel": "Bu mesajı kapat"
+    },
+    "used": {
+      "slash": "<user>{{name}}</user>, <command>/{{command}}</command> komutunu kullandı",
+      "contextMenu": "<user>{{name}}</user>, <command>“{{command}}”</command> komutunu kullandı"
+    },
+    "apps": {
+      "failed": "“{{name}}” kullanılamadı. Tekrar dene."
+    }
+  },
+  "components": {
+    "preview": "Mesajı gör",
+    "viewImage": "Görseli gör",
+    "spoiler": "Spoiler",
+    "failed": "Bu, uygulamaya gönderilemedi. Tekrar dene.",
+    "select": {
+      "placeholder": "Bir seçim yap",
+      "search": "Ara"
+    }
+  },
+  "modals": {
+    "submit": "Gönder",
+    "cancel": "İptal",
+    "sending": "Gönderiliyor…",
+    "optional": "İsteğe bağlı",
+    "gone": "Bu form artık açık değil: süresi doldu ya da zaten gönderildi. Komutu ya da düğmeyi yeniden kullan.",
+    "failed": "Form gönderilemedi. Yeniden dene.",
+    "problem": {
+      "requiredText": "Bu alanı doldur.",
+      "requiredSelect": "Bir seçenek seç.",
+      "tooShort_one": "En az {{count}} karakter yaz.",
+      "tooShort_other": "En az {{count}} karakter yaz.",
+      "tooLong_one": "En fazla {{count}} karakter.",
+      "tooLong_other": "En fazla {{count}} karakter.",
+      "tooFew_one": "En az {{count}} tane seç.",
+      "tooFew_other": "En az {{count}} tane seç.",
+      "tooMany_one": "En fazla {{count}} tane seç.",
+      "tooMany_other": "En fazla {{count}} tane seç.",
+      "unavailable": "Seçtiklerinden bazıları artık burada kullanılamıyor. Başka bir şey seç.",
+      "invalid": "Uygulama bu alanı kabul etmiyor. Kontrol et.",
+      "requiredFiles": "Bir dosya yükle.",
+      "fileType": "Uygulama bu türde dosya kabul etmiyor.",
+      "fileTooLarge": "Dosyalardan biri, planının burada izin verdiği boyuttan büyük.",
+      "unknownFile": "Dosyalardan biri artık kullanılamıyor. Kaldırıp yeniden yükle.",
+      "tooFewFiles_one": "En az {{count}} dosya yükle.",
+      "tooFewFiles_other": "En az {{count}} dosya yükle.",
+      "tooManyFiles_one": "En fazla {{count}} dosya.",
+      "tooManyFiles_other": "En fazla {{count}} dosya."
+    },
+    "files": {
+      "chooseOne": "Bir dosya seç",
+      "chooseMany": "Dosya seç",
+      "dropOne": "ya da buraya bırak",
+      "dropMany": "ya da buraya bırak",
+      "only": "yalnızca {{types}}",
+      "group": {
+        "image": "görseller",
+        "video": "videolar",
+        "audio": "ses dosyaları"
+      },
+      "uploading": "Yükleniyor…",
+      "waiting": "Dosyalar yükleniyor…",
+      "limit_one": "En fazla {{count}} dosya",
+      "limit_other": "En fazla {{count}} dosya"
+    }
+  }
+}

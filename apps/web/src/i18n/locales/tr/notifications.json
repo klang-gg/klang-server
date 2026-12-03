@@ -1,0 +1,65 @@
+{
+  "inbox": {
+    "title": "Gelen kutusu",
+    "open": "Gelen kutusu ({{shortcut}})",
+    "new_one": "{{count}} yeni bildirim",
+    "new_other": "{{count, number}} yeni bildirim",
+    "tabs": {
+      "notifications": "Bildirimler",
+      "saved": "Kaydedilenler"
+    }
+  },
+  "panel": {
+    "markAllRead": "Tümünü okundu olarak işaretle",
+    "settings": "Bildirim ayarları",
+    "emptyTitle": "Burada bir şey yok",
+    "emptyText": "Biri senden bahsettiğinde, seni yanıtladığında ya da seni eklediğinde burada göreceksin.",
+    "showMore": "Daha fazla gör"
+  },
+  "row": {
+    "someone": "Biri",
+    "now": "şimdi",
+    "new": "Yeni",
+    "mentionInServer": "<strong>{{name}}</strong> senden bahsetti <place>{{channel}} · {{server}}</place>",
+    "mentionInDm": "<strong>{{name}}</strong> senden bahsetti <place>özel mesajda</place>",
+    "replyInServer": "<strong>{{name}}</strong> mesajını yanıtladı <place>{{channel}} · {{server}}</place>",
+    "replyInDm": "<strong>{{name}}</strong> mesajını yanıtladı <place>özel mesajda</place>",
+    "request": "<strong>{{name}}</strong> seninle arkadaş olmak istiyor",
+    "requestAccepted": "<strong>{{name}}</strong> arkadaşlık isteğini kabul etti",
+    "decline": "Reddet",
+    "staffNotice": "Ekipten uyarı",
+    "appealAccepted": "İtirazını inceledik ve kabul ettik.",
+    "appealUpheld": "İtirazını inceledik; karar geçerliliğini koruyor.",
+    "reportActioned": "Şikâyetini inceledik ve gerekli adımları attık. Haber verdiğin için teşekkürler.",
+    "reportNoViolation": "Şikâyetini inceledik; kuralları ihlal etmiyor. Yine de haber verdiğin için teşekkürler.",
+    "betaApproved": "Artık bot betasındasın",
+    "betaApprovedText": "İlk uygulamanı oluşturabilirsin.",
+    "betaRejected": "Bot betası başvurun kabul edilmedi",
+    "tokenLeaked": "“{{application}}” uygulamasının token’ı herkese açık bir yerde bulundu",
+    "tokenLeakedText": "Token’ı iptal ettik ve botunun bağlantısı kesildi. Yenisini almak için sıfırla.",
+    "verificationApproved": "{{name}} doğrulandı",
+    "verificationApprovedText": "Artık daha fazla sunucuya girebilir ve Bot etiketinin yanında bir onay işareti görünür.",
+    "verificationRejected": "{{name}} doğrulanamadı",
+    "intentsOff": "{{name}} 100’den fazla sunucuda",
+    "intentsOffText_one": "{{intents}}, Klang ekibi inceleyene kadar kapalı. İncelemeyi Doğrulama sekmesinden iste.",
+    "intentsOffText_other": "{{intents}}, Klang ekibi inceleyene kadar kapalı. İncelemeyi Doğrulama sekmesinden iste.",
+    "intentsReviewApproved": "{{name}} botunun intent’leri incelendi",
+    "intentsReviewApprovedText": "Tüm sunucularında çalışıyorlar.",
+    "intentsReviewRejected": "{{name}} botunun intent’lerini onaylayamadık"
+  },
+  "system": {
+    "titleInServer": "{{author}} · {{channel}} · {{server}}",
+    "someone": "Biri",
+    "request": "Seninle arkadaş olmak istiyor.",
+    "file": "Bir dosya gönderdi.",
+    "someoneMention": "@biri",
+    "roleMention": "@rol",
+    "channel": "#kanal",
+    "hiddenMessage": "Yeni mesaj"
+  },
+  "invite": {
+    "text": "Klang arka plandayken sana yazıldı. Hiçbir şeyi kaçırmamak için tarayıcı bildirimlerini aç.",
+    "enable": "Bildirimleri aç",
+    "notNow": "Şimdi değil"
+  }
+}

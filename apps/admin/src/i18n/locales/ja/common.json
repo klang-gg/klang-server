@@ -1,0 +1,106 @@
+{
+  "documentTitle": "Klang · スタッフパネル",
+  "brand": {
+    "title": "スタッフパネル",
+    "subtitle": "プラットフォームのモデレーション"
+  },
+  "nav": {
+    "label": "セクション",
+    "overview": "概要",
+    "reports": "通報",
+    "users": "ユーザー",
+    "servers": "サーバー",
+    "administration": "管理",
+    "business": "ビジネス",
+    "subscriptions": "サブスクリプション",
+    "overture": "Overture Pass",
+    "games": "ゲーム",
+    "staff": "スタッフ",
+    "auditLog": "スタッフ監査ログ",
+    "beta": "クローズドベータ",
+    "developers": "開発者（ベータ）",
+    "conversation": "会話",
+    "application": "アプリケーション",
+    "openMenu": "メニューを開く",
+    "menu": "パネルのメニュー",
+    "openReports": "未対応の通報：{{n}}件",
+    "banners": "全体バナー"
+  },
+  "roles": {
+    "admin": "管理者",
+    "moderator": "モデレーター"
+  },
+  "plans": {
+    "free": "無料",
+    "plus": "Plus",
+    "pro": "Pro"
+  },
+  "tier": "Tier {{n}}",
+  "signOut": "ログアウト",
+  "language": "言語",
+  "notStaff": {
+    "title": "スタッフ専用です",
+    "text": "このアカウントには、プラットフォームのスタッフとしてのロールがありません。",
+    "otherAccount": "別のアカウントでログイン"
+  },
+  "reauth": {
+    "title": "もう一度サインイン",
+    "text": "このセッションは2段階認証のコードなしで開かれました。パネルを使うには、もう一度サインインしてコードを入力してください。",
+    "signIn": "もう一度サインイン"
+  },
+  "overview": {
+    "description": "プラットフォームの現在の状況です。",
+    "refresh": "更新",
+    "openReports": "未対応の通報",
+    "onlineNow": "現在オンライン",
+    "onlineDetail": "アプリを開いている人",
+    "inVoiceNow": "現在ボイス中",
+    "inVoiceDetail": "チャンネルと通話",
+    "activeSanctions": "有効な処分",
+    "usersDetail": "登録済み{{registered}} · 今日の新規{{today}}",
+    "messages": "メッセージ",
+    "messagesDetail": "過去24時間",
+    "toHandle": "対応待ち",
+    "openQueue": "キューを開く",
+    "nothingPending": "対応待ちはありません。",
+    "seeAll": "すべて見る",
+    "nobodyOnline": "オンラインの人はいません。"
+  },
+  "presence": {
+    "online": "オンライン",
+    "idle": "退席中",
+    "dnd": "取り込み中",
+    "invisible": "オンライン（オンライン状態を隠す）",
+    "offline": "オフライン",
+    "inVoice": "ボイス中"
+  },
+  "time": {
+    "justNow": "たった今",
+    "hoursLeft_other": "残り{{count, number}}時間",
+    "minutesLeft_other": "残り{{count, number}}分"
+  },
+  "members_other": "メンバー{{count, number}}人",
+  "quoted": "「{{text}}」",
+  "close": "閉じる",
+  "characterCount_other": "{{written}}／{{count, number}}文字",
+  "loading": "読み込み中…",
+  "loadFailed": "読み込めませんでした。",
+  "loadMore": "さらに読み込む",
+  "deletedUser": "削除されたユーザー",
+  "back": "戻る",
+  "cancel": "キャンセル",
+  "add": "追加",
+  "remove": "削除",
+  "lift": "解除",
+  "investigate": "調査する",
+  "empty": "空です。",
+  "nothing": "何もありません。",
+  "yes": "はい",
+  "no": "いいえ",
+  "id": "ID",
+  "renderFailed": {
+    "title": "この画面を表示できませんでした",
+    "text": "一部を表示できませんでした。もう一度お試しください。繰り返す場合はパネルを再読み込みしてください。",
+    "retry": "再試行"
+  }
+}

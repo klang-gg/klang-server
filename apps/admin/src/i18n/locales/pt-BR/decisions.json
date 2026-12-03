@@ -1,0 +1,630 @@
+{
+  "reasons": {
+    "child_sexual_content": {
+      "name": "Conteúdo sexual envolvendo menores"
+    },
+    "child_sexualization": {
+      "name": "Sexualizar menores ou aliciá-los"
+    },
+    "terrorist_content": {
+      "name": "Conteúdo terrorista"
+    },
+    "illegal_goods": {
+      "name": "Vender ou obter produtos ilegais"
+    },
+    "illegal_other": {
+      "name": "Outro conteúdo ou atividade ilegal"
+    },
+    "harassment": {
+      "name": "Assédio"
+    },
+    "threats": {
+      "name": "Ameaças"
+    },
+    "coordinated_harassment": {
+      "name": "Assédio em grupo ou raids"
+    },
+    "hate_speech": {
+      "name": "Discurso de ódio"
+    },
+    "violence_incitement": {
+      "name": "Incitação à violência"
+    },
+    "doxxing": {
+      "name": "Divulgar dados pessoais de outra pessoa"
+    },
+    "intimate_imagery": {
+      "name": "Imagens íntimas sem consentimento"
+    },
+    "self_harm_promotion": {
+      "name": "Incentivar a automutilação ou o suicídio"
+    },
+    "spam": {
+      "name": "Spam"
+    },
+    "scam": {
+      "name": "Golpes ou phishing"
+    },
+    "impersonation": {
+      "name": "Falsificação de identidade"
+    },
+    "malware": {
+      "name": "Links para programas maliciosos"
+    },
+    "payment_abuse": {
+      "name": "Abuso nos pagamentos"
+    },
+    "covert_recording": {
+      "name": "Gravar outras pessoas sem que elas saibam"
+    },
+    "intellectual_property": {
+      "name": "Violação de direitos autorais ou de marcas"
+    },
+    "service_attack": {
+      "name": "Atacar o serviço"
+    },
+    "limit_circumvention": {
+      "name": "Burlar os limites do serviço"
+    },
+    "automation": {
+      "name": "Automatizar contas ou fazer scraping"
+    },
+    "offensive_name": {
+      "name": "Um nome que ofende ou se passa por outra pessoa"
+    },
+    "underage": {
+      "name": "Abaixo da idade mínima"
+    },
+    "report_abuse": {
+      "name": "Abusar das denúncias"
+    },
+    "sanction_evasion": {
+      "name": "Burlar uma decisão da equipe"
+    },
+    "sexual_content_public": {
+      "name": "Conteúdo sexual explícito à vista de todos"
+    },
+    "graphic_violence": {
+      "name": "Violência explícita"
+    }
+  },
+  "rules": {
+    "rules-child-safety": "Segurança de menores",
+    "rules-illegal": "Conteúdo ou atividade ilegal",
+    "rules-harassment": "Assédio, ameaças, ódio ou violência",
+    "rules-privacy": "Dados pessoais ou imagens íntimas de outra pessoa",
+    "rules-self-harm": "Incentivar a automutilação ou o suicídio",
+    "rules-spam": "Spam, golpes, falsificação de identidade e programas maliciosos",
+    "rules-recording": "Gravar outras pessoas sem que elas saibam",
+    "rules-ip": "Direitos autorais, marcas e outros direitos",
+    "rules-platform": "Atacar o serviço ou burlar os limites dele",
+    "account-names": "Nomes que se passam por outra pessoa ou ofendem",
+    "edad": "Idade mínima",
+    "rules-report-abuse": "Abusar das denúncias",
+    "rules-sanction-evasion": "Burlar uma decisão da equipe",
+    "rules-sexual-content": "Conteúdo sexual explícito à vista de todos",
+    "rules-graphic-violence": "Violência explícita"
+  },
+  "treatments": {
+    "standard": "Padrão",
+    "protected": "Protegido",
+    "restricted": "Restrito"
+  },
+  "treatmentHelp": {
+    "standard": "O comunicado diz onde e quando aconteceu.",
+    "protected": "Protegido: o comunicado não diz o canal nem o dia, para não expor ninguém. Não cite ninguém na sua nota.",
+    "restricted": "Restrito: a pessoa recebe um comunicado neutro, sem fatos nem nota. Antes de decidir, confirme que as provas estão guardadas e que a autoridade foi avisada."
+  },
+  "types": {
+    "warning": "Aviso",
+    "content_removal": "Remover conteúdo",
+    "feature_limit": "Limitar funções",
+    "suspension": "Suspender",
+    "ban": "Banir",
+    "guild_suspension": "Suspender o servidor",
+    "application_suspension": "Suspender o aplicativo"
+  },
+  "limits": {
+    "direct_messages": {
+      "name": "Mensagens diretas",
+      "effect": "Não pode abrir mensagens diretas, nem escrever ou ligar nelas ou nos grupos."
+    },
+    "friend_requests": {
+      "name": "Pedidos de amizade",
+      "effect": "Não pode enviar. Aceitar os que receber, pode."
+    },
+    "reports": {
+      "name": "Denúncias",
+      "effect": "Não pode denunciar. Recorrer desta decisão, pode."
+    },
+    "purchases": {
+      "name": "Compras",
+      "effect": "Não pode comprar planos, tiers nem o Overture Pass. O que já tem continua."
+    }
+  },
+  "durations": {
+    "h1": "1 hora",
+    "h12": "12 horas",
+    "d1": "1 dia",
+    "d3": "3 dias",
+    "w1": "1 semana",
+    "d30": "30 dias",
+    "d90": "90 dias",
+    "d365": "1 ano"
+  },
+  "outcomes": {
+    "content_removed": "Medida tomada: conteúdo removido",
+    "warning": "Medida tomada: aviso",
+    "restriction": "Medida tomada: restrição",
+    "other_action": "Medida tomada: outra medida",
+    "no_violation": "Sem violação",
+    "duplicate": "Duplicada",
+    "decision_upheld": "Recurso: decisão mantida",
+    "decision_reversed": "Recurso: decisão revertida"
+  },
+  "notice": {
+    "statement": "Nota da equipe"
+  },
+  "dialog": {
+    "title": "Decidir sobre {{name}}",
+    "removeTitle_one": "Remover a mensagem de {{name}}",
+    "removeTitle_many": "Remover mensagens de {{name}}",
+    "removeTitle_other": "Remover mensagens de {{name}}",
+    "fromReport": "Da denúncia {{id}}",
+    "staffReview": "Análise própria: sem denúncia",
+    "serverReview": "Sobre o servidor inteiro. O comunicado vai para o dono.",
+    "applicationReview": "Sobre o aplicativo de um bot. O comunicado vai para o dono.",
+    "reason": "Motivo",
+    "searchReasons": "Buscar entre os motivos",
+    "searchKeys": "↑ ↓ Enter",
+    "noReasons": "Nenhum motivo corresponde a “{{q}}”. Se um caso não se encaixa em nenhum, adiciona-se um código: não existe “outro”.",
+    "suggested": "{{rule}}. Sugerido pela denúncia: confira.",
+    "change": "Trocar",
+    "what": "O quê",
+    "notAllowed": "Este motivo não permite",
+    "signupBlockBan": "Por 30 dias, não será possível criar contas a partir dos dispositivos dessa pessoa, e as novas a partir dos IPs dela ficarão marcadas para revisão.",
+    "signupBlockSuspension": "Enquanto durar, não será possível criar contas a partir dos dispositivos dessa pessoa, e as novas a partir dos IPs dela ficarão marcadas para revisão.",
+    "howLong": "Por quanto tempo",
+    "until": "Até {{date}}",
+    "whichLimits": "O que a pessoa não vai poder fazer",
+    "basedOn": "Com base em",
+    "toRemove": "Mensagens a remover",
+    "pickedOf": "{{picked}} de {{total}}",
+    "reported": "Denunciada",
+    "basedOnHelp": "O comunicado diz onde e quando, nunca o que a pessoa escreveu.",
+    "restrictedNoFacts": "Um comunicado restrito não conta os fatos. As mensagens continuam na cópia da denúncia.",
+    "automated": "Algo automático detectou primeiro",
+    "automatedHelp": "O AutoMod, o alerta de raid ou os sinais de cliente modificado. A decisão continua sendo de uma pessoa, e o comunicado diz isso.",
+    "statement": "Nota para {{name}}",
+    "statementOwner": "Nota para o dono",
+    "statementPlaceholder": "Opcional. O que você quer que a pessoa saiba.",
+    "statementHelp": "A pessoa vai ler exatamente como você escrever.",
+    "statementProtected": "A pessoa vai ler exatamente como você escrever. Não cite quem denunciou nem ninguém: este caso é protegido.",
+    "statementRestricted": "Decisões restritas não têm nota.",
+    "internalNote": "Nota interna",
+    "internalPlaceholder": "O que você viu e por que está decidindo isso.",
+    "internalHelp": "Só a equipe vê. Não pode ser editada e é excluída depois de um ano; o motivo fica no registro de auditoria.",
+    "restricted": {
+      "title": "Antes de decidir",
+      "evidence": "As provas estão guardadas",
+      "evidenceHelp": "A cópia da denúncia e, se houver imagens, a cópia privada. Ninguém guarda no próprio computador.",
+      "authority": "Comunicação à autoridade",
+      "sent": "Feita",
+      "sentHelp": "A autoridade ou o canal de denúncia foi avisado.",
+      "not_required": "Não é necessária",
+      "not_requiredHelp": "Explique o porquê na nota interna.",
+      "reference": "A referência da autoridade, se houver"
+    },
+    "preview": {
+      "label": "Prévia do comunicado",
+      "title": "O que {{name}} vai ver",
+      "titleOwner": "O que o dono vai ver",
+      "language": "Idioma da prévia",
+      "theirs": "O da pessoa",
+      "yours": "O seu",
+      "empty": "Escolha um motivo e você verá o comunicado exatamente como a pessoa vai receber.",
+      "appealBox": "Aqui a pessoa pode recorrer, uma vez."
+    },
+    "missing": {
+      "reason": "Escolha um motivo.",
+      "limits": "Escolha pelo menos um limite.",
+      "messages": "Escolha pelo menos uma mensagem.",
+      "evidence": "Confirme que as provas estão guardadas.",
+      "authority": "Diga se a autoridade foi avisada.",
+      "internalNote": "Escreva a nota interna: pelo menos 10 caracteres."
+    },
+    "shortcut": "Ctrl+Enter decide.",
+    "actions": {
+      "warning": "Enviar o aviso",
+      "feature_limit": "Limitar funções",
+      "suspension": "Suspender por {{duration}}",
+      "ban": "Banir {{name}}",
+      "guild_suspension": "Suspender o servidor",
+      "application_suspension": "Suspender o aplicativo",
+      "content_removal_one": "Remover {{count, number}} mensagem",
+      "content_removal_many": "Remover {{count, number}} mensagens",
+      "content_removal_other": "Remover {{count, number}} mensagens"
+    },
+    "toRemovePiece": "O que é removido"
+  },
+  "notes": {
+    "title": "Notas internas",
+    "empty": "Ainda não há notas. O que a próxima pessoa precisa saber vai aqui.",
+    "formerStaff": "Ex-membro da equipe",
+    "label": "Nova nota interna",
+    "placeholder": "Escreva uma nota para a equipe",
+    "help": "Só a equipe vê. Não podem ser editadas e são excluídas depois de um ano.",
+    "add": "Adicionar a nota"
+  },
+  "close": {
+    "title": "Encerrar a denúncia",
+    "subtitle": "Quem denunciou fica sabendo do resultado.",
+    "outcome": "Resultado",
+    "endings": {
+      "actioned": "Medida tomada",
+      "no_violation": "Sem violação",
+      "duplicate": "Duplicada",
+      "decision_upheld": "Mantida",
+      "decision_reversed": "Revertida"
+    },
+    "whatWasDone": "O que foi feito",
+    "actions": {
+      "content_removed": "Conteúdo removido",
+      "warning": "Aviso",
+      "restriction": "Restrição",
+      "other_action": "Outra medida"
+    },
+    "duplicateOf": "Duplicada de",
+    "duplicatePlaceholder": "O ID da denúncia original",
+    "duplicateHelp": "Ela recebe o resultado da original, agora ou quando a original for encerrada.",
+    "duplicateNotFound": "Não existe nenhuma denúncia com esse ID.",
+    "comment": "Comentário para {{name}}",
+    "theReporter": "quem denunciou",
+    "commentPlaceholder": "Opcional",
+    "commentHelp": "A pessoa lê em “Minhas denúncias”. Nada sobre a outra pessoa.",
+    "commentDuplicate": "A pessoa recebe o comentário da original.",
+    "note": "Nota interna",
+    "notePlaceholder": "O que foi feito e por quê.",
+    "noteHelp": "Só a equipe vê.",
+    "missing": {
+      "outcome": "Escolha como termina.",
+      "action": "Escolha o que foi feito.",
+      "duplicate": "Escreva o ID da denúncia original.",
+      "note": "Escreva a nota interna."
+    },
+    "shortcut": "Ctrl+Enter encerra.",
+    "closeAndNext": "Encerrar e ir para a próxima",
+    "closedDuplicate": "Duplicada da denúncia {{id}}",
+    "commentSent": "Comentário enviado para quem denunciou"
+  },
+  "hold": {
+    "title": "Retenção legal",
+    "none": "Sem retenção. É excluída dois anos depois de encerrada, como as outras.",
+    "hold": "Reter",
+    "until": "Retida até {{date}}",
+    "by": "Retida por {{name}}",
+    "extend": "Prorrogar",
+    "lift": "Retirar",
+    "holdTitle": "Reter a denúncia",
+    "holdText": "A denúncia, as decisões dela e as provas privadas ficam guardadas até essa data, mesmo que tivessem que ser excluídas.",
+    "liftTitle": "Retirar a retenção",
+    "liftText": "A partir de agora, ela é excluída quando chegar a hora, como qualquer outra.",
+    "untilLabel": "Até",
+    "untilHelp": "No máximo cinco anos.",
+    "reason": "Motivo",
+    "reasonPlaceholder": "A solicitação, a referência dela e quem a fez.",
+    "holdAction": "Reter a denúncia",
+    "liftAction": "Retirar a retenção",
+    "logged": "Fica no registro de auditoria da equipe."
+  },
+  "report": {
+    "decide": "Decidir sobre {{name}}",
+    "removeMessages_one": "Remover a mensagem",
+    "removeMessages_many": "Remover mensagens",
+    "removeMessages_other": "Remover mensagens",
+    "close": "Encerrar a denúncia"
+  },
+  "peek": {
+    "label": "Uma olhada na conta",
+    "about": "Sobre",
+    "joined": "Entrou em {{date}}",
+    "inForceUntil": "{{what}} até {{date}}",
+    "reportsAbout": "Denúncias",
+    "decisions": "Decisões",
+    "blockedBy": "Bloqueada por",
+    "lastDecisions": "Últimas decisões",
+    "noDecisions": "Sem decisões.",
+    "openPage": "Abrir a página"
+  },
+  "page": {
+    "decide": "Decidir",
+    "more": "Mais",
+    "investigate": "Investigar a conta",
+    "deleteAll": "Excluir todas as mensagens",
+    "investigateTitle": "Investigar {{name}}",
+    "investigateText": "Por 24 horas, você verá as relações da pessoa com nomes. Só você, e cada página fica registrada. As conversas dela continuam exigindo uma investigação própria.",
+    "investigateAction": "Abrir a investigação",
+    "investigatePlaceholder": "Por quê: a denúncia, o padrão que você vê.",
+    "decisions": "Decisões",
+    "noDecisions": "Sem decisões.",
+    "tabs": {
+      "relationships": "Relações",
+      "audit": "Registro da equipe"
+    }
+  },
+  "decisions": {
+    "appealed": "Recorrida",
+    "fromUntil": "De {{from}} até {{to}}",
+    "by": "por {{name}}",
+    "detailDescription": "{{reason}}. Decidida em {{date}}.",
+    "legacyDescription": "Decidida em {{date}}, antes da 0.0.22: texto livre.",
+    "asSent": "O comunicado como foi enviado ({{language}})",
+    "legacy": "O que foi dito à pessoa",
+    "lift": "Retirar a decisão"
+  },
+  "relationships": {
+    "types": {
+      "friend": "Amigos",
+      "pending_incoming": "Pedidos recebidos",
+      "pending_outgoing": "Pedidos enviados",
+      "blocked": "Bloqueou"
+    },
+    "blockedBy": "Bloqueada por",
+    "blockedByNote": "Quem bloqueia a conta nunca é mostrado: só quantos.",
+    "moreThan": "10.000+",
+    "since": "Desde {{date}}",
+    "cantRemoveBlocks": "Os bloqueios da pessoa nunca são removidos",
+    "removeOne": "Remover {{name}}",
+    "locked": {
+      "title": "A lista com nomes exige um motivo",
+      "text": "Ela abre com uma denúncia aberta sobre esta conta ou com uma investigação sua sobre ela. As contagens acima são para toda a equipe.",
+      "investigate": "Investigar a conta"
+    },
+    "basis": {
+      "report": "Aberta por causa de",
+      "reportLink": "uma denúncia aberta",
+      "investigation": "Aberta pela sua investigação, {{left}}.",
+      "logged": "Cada página que você vê fica registrada."
+    },
+    "empty": {
+      "friend": "{{name}} não tem amigos aqui.",
+      "pending_incoming": "{{name}} não tem pedidos esperando.",
+      "pending_outgoing": "{{name}} não enviou nenhum pedido.",
+      "blocked": "{{name}} não bloqueou ninguém."
+    },
+    "removeAll": {
+      "pending_incoming_one": "Remover o pedido recebido",
+      "pending_incoming_many": "Remover os {{count, number}} pedidos recebidos",
+      "pending_incoming_other": "Remover os {{count, number}} pedidos recebidos",
+      "pending_outgoing_one": "Remover o pedido enviado",
+      "pending_outgoing_many": "Remover os {{count, number}} pedidos enviados",
+      "pending_outgoing_other": "Remover os {{count, number}} pedidos enviados"
+    },
+    "removeTitle": {
+      "friend": "Remover a amizade",
+      "pending_incoming": "Remover o pedido",
+      "pending_outgoing": "Remover o pedido"
+    },
+    "removeText": "{{name}} não fica sabendo: vai para o registro e, se fizer parte de uma decisão, os fatos dela contam isso.",
+    "removeAction": "Remover",
+    "removeAllAction_one": "Remover {{count, number}}",
+    "removeAllAction_many": "Remover {{count, number}}",
+    "removeAllAction_other": "Remover {{count, number}}",
+    "reason": "Motivo",
+    "reasonPlaceholder": "Por quê: spam, uma avalanche de pedidos…"
+  },
+  "sessions": {
+    "count_one": "{{count, number}} sessão aberta",
+    "count_many": "{{count, number}} sessões abertas",
+    "count_other": "{{count, number}} sessões abertas",
+    "closeAll": "Encerrar todas as sessões",
+    "desktopApp": "Klang para desktop no {{os}}",
+    "browserOn": "{{browser}} no {{os}}",
+    "sameIp_one": "outra conta neste IP",
+    "sameIp_many": "outras contas neste IP",
+    "sameIp_other": "outras contas neste IP",
+    "sameDevice_one": "outra conta neste dispositivo",
+    "sameDevice_many": "outras contas neste dispositivo",
+    "sameDevice_other": "outras contas neste dispositivo",
+    "signupBlocks_one": "bloqueio de cadastro",
+    "signupBlocks_many": "bloqueios de cadastro",
+    "signupBlocks_other": "bloqueios de cadastro",
+    "noteModerator": "Contado a partir das sessões ativas e dos bloqueios de cadastro, sem guardar nada para isso. No IPv6, conta só o endereço exato, então pode contar a menos. Quais contas são, só os administradores veem.",
+    "noteAdmin": "Contado a partir das sessões ativas e dos bloqueios de cadastro, sem guardar nada para isso. No IPv6, conta só o endereço exato, então pode contar a menos. Ao clicar em um número, você vê quais contas são, com um motivo que fica no registro.",
+    "closeTitle": "Encerrar as sessões de {{name}}",
+    "closeText_one": "A única sessão é encerrada: a pessoa vai ter que entrar de novo.",
+    "closeText_many": "As {{count, number}} são encerradas: a pessoa vai ter que entrar de novo em todos os lugares.",
+    "closeText_other": "As {{count, number}} são encerradas: a pessoa vai ter que entrar de novo em todos os lugares.",
+    "closeAction_one": "Encerrar a sessão",
+    "closeAction_many": "Encerrar {{count, number}} sessões",
+    "closeAction_other": "Encerrar {{count, number}} sessões",
+    "reason": "Motivo",
+    "reasonPlaceholder": "Por quê: uma conta roubada, uma senha compartilhada…",
+    "lookIpTitle": "Contas neste IP",
+    "lookDeviceTitle": "Contas neste dispositivo",
+    "lookText": "Isso liga contas entre si: diga por quê. Fica no registro.",
+    "lookFound_one": "{{count, number}} conta, agora",
+    "lookFound_many": "{{count, number}} contas, agora",
+    "lookFound_other": "{{count, number}} contas, agora",
+    "lookReason": "Motivo",
+    "lookReasonPlaceholder": "Por quê: burlar uma sanção, um raid…",
+    "lookAction": "Ver as contas",
+    "noneShared": "Nenhuma outra conta compartilha"
+  },
+  "deleteAll": {
+    "title": "Excluir todas as mensagens de {{name}}",
+    "description": "Tudo o que a pessoa escreveu, em servidores, mensagens diretas e grupos. Não dá para desfazer.",
+    "messages_one": "{{n}} mensagem",
+    "messages_many": "{{n}} mensagens",
+    "messages_other": "{{n}} mensagens",
+    "where": "Em {{channels}} canais de {{servers}} e {{conversations}}.",
+    "servers_one": "{{count, number}} servidor",
+    "servers_many": "{{count, number}} servidores",
+    "servers_other": "{{count, number}} servidores",
+    "conversations_one": "{{count, number}} conversa privada",
+    "conversations_many": "{{count, number}} conversas privadas",
+    "conversations_other": "{{count, number}} conversas privadas",
+    "capped": "Pode haver mais: a contagem vai até 50.000 mensagens e 500 canais.",
+    "noRestricted": "Não para os motivos restritos: nesses casos, as provas são guardadas mensagem por mensagem.",
+    "confirmLabel": "Para confirmar, digite {{n}}",
+    "howItRuns": "Roda em segundo plano, em lotes. A pessoa recebe um único comunicado no fim, com a contagem real.",
+    "missingConfirm": "Digite o número de mensagens para confirmar.",
+    "action_one": "Excluir {{n}} mensagem",
+    "action_many": "Excluir {{n}} mensagens",
+    "action_other": "Excluir {{n}} mensagens",
+    "started_one": "Excluindo {{n}} mensagem. {{name}} vai receber o comunicado quando terminar.",
+    "started_many": "Excluindo {{n}} mensagens. {{name}} vai receber o comunicado quando terminar.",
+    "started_other": "Excluindo {{n}} mensagens. {{name}} vai receber o comunicado quando terminar."
+  },
+  "joins": {
+    "title": "Entradas",
+    "open": "Qualquer pessoa com um convite pode entrar.",
+    "pause": "Pausar as entradas",
+    "pauseAsStaff": "Pausar como equipe",
+    "durations": {
+      "hour": "Por 1 hora",
+      "sixHours": "Por 6 horas",
+      "day": "Por 24 horas",
+      "untilResumed": "Até a gente retomar"
+    },
+    "pausedByStaff": "Pausadas pela equipe do Klang",
+    "pausedByOwner": "Pausadas pelo servidor",
+    "pausedByAlert": "Pausadas pelo alerta de raid",
+    "until": "Até {{date}}",
+    "untilResumed": "Até a equipe retomar",
+    "ownerCant": "Quem gerencia o servidor vê isso e não pode retomá-las.",
+    "resume": "Retomar as entradas",
+    "pauseTitle": "Pausar as entradas em {{name}}",
+    "pauseText": "Ninguém vai poder entrar, nem com convite nem pelo Explorar. Quem gerencia o servidor vai ver “Pausadas pela equipe do Klang”; não é uma decisão e ninguém é avisado.",
+    "resumeTitle": "Retomar as entradas",
+    "resumeText": "Os convites voltam a funcionar na hora.",
+    "pauseAction": "Pausar as entradas",
+    "reason": "Motivo",
+    "reasonPlaceholder": "Por quê: um raid em andamento, uma denúncia…"
+  },
+  "serverPage": {
+    "staffLog": "Registro da equipe"
+  },
+  "audit": {
+    "actions": {
+      "report_legal_hold": "Aplicou uma retenção legal",
+      "report_legal_hold_lift": "Retirou uma retenção legal",
+      "staff_note_create": "Escreveu uma nota interna",
+      "relationships_view": "Viu as relações",
+      "relationships_remove": "Removeu relações",
+      "messages_delete_all": "Excluiu todas as mensagens",
+      "sessions_revoke": "Encerrou as sessões",
+      "shared_accounts_view": "Viu as contas que compartilham IP ou dispositivo",
+      "guild_joins_pause": "Pausou as entradas",
+      "guild_joins_resume": "Retomou as entradas",
+      "platform_banner_create": "Criou um banner",
+      "platform_banner_cancel": "Cancelou um banner",
+      "signup_block_lift": "Retirou um bloqueio de cadastro",
+      "webhook_remove": "Removeu um webhook",
+      "signup_flag_clear": "Marcou um cadastro como revisado",
+      "signup_attempts_search": "Buscou nos cadastros recusados"
+    },
+    "targets": {
+      "user": "conta",
+      "guild": "servidor",
+      "report": "denúncia",
+      "sanction": "decisão",
+      "channel": "conversa",
+      "webhook": "webhook",
+      "application": "aplicativo"
+    },
+    "count_one": "{{count, number}}",
+    "count_many": "{{count, number}}",
+    "count_other": "{{count, number}}",
+    "groups": {
+      "decisions": "Decisões e conteúdo",
+      "reports": "Denúncias",
+      "reading": "Consultas",
+      "accounts": "Contas",
+      "servers": "Servidores",
+      "platform": "Plataforma",
+      "billing": "Cobrança",
+      "games": "Jogos",
+      "bots": "Bots"
+    },
+    "filters": {
+      "text": "Buscar nos motivos",
+      "textNote": "O texto é buscado nos últimos 90 dias.",
+      "staff": "Quem",
+      "anyone": "Qualquer pessoa",
+      "action": "O quê",
+      "anyAction": "Qualquer ação",
+      "targetType": "Sobre o quê",
+      "anyTarget": "Sobre qualquer coisa",
+      "targetId": "ID",
+      "clear": "Limpar filtros"
+    },
+    "noMatch": "Nada corresponde a esses filtros.",
+    "emptyAccount": "A equipe ainda não fez nada com esta conta.",
+    "emptyServer": "A equipe ainda não fez nada com este servidor.",
+    "accountLabel": "O registro da equipe da conta",
+    "pieces": {
+      "pronouns": "Removeu pronomes",
+      "links": "Removeu os links de um perfil"
+    },
+    "inServer": {
+      "avatar_remove": "Removeu um avatar em {{server}}",
+      "banner_remove": "Removeu um banner em {{server}}",
+      "bio_remove": "Removeu uma biografia em {{server}}"
+    }
+  },
+  "banners": {
+    "title": "Banner global",
+    "description": "Um aviso no topo do app para todo mundo: uma manutenção, uma instabilidade. Um de cada vez, 14 dias no máximo; quem fecha não vê de novo naquele navegador.",
+    "new": "Novo banner",
+    "oneAtATime": "Já existe um no ar ou agendado: para publicar outro, cancele esse antes.",
+    "empty": "Ainda não há banners.",
+    "status": {
+      "live": "No ar",
+      "scheduled": "Agendado",
+      "ended": "Encerrado",
+      "cancelled": "Cancelado"
+    },
+    "languages_one": "{{count, number}} idioma",
+    "languages_many": "{{count, number}} idiomas",
+    "languages_other": "{{count, number}} idiomas",
+    "window": "De {{from}} até {{to}}",
+    "by": "por {{name}}",
+    "takeDown": "Tirar do ar",
+    "cancel": "Cancelar",
+    "editor": {
+      "title": "Novo banner",
+      "description": "Depois de publicado, não dá para editar: para mudar, ele é cancelado e se cria outro.",
+      "text": "Texto",
+      "textPlaceholder": "O Klang vai estar em manutenção das 02:00 às 03:00 UTC.",
+      "englishRequired": "obrigatório",
+      "addLanguage": "Adicionar um idioma",
+      "removeLanguage": "Remover {{language}}",
+      "fallback": "Quem não tiver texto no seu idioma vê o em inglês. 280 caracteres cada um, sem Markdown.",
+      "link": "Link (opcional)",
+      "linkHelp": "Só https. O app mostra o domínio.",
+      "linkBad": "Precisa ser um endereço https.",
+      "when": "Quando",
+      "starts": "Começa",
+      "now": "Agora",
+      "later": "Mais tarde",
+      "ends": "Termina",
+      "lasts_one": "Vai aparecer por {{count, number}} hora.",
+      "lasts_many": "Vai aparecer por {{count, number}} horas.",
+      "lasts_other": "Vai aparecer por {{count, number}} horas.",
+      "windowBad": "Precisa terminar depois de começar e durar no máximo 14 dias.",
+      "preview": "Como fica",
+      "previewLanguage": "Idioma da prévia",
+      "previewHelp": "No topo do app, embaixo da barra superior, na web e no desktop. No celular, ocupa duas linhas se precisar.",
+      "missing": {
+        "english": "Escreva o texto em inglês.",
+        "empty": "Um idioma que você adicionou está sem texto.",
+        "tooLong": "Um texto passa de 280 caracteres.",
+        "link": "Corrija o link.",
+        "window": "Corrija quando começa e termina."
+      },
+      "publish": "Publicar o banner",
+      "schedule": "Agendar o banner"
+    }
+  }
+}

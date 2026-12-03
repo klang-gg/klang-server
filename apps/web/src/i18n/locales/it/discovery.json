@@ -1,0 +1,102 @@
+{
+  "title": "Esplora",
+  "rail": "Esplora i server",
+  "landing": {
+    "title": "Trova la tua community",
+    "text": "Server aperti in cui puoi entrare senza invito."
+  },
+  "search": {
+    "label": "Cerca server",
+    "placeholder": "Cerca per nome o tag",
+    "clear": "Cancella la ricerca"
+  },
+  "categories": {
+    "title": "Categorie",
+    "all": "Tutte",
+    "gaming": "Videogiochi",
+    "music": "Musica",
+    "entertainment": "Intrattenimento",
+    "tech": "Tecnologia",
+    "study": "Studio",
+    "anime": "Anime e manga",
+    "art": "Arte",
+    "community": "Community"
+  },
+  "sort": {
+    "label": "Ordina",
+    "members": "Più membri",
+    "activity": "Più attivi"
+  },
+  "sections": {
+    "featured": "In evidenza",
+    "everyone": "Tutti i server",
+    "results": "Risultati per «{{search}}»"
+  },
+  "card": {
+    "featured": "In evidenza",
+    "online_one": "{{count, number}} online",
+    "online_many": "{{count, number}} online",
+    "online_other": "{{count, number}} online",
+    "members_one": "{{count, number}} membro",
+    "members_many": "{{count, number}} di membri",
+    "members_other": "{{count, number}} membri",
+    "tags": "Tag",
+    "join": "Unisciti",
+    "joinServer": "Unisciti a {{name}}",
+    "joining": "Ti stai unendo…",
+    "joined": "Ti sei unito",
+    "goTo": "Vai a {{name}}",
+    "report": "Segnala {{name}}"
+  },
+  "loadMore": "Carica altri",
+  "loading": "Caricamento dei server…",
+  "empty": {
+    "title": "Niente qui con questo",
+    "text": "Prova con un'altra parola o guarda in tutte le categorie.",
+    "seeAll": "Vedi tutti i server",
+    "noneTitle": "Ancora nessun server in Esplora",
+    "noneText": "Se ne hai uno con 10 persone o più, aggiungilo dalle sue impostazioni."
+  },
+  "error": {
+    "title": "Impossibile caricare Esplora",
+    "text": "Controlla la connessione e riprova.",
+    "retry": "Riprova"
+  },
+  "signedOut": {
+    "connect": "Accedi",
+    "signUp": "Registrati"
+  },
+  "joiningServer": "Ti stai unendo al server…",
+  "errors": {
+    "noLongerListed": "Questo server non è più in Esplora.",
+    "banned": "Sei stato bannato da questo server.",
+    "tooManyServers": "Sei già in {{max}} server, il massimo. Esci da uno per entrare in un altro.",
+    "tooManyAttempts": "Hai provato a entrare in molti server di fila. Aspetta qualche minuto.",
+    "other": "Impossibile unirti. Riprova."
+  },
+  "settings": {
+    "section": "Esplora",
+    "explanation": "Chiunque potrà trovare il server in Esplora ed entrare senza invito, anche senza un account Klang.",
+    "toggle": "Mostra in Esplora",
+    "description": "Descrizione",
+    "descriptionHint": "Di cosa si parla qui, in una o due frasi. Tra 10 e {{max}} caratteri.",
+    "category": "Categoria",
+    "chooseOne": "Scegline una",
+    "tags": "Tag",
+    "tagsHint": "Fino a {{max}}, separati da virgole. Aiutano a trovarlo.",
+    "preview": "Ecco come apparirà",
+    "requirements": "Per apparire servono una descrizione e una categoria.",
+    "saved": "Salvato",
+    "error": "Impossibile salvare. Controlla la descrizione e i tag.",
+    "status": {
+      "visible": "È in Esplora.",
+      "off": "Non è in Esplora.",
+      "tooFewMembers_one": "Apparirà quando avrà {{min}} membri con un account (gli ospiti non contano). Ora ne ha {{count, number}}.",
+      "tooFewMembers_many": "Apparirà quando avrà {{min}} membri con un account (gli ospiti non contano). Ora ne ha {{count, number}}.",
+      "tooFewMembers_other": "Apparirà quando avrà {{min}} membri con un account (gli ospiti non contano). Ora ne ha {{count, number}}.",
+      "hiddenByStaff": "Il team di Klang l'ha rimosso da Esplora. Quello che metti qui viene salvato, ma non apparirà.",
+      "nsfw": "Non appare perché ha canali per adulti.",
+      "suspended": "Non appare: il server è sospeso."
+    }
+  }
+}

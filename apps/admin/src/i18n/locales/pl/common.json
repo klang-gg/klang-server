@@ -1,0 +1,118 @@
+{
+  "documentTitle": "Klang · Panel zespołu",
+  "brand": {
+    "title": "Panel zespołu",
+    "subtitle": "Moderacja platformy"
+  },
+  "nav": {
+    "label": "Sekcje",
+    "overview": "Przegląd",
+    "reports": "Zgłoszenia",
+    "users": "Użytkownicy",
+    "servers": "Serwery",
+    "administration": "Administracja",
+    "business": "Biznes",
+    "subscriptions": "Subskrypcje",
+    "overture": "Overture Pass",
+    "games": "Gry",
+    "staff": "Zespół",
+    "auditLog": "Dziennik zespołu",
+    "beta": "Zamknięta beta",
+    "developers": "Deweloperzy (beta)",
+    "conversation": "Rozmowa",
+    "application": "Aplikacja",
+    "openMenu": "Otwórz menu",
+    "menu": "Menu panelu",
+    "openReports": "Otwarte zgłoszenia: {{n}}",
+    "banners": "Baner ogólny"
+  },
+  "roles": {
+    "admin": "Administrator",
+    "moderator": "Moderator"
+  },
+  "plans": {
+    "free": "Darmowy",
+    "plus": "Plus",
+    "pro": "Pro"
+  },
+  "tier": "Tier {{n}}",
+  "signOut": "Wyloguj się",
+  "language": "Język",
+  "notStaff": {
+    "title": "To miejsce jest tylko dla zespołu",
+    "text": "Twoje konto nie ma żadnej roli w zespole platformy.",
+    "otherAccount": "Zaloguj się na inne konto"
+  },
+  "reauth": {
+    "title": "Zaloguj się ponownie",
+    "text": "Ta sesja została otwarta bez kodu uwierzytelniania dwuskładnikowego. Zaloguj się ponownie i wpisz go, aby korzystać z panelu.",
+    "signIn": "Zaloguj się ponownie"
+  },
+  "overview": {
+    "description": "Jak wygląda platforma w tej chwili.",
+    "refresh": "Odśwież",
+    "openReports": "Otwarte zgłoszenia",
+    "onlineNow": "Teraz online",
+    "onlineDetail": "Z otwartą aplikacją",
+    "inVoiceNow": "Teraz na głosowym",
+    "inVoiceDetail": "Na kanałach i w połączeniach",
+    "activeSanctions": "Obowiązujące sankcje",
+    "usersDetail": "Zarejestrowani: {{registered}} · nowi dziś: {{today}}",
+    "messages": "Wiadomości",
+    "messagesDetail": "Ostatnie 24 godziny",
+    "toHandle": "Do rozpatrzenia",
+    "openQueue": "Otwórz kolejkę",
+    "nothingPending": "Nic nie czeka.",
+    "seeAll": "Zobacz wszystkie",
+    "nobodyOnline": "Nikt nie jest online."
+  },
+  "presence": {
+    "online": "Online",
+    "idle": "Zaraz wracam",
+    "dnd": "Nie przeszkadzać",
+    "invisible": "Online, niewidoczny",
+    "offline": "Offline",
+    "inVoice": "na głosowym"
+  },
+  "time": {
+    "justNow": "przed chwilą",
+    "hoursLeft_one": "Została {{count, number}} h",
+    "hoursLeft_few": "Zostały {{count, number}} h",
+    "hoursLeft_many": "Zostało {{count, number}} h",
+    "hoursLeft_other": "Zostało {{count, number}} h",
+    "minutesLeft_one": "Została {{count, number}} min",
+    "minutesLeft_few": "Zostały {{count, number}} min",
+    "minutesLeft_many": "Zostało {{count, number}} min",
+    "minutesLeft_other": "Zostało {{count, number}} min"
+  },
+  "members_one": "{{count, number}} członek",
+  "members_few": "{{count, number}} członków",
+  "members_many": "{{count, number}} członków",
+  "members_other": "{{count, number}} członka",
+  "quoted": "„{{text}}”",
+  "close": "Zamknij",
+  "characterCount_one": "{{written}} z {{count, number}} znaku",
+  "characterCount_few": "{{written}} z {{count, number}} znaków",
+  "characterCount_many": "{{written}} z {{count, number}} znaków",
+  "characterCount_other": "{{written}} z {{count, number}} znaku",
+  "loading": "Wczytywanie…",
+  "loadFailed": "Nie udało się tego wczytać.",
+  "loadMore": "Wczytaj więcej",
+  "deletedUser": "Usunięty użytkownik",
+  "back": "Wstecz",
+  "cancel": "Anuluj",
+  "add": "Dodaj",
+  "remove": "Usuń",
+  "lift": "Uchyl",
+  "investigate": "Zbadaj",
+  "empty": "Pusto.",
+  "nothing": "Nic.",
+  "yes": "Tak",
+  "no": "Nie",
+  "id": "ID",
+  "renderFailed": {
+    "title": "Nie udało się wyświetlić tego ekranu",
+    "text": "Części nie udało się wyświetlić. Spróbuj ponownie, a jeśli to się powtórzy, przeładuj panel.",
+    "retry": "Spróbuj ponownie"
+  }
+}

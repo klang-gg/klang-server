@@ -1,0 +1,99 @@
+{
+  "title": "Entdecken",
+  "rail": "Server entdecken",
+  "landing": {
+    "title": "Finde deine Community",
+    "text": "Offene Server, denen du ohne Einladung beitreten kannst."
+  },
+  "search": {
+    "label": "Server suchen",
+    "placeholder": "Nach Name oder Tag suchen",
+    "clear": "Suche löschen"
+  },
+  "categories": {
+    "title": "Kategorien",
+    "all": "Alle",
+    "gaming": "Gaming",
+    "music": "Musik",
+    "entertainment": "Unterhaltung",
+    "tech": "Technik",
+    "study": "Lernen",
+    "anime": "Anime & Manga",
+    "art": "Kunst",
+    "community": "Community"
+  },
+  "sort": {
+    "label": "Sortieren",
+    "members": "Meiste Mitglieder",
+    "activity": "Am aktivsten"
+  },
+  "sections": {
+    "featured": "Empfohlen",
+    "everyone": "Alle Server",
+    "results": "Ergebnisse für „{{search}}“"
+  },
+  "card": {
+    "featured": "Empfohlen",
+    "online_one": "{{count, number}} online",
+    "online_other": "{{count, number}} online",
+    "members_one": "{{count, number}} Mitglied",
+    "members_other": "{{count, number}} Mitglieder",
+    "tags": "Tags",
+    "join": "Beitreten",
+    "joinServer": "{{name}} beitreten",
+    "joining": "Wird beigetreten …",
+    "joined": "Beigetreten",
+    "goTo": "Zu {{name}}",
+    "report": "{{name}} melden"
+  },
+  "loadMore": "Mehr laden",
+  "loading": "Server werden geladen …",
+  "empty": {
+    "title": "Dazu gibt es hier nichts",
+    "text": "Versuch es mit einem anderen Wort oder schau in alle Kategorien.",
+    "seeAll": "Alle Server ansehen",
+    "noneTitle": "Noch keine Server in Entdecken",
+    "noneText": "Wenn du einen mit 10 oder mehr Leuten hast, trag ihn in seinen Einstellungen ein."
+  },
+  "error": {
+    "title": "Entdecken konnte nicht geladen werden",
+    "text": "Prüf deine Verbindung und versuch es noch mal.",
+    "retry": "Erneut versuchen"
+  },
+  "signedOut": {
+    "connect": "Anmelden",
+    "signUp": "Registrieren"
+  },
+  "joiningServer": "Du trittst dem Server bei …",
+  "errors": {
+    "noLongerListed": "Dieser Server ist nicht mehr in Entdecken.",
+    "banned": "Du wurdest von diesem Server gebannt.",
+    "tooManyServers": "Du bist schon auf {{max}} Servern, das ist das Maximum. Verlass einen, um einem anderen beizutreten.",
+    "tooManyAttempts": "Du hast versucht, vielen Servern hintereinander beizutreten. Warte ein paar Minuten.",
+    "other": "Beitreten hat nicht geklappt. Versuch es noch mal."
+  },
+  "settings": {
+    "section": "Entdecken",
+    "explanation": "Alle können den Server in Entdecken finden und ohne Einladung beitreten, auch ohne Klang-Konto.",
+    "toggle": "In Entdecken anzeigen",
+    "description": "Beschreibung",
+    "descriptionHint": "Worum es hier geht, in ein, zwei Sätzen. Zwischen 10 und {{max}} Zeichen.",
+    "category": "Kategorie",
+    "chooseOne": "Wähl eine aus",
+    "tags": "Tags",
+    "tagsHint": "Bis zu {{max}}, durch Kommas getrennt. Sie helfen beim Finden.",
+    "preview": "So wird es aussehen",
+    "requirements": "Damit er erscheint, braucht er eine Beschreibung und eine Kategorie.",
+    "saved": "Gespeichert",
+    "error": "Speichern hat nicht geklappt. Prüf die Beschreibung und die Tags.",
+    "status": {
+      "visible": "Er ist in Entdecken.",
+      "off": "Er ist nicht in Entdecken.",
+      "tooFewMembers_one": "Er erscheint, sobald er {{min}} Mitglieder mit Konto hat (Gäste zählen nicht). Gerade hat er {{count, number}}.",
+      "tooFewMembers_other": "Er erscheint, sobald er {{min}} Mitglieder mit Konto hat (Gäste zählen nicht). Gerade hat er {{count, number}}.",
+      "hiddenByStaff": "Das Klang-Team hat ihn aus Entdecken entfernt. Was du hier einträgst, wird gespeichert, aber er erscheint nicht.",
+      "nsfw": "Er erscheint nicht, weil er Kanäle mit Altersbeschränkung hat.",
+      "suspended": "Er erscheint nicht: Der Server ist gesperrt."
+    }
+  }
+}

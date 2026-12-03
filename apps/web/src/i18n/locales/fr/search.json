@@ -1,0 +1,277 @@
+{
+  "tokens": {
+    "from": "de",
+    "mentions": "mentionne",
+    "has": "contient",
+    "before": "avant",
+    "after": "après",
+    "during": "pendant",
+    "in": "dans",
+    "pinned": "épinglé"
+  },
+  "content": {
+    "link": "lien",
+    "image": "image",
+    "video": "vidéo",
+    "file": "fichier",
+    "embed": "intégration"
+  },
+  "values": {
+    "yes": "oui",
+    "no": "non",
+    "today": "aujourd’hui",
+    "yesterday": "hier"
+  },
+  "box": {
+    "search": "Rechercher",
+    "searchIn": "Rechercher dans {{title}}",
+    "searchMessages": "Rechercher des messages",
+    "clear": "Effacer la recherche",
+    "suggestions": "Suggestions de recherche",
+    "removeFilter": "Retirer le filtre {{label}} : {{value}}",
+    "editFilter": "Modifier le filtre {{label}} : {{value}}"
+  },
+  "chips": {
+    "withColon": "{{label}} :",
+    "from": "De",
+    "mentions": "Mentionne",
+    "has": "Contient",
+    "before": "Avant",
+    "after": "Après",
+    "during": "Pendant",
+    "in": "Dans",
+    "pinned": "Épinglé"
+  },
+  "sections": {
+    "search": "Rechercher",
+    "filters": "Filtres",
+    "history": "Historique"
+  },
+  "filters": {
+    "from": {
+      "title": "D’un utilisateur précis",
+      "detail": "{{key}}: utilisateur"
+    },
+    "has": {
+      "title": "Contient un type de contenu précis",
+      "detail": "{{key}}: {{link}}, {{embed}} ou {{file}}"
+    },
+    "mentions": {
+      "title": "Mentionne un utilisateur précis",
+      "detail": "{{key}}: utilisateur"
+    },
+    "before": {
+      "title": "Avant une date",
+      "detail": "{{key}}: date"
+    },
+    "after": {
+      "title": "Après une date",
+      "detail": "{{key}}: date"
+    },
+    "during": {
+      "title": "Pendant un jour ou un mois",
+      "detail": "{{key}}: date"
+    },
+    "in": {
+      "title": "Dans un salon",
+      "detail": "{{key}}: salon"
+    },
+    "pinned": {
+      "title": "Seulement les messages épinglés",
+      "detail": "{{key}}: {{yes}}"
+    },
+    "more": {
+      "title": "Plus de filtres",
+      "detail": "dates et épinglés",
+      "detailWithChannel": "dates, salon et épinglés"
+    }
+  },
+  "suggestions": {
+    "title": {
+      "from": "D’un utilisateur",
+      "mentions": "Qui mentionne",
+      "has": "Qui contient",
+      "before": "Avant",
+      "after": "Après",
+      "during": "Pendant",
+      "in": "Dans le salon",
+      "pinned": "Épinglé"
+    },
+    "searchText": "Rechercher <strong>« {{text}} »</strong>",
+    "onlyPinned": "Oui, seulement les épinglés",
+    "withoutPinned": "Non, sans les épinglés"
+  },
+  "notes": {
+    "people": "Personne de ce nom par ici.",
+    "date": "Saisissez une date : 31/12/2026, 31/12 ou un mois, comme 2026-12.",
+    "inSingle": "Il n’y a qu’une conversation ici : pas besoin.",
+    "inNone": "Aucun salon que vous pouvez lire ne porte ce nom."
+  },
+  "errors": {
+    "content": "Impossible de rechercher « {{value}} ». Essayez lien, image, vidéo, fichier ou intégration.",
+    "date": "« {{value}} » n’est pas une date. Essayez aujourd’hui, hier, 31/12/2026 ou 2026-12.",
+    "pinned": "« {{value}} » ne fonctionne pas avec {{key}} : tapez {{yes}} ou {{no}}.",
+    "channel": "Aucun salon « {{value}} » que vous pouvez lire ici.",
+    "person": "Personne ne s’appelle « {{value}} » par ici."
+  },
+  "history": {
+    "delete": "Effacer l’historique"
+  },
+  "keybinds": {
+    "text": "<key>Entrée</key> pour rechercher ; <key>↑ ↓</key> pour choisir.",
+    "choose": "<key>Entrée</key> ou <key>Tab</key> pour choisir ; <key>Échap</key> pour fermer.",
+    "onlyHere": "Seulement dans cette conversation."
+  },
+  "results": {
+    "label": "Résultats de la recherche",
+    "searching": "Recherche…",
+    "none": "Aucun résultat",
+    "total_one": "{{count}} résultat",
+    "total_many": "{{count, number}} de résultats",
+    "total_other": "{{count, number}} résultats",
+    "moreThan_one": "Plus de {{count, number}} résultat",
+    "moreThan_many": "Plus de {{count, number}} de résultats",
+    "moreThan_other": "Plus de {{count, number}} résultats",
+    "noResults": "Aucun résultat",
+    "filters": "Filtres",
+    "onlyWith": "Seulement ce qui contient",
+    "quick": {
+      "pinned": "Seulement les épinglés",
+      "link": "Un lien",
+      "image": "Une image",
+      "video": "Une vidéo",
+      "file": "Un fichier",
+      "embed": "Une intégration"
+    },
+    "applied": "(appliqué)",
+    "sort": "Trier",
+    "orders": {
+      "recent": {
+        "name": "Plus récents",
+        "detail": "Les derniers d’abord."
+      },
+      "oldest": {
+        "name": "Plus anciens",
+        "detail": "Depuis le début."
+      },
+      "relevance": {
+        "name": "Plus pertinents",
+        "detail": "Ceux qui correspondent le mieux aux mots."
+      }
+    },
+    "options": "Options de recherche",
+    "hideBlocked": "Masquer les messages des personnes bloquées",
+    "clearHistory": "Effacer l’historique de recherche",
+    "close": "Fermer la recherche",
+    "errors": {
+      "tooMany": "Vous avez lancé beaucoup de recherches d’affilée. Patientez quelques secondes et réessayez.",
+      "offline": "Impossible de lancer la recherche. Vérifiez votre connexion et réessayez."
+    },
+    "empty": {
+      "title": "Essayez avec d’autres mots",
+      "text": "Aucun message que vous pouvez lire ne correspond à cette recherche.",
+      "withFilters": "Retirer un filtre peut aussi aider.",
+      "withoutFilters": "Les mots sont recherchés par leur début, sans tenir compte des accents.",
+      "removeFilters": "Retirer les filtres"
+    },
+    "channel": "salon",
+    "goToMessageOf": "Aller au message de {{name}}",
+    "someone": "quelqu’un",
+    "loadingMore": "Chargement de la suite"
+  },
+  "pinned": {
+    "title": "Messages épinglés",
+    "empty": {
+      "dm": "Ce message privé n’a aucun message épinglé… pour l’instant.",
+      "group": "Ce groupe n’a aucun message épinglé… pour l’instant.",
+      "server": "Ce salon n’a aucun message épinglé… pour l’instant."
+    },
+    "loadError": "Impossible de charger la liste. Fermez-la et rouvrez-la.",
+    "listTip": "<strong>Astuce :</strong> vous pouvez épingler un message depuis son menu contextuel, avec un clic droit ou avec les trois points de sa barre.",
+    "jump": "Aller",
+    "unpin": "Désépingler",
+    "confirm": {
+      "pinTitle": "Épingler le message",
+      "unpinTitle": "Désépingler le message",
+      "pin": "Épingler",
+      "unpin": "Désépingler",
+      "pinText": {
+        "dm": "Il restera dans les épinglés de cette conversation, à la vue de tous.",
+        "group": "Il restera dans les épinglés de ce groupe, à la vue de tous.",
+        "server": "Il restera dans les épinglés de ce salon, à la vue de tous."
+      },
+      "unpinText": {
+        "dm": "Il ne sera plus dans les épinglés de cette conversation. Le message n’est pas supprimé.",
+        "group": "Il ne sera plus dans les épinglés de ce groupe. Le message n’est pas supprimé.",
+        "server": "Il ne sera plus dans les épinglés de ce salon. Le message n’est pas supprimé."
+      },
+      "tip": "<strong>Astuce :</strong> en maintenant <key>Maj</key>, on ne vous demande rien."
+    },
+    "notice": {
+      "yours": {
+        "dm": "Vous avez épinglé <message>un message</message> dans cette conversation.",
+        "group": "Vous avez épinglé <message>un message</message> dans ce groupe.",
+        "server": "Vous avez épinglé <message>un message</message> dans ce salon."
+      },
+      "fromOther": {
+        "dm": "<author>{{name}}</author> a épinglé <message>un message</message> dans cette conversation.",
+        "group": "<author>{{name}}</author> a épinglé <message>un message</message> dans ce groupe.",
+        "server": "<author>{{name}}</author> a épinglé <message>un message</message> dans ce salon."
+      },
+      "someone": "Quelqu’un",
+      "seeAll": "Tout voir",
+      "delete": "Supprimer cet avis"
+    },
+    "error": {
+      "offline": "Ça n’a pas marché. Vérifiez votre connexion et réessayez."
+    }
+  },
+  "saved": {
+    "title": "Messages enregistrés",
+    "empty": "Enregistrez les messages que vous voulez garder sous la main.",
+    "tip": "<strong>Astuce :</strong> vous pouvez enregistrer un message depuis son menu contextuel, avec un clic droit ou avec les trois points de sa barre. Vos messages enregistrés ne sont visibles que par vous.",
+    "loadError": "Impossible de charger la liste. Fermez-la et rouvrez-la.",
+    "jump": "Aller",
+    "remove": "Retirer des enregistrés",
+    "place": {
+      "server": "{{channel}} dans {{server}}",
+      "dm": "Message privé avec {{name}}",
+      "group": "Dans le groupe {{name}}",
+      "unknown": "Dans une conversation"
+    },
+    "notices": {
+      "saved": "Message enregistré",
+      "removed": "Retiré des enregistrés",
+      "offline": "Ça n’a pas marché. Vérifiez votre connexion et réessayez."
+    }
+  },
+  "switcher": {
+    "title": "Sélecteur rapide",
+    "open": "Aller à un salon ou une conversation ({{shortcut}})",
+    "label": "Où voulez-vous aller",
+    "placeholder": "Où voulez-vous aller ?",
+    "results": "Destinations",
+    "empty": "Rien pour l’instant. Ajoutez un ami ou rejoignez un serveur.",
+    "nothing": "Aucun résultat pour « {{query}} ». Essayez un autre nom.",
+    "openFailed": "Impossible d’ouvrir la conversation avec {{name}}. Réessayez.",
+    "unread": "Non lu",
+    "mentions_one": "{{count, number}} mention",
+    "mentions_many": "{{count, number}} de mentions",
+    "mentions_other": "{{count, number}} mentions",
+    "kind": {
+      "group": "Groupe",
+      "server": "Serveur"
+    },
+    "prefix": {
+      "channels": "salons",
+      "voice": "vocal",
+      "people": "personnes",
+      "servers": "serveurs"
+    },
+    "keys": {
+      "choose": "choisir",
+      "go": "aller",
+      "enterKey": "Entrée"
+    }
+  }
+}

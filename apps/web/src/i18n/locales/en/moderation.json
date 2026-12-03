@@ -1,0 +1,65 @@
+{
+  "report": {
+    "title": {
+      "message": "Report message",
+      "user": "Report this person",
+      "guild": "Report server",
+      "application": "Report this bot"
+    },
+    "thanks": "Thanks. The team will review it and let you know what they decide. Nobody else knows you reported it.",
+    "youBlocked": "You blocked <strong>{{name}}</strong>. They can’t message you anymore.",
+    "done": "Done",
+    "whatsGoingOn": "What’s going on?",
+    "anythingElse": "Anything else (optional)",
+    "anythingElsePlaceholder": "Anything that helps the team understand what happened.",
+    "alsoBlock": "Also block <strong>{{name}}</strong>",
+    "blockExplanation": "They won’t be able to message you or send you requests. They won’t be notified.",
+    "failed": "Couldn’t send the report. Try again.",
+    "send": "Send report"
+  },
+  "reasons": {
+    "child_safety": "Child abuse or exploitation",
+    "illegal": "Illegal content",
+    "self_harm": "Self-harm or suicide",
+    "harassment": "Harassment or threats",
+    "spam": "Spam or scam",
+    "other": "Something else"
+  },
+  "sanctions": {
+    "warning": "Warning",
+    "suspension": "Temporary suspension",
+    "ban": "Platform ban",
+    "guild_suspension": "Server suspension"
+  },
+  "sanction": {
+    "banned": "Your account has been banned",
+    "suspended": "Your account is suspended",
+    "when": "{{type}} · {{from}}",
+    "whenAndUntil": "{{type}} · {{from}} · until {{until}}",
+    "reason": "Reason",
+    "canComeBack": "You can come back now",
+    "noLongerInEffect": "The sanction on your account is no longer in effect.",
+    "connect": "Log in",
+    "logOut": "Log out"
+  },
+  "appeal": {
+    "appealed": "You’ve appealed this decision. The team will review it and let you know here.",
+    "form": "Appeal",
+    "question": "Think this is a mistake? You can appeal once.",
+    "placeholder": "Tell us why.",
+    "failed": "Couldn’t send it. Try again.",
+    "send": "Send appeal"
+  },
+  "notice": {
+    "official": "Official warning from the team",
+    "officialOneOf_one": "Official warning from the team · 1 of {{count}}",
+    "officialOneOf_other": "Official warning from the team · 1 of {{count}}",
+    "title": "You’ve received a warning",
+    "reason": "Reason",
+    "onRecord": "It stays on your account’s record.",
+    "ifItHappensAgain": "If it happens again, your account may be <strong>suspended or banned</strong> from the platform.",
+    "cannotAppeal": "Warnings can’t be appealed.",
+    "read": "I’ve read the warning and understand what happens if it happens again.",
+    "failed": "Couldn’t confirm. Try again."
+  }
+}

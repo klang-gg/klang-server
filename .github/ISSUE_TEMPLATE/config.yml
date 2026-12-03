@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security problem
+    url: https://github.com/klang-gg/klang-server/security/advisories/new
+    about: Privately, never in a public issue. See SECURITY.md.
+  - name: The self-hosting guide
+    url: https://docs.klang.gg/self-hosting/
+    about: Installing, configuring, updating and common problems.

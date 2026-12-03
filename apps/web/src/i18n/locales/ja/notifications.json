@@ -1,0 +1,63 @@
+{
+  "inbox": {
+    "title": "受信箱",
+    "open": "受信箱（{{shortcut}}）",
+    "new_other": "新しい通知{{count, number}}件",
+    "tabs": {
+      "notifications": "通知",
+      "saved": "保存済み"
+    }
+  },
+  "panel": {
+    "markAllRead": "すべて既読にする",
+    "settings": "通知設定",
+    "emptyTitle": "まだ何もありません",
+    "emptyText": "メンションや返信をされたり、フレンドに追加されたりすると、ここに表示されます。",
+    "showMore": "もっと見る"
+  },
+  "row": {
+    "someone": "誰か",
+    "now": "たった今",
+    "new": "新着",
+    "mentionInServer": "<strong>{{name}}</strong>からメンションされました<place>（{{channel}} · {{server}}）</place>",
+    "mentionInDm": "<strong>{{name}}</strong>からメンションされました<place>（ダイレクトメッセージ）</place>",
+    "replyInServer": "<strong>{{name}}</strong>がメッセージに返信しました<place>（{{channel}} · {{server}}）</place>",
+    "replyInDm": "<strong>{{name}}</strong>がメッセージに返信しました<place>（ダイレクトメッセージ）</place>",
+    "request": "<strong>{{name}}</strong>からフレンドリクエストが届きました",
+    "requestAccepted": "<strong>{{name}}</strong>がフレンドリクエストを承認しました",
+    "decline": "拒否",
+    "staffNotice": "チームからのお知らせ",
+    "appealAccepted": "異議申し立てを確認し、受理しました。",
+    "appealUpheld": "異議申し立てを確認しましたが、決定は変わりません。",
+    "reportActioned": "通報を確認し、対応を行いました。お知らせいただきありがとうございます。",
+    "reportNoViolation": "通報を確認しましたが、ルール違反にはあたりませんでした。お知らせいただきありがとうございます。",
+    "betaApproved": "ボットのベータに参加しました",
+    "betaApprovedText": "最初のアプリケーションを作成できます。",
+    "betaRejected": "ボットのベータへの申請は承認されませんでした",
+    "tokenLeaked": "「{{application}}」のトークンが公開されていました",
+    "tokenLeakedText": "トークンを無効にしたため、ボットの接続は切れています。リセットして新しいトークンを取得してください。",
+    "verificationApproved": "{{name}}が認証されました",
+    "verificationApprovedText": "これでより多くのサーバーに参加でき、ボットラベルの横にチェックマークが表示されます。",
+    "verificationRejected": "{{name}}を認証できませんでした",
+    "intentsOff": "{{name}}が100個を超えるサーバーに参加しています",
+    "intentsOffText_other": "Klangチームの審査が終わるまで、{{intents}}はオフになります。認証タブから審査を申請してください。",
+    "intentsReviewApproved": "{{name}}のインテントが審査されました",
+    "intentsReviewApprovedText": "すべてのサーバーで使えます。",
+    "intentsReviewRejected": "{{name}}のインテントを承認できませんでした"
+  },
+  "system": {
+    "titleInServer": "{{author}}（{{channel}} · {{server}}）",
+    "someone": "誰か",
+    "request": "フレンドになりたがっています。",
+    "file": "ファイルを送信しました。",
+    "someoneMention": "@ユーザー",
+    "roleMention": "@ロール",
+    "channel": "#チャンネル",
+    "hiddenMessage": "新しいメッセージ"
+  },
+  "invite": {
+    "text": "Klangがバックグラウンドにある間にメッセージが届きました。ブラウザの通知を有効にすると見逃しません。",
+    "enable": "通知を有効にする",
+    "notNow": "後で"
+  }
+}

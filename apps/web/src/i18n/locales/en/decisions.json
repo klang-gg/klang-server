@@ -1,0 +1,52 @@
+{
+  "notice": {
+    "from": "A decision from the Klang team",
+    "statement": "Note from the team",
+    "close": "Close",
+    "failed": "The decision couldn’t be loaded. Try again in a moment."
+  },
+  "types": {
+    "warning": "A warning from the Klang team",
+    "content_removal": "Content removed",
+    "feature_limit": "Features limited",
+    "suspension": "Account suspended",
+    "ban": "Account closed",
+    "guild_suspension": "Server suspended",
+    "application_suspension": "Application suspended"
+  },
+  "limits": {
+    "view": "View the decision",
+    "direct_messages": {
+      "composer": "You can’t write in direct messages or groups until {{date}}."
+    },
+    "friend_requests": {
+      "add": "You can’t send friend requests until {{date}}. You can still accept the ones you get."
+    },
+    "purchases": {
+      "here": "You can’t buy plans, tiers or the Overture Pass until {{date}}. What you already have stays, and you can cancel it."
+    },
+    "reports": {
+      "here": "You can’t report until {{date}}. You can still appeal a decision about your account."
+    }
+  },
+  "settings": {
+    "title": "Staff decisions",
+    "description": "What the Klang team has decided about your account, with the notice you got. Each one can be appealed once.",
+    "empty": "The team hasn’t decided anything about your account.",
+    "inForceUntil": "Until {{date}}",
+    "inForce": "In force",
+    "ended": "Ended",
+    "lifted": "Lifted",
+    "appealed": "Appealed",
+    "more": "Show more"
+  },
+  "banner": {
+    "close": "Close the notice",
+    "opens": "Open {{domain}}"
+  },
+  "inbox": {
+    "decision": "The Klang team made a decision about your account",
+    "lifted": "The Klang team lifted a decision about your account",
+    "open": "Read the notice"
+  }
+}

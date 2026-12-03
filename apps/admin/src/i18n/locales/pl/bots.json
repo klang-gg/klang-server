@@ -1,0 +1,191 @@
+{
+  "tag": "BOT",
+  "developers": {
+    "title": "Deweloperzy (beta)",
+    "description": "Konta w becie botów. Tylko one widzą Deweloperów w ustawieniach, tworzą aplikacje i instalują boty. Usunięcie kogoś od razu zawiesza jego aplikacje.",
+    "addTitle": "Dodaj konto",
+    "who": "Nazwa użytkownika lub ID",
+    "whoPlaceholder": "@nazwa",
+    "note": "Notatka",
+    "noteHelp": "Widzi ją tylko zespół.",
+    "notePlaceholder": "Dlaczego dołącza: jaki bot powstaje, kim jest…",
+    "add": "Dodaj do bety",
+    "adding": "Dodawanie…",
+    "added": "{{name}} jest w becie. Zobaczy Deweloperów w ustawieniach.",
+    "notFound": "Nie ma konta z tą nazwą użytkownika ani z tym ID.",
+    "list": "Konta w becie",
+    "empty": "Nikogo jeszcze nie ma w becie.",
+    "applications_one": "{{count, number}} aplikacja",
+    "applications_few": "{{count, number}} aplikacje",
+    "applications_many": "{{count, number}} aplikacji",
+    "applications_other": "{{count, number}} aplikacji",
+    "termsAccepted": "Warunki zaakceptowane",
+    "termsPending": "Warunki jeszcze niezaakceptowane",
+    "noNote": "Bez notatki",
+    "addedBy": "Dodano {{date}}, dodał(a): {{name}}",
+    "addedOn": "Dodano {{date}}",
+    "remove": "Usuń",
+    "removeTitle": "Usuń {{name}} z bety",
+    "removeText_one": "Aplikacja zostanie od razu zawieszona: token przestanie działać, a bot zostanie na swoich serwerach, milcząc. Po powrocie do bety zostanie ponownie włączona.",
+    "removeText_few": "{{count, number}} aplikacje zostaną od razu zawieszone: tokeny przestaną działać, a boty zostaną na swoich serwerach, milcząc. Po powrocie do bety zostaną ponownie włączone.",
+    "removeText_many": "{{count, number}} aplikacji zostanie od razu zawieszonych: tokeny przestaną działać, a boty zostaną na swoich serwerach, milcząc. Po powrocie do bety zostaną ponownie włączone.",
+    "removeText_other": "{{count, number}} aplikacji zostanie od razu zawieszonych: tokeny przestaną działać, a boty zostaną na swoich serwerach, milcząc. Po powrocie do bety zostaną ponownie włączone.",
+    "removeTextNone": "Przestanie widzieć Deweloperów w ustawieniach. Nie ma żadnych aplikacji.",
+    "removeAction": "Usuń z bety"
+  },
+  "requests": {
+    "tabsLabel": "Beta botów",
+    "tabList": "Konta",
+    "tab": "Prośby",
+    "intro": "To, o co ludzie proszą w aplikacji, w sekcji Deweloperzy. Zatwierdzenie dodaje konto do bety, z tym, co chce zbudować, jako notatką. Odrzucenie pozwala poprosić ponownie po 30 dniach. W obu przypadkach osoba dowie się o tym w skrzynce.",
+    "list": "Oczekujące prośby",
+    "empty": "Brak oczekujących próśb.",
+    "sentOn": "Wysłana {{date}}",
+    "approve": "Zatwierdź",
+    "approving": "Zatwierdzanie…",
+    "approved": "{{name}} jest w becie. Daliśmy znać w skrzynce.",
+    "reject": "Odrzuć",
+    "rejectTitle": "Odrzuć prośbę: {{name}}",
+    "rejectText": "Będzie można poprosić ponownie za 30 dni. Osoba dostanie powiadomienie w skrzynce.",
+    "reason": "Powód (opcjonalnie)",
+    "reasonHelp": "Osoba przeczyta go dokładnie tak, jak go napiszesz.",
+    "reasonPlaceholder": "Napisz trochę więcej o tym, co będzie robić bot…",
+    "rejectAction": "Odrzuć",
+    "rejected": "Prośba ({{name}}) odrzucona. Daliśmy znać w skrzynce."
+  },
+  "application": {
+    "subtitle": "Jej bot to @{{username}}",
+    "states": {
+      "active": "Aktywna",
+      "suspended": "Zawieszona",
+      "betaRemoved": "Zawieszona: właściciel poza betą",
+      "ownerBlocked": "Zawieszona: konto właściciela wstrzymane",
+      "deleted": "Usunięta"
+    },
+    "suspend": "Zawieś",
+    "owner": "Właściciel",
+    "botAccount": "Konto bota",
+    "installs": "Serwery",
+    "installsOf": "{{n}} z {{limit}}",
+    "created": "Utworzona",
+    "tokenUsed": "Ostatnie użycie tokenu",
+    "tokenCreated": "Token utworzony",
+    "never": "Nigdy",
+    "noToken": "Brak tokenu",
+    "intents": "Uprzywilejowane intenty",
+    "intentNames": {
+      "guildMembers": "Członkowie serwera",
+      "messageContent": "Treść wiadomości"
+    },
+    "noIntents": "Brak",
+    "compatId": "ID aplikacji",
+    "internalId": "Wewnętrzne ID",
+    "ownerOutOfBeta": "Jej właściciela nie ma już w becie.",
+    "deleted": "Właściciel usunął ją {{date}}. Bot opuścił wszystkie serwery.",
+    "betaRemoved": "Zawieszona od {{date}}: właściciel opuścił betę. Po jego powrocie zostanie ponownie włączona.",
+    "ownerBlocked": "Zawieszona od {{date}}: konto właściciela jest zbanowane, zawieszone lub w trakcie usuwania. Zadziała znowu, gdy to się skończy.",
+    "suspendedSince": "Zawieszona od {{date}}",
+    "noReason": "Nie zapisano powodu",
+    "suspendedEffect": "Token nie działa, a bot zostaje na swoich serwerach, milcząc. Właściciel dostał powiadomienie.",
+    "openDecision": "Zobacz decyzję",
+    "reactivate": "Włącz ponownie",
+    "reactivateTitle": "Włącz ponownie {{name}}",
+    "reactivateText": "Decyzja zostanie cofnięta, a właściciel powiadomiony. Ten sam token znowu zadziała.",
+    "reactivatePlaceholder": "Dlaczego: odwołanie było zasadne, to był błąd…",
+    "liftedFromPage": "Cofnięta na stronie aplikacji",
+    "servers": "Gdzie jest",
+    "noServers": "Nie ma jej na żadnym serwerze.",
+    "installedBy": "Zainstalowano {{date}}, zainstalował(a): {{name}}",
+    "installedOn": "Zainstalowano {{date}}"
+  },
+  "account": {
+    "inBeta": "Beta botów",
+    "openApplication": "Otwórz aplikację",
+    "botNotice": "To konto jest botem aplikacji",
+    "ownedBy": "Właściciel:",
+    "rowDetail": "Serwery: {{servers}} · utworzona {{date}}",
+    "tab": "Aplikacje",
+    "empty": "To konto nie ma aplikacji."
+  },
+  "report": {
+    "openApplication": "Otwórz jego aplikację",
+    "suspend": "Zawieś aplikację",
+    "application": "Aplikacja: {{name}}",
+    "noDescription": "Brak opisu."
+  },
+  "audit": {
+    "actions": {
+      "bot_developer_add": "Dodał(a) do bety botów",
+      "bot_developer_remove": "Usunął(-ęła) z bety botów",
+      "application_view": "Wyświetlił(a) aplikację",
+      "application_suspend": "Zawiesił(a) aplikację",
+      "application_unsuspend": "Ponownie włączył(a) aplikację",
+      "bot_beta_request_approve": "Zatwierdził(a) prośbę o betę botów",
+      "bot_beta_request_reject": "Odrzucił(a) prośbę o betę botów",
+      "application_verification_approve": "Zweryfikował(a) aplikację",
+      "application_verification_reject": "Odrzucił(a) weryfikację aplikacji"
+    }
+  },
+  "verification": {
+    "tab": "Weryfikacje",
+    "intro": "Boty, które proszą o więcej niż 100 serwerów, z karty Weryfikacja swojej aplikacji. Sprawdź, czy obie strony się otwierają i dotyczą bota oraz czy każdy uprzywilejowany intent jest potrzebny. Zatwierdzenie pozwala mu dołączyć nawet do 2500 serwerów i dodaje znaczek do etykiety Bot; odrzucenie pozwala właścicielowi poprawić i poprosić ponownie. W obu przypadkach dowie się o tym w skrzynce.",
+    "list": "Oczekujące weryfikacje",
+    "empty": "Brak oczekujących weryfikacji.",
+    "title": "Weryfikacja",
+    "states": {
+      "pending": "Oczekuje",
+      "verified": "Zweryfikowana",
+      "rejected": "Odrzucona",
+      "none": "Niezgłoszona"
+    },
+    "askedOn": "Zgłoszona {{date}}",
+    "verifiedOn": "Zweryfikowana {{date}}",
+    "rejectedBy": "{{reason}} · {{date}} · {{name}}",
+    "servers": "Na {{n}} z {{limit}} serwerów",
+    "privacy": "Polityka prywatności",
+    "terms": "Warunki korzystania",
+    "why": "Do czego używa: {{intent}}",
+    "noIntents": "Nie prosi o zachowanie żadnego uprzywilejowanego intentu.",
+    "approve": "Zweryfikuj",
+    "approving": "Weryfikowanie…",
+    "approved": "{{name}} jest zweryfikowana. Daliśmy znać właścicielowi w skrzynce.",
+    "reject": "Odrzuć",
+    "rejectTitle": "Odrzuć weryfikację: {{name}}",
+    "rejectText": "Właściciel przeczyta powód i twoją notatkę, a po poprawkach może poprosić ponownie. Bot zostaje na swoich serwerach.",
+    "rejected": "Weryfikacja {{name}} została odrzucona. Daliśmy znać właścicielowi w skrzynce.",
+    "reason": "Powód",
+    "note": "Notatka dla właściciela (opcjonalnie)",
+    "notePlaceholder": "Strona prywatności zwraca 404…",
+    "noteHelp": "Właściciel przeczyta ją dokładnie tak, jak ją napiszesz.",
+    "adminsOnly": "Boty weryfikują tylko administratorzy.",
+    "verifiedTag": "Zweryfikowany",
+    "intentsOnly": "Sprawdzenie intentów",
+    "intentsOnlyText": "Już zweryfikowany. Prosi o sprawdzenie intentów oznaczonych jako nowe.",
+    "newIntent": "Nowy",
+    "approveIntents": "Zatwierdź intenty",
+    "approvedIntents": "Intenty bota {{name}} są sprawdzone. Daliśmy znać właścicielowi w jego skrzynce.",
+    "rejectedIntents": "Odrzucono sprawdzenie intentów bota {{name}}. Daliśmy znać właścicielowi w jego skrzynce.",
+    "reasons": {
+      "privacy_policy": {
+        "name": "Polityka prywatności",
+        "owner": "Brak, nie otwiera się albo nie dotyczy bota."
+      },
+      "terms_of_service": {
+        "name": "Warunki korzystania",
+        "owner": "Brak, nie otwierają się albo nie dotyczą bota."
+      },
+      "intents_not_justified": {
+        "name": "Nieuzasadnione intenty",
+        "owner": "Powody nie wyjaśniają, po co mu uprzywilejowane intenty."
+      },
+      "unclear_purpose": {
+        "name": "Niejasny cel",
+        "owner": "Opis i wniosek nie mówią, co robi bot."
+      },
+      "rules": {
+        "name": "Wbrew zasadom",
+        "owner": "Bot lub sposób jego użycia narusza zasady (w razie potrzeby zawieś go osobno)."
+      }
+    }
+  }
+}

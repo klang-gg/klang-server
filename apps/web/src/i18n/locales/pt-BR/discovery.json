@@ -1,0 +1,102 @@
+{
+  "title": "Explorar",
+  "rail": "Explorar servidores",
+  "landing": {
+    "title": "Encontre sua comunidade",
+    "text": "Servidores abertos em que você pode entrar sem convite."
+  },
+  "search": {
+    "label": "Buscar servidores",
+    "placeholder": "Busque por nome ou tag",
+    "clear": "Limpar a busca"
+  },
+  "categories": {
+    "title": "Categorias",
+    "all": "Todas",
+    "gaming": "Jogos",
+    "music": "Música",
+    "entertainment": "Entretenimento",
+    "tech": "Tecnologia",
+    "study": "Estudos",
+    "anime": "Anime e mangá",
+    "art": "Arte",
+    "community": "Comunidade"
+  },
+  "sort": {
+    "label": "Ordenar",
+    "members": "Mais membros",
+    "activity": "Mais ativos"
+  },
+  "sections": {
+    "featured": "Em destaque",
+    "everyone": "Todos os servidores",
+    "results": "Resultados para “{{search}}”"
+  },
+  "card": {
+    "featured": "Em destaque",
+    "online_one": "{{count, number}} online",
+    "online_many": "{{count, number}} online",
+    "online_other": "{{count, number}} online",
+    "members_one": "{{count, number}} membro",
+    "members_many": "{{count, number}} de membros",
+    "members_other": "{{count, number}} membros",
+    "tags": "Tags",
+    "join": "Entrar",
+    "joinServer": "Entrar em {{name}}",
+    "joining": "Entrando…",
+    "joined": "Você entrou",
+    "goTo": "Ir para {{name}}",
+    "report": "Denunciar {{name}}"
+  },
+  "loadMore": "Carregar mais",
+  "loading": "Carregando servidores…",
+  "empty": {
+    "title": "Nada por aqui com isso",
+    "text": "Tente outra palavra ou veja todas as categorias.",
+    "seeAll": "Ver todos os servidores",
+    "noneTitle": "Ainda não há servidores no Explorar",
+    "noneText": "Se você tem um com 10 pessoas ou mais, inclua-o pelas configurações dele."
+  },
+  "error": {
+    "title": "Não foi possível carregar o Explorar",
+    "text": "Verifique sua conexão e tente de novo.",
+    "retry": "Tentar de novo"
+  },
+  "signedOut": {
+    "connect": "Entrar",
+    "signUp": "Criar conta"
+  },
+  "joiningServer": "Entrando no servidor…",
+  "errors": {
+    "noLongerListed": "Este servidor não está mais no Explorar.",
+    "banned": "Você foi banido deste servidor.",
+    "tooManyServers": "Você já está em {{max}} servidores, que é o máximo. Saia de algum para entrar em outro.",
+    "tooManyAttempts": "Você tentou entrar em muitos servidores seguidos. Espere alguns minutos.",
+    "other": "Não foi possível entrar. Tente de novo."
+  },
+  "settings": {
+    "section": "Explorar",
+    "explanation": "Qualquer pessoa poderá encontrar o servidor no Explorar e entrar sem convite, mesmo sem conta no Klang.",
+    "toggle": "Aparecer no Explorar",
+    "description": "Descrição",
+    "descriptionHint": "O que acontece aqui, em uma ou duas frases. Entre 10 e {{max}} caracteres.",
+    "category": "Categoria",
+    "chooseOne": "Escolha uma",
+    "tags": "Tags",
+    "tagsHint": "Até {{max}}, separadas por vírgulas. Ajudam a encontrá-lo.",
+    "preview": "Vai ficar assim",
+    "requirements": "Para aparecer, são necessárias uma descrição e uma categoria.",
+    "saved": "Salvo",
+    "error": "Não foi possível salvar. Revise a descrição e as tags.",
+    "status": {
+      "visible": "Aparece no Explorar.",
+      "off": "Não aparece no Explorar.",
+      "tooFewMembers_one": "Vai aparecer quando tiver {{min}} membros com conta (convidados não contam). Agora tem {{count, number}}.",
+      "tooFewMembers_many": "Vai aparecer quando tiver {{min}} membros com conta (convidados não contam). Agora tem {{count, number}}.",
+      "tooFewMembers_other": "Vai aparecer quando tiver {{min}} membros com conta (convidados não contam). Agora tem {{count, number}}.",
+      "hiddenByStaff": "A equipe do Klang o retirou do Explorar. O que você puser aqui fica salvo, mas ele não vai aparecer.",
+      "nsfw": "Não aparece porque tem canais para adultos.",
+      "suspended": "Não aparece: o servidor está suspenso."
+    }
+  }
+}

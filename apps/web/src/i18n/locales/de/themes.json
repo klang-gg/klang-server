@@ -1,0 +1,183 @@
+{
+  "appearance": {
+    "ours": {
+      "midnight": "Mitternacht",
+      "oled": "Reines Schwarz",
+      "sakura": "Sakura",
+      "forest": "Wald",
+      "ember": "Glut",
+      "high-contrast": "Hoher Kontrast",
+      "sand": "Sand",
+      "mist": "Nebel",
+      "overture": "Overture",
+      "overture-dawn": "Overture · Morgen",
+      "overture-velvet": "Overture · Samt"
+    },
+    "yours": "Deine Designs",
+    "browse": "Designs entdecken",
+    "create": "Design erstellen",
+    "withPlus": "Mit Plus oder Pro",
+    "published_zero": "Veröffentlicht",
+    "published_one": "Veröffentlicht, {{count}} Installation",
+    "published_other": "Veröffentlicht, {{count, number}} Installationen",
+    "private": "Nur für dich",
+    "from": "Von {{name}}",
+    "full_one": "Du hast {{count}} Design, so viele, wie dein Plan erlaubt. Lösche es, um ein neues zu erstellen.",
+    "full_other": "Du hast {{count, number}} Designs, so viele, wie dein Plan erlaubt. Lösche eins, um ein neues zu erstellen.",
+    "noPlan": "Deine Designs funktionieren weiter. Um sie zu bearbeiten oder neue zu erstellen, hol dir wieder Plus oder Pro.",
+    "whatIsPaid": "Designs mit eigenen Farben, einem Verlauf oder einem Hintergrundbild zu erstellen gehört zu Plus und Pro. Designs zu installieren, die andere teilen, ist kostenlos.",
+    "actions": {
+      "menu": "Optionen für {{name}}",
+      "edit": "Bearbeiten",
+      "duplicate": "Duplizieren",
+      "publish": "Veröffentlichen",
+      "unpublish": "Nicht mehr veröffentlichen",
+      "copyLink": "Link kopieren",
+      "delete": "Löschen",
+      "remove": "Aus deinen Designs entfernen"
+    },
+    "accent": {
+      "title": "Akzentfarbe",
+      "hint": "Für die Hauptaktion, den Fokus und alles, was deine Aufmerksamkeit braucht. Sie liegt über jedem Design.",
+      "fromTheme": "Die des Designs",
+      "swatch": "Akzent {{color}}",
+      "other": "Andere Farbe"
+    },
+    "fontSize": {
+      "title": "Schriftgröße",
+      "small": "Kleiner",
+      "tooBig": "Größer",
+      "example": "So lesen sich Nachrichten in dieser Größe."
+    },
+    "corners": {
+      "title": "Ecken",
+      "square": "Eckig",
+      "round": "Rund"
+    },
+    "reset": {
+      "button": "Zum Klang-Aussehen zurück",
+      "hint": "Entfernt das Design, deinen Akzent, die Schriftgröße und die Ecken. Wenn ein Design die App unlesbar macht, öffne Klang mit <code>?theme=default</code> am Ende der Adresse."
+    },
+    "delete": {
+      "title": "„{{name}}“ löschen",
+      "confirm": "Design löschen",
+      "text": "Es wird endgültig gelöscht.",
+      "textPublished_one": "Es wird endgültig und für alle gelöscht: Die Person, die es installiert hat, bekommt wieder das Klang-Design.",
+      "textPublished_other": "Es wird endgültig und für alle gelöscht: Die {{count, number}} Personen, die es installiert haben, bekommen wieder das Klang-Design."
+    },
+    "overture": "Overture-Themes",
+    "overtureText": "Nur für Mitglieder mit Overture Pass."
+  },
+  "editor": {
+    "defaultName": "Mein Design",
+    "copy": "{{name}} (Kopie)",
+    "back": "Zurück zu Darstellung",
+    "createTitle": "Design erstellen",
+    "editTitle": "„{{name}}“ bearbeiten",
+    "name": "Name",
+    "from": "Ausgehend von",
+    "groups": {
+      "backgrounds": "Hintergründe",
+      "text": "Text",
+      "accent": "Akzent",
+      "states": "Zustände",
+      "borders": "Rahmen"
+    },
+    "derive": "Rest automatisch anpassen",
+    "colors": {
+      "surfaceGround": "Rahmen der App",
+      "surfaceBase": "Panel",
+      "surfaceRaised": "Karten und Eingabefeld",
+      "surfaceOverlay": "Menüs und Dialoge",
+      "surfaceHover": "Beim Überfahren",
+      "surfaceSelected": "Ausgewählt",
+      "textPrimary": "Haupttext",
+      "textSecondary": "Nebentext",
+      "textMuted": "Gedämpfter Text",
+      "accent": "Akzent",
+      "accentHover": "Akzent beim Überfahren",
+      "accentText": "Text in Akzentfarbe",
+      "accentSoft": "Erwähnungen",
+      "onAccent": "Text auf dem Akzent",
+      "online": "Online",
+      "idle": "Abwesend",
+      "dnd": "Bitte nicht stören",
+      "danger": "Gefahr",
+      "dangerText": "Fehlertext",
+      "success": "Erledigt",
+      "warning": "Warnung",
+      "border": "Trennlinien",
+      "borderStrong": "Feldumrandung"
+    },
+    "code": "Code von {{color}}",
+    "opacity": "Deckkraft der Trennlinien",
+    "gradient": {
+      "title": "Verlauf",
+      "hint": "Im Rahmen, hinter der Serverleiste und der Liste, statt einer einfarbigen Fläche.",
+      "angle": "Winkel",
+      "color": "Farbe {{n}}",
+      "remove": "Diese Farbe entfernen",
+      "add": "Farbe hinzufügen"
+    },
+    "background": {
+      "title": "Hintergrundbild",
+      "hint": "Im Rahmen, unter einem Schleier in seiner Farbe, damit Texte lesbar bleiben. PNG, JPEG oder WebP bis {{size}}.",
+      "upload": "Bild hochladen",
+      "change": "Ändern",
+      "uploading": "Wird hochgeladen …",
+      "remove": "Entfernen",
+      "visibility": "Sichtbarkeit",
+      "blur": "Unschärfe",
+      "tooMuch": "Bei so viel Bild sind die Texte im Rahmen womöglich schwer zu lesen.",
+      "invalid": "Nimm ein PNG-, JPEG- oder WebP-Bild.",
+      "tooBig": "Das Bild ist größer als {{size}}.",
+      "uploadFailed": "Das Bild konnte nicht hochgeladen werden. Versuch es noch mal."
+    },
+    "preview": "Vorschau",
+    "previewHint": "Die ganze App trägt das Design, während du es bearbeitest. Wenn du ohne Speichern gehst, kommt das vorherige zurück.",
+    "contrast": {
+      "title": "Lesbarkeit",
+      "good": "Alles ist gut lesbar.",
+      "unreadable": "Der Haupttext ist auf dem Panel, dem Rahmen oder dem Verlauf nicht lesbar. Erhöhe den Kontrast, um es speichern zu können.",
+      "pair": "{{foreground}} auf {{background}}: {{ratio}}:1, nötig sind {{min}}:1",
+      "more_one": "Und {{count}} weiterer.",
+      "more_other": "Und {{count, number}} weitere."
+    },
+    "create": "Design erstellen",
+    "save": "Änderungen speichern"
+  },
+  "gallery": {
+    "title": "Designs entdecken",
+    "description": "Die, die andere veröffentlichen. Probier sie aus, bevor du sie installierst.",
+    "empty": "Noch hat niemand ein Design veröffentlicht. Das erste könnte deins sein.",
+    "more": "Mehr anzeigen",
+    "byAndCount_zero": "Von {{name}}",
+    "byAndCount_one": "Von {{name}}, {{count}} Installation",
+    "byAndCount_other": "Von {{name}}, {{count, number}} Installationen"
+  },
+  "shared": {
+    "title": "Design",
+    "notFound": "Dieses Design gibt es nicht oder es wird nicht mehr geteilt.",
+    "from": "Von {{name}}",
+    "trying": "Du probierst es in der ganzen App aus. Beim Schließen kommt deins zurück.",
+    "installs_zero": "Noch hat es niemand installiert.",
+    "installs_one": "{{installs}} Person hat es installiert.",
+    "installs_other": "{{installs}} Personen haben es installiert.",
+    "test": "Ausprobieren",
+    "stopTrying": "Nicht mehr ausprobieren",
+    "copy": "Link kopieren",
+    "copied": "Link kopiert",
+    "remove": "Entfernen",
+    "inUse": "Aktiv",
+    "use": "Verwenden",
+    "installAndUse": "Installieren und verwenden"
+  },
+  "card": {
+    "sharedWithYou": "Dir wurde ein Design geteilt",
+    "youShared": "Du hast ein Design geteilt",
+    "view": "Design ansehen",
+    "label": "Design {{name}}",
+    "loading": "Design wird geladen",
+    "unavailable": "Design nicht verfügbar"
+  }
+}

@@ -1,0 +1,29 @@
+// The compatible CDN (Klang 0.0.27, docs/12, 12.6, docs/09 and docs/10, their sections on it): a
+// Worker at media.klangcdn.com that serves, at the paths bot libraries build (avatars/, icons/,
+// banners/, app-icons/, emojis/, stickers/, embed/avatars/), the public images the bucket already
+// serves at cdn.klangcdn.com. Never attachments nor anything else of the bucket: src/media.ts.
+//
+// No secrets. The account comes from CLOUDFLARE_ACCOUNT_ID; it isn't written here.
+{
+  "$schema": "../../node_modules/wrangler/config-schema.json",
+  "name": "klang-media-cdn",
+  "main": "./src/index.ts",
+  "compatibility_date": "2026-10-01",
+  // Custom domain: Wrangler creates the DNS record and the certificate on deploy (the zone
+  // klangcdn.com is already in the account, for the bucket and the image proxy).
+  "routes": [{ "pattern": "media.klangcdn.com", "custom_domain": true }],
+  // The same bucket as cdn.klangcdn.com (R2_BUCKET in production, docs/10), read-only in practice:
+  // the Worker only ever calls get().
+  "r2_buckets": [{ "binding": "MEDIA", "bucket_name": "klang" }],
+  // A cheap guard per IP on what isn't in the cache (src/media.ts): 600 reads of the bucket per
+  // minute and data centre. What's in the cache doesn't count. Cloudflare's rate limiting binding;
+  // the namespace is a number of ours, any one not used by another Worker (the image proxy's is
+  // 2101).
+  "ratelimits": [
+    { "name": "MISSES", "namespace_id": "2102", "simple": { "limit": 600, "period": 60 } },
+  ],
+  // No *.workers.dev and no preview URLs: the Cache API only works on a custom domain, and the
+  // CDN only lives on its own.
+  "workers_dev": false,
+  "preview_urls": false,
+}

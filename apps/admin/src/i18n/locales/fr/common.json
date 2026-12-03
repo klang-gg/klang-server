@@ -1,0 +1,114 @@
+{
+  "documentTitle": "Klang · Panneau de l’équipe",
+  "brand": {
+    "title": "Panneau de l’équipe",
+    "subtitle": "Modération de la plateforme"
+  },
+  "nav": {
+    "label": "Sections",
+    "overview": "Vue d’ensemble",
+    "reports": "Signalements",
+    "users": "Utilisateurs",
+    "servers": "Serveurs",
+    "administration": "Administration",
+    "business": "Finances",
+    "subscriptions": "Abonnements",
+    "overture": "Overture Pass",
+    "games": "Jeux",
+    "staff": "Équipe",
+    "auditLog": "Journal d’audit de l’équipe",
+    "beta": "Bêta fermée",
+    "developers": "Développeurs (bêta)",
+    "conversation": "Conversation",
+    "application": "Application",
+    "openMenu": "Ouvrir le menu",
+    "menu": "Menu du panneau",
+    "openReports": "Signalements ouverts : {{n}}",
+    "banners": "Bannière globale"
+  },
+  "roles": {
+    "admin": "Admin",
+    "moderator": "Modérateur"
+  },
+  "plans": {
+    "free": "Gratuit",
+    "plus": "Plus",
+    "pro": "Pro"
+  },
+  "tier": "Tier {{n}}",
+  "signOut": "Se déconnecter",
+  "language": "Langue",
+  "notStaff": {
+    "title": "C’est réservé à l’équipe",
+    "text": "Votre compte n’a aucun rôle dans l’équipe de la plateforme.",
+    "otherAccount": "Se connecter avec un autre compte"
+  },
+  "reauth": {
+    "title": "Reconnectez-vous",
+    "text": "Cette session a été ouverte sans votre code d’authentification à deux facteurs. Reconnectez-vous et saisissez-le pour utiliser le panneau.",
+    "signIn": "Se reconnecter"
+  },
+  "overview": {
+    "description": "L’état de la plateforme en ce moment.",
+    "refresh": "Actualiser",
+    "openReports": "Signalements ouverts",
+    "onlineNow": "En ligne maintenant",
+    "onlineDetail": "Avec l’app ouverte",
+    "inVoiceNow": "En vocal maintenant",
+    "inVoiceDetail": "Dans les salons et les appels",
+    "activeSanctions": "Sanctions en vigueur",
+    "usersDetail": "{{registered}} enregistrés · {{today}} nouveaux aujourd’hui",
+    "messages": "Messages",
+    "messagesDetail": "Dernières 24 heures",
+    "toHandle": "À traiter",
+    "openQueue": "Ouvrir la file",
+    "nothingPending": "Rien en attente.",
+    "seeAll": "Tout voir",
+    "nobodyOnline": "Personne n’est en ligne."
+  },
+  "presence": {
+    "online": "En ligne",
+    "idle": "Absent",
+    "dnd": "Ne pas déranger",
+    "invisible": "En ligne, invisible",
+    "offline": "Hors ligne",
+    "inVoice": "en vocal"
+  },
+  "time": {
+    "justNow": "à l’instant",
+    "hoursLeft_one": "Il reste {{count, number}} h",
+    "hoursLeft_many": "Il reste {{count, number}} h",
+    "hoursLeft_other": "Il reste {{count, number}} h",
+    "minutesLeft_one": "Il reste {{count, number}} min",
+    "minutesLeft_many": "Il reste {{count, number}} min",
+    "minutesLeft_other": "Il reste {{count, number}} min"
+  },
+  "members_one": "{{count, number}} membre",
+  "members_many": "{{count, number}} de membres",
+  "members_other": "{{count, number}} membres",
+  "quoted": "« {{text}} »",
+  "close": "Fermer",
+  "characterCount_one": "{{written}} sur {{count, number}} caractère",
+  "characterCount_many": "{{written}} sur {{count, number}} de caractères",
+  "characterCount_other": "{{written}} sur {{count, number}} caractères",
+  "loading": "Chargement…",
+  "loadFailed": "Impossible de charger ceci.",
+  "loadMore": "Charger plus",
+  "deletedUser": "Utilisateur supprimé",
+  "back": "Retour",
+  "cancel": "Annuler",
+  "add": "Ajouter",
+  "remove": "Retirer",
+  "lift": "Lever",
+  "investigate": "Enquêter",
+  "empty": "Vide.",
+  "nothing": "Rien.",
+  "yes": "Oui",
+  "no": "Non",
+  "id": "ID",
+  "renderFailed": {
+    "title": "Impossible d’afficher cet écran",
+    "text": "Une partie n’a pas pu s’afficher. Réessayez et, si cela se reproduit, rechargez le panneau.",
+    "retry": "Réessayer"
+  }
+}

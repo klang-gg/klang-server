@@ -1,0 +1,490 @@
+@import 'tailwindcss';
+@import '@klang/ui/theme.css';
+
+/* By default Tailwind doesn't scan the files of another package in the monorepo. */
+@source '../../../packages/ui/src';
+
+/*
+ * The setting the Settings search leads to: the same flash as the message you jump to
+ * from a reply (`flash`, theme.css). It goes on a pseudo-element a bit wider than the
+ * row, so the light isn't stuck to the text and doesn't move anything.
+ */
+.setting-match {
+  position: relative;
+  isolation: isolate;
+}
+
+.setting-match::before {
+  content: '';
+  position: absolute;
+  inset: 0 -12px;
+  z-index: -1;
+  border-radius: var(--radius-card);
+  animation: flash 1800ms var(--ease-out) both;
+}
+
+/*
+ * Streamer mode (docs/00, docs/08): what gets covered carries `data-private` ("details" or
+ * "invite") and what's read in its place goes in `data-hidden-label` ("Invite hidden").
+ * It's covered while <html> carries `data-hide-details` or `data-hide-invites`
+ * (lib/streamer-mode.ts): turning the mode on or off repaints nothing in React. The text
+ * is still there, transparent, so it can be copied all the same (as in Discord), and on
+ * top goes a chip in the color of what sits on a layer, saying what it says instead of
+ * what's covered.
+ */
+:root[data-hide-details] [data-private='details'],
+:root[data-hide-invites] [data-private='invite'] {
+  position: relative;
+  color: transparent !important;
+  -webkit-text-fill-color: transparent;
+  text-decoration-color: transparent;
+  user-select: none;
+}
+
+/* A piece of a line, as short as "@ana": so what goes on top fits. */
+:root[data-hide-details] span[data-private='details'],
+:root[data-hide-invites] span[data-private='invite'] {
+  display: inline-block;
+  min-width: 7.5rem;
+  max-width: 100%;
+  vertical-align: bottom;
+}
+
+:root[data-hide-invites] [data-private='invite'] input {
+  color: transparent !important;
+  -webkit-text-fill-color: transparent;
+}
+
+:root[data-hide-details] [data-private='details']::after,
+:root[data-hide-invites] [data-private='invite']::after {
+  content: attr(data-hidden-label);
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  padding-inline: 8px;
+  border-radius: var(--radius-ui);
+  background: var(--surface-hover);
+  color: var(--text-muted);
+  -webkit-text-fill-color: var(--text-muted);
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  pointer-events: none;
+}
+
+/*
+ * The 3D pass on purchase (components/celebration.tsx): the canvas is created and placed
+ * by the scene (@klang/ui/pass-3d) inside the area. The strap fades in from the top.
+ */
+.pass-3d__canvas {
+  position: absolute;
+  pointer-events: none;
+  mask-image: linear-gradient(to bottom, transparent, #000 64px);
+}
+
+.pass-3d--hover {
+  cursor: grab;
+}
+
+.pass-3d--dragging,
+.pass-3d--dragging * {
+  cursor: grabbing;
+  user-select: none;
+}
+
+/*
+ * The sign-in screens' illustrations (components/auth-illustration.tsx): each slide
+ * fades in and inside it messages arrive, the ring passes from speaker to speaker and the
+ * shared screen plays. With "reduce motion", still and everything in view.
+ */
+@keyframes auth-slide {
+  from {
+    opacity: 0;
+    translate: 0 12px;
+  }
+}
+
+@keyframes auth-appear {
+  from {
+    opacity: 0;
+    translate: 0 8px;
+  }
+}
+
+@keyframes auth-pulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 color-mix(in oklab, var(--online) 45%, transparent);
+  }
+  50% {
+    box-shadow: 0 0 0 6px color-mix(in oklab, var(--online) 0%, transparent);
+  }
+}
+
+@keyframes auth-dot {
+  0%,
+  60%,
+  100% {
+    opacity: 0.35;
+    translate: 0 0;
+  }
+  30% {
+    opacity: 1;
+    translate: 0 -2px;
+  }
+}
+
+/* The ring lit for a quarter of the loop: with four people, they take turns, and without
+   long fades, like the app's (voice.tsx), which turns on or off. */
+@keyframes ring-in-turns {
+  0%,
+  24%,
+  100% {
+    opacity: 0;
+  }
+  1%,
+  23% {
+    opacity: 1;
+  }
+}
+
+@keyframes auth-bar {
+  0%,
+  100% {
+    scale: 1 0.3;
+  }
+  50% {
+    scale: 1 1;
+  }
+}
+
+@keyframes auth-sun {
+  to {
+    translate: 24px -6px;
+  }
+}
+
+/* In the components layer: that way each piece's delays (`[animation-delay:…]`, a
+   utility) win over the `animation` here, which would otherwise reset them to zero. */
+@layer components {
+  .auth-slide {
+    animation: auth-slide 480ms var(--ease-out) both;
+  }
+
+  .auth-appear {
+    animation: auth-appear 420ms var(--ease-out) both;
+  }
+
+  .auth-pulse {
+    animation: auth-pulse 2.2s ease-in-out 1.4s infinite;
+  }
+
+  .auth-dot {
+    animation: auth-dot 1.2s ease-in-out infinite;
+  }
+
+  .ring-in-turns {
+    opacity: 0;
+    animation: ring-in-turns 6s linear infinite;
+  }
+
+  .auth-bar {
+    transform-origin: bottom;
+    animation: auth-bar 0.9s ease-in-out infinite;
+  }
+
+  .auth-sun {
+    animation: auth-sun 6s ease-in-out infinite alternate;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .auth-slide,
+    .auth-appear,
+    .auth-pulse,
+    .auth-dot,
+    .auth-bar,
+    .auth-sun {
+      animation: none;
+    }
+
+    /* Still, with the first person lit. */
+    .ring-in-turns {
+      animation: none;
+    }
+
+    .ring-in-turns.ring-first {
+      opacity: 1;
+    }
+  }
+}
+
+/*
+ * The plan's gem (components/plan-gem.tsx; docs/08, the plan gem): an exception
+ * to the motion, gradient and accent rules, decided on 28 November 2026. Its
+ * colors are an illustration, like the logo's violet: they don't follow the theme's accent,
+ * only light or dark (deeper on light, so the pale facets don't vanish into the frame).
+ *
+ * The light and the sparkle are their own layers and only animate `transform` and
+ * `opacity`: the compositor runs them and nothing is painted again, neither the gem nor the
+ * row. A sweep of 0.9 s every 4 s, and the rest is stillness.
+ */
+:root {
+  --gem-table: #e4ddff;
+  --gem-crown-left: #f7b3dc;
+  --gem-crown-right: #a9cdff;
+  --gem-pavilion-left: #e0559f;
+  --gem-pavilion-center: #8a63ff;
+  --gem-pavilion-right: #3f86f2;
+  --gem-rim: #6a4ae0;
+  --gem-sheen: rgb(255 255 255 / 0.75);
+  --gem-sparkle: #ffffff;
+}
+
+[data-theme='light'] {
+  --gem-table: #c9bcff;
+  --gem-crown-left: #f07bbd;
+  --gem-crown-right: #74a9fb;
+  --gem-pavilion-left: #cf2f84;
+  --gem-pavilion-center: #6c3ff0;
+  --gem-pavilion-right: #2166de;
+  --gem-rim: #5532d1;
+  --gem-sheen: rgb(255 255 255 / 0.85);
+  --gem-sparkle: #8a63ff;
+}
+
+@keyframes gem-sheen {
+  0% {
+    transform: translateX(-100%);
+  }
+  22%,
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+@keyframes gem-sparkle {
+  0%,
+  16% {
+    opacity: 0;
+    transform: scale(0.3) rotate(0deg);
+  }
+  26% {
+    opacity: 1;
+    transform: scale(1) rotate(45deg);
+  }
+  38%,
+  100% {
+    opacity: 0;
+    transform: scale(0.3) rotate(90deg);
+  }
+}
+
+@layer components {
+  .plan-gem {
+    position: relative;
+    display: inline-flex;
+    flex-shrink: 0;
+  }
+
+  /* The stone's outline (the path in plan-gem.tsx, in percentages): the light only shows
+     inside it. */
+  .plan-gem-lens {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    clip-path: polygon(25% 14.583%, 75% 14.583%, 91.667% 39.583%, 50% 87.5%, 8.333% 39.583%);
+    pointer-events: none;
+  }
+
+  .plan-gem-sheen {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(105deg, transparent 32%, var(--gem-sheen) 50%, transparent 68%);
+    transform: translateX(-100%);
+    will-change: transform;
+    animation: gem-sheen 4s cubic-bezier(0.45, 0, 0.25, 1) 1s infinite;
+  }
+
+  /* A four-pointed star at the top right corner, which lights up as the sweep leaves. */
+  .plan-gem-sparkle {
+    position: absolute;
+    top: -4%;
+    right: -2%;
+    width: 30%;
+    aspect-ratio: 1;
+    background-color: var(--gem-sparkle);
+    clip-path: polygon(50% 0, 60% 40%, 100% 50%, 60% 60%, 50% 100%, 40% 60%, 0 50%, 40% 40%);
+    opacity: 0;
+    pointer-events: none;
+    will-change: transform, opacity;
+    animation: gem-sparkle 4s ease-in-out 1s infinite;
+  }
+
+  /* Reduced motion: the still drawing, without the light or the sparkle. */
+  @media (prefers-reduced-motion: reduce) {
+    .plan-gem-sheen,
+    .plan-gem-sparkle {
+      animation: none;
+      will-change: auto;
+    }
+  }
+}
+
+/*
+ * The light of the whole button (PlanShine in components/plan-gem.tsx; docs/08, the plan
+ * gem): the plan row of the conversation list and Settings › Subscription. Behind the label,
+ * a tint of the gem's colors, a band of light that crosses the button every 4 s and a 1 px
+ * border in those colors where a brighter arc goes round every 6 s.
+ *
+ * Only `transform` moves: the band slides and the arc (an oversized square with a conic
+ * gradient, seen through a ring-shaped mask) turns. The gradients and the mask are still and
+ * painted once; the compositor moves the layers and nothing is painted again. Inside the
+ * button the gem's own light is off: one light crosses everything, and its sparkle blinks
+ * as the light leaves it.
+ */
+:root {
+  --shine-tint: linear-gradient(
+    100deg,
+    color-mix(in oklab, var(--gem-pavilion-left) 10%, transparent),
+    color-mix(in oklab, var(--gem-pavilion-center) 8%, transparent) 55%,
+    color-mix(in oklab, var(--gem-pavilion-right) 10%, transparent)
+  );
+  --shine-border: linear-gradient(
+    100deg,
+    color-mix(in oklab, var(--gem-pavilion-left) 38%, transparent),
+    color-mix(in oklab, var(--gem-pavilion-center) 38%, transparent),
+    color-mix(in oklab, var(--gem-pavilion-right) 38%, transparent)
+  );
+  --shine-sheen: rgb(255 255 255 / 0.07);
+}
+
+[data-theme='light'] {
+  --shine-tint: linear-gradient(
+    100deg,
+    color-mix(in oklab, var(--gem-pavilion-left) 8%, transparent),
+    color-mix(in oklab, var(--gem-pavilion-center) 6%, transparent) 55%,
+    color-mix(in oklab, var(--gem-pavilion-right) 8%, transparent)
+  );
+  --shine-border: linear-gradient(
+    100deg,
+    color-mix(in oklab, var(--gem-pavilion-left) 30%, transparent),
+    color-mix(in oklab, var(--gem-pavilion-center) 30%, transparent),
+    color-mix(in oklab, var(--gem-pavilion-right) 30%, transparent)
+  );
+  --shine-sheen: rgb(255 255 255 / 0.7);
+}
+
+@keyframes shine-sweep {
+  0% {
+    transform: translateX(-100%);
+  }
+  35%,
+  100% {
+    transform: translateX(170%);
+  }
+}
+
+@keyframes shine-turn {
+  to {
+    transform: rotate(1turn);
+  }
+}
+
+@layer components {
+  .plan-shine {
+    position: relative;
+    isolation: isolate;
+  }
+
+  /* Under the content and over the button's own background (hover, selection). */
+  .plan-shine-fx {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    overflow: hidden;
+    border-radius: inherit;
+    background-image: var(--shine-tint);
+    pointer-events: none;
+  }
+
+  .plan-shine-sheen {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 60%;
+    background: linear-gradient(105deg, transparent 15%, var(--shine-sheen) 50%, transparent 85%);
+    transform: translateX(-100%);
+    will-change: transform;
+    animation: shine-sweep 4s cubic-bezier(0.45, 0, 0.25, 1) 1s infinite;
+  }
+
+  /* A 1 px ring: the mask keeps the padding and drops the content box. */
+  .plan-shine-ring {
+    position: absolute;
+    inset: 0;
+    padding: 1px;
+    border-radius: inherit;
+    background-image: var(--shine-border);
+    mask:
+      linear-gradient(#000 0 0) content-box exclude,
+      linear-gradient(#000 0 0);
+  }
+
+  /* The selected Settings tab: on top of its light and its label, the border at full color,
+     so selected and not selected don't read alike. */
+  .plan-shine[data-state='active'] .plan-shine-ring {
+    background-image: linear-gradient(
+      100deg,
+      var(--gem-pavilion-left),
+      var(--gem-pavilion-center),
+      var(--gem-pavilion-right)
+    );
+  }
+
+  /* Two arcs facing each other, so some glow is always on the long sides. The square is
+     wider than the button's diagonal, so it covers the ring at every angle. */
+  .plan-shine-arc {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 150%;
+    aspect-ratio: 1;
+    margin: -75% 0 0 -75%;
+    background: conic-gradient(
+      transparent 0 12%,
+      var(--gem-pavilion-left) 22%,
+      var(--gem-pavilion-center) 30%,
+      var(--gem-pavilion-right) 36%,
+      transparent 42% 62%,
+      var(--gem-pavilion-left) 72%,
+      var(--gem-pavilion-center) 80%,
+      var(--gem-pavilion-right) 86%,
+      transparent 92%
+    );
+    will-change: transform;
+    animation: shine-turn 6s linear infinite;
+  }
+
+  /* One light for the whole button: the gem's own stays off, its sparkle stays. */
+  .plan-shine .plan-gem-lens {
+    display: none;
+  }
+
+  /* Reduced motion: the tint and the border, still; no band and no arc. */
+  @media (prefers-reduced-motion: reduce) {
+    .plan-shine-sheen,
+    .plan-shine-arc {
+      animation: none;
+      will-change: auto;
+    }
+
+    .plan-shine-arc {
+      opacity: 0;
+    }
+  }
+}

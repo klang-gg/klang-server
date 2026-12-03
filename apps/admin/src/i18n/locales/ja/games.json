@@ -1,0 +1,197 @@
+{
+  "hidden": "非表示",
+  "platform": "OS",
+  "igdbId": "IGDB ID",
+  "list": {
+    "title": "ゲーム",
+    "description": "デスクトップアプリが検出するゲームのカタログと、IGDBのカバー画像です。",
+    "filtersLabel": "表示するゲーム",
+    "filters": {
+      "all": {
+        "label": "すべて",
+        "empty": "カタログは空です。Discordと同期してください。"
+      },
+      "withCover": {
+        "label": "カバーあり",
+        "empty": "カバーのあるゲームはまだありません。"
+      },
+      "withoutCover": {
+        "label": "カバーなし",
+        "empty": "IGDBで確認したゲームにはすべてカバーがあります。"
+      },
+      "unchecked": {
+        "label": "未確認",
+        "empty": "すべてIGDBで確認済みです。"
+      },
+      "discord": {
+        "label": "Discord由来",
+        "empty": "Discordのリストのゲームはありません。"
+      },
+      "staff": {
+        "label": "スタッフが追加",
+        "empty": "スタッフが追加したゲームはありません。"
+      },
+      "hidden": {
+        "label": "非表示",
+        "empty": "非表示のゲームはありません。"
+      }
+    },
+    "search": "名前、実行ファイル、IDで検索",
+    "noMatch": "該当するものがありません。",
+    "andMore_other": "ほか{{count, number}}件",
+    "byStaff": "スタッフが追加",
+    "edited": "編集済み",
+    "coverSetByStaff": "スタッフが設定",
+    "checkedInIgdb": "IGDBで確認済み",
+    "notChecked": "未確認"
+  },
+  "stats": {
+    "inCatalog": "カタログ内",
+    "inCatalogDetail": "スタッフが追加{{byStaff}}件、{{hidden}}",
+    "hidden_other": "非表示{{count, number}}件",
+    "games_other": "ゲーム{{count, number}}件",
+    "withoutCoverDetail": "IGDBで確認したが見つからなかったもの",
+    "uncheckedDetail": "IGDBでの検索待ち"
+  },
+  "tasks": {
+    "names": {
+      "sync": "Discordと同期",
+      "missingCovers": "足りないカバーを探す",
+      "renewCovers": "すべてのカバーを更新",
+      "sweep": "自動の定期処理"
+    },
+    "phases": {
+      "catalog": "Discordのリストをダウンロード中",
+      "covers": "IGDBでカバーを検索中"
+    },
+    "running": "実行中",
+    "savingList": "Discordのリストを保存中",
+    "starting": "開始中",
+    "progress": "{{phase}}：{{done}}／{{total}}。",
+    "phaseOnly": "{{phase}}…",
+    "startedByAgo": "{{when}}、{{name}}が開始しました。",
+    "progressLabel": "進行状況",
+    "noneYet": "まだ完了したタスクはありません。定期処理は6時間ごとに実行が必要かを確認し、Discordのリストを週に1回ダウンロードします。",
+    "last": "最後のタスク：{{task}}",
+    "failed": "失敗",
+    "done": "完了",
+    "finished": "{{when}}、{{duration}}で完了しました。",
+    "finishedNoDate": "完了しました。",
+    "startedBy": "{{name}}が開始しました。",
+    "failures": {
+      "steps": {
+        "catalog": "Discordのリスト",
+        "covers": "IGDB"
+      },
+      "inStep": "{{step}}：{{text}}",
+      "cutOff": "途中で中断されました：実行中にAPIが停止しました。それまでの処理は残っています。完了させるにはもう一度実行してください。",
+      "unreachable": "接続できませんでした：応答がないか、時間がかかりすぎています。",
+      "noIgdbKeys": "IGDBのキー（IGDB_CLIENT_IDとIGDB_CLIENT_SECRET）がないため、カバーは取得できません。",
+      "failed": "失敗しました。"
+    },
+    "result": {
+      "discordList": "Discordのリスト",
+      "games": "ゲーム",
+      "unchanged": "変更なし",
+      "added": "新規",
+      "removed": "削除",
+      "igdbCovers": "IGDBのカバー",
+      "checked": "確認",
+      "found": "発見",
+      "renewed": "更新",
+      "notFound": "見つからず",
+      "fromPeople": "ユーザー由来"
+    }
+  },
+  "maintenance": {
+    "title": "メンテナンス",
+    "sync": "今すぐ同期",
+    "syncText": "週1回の定期処理と同じです。Discordのリストをダウンロードし、新しいゲームを追加して、検索時期が来たカバーを探します。",
+    "missingCovers": "足りないカバーを探す",
+    "missingCoversText": "カバーのないゲームを、最近確認したものも含めてIGDBで検索します。スタッフがカバーなしにしたゲームは対象外です。",
+    "noIgdb": "この環境にはIGDBのキーがないため、検索できません。",
+    "renewCovers": "すべてのカバーを更新",
+    "renewCoversText": "カタログ全体のカバーをIGDBにもう一度問い合わせます。1分ほどかかります。",
+    "renewConfirmText": "最近確認したものも含め、すべてのゲームのカバーをIGDBにもう一度問い合わせます。リクエストは約90件で、1分ほどかかります。その間はほかのタスクを開始できません。",
+    "renewAll": "すべて更新",
+    "renewConfirmNote": "スタッフが手動で選んだカバーは、そのIGDB IDで更新されるため、別のゲームに変わることはありません。"
+  },
+  "newGame": {
+    "title": "ゲームを追加",
+    "description": "Discordのリストにないゲームを追加します。定期処理で変更・削除されることはありません。",
+    "add": "ゲームを追加",
+    "adding": "追加中…",
+    "name": "名前",
+    "namePlaceholder": "一般的に知られている名前",
+    "executable": "実行ファイル",
+    "executablePlaceholder": "game.exe",
+    "executableHelp": "プロセス名、またはパスの末尾です。それ以外はゲームのページで設定します。"
+  },
+  "cover": {
+    "title": "カバー",
+    "removedByStaff": "{{when}}、スタッフが削除しました。定期処理では検索しません。",
+    "chosenByStaff": "{{when}}、スタッフが選びました。定期処理では更新だけ行います。",
+    "notChecked": "まだIGDBで確認していません。",
+    "foundBySweep": "{{when}}、定期処理で見つかりました。",
+    "notFoundBySweep": "{{when}}、定期処理では見つかりませんでした。",
+    "noYearOrPlatforms": "発売年やプラットフォームの情報なし",
+    "current": "現在のカバー",
+    "noCoverInIgdb": "IGDBにカバーがありません。",
+    "useThis": "これを使う",
+    "remove": "カバーを削除",
+    "automatic": "自動のカバーに戻す",
+    "set": "設定",
+    "search": "IGDBを検索",
+    "searchPlaceholder": "IGDBでの名前",
+    "searching": "検索中…",
+    "nothingFound": "IGDBに「{{name}}」というゲームはありません。英語名や、エディション名を除いた名前で試してください。",
+    "candidates": "IGDBの候補"
+  },
+  "page": {
+    "nameAndAliases": "名前と別名",
+    "aliases": "別名",
+    "removeAlias": "別名「{{alias}}」を削除",
+    "aliasPlaceholder": "ほかの呼び名",
+    "aliasesHelp": "IGDBでカバーを探すのに役立ちます。検出には使われません。",
+    "undo": "元に戻す",
+    "saving": "保存中…",
+    "save": "変更を保存",
+    "executables": "実行ファイル（{{n}}）",
+    "removeExecutable": "{{name}}を削除",
+    "onlyExecutable": "唯一の実行ファイルです。削除する前に別のものを追加してください。",
+    "newExecutable": "新しい実行ファイル",
+    "newExecutablePlaceholder": "game.exe または win64/game.exe",
+    "executablesHelp": "プロセス名、またはパスの末尾です。小文字で保存されます。",
+    "fromDiscord": "Discordのリストから",
+    "addedByStaff": "スタッフが追加",
+    "editedByHand": "手動で編集済み",
+    "coverSet": "カバー設定済み",
+    "backToDiscordHint": "次の同期で、Discordの名前、別名、実行ファイルに戻ります。",
+    "backToDiscord": "Discordの内容に戻す",
+    "hide": "非表示にする",
+    "unhide": "再表示する",
+    "hiddenNote": "{{when}}、非表示にしました。デスクトップアプリのカタログに含まれないため、検出もアクティビティへの表示もされません。",
+    "data": "データ",
+    "discordId": "Discord ID",
+    "steamId": "Steam ID",
+    "seenInList": "リストでの確認日",
+    "added": "追加日",
+    "staffLog": "スタッフによる変更",
+    "staffLogEmpty": "ありません。定期処理で取り込んだままです。",
+    "someone": "誰か",
+    "log": {
+      "game_create": "追加しました",
+      "game_update": "変更しました",
+      "changedWhat": "変更しました：{{what}}"
+    },
+    "changed": {
+      "name": "名前",
+      "aliases": "別名",
+      "executables": "実行ファイル",
+      "cover": "カバー",
+      "hid": "非表示",
+      "unhid": "再表示",
+      "backToDiscord": "Discordの内容に戻す"
+    }
+  }
+}

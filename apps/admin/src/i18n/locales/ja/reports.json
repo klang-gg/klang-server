@@ -1,0 +1,294 @@
+{
+  "reasons": {
+    "child_safety": "未成年者への虐待・搾取",
+    "illegal": "違法なコンテンツ",
+    "self_harm": "自傷行為・自殺",
+    "harassment": "嫌がらせ・脅迫",
+    "spam": "スパム・詐欺",
+    "other": "その他",
+    "appeal": "処分への異議申し立て"
+  },
+  "sanctions": {
+    "warning": "警告",
+    "suspension": "一時停止",
+    "ban": "プラットフォームからの追放",
+    "guild_suspension": "サーバーの停止",
+    "application_suspension": "アプリケーションの停止",
+    "content_removal": "コンテンツの削除",
+    "feature_limit": "機能の制限"
+  },
+  "status": {
+    "open": "未対応",
+    "resolved": "解決済み",
+    "dismissed": "却下"
+  },
+  "subject": {
+    "message": "{{name}}のメッセージ",
+    "user": "{{name}}のプロフィール",
+    "guild": "サーバー：{{name}}",
+    "appeal": "{{name}}の異議申し立て",
+    "application": "アプリケーション：{{name}}",
+    "someone": "誰か"
+  },
+  "until": "{{date}}まで",
+  "issuedBy": "処分者：{{name}}",
+  "queue": {
+    "title": "通報",
+    "label": "通報キュー",
+    "statusLabel": "ステータス",
+    "tabs": {
+      "open": "未対応",
+      "resolved": "解決済み",
+      "dismissed": "却下"
+    },
+    "reportedBy": "通報者：{{name}}",
+    "nothingPending": "対応待ちはありません。",
+    "nothingHere": "ここには何もありません。",
+    "capped": "全{{total}}件のうち、緊急度の高い{{shown}}件を表示しています。対応するにつれて次の通報が表示されます。",
+    "allDone": "すべて対応済み",
+    "nothingHereTitle": "何もありません",
+    "allDoneText": "誰かが通報すると、ここに表示されます。"
+  },
+  "report": {
+    "label": "通報",
+    "backToQueue": "キューに戻る",
+    "position": "{{position}}／{{total}} · <j>J</j> <k>K</k>で移動",
+    "reportedBy": "通報者",
+    "reported": "通報対象",
+    "deletedOrEmpty": "（削除済みまたは空）",
+    "components": "ボットのボタン、メニュー、テキスト",
+    "snapshotNote": "通報時点のコピーです。あとで変更されても変わりません。",
+    "snapshotMessageNote": "通報時点のコピーです。あとで編集・削除されても変わりません。",
+    "bannerGone": "バナーはもうありません。",
+    "bannerAlt": "このユーザーのバナー",
+    "appealedSanction": "異議が申し立てられた処分",
+    "messageIn": "メッセージ（{{server}} › #{{channel}}）",
+    "messageInThread": "メッセージ（{{server}} › #{{channel}} › スレッド「{{thread}}」）",
+    "messageInPrivate": "メッセージ（非公開の会話）",
+    "seeMore": "会話をさらに見る",
+    "profileWhenReported": "通報時点のプロフィール",
+    "noBio": "自己紹介なし。",
+    "serverWhenReported": "通報時点のサーバー",
+    "inDiscovery": "「見つける」に掲載中",
+    "openPage": "ページを開く",
+    "whatTheySay": "通報者のコメント",
+    "whatAppealSays": "異議申し立ての内容",
+    "whoAppeals": "異議を申し立てた人",
+    "whoIsAffected": "対象者",
+    "moreReports_other": "ほかに{{count, number}}件の通報",
+    "noSanctions": "処分なし",
+    "sanctionCount_other": "処分{{count, number}}件",
+    "page": "ページ",
+    "howResolved": "解決内容",
+    "whyDismissed": "却下の理由",
+    "resolveTitle": "通報を解決",
+    "dismissTitle": "通報を却下",
+    "closingNote": "ログに残り、通報者に通知されます",
+    "quick": {
+      "sanctioned": "処分を実施",
+      "messageRemoved": "メッセージを削除",
+      "warned": "警告を実施",
+      "notABreach": "規約違反なし",
+      "duplicate": "重複",
+      "lacksContext": "情報不足"
+    },
+    "resolutionPlaceholder": "対応内容とその理由。",
+    "resolutionLabel": "解決内容",
+    "resolveAndNext": "解決して次へ",
+    "dismissAndNext": "却下して次へ",
+    "acceptAppeal": "異議を認めて処分を解除",
+    "sanction": "{{name}}を処分",
+    "removeMessage": "メッセージを削除",
+    "messageRemoved": "メッセージを削除しました",
+    "dismiss": "却下",
+    "resolve": "解決",
+    "removeMessageReason": "通報されたコンテンツ",
+    "messageRemovedResolution": "メッセージを削除しました。",
+    "appealAccepted": "異議申し立てを承認",
+    "appealAcceptedResolution": "異議申し立てを承認し、処分を解除しました。",
+    "issued": "この通報による処分",
+    "webhook": {
+      "tag": "Webhook",
+      "heading": "Webhook による投稿",
+      "where": "{{server}} の #{{channel}}",
+      "gone": "すでに削除されています。名前はメッセージが投稿されたときのものです。",
+      "createdBy": "作成者",
+      "noticeToCreator": "メッセージを削除すると、作成者に通知されます。",
+      "noticeToOwner": "作成者はもういません。メッセージを削除すると、サーバーの所有者である {{name}} に通知されます。",
+      "unknownCreator": "削除されたアカウント",
+      "remove": "Webhook を削除",
+      "removeTitle": "Webhook「{{name}}」を削除しますか？",
+      "removeText": "URL はすぐに使えなくなり、それで投稿しているサービスは投稿できなくなります。すでに投稿されたものは残るので、それらのメッセージは個別に削除してください。",
+      "reason": "内部メモ",
+      "reasonPlaceholder": "削除する理由：スパム、詐欺、なりすまし…",
+      "removeAction": "削除する"
+    }
+  },
+  "sanctionDialog": {
+    "title": "{{name}}を処分",
+    "description": "処分を受けた人には、ここに書いた理由がそのまま表示されます。異議申し立ては1回だけできます。",
+    "what": "内容",
+    "howLong": "期間",
+    "actions": {
+      "warning": "警告を送信",
+      "suspension": "アカウントを一時停止",
+      "ban": "プラットフォームから追放",
+      "guild_suspension": "サーバーを停止"
+    },
+    "durations": {
+      "day": "1日",
+      "threeDays": "3日",
+      "week": "1週間",
+      "thirtyDays": "30日"
+    },
+    "signupBlockBan": "30日間、この人のデバイスから新しいアカウントを作成できなくなり、IPからの新しいアカウントには確認用のフラグが付きます。既存のアカウントへのログインはできます。",
+    "signupBlockSuspension": "停止期間中（最長30日）、この人のデバイスから新しいアカウントを作成できなくなり、IPからの新しいアカウントには確認用のフラグが付きます。既存のアカウントへのログインはできます。",
+    "reasonLabel": "理由（本人に表示されます）",
+    "reasonPlaceholder": "例：「複数の人に嫌がらせのメッセージを送りました。」"
+  },
+  "remove": {
+    "pieces": {
+      "avatar": {
+        "item": "アバター",
+        "action": "アバターを削除",
+        "title": "{{name}}のアバターを削除",
+        "done": "アバターを削除しました。",
+        "after": "代わりに名前の頭文字が表示されます。"
+      },
+      "banner": {
+        "item": "バナー",
+        "action": "バナーを削除",
+        "title": "{{name}}のバナーを削除",
+        "done": "バナーを削除しました。",
+        "after": "代わりにプロフィールの色の帯が表示されます。"
+      },
+      "bio": {
+        "item": "自己紹介",
+        "action": "自己紹介を削除",
+        "title": "{{name}}の自己紹介を削除",
+        "done": "自己紹介を削除しました。",
+        "after": "プロフィールの自己紹介が空になります。"
+      },
+      "name": {
+        "item": "表示名",
+        "action": "名前をリセット",
+        "title": "{{name}}の名前をリセット",
+        "done": "名前をリセットしました。",
+        "after": "ユーザー名の{{username}}で表示されます。"
+      },
+      "icon": {
+        "item": "アイコン",
+        "action": "アイコンを削除",
+        "title": "{{name}}のアイコンを削除",
+        "done": "アイコンを削除しました。",
+        "after": "代わりにサーバー名の頭文字が表示されます。"
+      },
+      "serverBanner": {
+        "item": "バナー",
+        "action": "バナーを削除",
+        "title": "{{name}}のバナーを削除",
+        "done": "バナーを削除しました。",
+        "after": "チャンネル一覧の上には、再び名前だけが表示されます。"
+      },
+      "pronouns": {
+        "item": "代名詞",
+        "action": "代名詞を削除",
+        "title": "{{name}}の代名詞を削除",
+        "done": "代名詞を削除しました。",
+        "after": "プロフィールの代名詞はなくなります。"
+      },
+      "links": {
+        "item": "リンク",
+        "action": "リンクを削除",
+        "title": "{{name}}のリンクを削除",
+        "done": "リンクを削除しました。",
+        "after": "プロフィールのリンクはなくなります。"
+      },
+      "memberAvatar": {
+        "item": "このサーバーでのアバター",
+        "action": "アバターを削除",
+        "title": "{{server}}での{{name}}のアバターを削除",
+        "done": "サーバーでのアバターを削除しました。"
+      },
+      "memberBanner": {
+        "item": "このサーバーでのバナー",
+        "action": "バナーを削除",
+        "title": "{{server}}での{{name}}のバナーを削除",
+        "done": "サーバーでのバナーを削除しました。"
+      },
+      "memberBio": {
+        "item": "このサーバーでの自己紹介",
+        "action": "自己紹介を削除",
+        "title": "{{server}}での{{name}}の自己紹介を削除",
+        "done": "サーバーでの自己紹介を削除しました。"
+      },
+      "memberAfter": "{{server}}では代わりにグローバルのプロフィールが表示されます。"
+    },
+    "reasons": {
+      "sexual": "性的なコンテンツ",
+      "violence": "暴力・残虐な表現",
+      "hateSymbols": "ヘイトシンボル",
+      "impersonation": "なりすまし",
+      "insults": "侮辱・嫌がらせ",
+      "hateSpeech": "ヘイトスピーチ",
+      "spam": "スパム・詐欺"
+    },
+    "descriptionImage": "すぐに全員から見えなくなり、画像は削除されます。理由とともにスタッフ監査ログに残ります。本人には通知されません。",
+    "descriptionText": "すぐに全員から見えなくなります。理由とともにスタッフ監査ログに残ります。本人には通知されません。",
+    "bannerAlt": "バナー",
+    "reasonLegend": "理由（スタッフにのみ表示）",
+    "reasonLabel": "理由",
+    "reasonPlaceholder": "または入力してください：何が含まれていて、なぜ不適切か。",
+    "menu": {
+      "button": "削除",
+      "fromProfile": "プロフィールから削除…",
+      "fromServer": "サーバーから削除…",
+      "fromServerProfile": "{{server}}のプロフィールから削除…"
+    },
+    "guildProfiles": "サーバーごとのプロフィール",
+    "onlyAvatar": "独自のアバター",
+    "onlyBanner": "独自のバナー"
+  },
+  "conversation": {
+    "types": {
+      "dm": "ダイレクトメッセージ",
+      "group": "グループ",
+      "server": "サーバーのチャンネル"
+    },
+    "channelFallback": "チャンネル",
+    "lastMessage": "最後のメッセージ：{{when}}",
+    "noMessages": "メッセージなし",
+    "inServer": "サーバー：",
+    "participants": "参加者",
+    "openAttachment": "{{name}}を開く",
+    "nobodyWrote": "この会話にはまだ誰も書き込んでいません。",
+    "loadOlder": "以前のメッセージを読み込む",
+    "start": "ここが会話の始まりです。",
+    "messages": "メッセージ",
+    "deletedMessage": "削除されたメッセージ",
+    "attachments": "添付ファイル",
+    "pollEnded": "アンケート「{{question}}」が終了しました。",
+    "pollEndedWithoutVotes": "アンケート「{{question}}」は投票がないまま終了しました。",
+    "pollWinner_other": "最多票：{{answers}}（{{count, number}}票、{{percent}}）。",
+    "pollTie_other": "同票：{{answers}}（各{{count, number}}票、{{percent}}）。"
+  },
+  "investigation": {
+    "neededTitle": "調査が必要です",
+    "neededText_other": "会話の内容は理由なしでは表示されません。調査を開くと{{count, number}}時間アクセスでき、理由とすべての閲覧がスタッフ監査ログに残ります。",
+    "placeholder": "読む必要がある理由（10文字以上）。",
+    "reasonLabel": "調査の理由",
+    "open": "調査を開く",
+    "label": "調査",
+    "active": "調査中",
+    "until": "{{date}}まで",
+    "close": "調査を終了",
+    "closeTitle": "調査を終了",
+    "closeText": "この会話は表示されなくなります。もう一度読むには、理由を書いて新しい調査を開く必要があります。"
+  },
+  "messageText": {
+    "user": "ユーザー {{id}}",
+    "role": "ロール {{id}}",
+    "rolePill": "@ロール {{id}}",
+    "spoiler": "ネタバレ：アプリでは隠されていました"
+  }
+}

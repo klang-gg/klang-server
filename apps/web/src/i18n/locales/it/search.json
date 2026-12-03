@@ -1,0 +1,277 @@
+{
+  "tokens": {
+    "from": "da",
+    "mentions": "menziona",
+    "has": "ha",
+    "before": "prima",
+    "after": "dopo",
+    "during": "durante",
+    "in": "in",
+    "pinned": "fissato"
+  },
+  "content": {
+    "link": "link",
+    "image": "immagine",
+    "video": "video",
+    "file": "file",
+    "embed": "embed"
+  },
+  "values": {
+    "yes": "sì",
+    "no": "no",
+    "today": "oggi",
+    "yesterday": "ieri"
+  },
+  "box": {
+    "search": "Cerca",
+    "searchIn": "Cerca in {{title}}",
+    "searchMessages": "Cerca messaggi",
+    "clear": "Svuota la ricerca",
+    "suggestions": "Suggerimenti di ricerca",
+    "removeFilter": "Rimuovi il filtro {{label}}: {{value}}",
+    "editFilter": "Modifica il filtro {{label}}: {{value}}"
+  },
+  "chips": {
+    "withColon": "{{label}}:",
+    "from": "Da",
+    "mentions": "Menziona",
+    "has": "Ha",
+    "before": "Prima di",
+    "after": "Dopo",
+    "during": "Durante",
+    "in": "In",
+    "pinned": "Fissato"
+  },
+  "sections": {
+    "search": "Cerca",
+    "filters": "Filtri",
+    "history": "Cronologia"
+  },
+  "filters": {
+    "from": {
+      "title": "Da un utente specifico",
+      "detail": "{{key}}: utente"
+    },
+    "has": {
+      "title": "Contiene un tipo specifico di contenuto",
+      "detail": "{{key}}: {{link}}, {{embed}} o {{file}}"
+    },
+    "mentions": {
+      "title": "Menziona un utente specifico",
+      "detail": "{{key}}: utente"
+    },
+    "before": {
+      "title": "Prima di una data",
+      "detail": "{{key}}: data"
+    },
+    "after": {
+      "title": "Dopo una data",
+      "detail": "{{key}}: data"
+    },
+    "during": {
+      "title": "Durante un giorno o un mese",
+      "detail": "{{key}}: data"
+    },
+    "in": {
+      "title": "In un canale",
+      "detail": "{{key}}: canale"
+    },
+    "pinned": {
+      "title": "Solo i fissati",
+      "detail": "{{key}}: {{yes}}"
+    },
+    "more": {
+      "title": "Altri filtri",
+      "detail": "date e fissati",
+      "detailWithChannel": "date, canale e fissati"
+    }
+  },
+  "suggestions": {
+    "title": {
+      "from": "Da un utente",
+      "mentions": "Che menziona",
+      "has": "Che contiene",
+      "before": "Prima di",
+      "after": "Dopo",
+      "during": "Durante",
+      "in": "Nel canale",
+      "pinned": "Fissato"
+    },
+    "searchText": "Cerca <strong>«{{text}}»</strong>",
+    "onlyPinned": "Sì, solo i fissati",
+    "withoutPinned": "No, senza i fissati"
+  },
+  "notes": {
+    "people": "Nessuno con questo nome qui.",
+    "date": "Scrivi una data: 31/12/2026, 31/12 o un mese, come 2026-12.",
+    "inSingle": "Qui c’è una sola conversazione: non serve.",
+    "inNone": "Nessun canale che puoi leggere si chiama così."
+  },
+  "errors": {
+    "content": "Non so cercare «{{value}}». Prova con link, immagine, video, file o embed.",
+    "date": "«{{value}}» non è una data. Prova con oggi, ieri, 31/12/2026 o 2026-12.",
+    "pinned": "«{{value}}» non va bene per {{key}}: scrivi {{yes}} o {{no}}.",
+    "channel": "Qui non c’è nessun canale «{{value}}» che puoi leggere.",
+    "person": "Qui non c’è nessuno che si chiama «{{value}}»."
+  },
+  "history": {
+    "delete": "Cancella la cronologia"
+  },
+  "keybinds": {
+    "text": "<key>Invio</key> cerca; <key>↑ ↓</key> scelgono.",
+    "choose": "<key>Invio</key> o <key>Tab</key> scelgono; <key>Esc</key> chiude.",
+    "onlyHere": "Solo in questa conversazione."
+  },
+  "results": {
+    "label": "Risultati della ricerca",
+    "searching": "Ricerca in corso…",
+    "none": "Nessun risultato",
+    "total_one": "{{count}} risultato",
+    "total_many": "{{count, number}} di risultati",
+    "total_other": "{{count, number}} risultati",
+    "moreThan_one": "Più di {{count, number}} risultato",
+    "moreThan_many": "Più di {{count, number}} di risultati",
+    "moreThan_other": "Più di {{count, number}} risultati",
+    "noResults": "Nessun risultato",
+    "filters": "Filtri",
+    "onlyWith": "Solo quelli con",
+    "quick": {
+      "pinned": "Solo i fissati",
+      "link": "Con un link",
+      "image": "Con un’immagine",
+      "video": "Con un video",
+      "file": "Con un file",
+      "embed": "Con un embed"
+    },
+    "applied": "(attivo)",
+    "sort": "Ordina",
+    "orders": {
+      "recent": {
+        "name": "Più recenti",
+        "detail": "Prima gli ultimi."
+      },
+      "oldest": {
+        "name": "Meno recenti",
+        "detail": "Dall’inizio."
+      },
+      "relevance": {
+        "name": "Più pertinenti",
+        "detail": "Quelli che corrispondono meglio alle parole."
+      }
+    },
+    "options": "Opzioni di ricerca",
+    "hideBlocked": "Nascondi chi hai bloccato",
+    "clearHistory": "Cancella la cronologia di ricerca",
+    "close": "Chiudi la ricerca",
+    "errors": {
+      "tooMany": "Hai cercato molte volte di fila. Aspetta qualche secondo e riprova.",
+      "offline": "Impossibile cercare. Controlla la connessione e riprova."
+    },
+    "empty": {
+      "title": "Prova con altre parole",
+      "text": "Nessun messaggio che puoi leggere corrisponde a questa ricerca.",
+      "withFilters": "Anche togliere qualche filtro può aiutare.",
+      "withoutFilters": "Le parole si cercano dall’inizio e senza accenti.",
+      "removeFilters": "Rimuovi i filtri"
+    },
+    "channel": "canale",
+    "goToMessageOf": "Vai al messaggio di {{name}}",
+    "someone": "qualcuno",
+    "loadingMore": "Caricamento di altri risultati"
+  },
+  "pinned": {
+    "title": "Messaggi fissati",
+    "empty": {
+      "dm": "Questo messaggio diretto non ha ancora nessun messaggio fissato.",
+      "group": "Questo gruppo non ha ancora nessun messaggio fissato.",
+      "server": "Questo canale non ha ancora nessun messaggio fissato."
+    },
+    "loadError": "Impossibile caricare l’elenco. Chiudilo e riaprilo.",
+    "listTip": "<strong>Suggerimento:</strong> puoi fissare un messaggio dal suo menu contestuale, con il clic destro o dai tre puntini della sua barra.",
+    "jump": "Vai",
+    "unpin": "Rimuovi",
+    "confirm": {
+      "pinTitle": "Fissa il messaggio",
+      "unpinTitle": "Rimuovi il messaggio dai fissati",
+      "pin": "Fissa",
+      "unpin": "Rimuovi",
+      "pinText": {
+        "dm": "Resterà tra i fissati di questa conversazione, visibile a tutti.",
+        "group": "Resterà tra i fissati di questo gruppo, visibile a tutti.",
+        "server": "Resterà tra i fissati di questo canale, visibile a tutti."
+      },
+      "unpinText": {
+        "dm": "Non sarà più tra i fissati di questa conversazione. Il messaggio non viene eliminato.",
+        "group": "Non sarà più tra i fissati di questo gruppo. Il messaggio non viene eliminato.",
+        "server": "Non sarà più tra i fissati di questo canale. Il messaggio non viene eliminato."
+      },
+      "tip": "<strong>Suggerimento:</strong> tenendo premuto <key>Maiusc</key> non viene chiesta conferma."
+    },
+    "notice": {
+      "yours": {
+        "dm": "Hai fissato <message>un messaggio</message> in questa conversazione.",
+        "group": "Hai fissato <message>un messaggio</message> in questo gruppo.",
+        "server": "Hai fissato <message>un messaggio</message> in questo canale."
+      },
+      "fromOther": {
+        "dm": "<author>{{name}}</author> ha fissato <message>un messaggio</message> in questa conversazione.",
+        "group": "<author>{{name}}</author> ha fissato <message>un messaggio</message> in questo gruppo.",
+        "server": "<author>{{name}}</author> ha fissato <message>un messaggio</message> in questo canale."
+      },
+      "someone": "Qualcuno",
+      "seeAll": "Vedi tutti",
+      "delete": "Elimina l’avviso"
+    },
+    "error": {
+      "offline": "Non è stato possibile. Controlla la connessione e riprova."
+    }
+  },
+  "saved": {
+    "title": "Messaggi salvati",
+    "empty": "Salva i messaggi che vuoi tenere a portata di mano.",
+    "tip": "<strong>Suggerimento:</strong> puoi salvare un messaggio dal suo menu contestuale, con il clic destro o dai tre puntini della sua barra. Solo tu vedi i tuoi messaggi salvati.",
+    "loadError": "Impossibile caricare l’elenco. Chiudilo e riaprilo.",
+    "jump": "Vai",
+    "remove": "Rimuovi dai salvati",
+    "place": {
+      "server": "{{channel}} in {{server}}",
+      "dm": "Messaggio diretto con {{name}}",
+      "group": "Nel gruppo {{name}}",
+      "unknown": "In una conversazione"
+    },
+    "notices": {
+      "saved": "Messaggio salvato",
+      "removed": "Rimosso dai salvati",
+      "offline": "Non è stato possibile. Controlla la connessione e riprova."
+    }
+  },
+  "switcher": {
+    "title": "Selettore rapido",
+    "open": "Vai a un canale o a una conversazione ({{shortcut}})",
+    "label": "Dove vuoi andare",
+    "placeholder": "Dove vuoi andare?",
+    "results": "Posti",
+    "empty": "Ancora niente qui. Aggiungi un amico o entra in un server.",
+    "nothing": "Niente per «{{query}}». Prova con un altro nome.",
+    "openFailed": "Impossibile aprire la conversazione con {{name}}. Riprova.",
+    "unread": "Non letti",
+    "mentions_one": "{{count, number}} menzione",
+    "mentions_many": "{{count, number}} di menzioni",
+    "mentions_other": "{{count, number}} menzioni",
+    "kind": {
+      "group": "Gruppo",
+      "server": "Server"
+    },
+    "prefix": {
+      "channels": "canali",
+      "voice": "vocali",
+      "people": "persone",
+      "servers": "server"
+    },
+    "keys": {
+      "choose": "scegli",
+      "go": "vai",
+      "enterKey": "Invio"
+    }
+  }
+}

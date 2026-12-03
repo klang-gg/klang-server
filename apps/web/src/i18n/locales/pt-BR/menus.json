@@ -1,0 +1,103 @@
+{
+  "person": {
+    "label": "Opções de {{name}}",
+    "profile": "Ver perfil",
+    "mention": "Mencionar",
+    "message": "Enviar mensagem",
+    "add": "Adicionar amigo",
+    "accept": "Aceitar pedido de amizade",
+    "cancel": "Cancelar pedido de amizade",
+    "remove": "Desfazer amizade",
+    "roles": "Cargos",
+    "changeNickname": "Alterar apelido",
+    "transferOwnership": "Transferir posse",
+    "copyUsername": "Copiar nome de usuário",
+    "copyId": "Copiar ID do usuário",
+    "removeFriend": {
+      "title": "Remover {{name}} dos seus amigos",
+      "text": "Para voltarem a ser amigos, um de vocês vai ter que enviar um novo pedido."
+    },
+    "invite": "Convidar para o servidor"
+  },
+  "channel": {
+    "label": "Opções de {{name}}",
+    "openChat": "Abrir o chat",
+    "markRead": "Marcar como lido",
+    "copyLink": "Copiar link",
+    "edit": "Editar canal",
+    "editCategory": "Editar categoria",
+    "collapse": "Recolher categoria",
+    "expand": "Expandir categoria",
+    "copyId": "Copiar ID"
+  },
+  "server": {
+    "label": "Opções de {{name}}",
+    "markRead": "Marcar como lido",
+    "copyId": "Copiar ID do servidor"
+  },
+  "role": {
+    "label": "Opções de {{name}}",
+    "copyId": "Copiar ID do cargo"
+  },
+  "message": {
+    "addReactions": "Adicionar reação",
+    "save": "Salvar mensagem",
+    "removeFromSaved": "Remover dos salvos",
+    "markUnread": "Marcar como não lida",
+    "copyId": "Copiar ID da mensagem",
+    "viewReactions": "Ver reações",
+    "removeReactions": "Remover todas as reações"
+  },
+  "conversation": {
+    "label": "Opções de {{name}}",
+    "markRead": "Marcar como lido",
+    "pin": "Fixar conversa",
+    "unpin": "Desafixar conversa",
+    "pinFailed": "Não foi possível fixar a conversa. Tente de novo.",
+    "unpinFailed": "Não foi possível desafixar a conversa. Tente de novo.",
+    "copyId": "Copiar ID da conversa"
+  },
+  "mute": {
+    "mute": {
+      "server": "Silenciar servidor",
+      "channel": "Silenciar canal",
+      "conversation": "Silenciar conversa",
+      "category": "Silenciar categoria"
+    },
+    "remove": {
+      "server": "Reativar o som do servidor",
+      "channel": "Reativar o som do canal",
+      "conversation": "Reativar o som da conversa",
+      "category": "Reativar o som da categoria"
+    },
+    "forDuration": {
+      "fifteenMinutes": "Por 15 minutos",
+      "oneHour": "Por 1 hora",
+      "eightHours": "Por 8 horas",
+      "oneDay": "Por 24 horas"
+    },
+    "untilTurnedOn": "Até eu reativar",
+    "untilToday": "Em silêncio até {{time}}",
+    "untilTomorrow": "Em silêncio até amanhã às {{time}}",
+    "indefinite": "Em silêncio até você reativar",
+    "failed": "Não foi possível alterar o silêncio. Tente de novo."
+  },
+  "notificationLevel": {
+    "title": "Notificações",
+    "all": "Todas as mensagens",
+    "allDetail": "Toda mensagem toca e notifica você",
+    "mentions": "Só menções",
+    "mentionsDetail": "Seu nome, seus cargos e @everyone",
+    "nothing": "Nada",
+    "nothingDetail": "Silêncio até com menções, que continuam contadas",
+    "failed": "Não foi possível alterar as notificações. Tente de novo."
+  },
+  "apps": {
+    "label": "Apps"
+  },
+  "privacy": {
+    "title": "Privacidade",
+    "allowDms": "Permitir mensagens diretas de membros do servidor",
+    "failed": "Não foi possível salvar. Tente de novo."
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "inbox": {
+    "title": "Inbox",
+    "open": "Inbox ({{shortcut}})",
+    "new_one": "{{count}} new notification",
+    "new_other": "{{count, number}} new notifications",
+    "tabs": {
+      "notifications": "Notifications",
+      "saved": "Saved"
+    }
+  },
+  "panel": {
+    "markAllRead": "Mark all as read",
+    "settings": "Notification settings",
+    "emptyTitle": "All caught up",
+    "emptyText": "When someone mentions you, replies to you, or adds you, you’ll see it here.",
+    "showMore": "Show more"
+  },
+  "row": {
+    "someone": "Someone",
+    "now": "now",
+    "new": "New",
+    "mentionInServer": "<strong>{{name}}</strong> mentioned you <place>in {{channel}} · {{server}}</place>",
+    "mentionInDm": "<strong>{{name}}</strong> mentioned you <place>in a direct message</place>",
+    "replyInServer": "<strong>{{name}}</strong> replied to your message <place>in {{channel}} · {{server}}</place>",
+    "replyInDm": "<strong>{{name}}</strong> replied to your message <place>in a direct message</place>",
+    "request": "<strong>{{name}}</strong> sent you a friend request",
+    "requestAccepted": "<strong>{{name}}</strong> accepted your friend request",
+    "decline": "Decline",
+    "staffNotice": "Notice from the team",
+    "appealAccepted": "We’ve reviewed your appeal and accepted it.",
+    "appealUpheld": "We’ve reviewed your appeal, and the decision stands.",
+    "reportActioned": "We’ve reviewed your report and taken action. Thanks for letting us know.",
+    "reportNoViolation": "We’ve reviewed your report, and it doesn’t break the rules. Thanks for letting us know anyway.",
+    "betaApproved": "You’re in the bots beta",
+    "betaApprovedText": "You can create your first application now.",
+    "betaRejected": "Your request for the bots beta wasn’t approved",
+    "tokenLeaked": "The token of “{{application}}” was found in public",
+    "tokenLeakedText": "We revoked it and your bot was disconnected. Reset it to get a new one.",
+    "verificationApproved": "{{name}} is verified",
+    "verificationApprovedText": "It can join more servers now, and it shows a check next to its Bot tag.",
+    "verificationRejected": "We couldn’t verify {{name}}",
+    "intentsOff": "{{name}} is in more than 100 servers",
+    "intentsOffText_one": "{{intents}} is off until the Klang team reviews it. Ask for the review in Verification.",
+    "intentsOffText_other": "{{intents}} are off until the Klang team reviews them. Ask for the review in Verification.",
+    "intentsReviewApproved": "{{name}}’s intents are reviewed",
+    "intentsReviewApprovedText": "They work in all its servers.",
+    "intentsReviewRejected": "We couldn’t approve {{name}}’s intents"
+  },
+  "system": {
+    "titleInServer": "{{author}} in {{channel}} · {{server}}",
+    "someone": "Someone",
+    "request": "Wants to be your friend.",
+    "file": "Sent a file.",
+    "someoneMention": "@someone",
+    "roleMention": "@role",
+    "channel": "#channel",
+    "hiddenMessage": "New message"
+  },
+  "invite": {
+    "text": "Someone wrote to you while Klang was in the background. Turn on browser notifications so you don’t miss it.",
+    "enable": "Turn on notifications",
+    "notNow": "Not now"
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "tag": "BOT",
+  "developers": {
+    "title": "Desarrolladores (beta)",
+    "description": "Las cuentas de la beta de bots. Solo ellas ven Desarrolladores en Ajustes, crean aplicaciones e instalan bots. Sacar a alguien suspende sus aplicaciones al momento.",
+    "addTitle": "Añadir una cuenta",
+    "who": "Nombre de usuario o ID",
+    "whoPlaceholder": "@nombre",
+    "note": "Nota",
+    "noteHelp": "Solo la ve el equipo.",
+    "notePlaceholder": "Por qué entra: el bot que prepara, quién es…",
+    "add": "Añadir a la beta",
+    "adding": "Añadiendo…",
+    "added": "{{name}} está en la beta. Verá Desarrolladores en Ajustes.",
+    "notFound": "No hay ninguna cuenta con ese nombre de usuario o ese ID.",
+    "list": "Cuentas de la beta",
+    "empty": "Todavía no hay nadie en la beta.",
+    "applications_one": "{{count, number}} aplicación",
+    "applications_many": "{{count, number}} aplicaciones",
+    "applications_other": "{{count, number}} aplicaciones",
+    "termsAccepted": "Términos aceptados",
+    "termsPending": "Aún sin aceptar los términos",
+    "noNote": "Sin nota",
+    "addedBy": "Añadida el {{date}} por {{name}}",
+    "addedOn": "Añadida el {{date}}",
+    "remove": "Quitar",
+    "removeTitle": "Sacar a {{name}} de la beta",
+    "removeText_one": "Su aplicación se suspende al momento: su token deja de valer y el bot se queda en sus servidores, callado. Si vuelve a la beta, se reactiva.",
+    "removeText_many": "Sus {{count, number}} aplicaciones se suspenden al momento: sus tokens dejan de valer y los bots se quedan en sus servidores, callados. Si vuelve a la beta, se reactivan.",
+    "removeText_other": "Sus {{count, number}} aplicaciones se suspenden al momento: sus tokens dejan de valer y los bots se quedan en sus servidores, callados. Si vuelve a la beta, se reactivan.",
+    "removeTextNone": "Deja de ver Desarrolladores en Ajustes. No tiene aplicaciones.",
+    "removeAction": "Sacar de la beta"
+  },
+  "requests": {
+    "tabsLabel": "Beta de bots",
+    "tabList": "Cuentas",
+    "tab": "Solicitudes",
+    "intro": "Lo que piden desde Desarrolladores en la app. Aprobar mete la cuenta en la beta, con lo que quiere construir de nota. Rechazar deja que lo vuelva a pedir a los 30 días. Las dos cosas le llegan a su bandeja.",
+    "list": "Solicitudes pendientes",
+    "empty": "No hay solicitudes pendientes.",
+    "sentOn": "Enviada el {{date}}",
+    "approve": "Aprobar",
+    "approving": "Aprobando…",
+    "approved": "{{name}} está en la beta. Se lo hemos dicho en su bandeja.",
+    "reject": "Rechazar",
+    "rejectTitle": "Rechazar la solicitud de {{name}}",
+    "rejectText": "Podrá volver a pedirlo dentro de 30 días. Le llega un aviso a su bandeja.",
+    "reason": "Motivo (opcional)",
+    "reasonHelp": "Lo leerá la persona, tal cual.",
+    "reasonPlaceholder": "Cuéntanos un poco más de lo que hará el bot…",
+    "rejectAction": "Rechazar",
+    "rejected": "Solicitud de {{name}} rechazada. Se lo hemos dicho en su bandeja."
+  },
+  "application": {
+    "subtitle": "Su bot es @{{username}}",
+    "states": {
+      "active": "Activa",
+      "suspended": "Suspendida",
+      "betaRemoved": "Suspendida: su dueño salió de la beta",
+      "ownerBlocked": "Suspendida: la cuenta del dueño está parada",
+      "deleted": "Borrada"
+    },
+    "suspend": "Suspender",
+    "owner": "Dueño",
+    "botAccount": "Cuenta del bot",
+    "installs": "Servidores",
+    "installsOf": "{{n}} de {{limit}}",
+    "created": "Creada",
+    "tokenUsed": "Último uso del token",
+    "tokenCreated": "Token creado",
+    "never": "Nunca",
+    "noToken": "Sin token",
+    "intents": "Intents privilegiados",
+    "intentNames": {
+      "guildMembers": "Miembros del servidor",
+      "messageContent": "Contenido de los mensajes"
+    },
+    "noIntents": "Ninguno",
+    "compatId": "ID de la aplicación",
+    "internalId": "ID interno",
+    "ownerOutOfBeta": "Su dueño ya no está en la beta.",
+    "deleted": "Su dueño la borró el {{date}}. El bot salió de todos sus servidores.",
+    "betaRemoved": "Suspendida desde el {{date}}: su dueño salió de la beta. Si vuelve a la beta, se reactiva.",
+    "ownerBlocked": "Suspendida desde el {{date}}: la cuenta de su dueño está expulsada, suspendida o en proceso de borrado. Vuelve a funcionar cuando eso acaba.",
+    "suspendedSince": "Suspendida desde el {{date}}",
+    "noReason": "Sin motivo apuntado",
+    "suspendedEffect": "Su token no vale y el bot se queda en sus servidores, callado. Su dueño recibió el aviso.",
+    "openDecision": "Ver la decisión",
+    "reactivate": "Reactivar",
+    "reactivateTitle": "Reactivar {{name}}",
+    "reactivateText": "Se levanta la decisión y se avisa a su dueño. El mismo token vuelve a valer.",
+    "reactivatePlaceholder": "Por qué: el recurso tenía razón, fue un error…",
+    "liftedFromPage": "Levantada desde la página de la aplicación",
+    "servers": "Dónde está",
+    "noServers": "No está en ningún servidor.",
+    "installedBy": "Instalado el {{date}} por {{name}}",
+    "installedOn": "Instalado el {{date}}"
+  },
+  "account": {
+    "inBeta": "Beta de bots",
+    "openApplication": "Abrir la aplicación",
+    "botNotice": "Esta cuenta es el bot de una aplicación",
+    "ownedBy": "De",
+    "rowDetail": "En {{servers}} servidores · creada el {{date}}",
+    "tab": "Aplicaciones",
+    "empty": "Esta cuenta no tiene aplicaciones."
+  },
+  "report": {
+    "openApplication": "Abrir su aplicación",
+    "suspend": "Suspender la aplicación",
+    "application": "La aplicación: {{name}}",
+    "noDescription": "Sin descripción."
+  },
+  "audit": {
+    "actions": {
+      "bot_developer_add": "Añadió a la beta de bots",
+      "bot_developer_remove": "Sacó de la beta de bots",
+      "application_view": "Vio una aplicación",
+      "application_suspend": "Suspendió una aplicación",
+      "application_unsuspend": "Reactivó una aplicación",
+      "bot_beta_request_approve": "Aprobó una solicitud de la beta de bots",
+      "bot_beta_request_reject": "Rechazó una solicitud de la beta de bots",
+      "application_verification_approve": "Verificó una aplicación",
+      "application_verification_reject": "Rechazó la verificación de una aplicación"
+    }
+  },
+  "verification": {
+    "tab": "Verificaciones",
+    "intro": "Los bots que piden pasar de 100 servidores, desde la pestaña Verificación de su aplicación. Comprueba que las dos páginas se abren y hablan del bot, y que cada intent privilegiado hace falta. Verificar le deja entrar en hasta 2.500 servidores y pone una marca en su etiqueta Bot; rechazar deja al dueño arreglarlo y volver a pedirlo. En los dos casos le avisamos en la bandeja.",
+    "list": "Verificaciones pendientes",
+    "empty": "No hay verificaciones pendientes.",
+    "title": "Verificación",
+    "states": {
+      "pending": "Pendiente",
+      "verified": "Verificada",
+      "rejected": "Rechazada",
+      "none": "Sin pedir"
+    },
+    "askedOn": "Pedida el {{date}}",
+    "verifiedOn": "Verificada el {{date}}",
+    "rejectedBy": "{{reason}} · {{date}} · {{name}}",
+    "servers": "En {{n}} de {{limit}} servidores",
+    "privacy": "Política de privacidad",
+    "terms": "Términos de servicio",
+    "why": "Para qué usa {{intent}}",
+    "noIntents": "No pide mantener ningún intent privilegiado.",
+    "approve": "Verificar",
+    "approving": "Verificando…",
+    "approved": "{{name}} está verificada. Se lo hemos dicho a su dueño en la bandeja.",
+    "reject": "Rechazar",
+    "rejectTitle": "Rechazar la verificación de {{name}}",
+    "rejectText": "El dueño lee el motivo y tu nota, y puede volver a pedirla cuando lo arregle. El bot sigue en sus servidores.",
+    "rejected": "Se ha rechazado la verificación de {{name}}. Se lo hemos dicho a su dueño en la bandeja.",
+    "reason": "Motivo",
+    "note": "Nota para el dueño (opcional)",
+    "notePlaceholder": "La página de privacidad da 404…",
+    "noteHelp": "El dueño la lee tal cual la escribes.",
+    "adminsOnly": "Solo los administradores verifican bots.",
+    "verifiedTag": "Verificado",
+    "intentsOnly": "Revisión de intents",
+    "intentsOnlyText": "Ya está verificado. Pide la revisión de los intents marcados como nuevos.",
+    "newIntent": "Nuevo",
+    "approveIntents": "Aprobar intents",
+    "approvedIntents": "Los intents de {{name}} están revisados. Se lo hemos dicho a su dueño en su bandeja.",
+    "rejectedIntents": "Se ha rechazado la revisión de intents de {{name}}. Se lo hemos dicho a su dueño en su bandeja.",
+    "reasons": {
+      "privacy_policy": {
+        "name": "Política de privacidad",
+        "owner": "Falta, no se abre o no habla del bot."
+      },
+      "terms_of_service": {
+        "name": "Términos de servicio",
+        "owner": "Faltan, no se abren o no hablan del bot."
+      },
+      "intents_not_justified": {
+        "name": "Intents sin justificar",
+        "owner": "Los motivos no explican por qué necesita sus intents privilegiados."
+      },
+      "unclear_purpose": {
+        "name": "Propósito poco claro",
+        "owner": "La descripción y la solicitud no dicen qué hace el bot."
+      },
+      "rules": {
+        "name": "Contra las normas",
+        "owner": "El bot o su uso incumple las normas (suspéndelo aparte si hace falta)."
+      }
+    }
+  }
+}

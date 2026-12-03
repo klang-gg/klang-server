@@ -1,0 +1,682 @@
+{
+  "message": {
+    "deleted": "このメッセージは削除されました",
+    "removeTombstone": "削除",
+    "edited": "（編集済み）",
+    "spoiler": "ネタバレ：クリックで表示",
+    "deletedUser": "削除されたユーザー",
+    "viewProfileOf": "{{name}}のプロフィールを表示",
+    "pinned": "ピン留め済み",
+    "optionsFor": "{{name}}のメッセージのオプション",
+    "markUnreadFailed": "未読にできませんでした。もう一度お試しください。",
+    "editing": {
+      "label": "メッセージを編集",
+      "keybinds": "<key>Enter</key>で保存、<key>Shift+Enter</key>で改行、<key>Esc</key>でキャンセル。",
+      "noFiles": "メッセージの編集中はファイルを追加できません"
+    },
+    "actions": {
+      "removeReaction": "{{emoji}}を外す",
+      "reactWith": "{{emoji}}でリアクション",
+      "reactWithOther": "ほかの絵文字でリアクション",
+      "reply": "返信",
+      "more": "その他の操作",
+      "edit": "メッセージを編集",
+      "removeEmbeds": "プレビューを削除",
+      "pin": "メッセージをピン留め",
+      "unpin": "ピン留めを外す",
+      "copyText": "テキストをコピー",
+      "delete": "メッセージを削除",
+      "report": "メッセージを通報"
+    },
+    "reaction": {
+      "label_other": "{{emoji}} {{count, number}}",
+      "labelWithYours_other": "{{emoji}} {{count, number}}（自分を含む）",
+      "who": {
+        "you": "あなた",
+        "more_other": "他{{count, number}}人",
+        "people_other": "{{names}}が{{emoji}}でリアクションしました",
+        "withYou_other": "{{names}}が{{emoji}}でリアクションしました",
+        "loading": "リアクションした人を読み込み中…"
+      },
+      "failed": "リアクションを保存できませんでした。もう一度お試しください。",
+      "view": {
+        "title": "リアクション",
+        "emojis": "絵文字",
+        "error": "リアクションした人を読み込めませんでした。もう一度お試しください。",
+        "nobody": "このリアクションはもうありません。"
+      },
+      "remove": {
+        "one": "削除",
+        "fromSomeone": "{{name}}さんのリアクションを削除",
+        "overview_other": "{{emoji}} のリアクション {{count, number}}件",
+        "all": "すべて削除",
+        "ofEmoji": {
+          "title": "{{emoji}} のリアクションを削除",
+          "text_other": "このメッセージから {{emoji}} のリアクション {{count, number}}件を削除します。元に戻せません。",
+          "action": "すべて削除"
+        },
+        "ofMessage": {
+          "title": "すべてのリアクションを削除",
+          "text_other": "このメッセージのリアクション {{count, number}}件を、すべての絵文字について削除します。元に戻せません。",
+          "action": "すべて削除"
+        },
+        "failed": "リアクションを削除できませんでした。もう一度お試しください。",
+        "failedMany": "リアクションを削除できませんでした。もう一度お試しください。"
+      }
+    }
+  },
+  "poll": {
+    "inline": "アンケート：{{question}}",
+    "chooseOne": "回答を1つ選んでください",
+    "chooseMany": "回答を1つ以上選んでください",
+    "vote": "投票",
+    "showResults": "結果を見る",
+    "backToVoting": "投票に戻る",
+    "keepVote": "キャンセル",
+    "changeVote": "投票を変更",
+    "removeVote": "投票を取り消す",
+    "viewVotes": "投票を見る",
+    "close": "今すぐ締め切る",
+    "ended": "締め切り済み",
+    "votes_other": "{{count, number}}票",
+    "daysLeft_other": "残り{{count}}日",
+    "hoursLeft_other": "残り{{count}}時間",
+    "minutesLeft_other": "残り{{count}}分",
+    "lessThanAMinuteLeft": "残り1分未満",
+    "result_other": "{{answer}}：{{count, number}}票、{{percent}}。",
+    "isYourVote": "あなたの投票です。",
+    "isWinner": "最多票の回答です。",
+    "voteFailed": "投票できませんでした。もう一度お試しください。",
+    "endFailed": "アンケートを締め切れませんでした。もう一度お試しください。",
+    "end": {
+      "title": "アンケートを締め切る",
+      "text": "今ある票のまま、全員に対して今すぐ締め切られます。再開はできません。",
+      "action": "アンケートを締め切る"
+    },
+    "votesOf": {
+      "title": "投票",
+      "replies": "回答",
+      "loading": "投票した人を読み込み中…",
+      "error": "投票した人を読み込めませんでした。もう一度お試しください。",
+      "nobody": "この回答にはまだ誰も投票していません。"
+    },
+    "create": {
+      "open": "アンケートを作成",
+      "title": "アンケートを作成",
+      "question": "質問",
+      "questionPlaceholder": "何を聞きますか？",
+      "charactersLeft_other": "残り{{count}}文字",
+      "replies": "回答",
+      "answerPlaceholder": "回答を入力",
+      "answerN": "回答{{number}}",
+      "emojiOf": "回答{{number}}の絵文字を選ぶ",
+      "removeEmoji": "絵文字を外す",
+      "removeAnswer": "回答{{number}}を削除",
+      "add": "回答を追加",
+      "duration": "期間",
+      "durations": {
+        "h1": "1時間",
+        "h4": "4時間",
+        "h8": "8時間",
+        "h24": "24時間",
+        "h72": "3日間",
+        "h168": "1週間"
+      },
+      "multiple": "複数回答を許可",
+      "multipleHelp": "1人で複数の回答を選べます。",
+      "publish": "投稿"
+    }
+  },
+  "pollResult": {
+    "ended": "アンケート「<question>{{question}}</question>」が終了しました。",
+    "endedWithoutVotes": "アンケート「<question>{{question}}</question>」は投票がないまま終了しました。",
+    "winner_other": "最多票：<answers>{{answers}}</answers>（{{count, number}}票、{{percent}}）。",
+    "tie_other": "同票：<answers>{{answers}}</answers>（各{{count, number}}票、{{percent}}）。",
+    "unknown": "アンケートが終了しました。",
+    "viewPoll": "アンケートを見る",
+    "pollDeleted": "アンケートは削除されました。",
+    "delete": "通知を削除"
+  },
+  "mention": {
+    "deletedRole": "削除されたロール",
+    "someone": "誰か",
+    "unknownChannel": "不明なチャンネル"
+  },
+  "quote": {
+    "viewOriginal": "元のメッセージを表示",
+    "originalDeleted": "元のメッセージは削除されました",
+    "someone": "誰か",
+    "viewAttachment": "添付ファイルを表示",
+    "gif": "GIF",
+    "jumpToOriginal": "返信元のメッセージへ移動",
+    "jumpToOriginalOf": "返信元のメッセージへ移動（{{author}}）"
+  },
+  "day": {
+    "today": "今日",
+    "yesterday": "昨日"
+  },
+  "shortDate": {
+    "today": "今日{{time}}",
+    "yesterday": "昨日{{time}}",
+    "otherDay": "{{day}} {{time}}"
+  },
+  "typing": {
+    "people_other": "<strong>{{names}}</strong>が入力中",
+    "multiple": "複数の人が入力中"
+  },
+  "conversation": {
+    "dropToAttach": "ドロップして{{title}}に添付",
+    "cannotAttach": "{{title}}にはファイルを添付できません",
+    "addedToMessage": "メッセージに添付されます。送信する前にメッセージも入力できます。",
+    "messagesIn": "{{title}}のメッセージ",
+    "loadingEarlier": "以前のメッセージを読み込み中",
+    "empty": "まだ何もありません。最初のメッセージを送ってみましょう。",
+    "emptyReadOnly": "まだ何もありません。",
+    "jumpToPresent": "最新のメッセージへ移動",
+    "newMessages": "新着",
+    "noSendPermission": "このチャンネルでメッセージを送信する権限がありません。",
+    "someone": "誰か",
+    "timedOut": "タイムアウト中です。読むことはできますが、メッセージの送信、リアクション、ボイスチャンネルへの参加はできません。残り{{timeLeft}}。",
+    "timedOutInTicket": "タイムアウト中ですが、自分のチケットではチームにメッセージを送れます。サーバーのほかの場所では読むことしかできません。残り{{timeLeft}}。",
+    "verification": {
+      "registered": "このサーバーで書き込むには登録済みアカウントが必要です。閲覧はすべてできます。",
+      "email": "このサーバーで書き込むにはメール認証が必要です。お送りしたメールのリンクを開いてください。",
+      "account_age": "このサーバーで書き込むには、作成から10分以上経ったアカウントが必要です。残り{{timeLeft}}。",
+      "member_age": "このサーバーで書き込むには、参加から10分以上経っている必要があります。残り{{timeLeft}}。",
+      "verifyEmail": "メールを認証"
+    }
+  },
+  "composer": {
+    "whoToMention": "メンションする相手",
+    "replyingTo": "<strong>{{name}}</strong>に返信中",
+    "cancelReply": "返信をやめる",
+    "seePlans": "プランを見る",
+    "attach": "ファイルを添付",
+    "add": "ファイルを添付するか、アンケートを作成",
+    "addWithThread": "ファイルを添付、アンケートやスレッドを作成",
+    "uploadFile": "ファイルをアップロード",
+    "label": "メッセージを入力",
+    "gifs": "GIF",
+    "gif": "GIF",
+    "stickers": "スタンプ",
+    "emojis": "絵文字",
+    "whichEmoji": "入れる絵文字",
+    "cannotAttach": "ここではファイルを添付できません",
+    "tooLong_other": "{{count, number}}文字オーバーしています。メッセージは{{max, number}}文字までです。短くすると送信できます。",
+    "tooLongSent": "メッセージは{{max, number}}文字までです。短くしてもう一度お試しください。",
+    "slowmode": {
+      "enabled": "低速モードがオンです",
+      "every": "全員、{{duration}}ごとに1回メッセージを送信できます。",
+      "waitToSend": "次のメッセージを送信できるまで"
+    }
+  },
+  "attachments": {
+    "gif": "GIF",
+    "view": "{{name}}を表示",
+    "expandVideo": "動画を拡大",
+    "remove": "{{name}}を外す",
+    "error": {
+      "size": "現在のプランでは{{size}}までのファイルを送信できます。",
+      "storage": "添付ファイルがプランの容量（{{size}}）をすべて使っています。",
+      "sizeHere": "ここでは{{size}}までのファイルを送信できます。",
+      "storageHere": "添付ファイルがここで使える容量（{{size}}）をすべて使っています。",
+      "uploadFailed": "ファイルをアップロードできませんでした。",
+      "uploadFailedRetry": "ファイルをアップロードできませんでした。もう一度お試しください。"
+    }
+  },
+  "viewer": {
+    "couldNotOpen": "ファイルを開けませんでした。",
+    "opening": "開いています…",
+    "cannotPreview": "このファイルはここでは表示できません。",
+    "download": "ダウンロード",
+    "position": "{{current}}/{{total}}",
+    "openInNewTab": "新しいタブで開く",
+    "previous": "前へ",
+    "next": "次へ"
+  },
+  "emojis": {
+    "loading": "絵文字を読み込み中…",
+    "search": "絵文字を検索",
+    "skinTone": "肌の色を変更",
+    "empty": "該当する絵文字はありません。",
+    "hint": "Shift＋クリックで続けて複数追加",
+    "servers": "サーバー別の絵文字",
+    "standard": "絵文字",
+    "searchIn": "{{server}}で検索",
+    "fromYourServers": "あなたのサーバーから"
+  },
+  "gifs": {
+    "placeholder": "KLIPYで検索",
+    "search": "GIFを検索",
+    "unavailable": "現在GIFは利用できません。",
+    "error": "GIFを読み込めませんでした。少し待ってから、もう一度お試しください。",
+    "empty": "該当するGIFはありません。",
+    "list": "GIF",
+    "sendThis": "このGIFを送信",
+    "sendTitle": "「{{title}}」を送信",
+    "poweredByKlipy": "Powered by KLIPY",
+    "saved": "保存したGIF",
+    "removeFromSaved": "保存から外す",
+    "noLongerLoads": "このGIFは読み込めなくなりました",
+    "savedError": "保存したGIFを読み込めませんでした。少し待ってから、もう一度お試しください。",
+    "savedEmpty": "よく使うGIFは、カーソルを合わせると出てくるハートで保存できます。",
+    "savedFull_other": "保存したGIFがすでに{{count, number}}個あります。これを保存するには、どれかを外してください。"
+  },
+  "stickers": {
+    "deleted": "削除されたスタンプ",
+    "inline": "スタンプ：{{name}}",
+    "search": "スタンプを検索",
+    "searchIn": "{{server}}で検索",
+    "servers": "サーバー別のスタンプ",
+    "everyone": "すべてのスタンプ",
+    "empty": "該当するスタンプはありません。",
+    "none": "参加しているサーバーにはまだスタンプがありません",
+    "noneHint": "サーバーを管理している人が、サーバー設定の「スタンプ」からアップロードできます。",
+    "send": "{{name}}を送信",
+    "hint": "選ぶとすぐに送信されます"
+  },
+  "embeds": {
+    "label": "プレビュー",
+    "videoFrom": "{{site}}の動画",
+    "webVideo": "ウェブの動画",
+    "play": "「{{name}}」を再生",
+    "openImage": "画像を開く",
+    "linkedImage": "リンク先の画像",
+    "remove": {
+      "title": "プレビューを削除",
+      "action": "プレビューを削除",
+      "text": "全員の画面から削除され、メッセージを編集しても元に戻りません。リンクはそのまま残ります。"
+    }
+  },
+  "private": {
+    "avatarOf": "{{title}}のアバター",
+    "groupBeginning_other": "グループ<strong>{{title}}</strong>の始まりです。メンバーは{{count, number}}人です。",
+    "dmBeginning": "<strong>{{name}}</strong>との会話の始まりです。",
+    "thisPerson": "この人",
+    "viewProfile": "プロフィールを表示",
+    "viewProfileOf": "{{name}}のプロフィールを表示",
+    "groupOptions": "グループのオプション",
+    "group": "グループ",
+    "nameGroup": "名前をつける",
+    "rename": "名前を変更",
+    "changeIcon": "アイコンを変更",
+    "leaveGroup": "グループから退出",
+    "closeDm": "会話を閉じる",
+    "logOut": {
+      "title": "{{name}}から退出しますか？",
+      "text": "このグループのメッセージは見えなくなります。戻るには、メンバーの誰かに追加してもらう必要があります。",
+      "passesTo": "グループは、いちばん長く参加している{{name}}に引き継がれます。",
+      "leftEmpty": "ほかに誰もいないため、グループは空になります。",
+      "error": "グループから退出できませんでした。もう一度お試しください。"
+    },
+    "close": {
+      "title": "{{name}}との会話を閉じますか？",
+      "text": "リストから消えます。メッセージは残り、誰かが書き込むとまた表示されます。",
+      "error": "会話を閉じられませんでした。もう一度お試しください。"
+    },
+    "owner": "作成者",
+    "removeFromGroup": "{{name}}をグループから外す",
+    "peopleInConversation": "会話のメンバー",
+    "online": "オンライン",
+    "offline": "オフライン",
+    "groupFull_other": "グループは満員です（{{count, number}}人）。",
+    "allInside": "フレンド全員がすでにグループにいます。",
+    "addSomeone": "メンバーを追加",
+    "yourFriends": "フレンド",
+    "addFailed": "この人を追加できませんでした。",
+    "backToList": "一覧に戻る",
+    "groupName": "グループ名",
+    "emptyRemovesName": "空欄にすると名前が消えます",
+    "showMembers": "メンバーを表示",
+    "hideMembers": "メンバーを隠す",
+    "showProfile": "プロフィールを表示",
+    "hideProfile": "プロフィールを隠す",
+    "people_other": "{{count, number}}人",
+    "messageTo": "{{title}}にメッセージを送信",
+    "messageConversation": "会話にメッセージを送信",
+    "someone": "誰か"
+  },
+  "automod": {
+    "locked": "AutoModが<channel>{{channel}}</channel>で<author>{{name}}</author>のメッセージをブロックしました",
+    "flagged": "AutoModが<channel>{{channel}}</channel>で<author>{{name}}</author>のメッセージにフラグを立てました",
+    "rule": "ルール: <rule>{{rule}}</rule>",
+    "match": {
+      "keyword": "単語: {{match}}",
+      "links": "リンク: {{match}}",
+      "invites": "招待: {{match}}",
+      "mention_spam": "メンション: {{match}}"
+    },
+    "someone": "誰か",
+    "hiddenChannel": "見られないチャンネル",
+    "delete": "通知を削除",
+    "blockedStatus": "AutoModが<channel>{{channel}}</channel>で<author>{{name}}</author>のチャンネルステータスをブロックしました",
+    "flaggedStatus": "AutoModが<channel>{{channel}}</channel>で<author>{{name}}</author>のチャンネルステータスにフラグを立てました"
+  },
+  "welcome": {
+    "phrases": {
+      "0": "<name>{{name}}</name>さんが来ました！ソファを空けてください。",
+      "1": "<name>{{name}}</name>さんが着陸しました！",
+      "2": "<name>{{name}}</name>さんが到着！ゲームを始めましょう。",
+      "3": "<name>{{name}}</name>さんが参加しました！みんな、自然にふるまって。",
+      "4": "こんにちは、<name>{{name}}</name>さん！おやつを持ってきてくれたかな。",
+      "5": "今入ってきた<name>{{name}}</name>さんに拍手！",
+      "6": "<name>{{name}}</name>さんが現れた！誰か音楽をかけて。",
+      "7": "お知らせ：<name>{{name}}</name>さんがサーバーに来ました！",
+      "8": "<name>{{name}}</name>さんがパーティーに参加しました！",
+      "9": "ようこそ、<name>{{name}}</name>さん！",
+      "10": "<name>{{name}}</name>さんがおしゃべりしにやって来ました！",
+      "11": "見て、<name>{{name}}</name>さんが来たよ！"
+    },
+    "someone": "誰か",
+    "delete": "ウェルカムメッセージを削除"
+  },
+  "rolePanel": {
+    "inline": "ロールパネル: {{title}}",
+    "chooseMany": "好きなロールをいくつでも選べます",
+    "chooseOne": "1つ選んでください",
+    "deletedRole": "削除されたロール",
+    "noLongerCan": "このパネルはもうこのロールを付与できません。",
+    "someCannot": "鍵の付いたボタンは、もうロールを付与できません。",
+    "failed": "ロールを変更できませんでした。もう一度お試しください。",
+    "reasons": {
+      "roleDeleted": "このパネルはもうこのロールを付与できません。ロールが削除されました。",
+      "everyone": "このパネルでは@everyoneを付与できません。全員がすでに持っています。",
+      "dangerous": "このパネルはもうこのロールを付与できません。管理やモデレーションの権限があります。",
+      "aboveModeration": "このパネルはもうこのロールを付与できません。モデレーション用のロールと同じかそれより上にあり、受け取った人はモデレーションの対象外になってしまいます。",
+      "noOwner": "このパネルはもうこのロールを付与できません。公開した人がもうサーバーにいません。",
+      "noPermission": "このパネルはもうこのロールを付与できません。公開した人がもうロールを管理できません。",
+      "aboveYou": "このパネルはもうこのロールを付与できません。公開した人のロールと同じかそれより上にあります。"
+    }
+  },
+  "ticketPanel": {
+    "inline": "チケットパネル：{{title}}",
+    "cannotOpen": "このボタンでは今はチケットを開けません。",
+    "someCannotOpen": "鍵のついたボタンでは今はチケットを開けません。",
+    "failed": "チケットを開けませんでした。もう一度お試しください。",
+    "reasons": {
+      "categoryDeleted": "このボタンでは今はチケットを開けません。カテゴリーが削除されています。",
+      "noOwner": "このボタンでは今はチケットを開けません。パネルを公開した人がもうサーバーにいません。",
+      "noPermission": "このボタンでは今はチケットを開けません。パネルを公開した人がサーバーを管理できなくなっています。"
+    },
+    "form": {
+      "description": "回答はチケット内でチームに表示されます。",
+      "optional": "任意",
+      "open": "チケットを開く"
+    }
+  },
+  "ticket": {
+    "someone": "誰か",
+    "number": "チケット {{number}}",
+    "open": "オープン",
+    "closed": "クローズ",
+    "openedBy": "作成者",
+    "handledBy": "担当者",
+    "nobody": "まだいません",
+    "lines": {
+      "opened": "<name>{{name}}</name>さんがチケットを開きました",
+      "claimed": "<name>{{name}}</name>さんがチケットを担当しました",
+      "closed": "<name>{{name}}</name>さんがチケットを閉じました",
+      "reopened": "<name>{{name}}</name>さんがチケットを再開しました",
+      "added": "<name>{{name}}</name>さんが<person>{{person}}</person>さんをチケットに追加しました",
+      "removed": "<name>{{name}}</name>さんが<person>{{person}}</person>さんをチケットから外しました",
+      "transferred": "<name>{{name}}</name>さんがチケットを<person>{{person}}</person>さんに引き継ぎました",
+      "opener_left": "<name>{{name}}</name>さんがサーバーにいないため、チケットが閉じられました"
+    },
+    "actions": {
+      "claim": "担当する",
+      "close": "チケットを閉じる",
+      "reopen": "再開する",
+      "delete": "チケットを削除",
+      "people": "メンバーを追加",
+      "transfer": "引き継ぐ…"
+    },
+    "closeTitle": "チケット {{number}} を閉じる",
+    "closeTextStaff": "作成者と追加されたメンバーには表示されなくなります。チームは再開や削除ができます。",
+    "closeTextOwn": "このチャンネルは表示されなくなります。ほかに用件があれば、新しいチケットを開いてください。",
+    "deleteTitle": "チケット {{number}} を削除",
+    "deleteText": "チャンネルはすべてのメッセージとともに削除されます。元に戻せません。",
+    "deleteLine": "お知らせを削除",
+    "failed": "できませんでした。もう一度お試しください。",
+    "people": {
+      "title": "チケット {{number}} のメンバー",
+      "description": "追加したメンバーは、作成者と同じようにチケットを見て書き込めます。",
+      "added": "追加済み",
+      "noneAdded": "まだ誰も追加されていません。",
+      "remove": "{{name}}さんを外す",
+      "search": "サーバーのメンバーを検索",
+      "noResults": "その名前のメンバーはサーバーにいません。",
+      "add": "{{name}}さんを追加",
+      "canSee": "表示済み"
+    },
+    "transfer": {
+      "title": "チケット {{number}} を引き継ぐ",
+      "description": "チームのメンバーを選んでください。そのメンバーが担当になり、通知が届きます。",
+      "search": "チームのメンバーを検索",
+      "noResults": "その名前のメンバーはチームにいません。",
+      "nobody": "引き継げるメンバーがほかにいません。",
+      "to": "{{name}}さんに引き継ぐ",
+      "reasons": {
+        "alreadyHandling": "そのメンバーはすでに担当しています。",
+        "isYou": "自分で担当するには「担当する」を使ってください。",
+        "notInServer": "そのメンバーはもうサーバーにいません。",
+        "notInTeam": "そのメンバーはこのチケットのチームではありません。",
+        "timedOut": "そのメンバーはタイムアウト中のため、今は担当できません。"
+      }
+    }
+  },
+  "webhook": {
+    "label": "Webhook",
+    "explanation": "人ではなく、サービスが Webhook 経由で投稿したメッセージです。"
+  },
+  "richEmbeds": {
+    "label": "埋め込みコンテンツ"
+  },
+  "threads": {
+    "create": "スレッドを作成",
+    "open": "スレッドを開く",
+    "locked": "ロック中",
+    "chip": {
+      "open": "スレッドを開く",
+      "replies_other": "返信{{count, number}}件",
+      "last": "最終返信 {{time}}"
+    },
+    "notice": {
+      "yours": "スレッドを作成しました：<thread>{{thread}}</thread>",
+      "fromOther": "<author>{{name}}</author>さんがスレッドを作成しました：<thread>{{thread}}</thread>",
+      "someone": "誰か",
+      "delete": "通知を削除"
+    },
+    "dialog": {
+      "titleFromMessage": "スレッドを作成",
+      "titleStandalone": "新しいスレッド",
+      "description": "#{{channel}} を見られる人は誰でも読んでフォローできます。",
+      "name": "スレッド名",
+      "namePlaceholder": "何についての話？",
+      "firstMessage": "最初のメッセージ",
+      "firstMessageHint": "任意です。スレッドの中で書くこともできます。",
+      "create": "スレッドを作成",
+      "failed": "スレッドを作成できませんでした。もう一度お試しください。"
+    },
+    "list": {
+      "title": "スレッド",
+      "active": "アクティブ",
+      "inactive": "非アクティブ",
+      "new": "新しいスレッド",
+      "loadError": "スレッドを読み込めませんでした。一覧を閉じて、もう一度お試しください。",
+      "emptyActive": "アクティブなスレッドはありません。メッセージから、または「新しいスレッド」で始めましょう。",
+      "emptyInactive": "7日間メッセージのないスレッドは、誰かが書き込むまでここにあります。",
+      "more": "もっと見る",
+      "following": "フォロー中"
+    },
+    "panel": {
+      "label": "スレッド「{{name}}」",
+      "back": "チャンネルに戻る",
+      "close": "スレッドを閉じる",
+      "more": "スレッドのオプション",
+      "follow": "フォロー",
+      "unfollow": "フォロー解除",
+      "rename": "スレッド名を変更",
+      "lock": "スレッドをロック",
+      "unlock": "スレッドのロックを解除",
+      "delete": "スレッドを削除",
+      "copyId": "スレッドIDをコピー",
+      "deleteTitle": "「{{name}}」を削除しますか？",
+      "deleteText": "返信は全員から削除されます。元のメッセージはチャンネルに残ります。",
+      "beginning": "ここからスレッドが始まります。",
+      "originalDeleted": "元のメッセージは削除されました",
+      "placeholder": "{{name}} にメッセージを送信",
+      "renamed": "スレッド名を変更しました",
+      "lockedDone": "スレッドをロックしました",
+      "unlocked": "スレッドのロックを解除しました",
+      "deleted": "スレッドを削除しました",
+      "failed": "うまくいきませんでした。もう一度お試しください。"
+    },
+    "sidebar": {
+      "label": "スレッド「{{name}}」",
+      "unread": "未読",
+      "mentions_other": "メンション{{count, number}}件"
+    },
+    "search": {
+      "inThread": "スレッド「{{thread}}」"
+    }
+  },
+  "commands": {
+    "picker": {
+      "label": "コマンド",
+      "empty": "ここにはまだコマンドがありません。サーバーにボットが追加されると使えるようになります。",
+      "nothing": "「{{query}}」に一致するコマンドはありません。",
+      "failed": "コマンドを読み込めませんでした。接続を確認して、もう一度 / を入力してください。",
+      "needsFile": "ファイルが必要ですが、コマンドではまだファイルを送れません。",
+      "keys": {
+        "choose": "選択",
+        "use": "使用",
+        "enterKey": "Enter"
+      }
+    },
+    "editor": {
+      "label": "/{{command}} を使用中",
+      "remove": "コマンドを外す",
+      "add": "{{name}}を追加",
+      "removeOption": "{{name}}を外す",
+      "required": "必須",
+      "optional": "任意",
+      "fieldRequired": "{{name}}（必須）",
+      "fieldOptional": "{{name}}（任意）",
+      "yes": "はい",
+      "no": "いいえ",
+      "searching": "候補を探しています…",
+      "noSuggestions": "候補はありません。自由に入力できます。",
+      "nothing": "「{{query}}」に一致するものはありません。",
+      "nothingHere": "ここには選べるものがありません。",
+      "suggestions": "{{name}}の候補",
+      "keys": {
+        "tab": "Tab",
+        "next": "次のオプション",
+        "enterKey": "Enter",
+        "send": "送信"
+      }
+    },
+    "hint": {
+      "text": "テキスト",
+      "textMax_other": "テキスト、{{count, number}}文字まで",
+      "textMin_other": "テキスト、{{count, number}}文字以上",
+      "textRange": "テキスト、{{min}}〜{{max}}文字",
+      "integer": "整数",
+      "integerRange": "{{min}}から{{max}}までの整数",
+      "integerMin": "{{min}}以上の整数",
+      "integerMax": "{{max}}以下の整数",
+      "number": "数値",
+      "numberRange": "{{min}}から{{max}}までの数値",
+      "numberMin": "{{min}}以上の数値",
+      "numberMax": "{{max}}以下の数値",
+      "boolean": "「はい」か「いいえ」",
+      "user": "ユーザー",
+      "channel": "チャンネル",
+      "role": "ロール",
+      "mentionable": "ユーザーかロール",
+      "choice": "リストから選択"
+    },
+    "problem": {
+      "missing": "「{{name}}」が入力されていません。",
+      "integer": "「{{name}}」には整数を入力してください。",
+      "number": "「{{name}}」には数値を入力してください。",
+      "range": "「{{name}}」は{{min}}から{{max}}の間にしてください。",
+      "min": "「{{name}}」は{{min}}以上にしてください。",
+      "max": "「{{name}}」は{{max}}以下にしてください。",
+      "tooShort_other": "「{{name}}」は{{count, number}}文字以上にしてください。",
+      "tooLong_other": "「{{name}}」は{{count, number}}文字以内にしてください。",
+      "pick": "「{{name}}」はリストから選んでください。",
+      "unknownReference": "「{{name}}」に入れたものは、ここではもう使えません。もう一度選んでください。",
+      "other": "「{{name}}」を確認してください。",
+      "command": "このコマンドはこの形では使えません。もう一度選んでください。"
+    },
+    "row": {
+      "sending": "/{{command}} を送信しています…",
+      "thinking": "{{name}}が考えています…",
+      "failed": "アプリケーションが応答しませんでした。",
+      "dismiss": "閉じる",
+      "sendingContextMenu": "「{{command}}」を送信しています…"
+    },
+    "ephemeral": {
+      "onlyYou": "これはあなたにだけ表示されています。",
+      "dismiss": "閉じる",
+      "dismissLabel": "このメッセージを閉じる"
+    },
+    "used": {
+      "slash": "<user>{{name}}</user>が<command>/{{command}}</command>を使用しました",
+      "contextMenu": "<user>{{name}}</user>が<command>「{{command}}」</command>を使用しました"
+    },
+    "apps": {
+      "failed": "「{{name}}」を使用できませんでした。もう一度お試しください。"
+    }
+  },
+  "components": {
+    "preview": "メッセージを表示",
+    "viewImage": "画像を表示",
+    "spoiler": "ネタバレ",
+    "failed": "アプリに送信できませんでした。もう一度お試しください。",
+    "select": {
+      "placeholder": "選択してください",
+      "search": "検索"
+    }
+  },
+  "modals": {
+    "submit": "送信",
+    "cancel": "キャンセル",
+    "sending": "送信中…",
+    "optional": "任意",
+    "gone": "このフォームはもう開いていません。期限が切れたか、すでに送信されています。もう一度コマンドかボタンを使ってください。",
+    "failed": "フォームを送信できませんでした。もう一度お試しください。",
+    "problem": {
+      "requiredText": "この欄を入力してください。",
+      "requiredSelect": "選択肢を選んでください。",
+      "tooShort_other": "{{count}}文字以上で入力してください。",
+      "tooLong_other": "{{count}}文字以内で入力してください。",
+      "tooFew_other": "{{count}}つ以上選んでください。",
+      "tooMany_other": "{{count}}つまで選べます。",
+      "unavailable": "選んだものの一部がここでは使えなくなりました。別のものを選んでください。",
+      "invalid": "アプリがこの欄を受け付けませんでした。確認してください。",
+      "requiredFiles": "ファイルをアップロードしてください。",
+      "fileType": "このアプリはこの種類のファイルを受け付けていません。",
+      "fileTooLarge": "ここで現在のプランが許可するサイズを超えるファイルがあります。",
+      "unknownFile": "使えなくなったファイルがあります。外してからもう一度アップロードしてください。",
+      "tooFewFiles_other": "{{count}}件以上アップロードしてください。",
+      "tooManyFiles_other": "ファイルは{{count}}件までです。"
+    },
+    "files": {
+      "chooseOne": "ファイルを選ぶ",
+      "chooseMany": "ファイルを選ぶ",
+      "dropOne": "か、ここにドロップ",
+      "dropMany": "か、ここにドロップ",
+      "only": "{{types}}のみ",
+      "group": {
+        "image": "画像",
+        "video": "動画",
+        "audio": "音声"
+      },
+      "uploading": "アップロード中…",
+      "waiting": "ファイルをアップロード中…",
+      "limit_other": "{{count}}件まで"
+    }
+  }
+}

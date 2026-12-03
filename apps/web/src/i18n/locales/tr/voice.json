@@ -1,0 +1,237 @@
+{
+  "room": {
+    "activeFor": "{{duration}} önce başladı",
+    "inChannel": "Kanal: {{channel}}"
+  },
+  "volume": {
+    "from": "Ses düzeyi: {{name}}",
+    "percentage": "%{{value}}",
+    "resetTo100": "%100’e dönmek için çift tıklayın"
+  },
+  "participant": {
+    "encrypting": "Şifreleniyor…: anahtarı henüz gelmedi",
+    "viewProfileAndOptions": "{{name}}: profili gör (sağ tık: seçenekler)",
+    "mutedForYou": "Senin için susturuldu",
+    "deafenedByModerator": "Bir moderatör tarafından sağırlaştırıldı",
+    "deafened": "Sağırlaştırıldı",
+    "mutedByModerator": "Bir moderatör tarafından susturuldu",
+    "muted": "Susturuldu",
+    "viewProfile": "Profili gör",
+    "unmuteForMe": "Susturmayı kaldır",
+    "muteForMe": "Benim için sustur",
+    "watchScreenOf": "Ekranı izle: {{name}}",
+    "live": "Canlı"
+  },
+  "moderation": {
+    "title": "Moderasyon",
+    "serverUnmute": "Sunucuda susturmayı kaldır",
+    "mute": "Sunucuda sustur",
+    "serverUndeafen": "Sunucuda sağırlaştırmayı kaldır",
+    "deafen": "Sunucuda sağırlaştır",
+    "moveTo": "Şuraya taşı",
+    "disconnect": "Sesten bağlantısını kes",
+    "dragHint": "Birini başka bir ses kanalına sürükleyerek de taşıyabilirsin."
+  },
+  "sidebar": {
+    "reload": "Yenile",
+    "connection": {
+      "connecting": "Bağlanılıyor…",
+      "reconnecting": "Yeniden bağlanıyor…",
+      "connected": "Ses bağlandı"
+    },
+    "dismiss": "Uyarıyı kapat",
+    "audioPaused": "Sayfa yeniden yüklenince tarayıcı sesi duraklattı.",
+    "enableAudio": "Sesi aç",
+    "voiceChannel": "Ses kanalı",
+    "callWith": "Arama: {{name}}",
+    "logOut": "Sesten ayrıl"
+  },
+  "buttons": {
+    "mutedByModerator": "Bir moderatör seni susturdu",
+    "unmute": "Mikrofonu aç",
+    "mute": "Mikrofonu kapat",
+    "deafenedByModerator": "Bir moderatör seni sağırlaştırdı",
+    "unmuteForMe": "Sağırlaştırmayı kaldır",
+    "deafen": "Sağırlaştır",
+    "pushToTalkOn": "Bas-konuş açık",
+    "noiseSuppression": {
+      "enabled": "Gürültü engelleme açık",
+      "off": "Gürültü engelleme kapalı"
+    },
+    "cameraOff": "Kamerayı kapat",
+    "cameraOn": "Kamerayı aç",
+    "stopSharing": "Ekran paylaşımını durdur",
+    "screenShare": "Ekran paylaş"
+  },
+  "quality": {
+    "title": "Ekran kalitesi",
+    "inUse": "Kullanımda",
+    "needsUpgrade": "Yükseltme gerekiyor",
+    "name": "{{height}}p, {{fps}} fps"
+  },
+  "viewer": {
+    "enableAudio": "Ekranın sesini aç",
+    "mute": "Ekranın sesini kapat",
+    "volume": "Ekranın ses düzeyi",
+    "screenOf": "Ekran: {{name}}",
+    "live": "Canlı",
+    "expand": "Büyüt",
+    "minimize": "Küçült",
+    "openChat": "Sohbeti aç",
+    "closeChat": "Sohbeti kapat",
+    "chatFullView": "Sohbeti tam ekran aç",
+    "chatOf": "{{name}} sohbeti",
+    "chatWidth": "Sohbet genişliğini değiştir",
+    "backToPage": "Sayfaya dön",
+    "pictureInPicture": "Kayan pencere",
+    "exitFullScreen": "Tam ekrandan çık",
+    "fullScreen": "Tam ekran",
+    "close": "Ekranı kapat",
+    "connecting": "Ekrana bağlanılıyor…"
+  },
+  "call": {
+    "join": "Aramaya katıl",
+    "call": "Ara",
+    "joinWithVideo": "Görüntülü katıl",
+    "videoCall": "Görüntülü arama"
+  },
+  "chip": {
+    "encrypting": "Şifreleniyor…",
+    "you": "{{name}} (sen)",
+    "screenOf": "Ekran: {{name}}",
+    "calling": "{{name}}, aranıyor",
+    "nameCalling": "{{name}} · aranıyor…",
+    "sharing": "{{name}} ekranını paylaşıyor",
+    "watchScreen": "Ekranı izle",
+    "loading": "Ekran yükleniyor…",
+    "expand": "Büyüt",
+    "expandLabel": "Büyüt: {{label}}"
+  },
+  "panel": {
+    "title": "Arama",
+    "showEveryone": "Herkesi gör",
+    "exitFullScreen": "Tam ekrandan çık",
+    "fullScreen": "Tam ekran",
+    "callAgain": "Yeniden ara",
+    "hangUp": "Kapat",
+    "join": "Katıl",
+    "withVideo": "Görüntülü",
+    "resize": "Arama alanının yüksekliğini değiştir"
+  },
+  "incoming": {
+    "someone": "Biri",
+    "callFrom": "Gelen arama: {{name}}",
+    "callingGroup": "{{name}} grubu arıyor",
+    "callingYou": "Seni arıyor",
+    "decline": "Reddet",
+    "acceptWithVideo": "Görüntülü kabul et",
+    "accept": "Kabul et"
+  },
+  "row": {
+    "someone": "Biri",
+    "ongoing": "<who>{{name}}</who> bir arama başlattı.",
+    "noAnswer": "Aradın ama kimse açmadı.",
+    "missed": "Cevapsız arama: <who>{{name}}</who>.",
+    "ended": "<who>{{name}}</who> bir arama başlattı. Süre: {{duration}}.",
+    "join": "Katıl"
+  },
+  "duration": {
+    "fewSeconds": "birkaç saniye",
+    "minutes_one": "{{count}} dakika",
+    "minutes_other": "{{count, number}} dakika",
+    "hours_one": "{{count}} saat",
+    "hours_other": "{{count, number}} saat"
+  },
+  "notices": {
+    "browserWithoutEncryption": "Klang aramaları uçtan uca şifrelidir ve bu tarayıcı bunu yapamıyor. Katılmak için tarayıcını güncelle ya da masaüstü uygulamasını kullan.",
+    "micSwitchFailed": "Mikrofon değiştirilemedi.",
+    "listenOnly": "Mikrofona erişim yok: kanaldasın ama yalnızca dinliyorsun.",
+    "disconnected": "Sesten bağlantın kesildi.",
+    "connectFailed": "Sese bağlanılamadı. Tekrar dene.",
+    "connectionLost": "Ses bağlantısı koptu.",
+    "fromAnotherWindow": "Başka bir pencereden sese katıldın.",
+    "qualityUnchanged": "Ekran kalitesi değiştirilemedi. Önceki kaliteyle devam ediyor.",
+    "noSystemAudio": "Tarayıcın sistem sesini yakalayamadı ({{error}}). Ekran sessiz paylaşılıyor.",
+    "noSystemAudioHandsFree": "Tarayıcın sistem sesini yakalayamadı ({{error}}). Ekran sessiz paylaşılıyor. Bunun sebebi Bluetooth kulaklığın mikrofonunu kullanman: Windows kulaklığı eller serbest moduna geçiriyor. Ayarlar › Ses bölümünden başka bir mikrofon seçersen sesi de paylaşabilirsin (ve daha iyi duyarsın).",
+    "captureFailed": "Ekran yakalanamadı ({{error}}).",
+    "shareFailed": "Ekran paylaşılamadı ({{error}}).",
+    "sharedWithoutAudio": "Ekran paylaşılıyor ama ses yok ({{error}}).",
+    "cameraNoPermission": "Tarayıcı kamerayı kullanmana izin vermiyor. Sitenin izinlerini kontrol et.",
+    "cameraFailed": "Kamera açılamadı.",
+    "screenLimit_one": "Bu kanalda zaten {{count}} ekran paylaşılıyor; sunucunun planındaki sınır bu.",
+    "screenLimit_other": "Bu kanalda zaten {{count, number}} ekran paylaşılıyor; sunucunun planındaki sınır bu.",
+    "cannotJoinThatChannel": "Bu kişi o kanala giremez.",
+    "noPermissionFromInvite": "{{server}} sunucusundasın ama o ses kanalına girme iznin yok.",
+    "screenAbovePlan": "Ekranın, planının izin verdiğinden yüksek kalitede paylaşılıyor ({{quality}}). Böyle devam ederse paylaşım bir dakikadan kısa sürede durdurulacak.",
+    "screenStopped": "Ekran paylaşımın, planının izin verdiğinden yüksek kalitede olduğu için durduruldu ({{quality}}). Birkaç dakika sonra yeniden paylaşabilirsin.",
+    "cameraAbovePlan": "Kameran, planının izin verdiğinden yüksek kalitede gönderiliyor ({{quality}}). Böyle devam ederse bir dakikadan kısa sürede kapatılacak.",
+    "cameraStopped": "Kameran, planının izin verdiğinden yüksek kalitede olduğu için kapatıldı ({{quality}}). Saat {{time}} itibarıyla yeniden açabilirsin.",
+    "cameraSuspended": "Kameranı henüz açamazsın: planının izin verdiğinden yüksek kalitede olduğu için kapatıldı. Saat {{time}} itibarıyla yeniden açabilirsin."
+  },
+  "network": {
+    "ms": "{{value, number}} ms",
+    "label": "Ses bağlantısı",
+    "labelWithPing": "Ses bağlantısı: {{value, number}} ms, {{quality}}",
+    "title": "Ses bağlantısı",
+    "server": "Sunucu",
+    "serverInRegion": "{{server}} ({{region}})",
+    "media": "Ortalama ping",
+    "last": "Son ping",
+    "missed": "Giden paket kaybı",
+    "percentage": "%{{value}}",
+    "noData": "Ölçülüyor…",
+    "notice": "Sesin robot gibi ya da kesik kesik geliyorsa paket kaybediyor olabilirsin. Wi-Fi yerine kablo dene ya da ağı kullanan şeyleri kapat.",
+    "chart": "Son birkaç dakikanın pingi. Ortalama: {{average}} ms.",
+    "minutesAgo_one": "{{count, number}} dakika önce",
+    "minutesAgo_other": "{{count, number}} dakika önce",
+    "now": "Şimdi",
+    "copy": "Hata ayıklama bilgilerini kopyala",
+    "copied": "Kopyalandı",
+    "quality": {
+      "good": "Bağlantı iyi",
+      "fair": "Bağlantı orta",
+      "poor": "Bağlantı zayıf",
+      "unknown": "Bağlantı kontrol ediliyor"
+    },
+    "encryption": {
+      "e2eeText": "Anahtarlar yalnızca aramadakilerde: ses sunucusu aramayı dinleyemez.",
+      "title": "Aktarım sırasında şifreli.",
+      "text": "Cihazınla ses sunucusu arasında DTLS-SRTP.",
+      "e2ee": "Uçtan uca şifreli."
+    },
+    "route": "Yol",
+    "routes": {
+      "udp": "Doğrudan UDP",
+      "tcp": "TCP",
+      "relay": "TURN aktarıcısı ({{protocol}})",
+      "relayWithoutProtocol": "TURN aktarıcısı"
+    },
+    "yourMicrophone": "Mikrofonun",
+    "audio": "{{codec}}, {{kbps, number}} kbps",
+    "yourScreen": "Ekranın",
+    "yourCamera": "Kameran",
+    "watching": "İzlediğin ekran",
+    "receiving": "Aldığın video",
+    "codecHardware": "{{codec}}, donanımla",
+    "codecSoftware": "{{codec}}, yazılımla",
+    "video": "{{width}} × {{height}}, {{fps, number}} fps, {{mbps}} Mbps",
+    "limited": {
+      "cpu": "İşlemci yüzünden sınırlı",
+      "bandwidth": "Ağ yüzünden sınırlı",
+      "other": "Sınırlı"
+    },
+    "frozen_one": "{{count, number}} kez dondu (toplam {{seconds}} sn)",
+    "frozen_other": "{{count, number}} kez dondu (toplam {{seconds}} sn)",
+    "lowLayer": "Düşük kalite: pencere küçük ya da ağ yetersiz"
+  },
+  "channelStatus": {
+    "label": "Kanal durumu",
+    "placeholder": "Aramada neler oluyor?",
+    "add": "Durum ayarla",
+    "change": "Durumu değiştir",
+    "remove": "Durumu kaldır",
+    "help": "Enter kaydeder, Esc çıkar",
+    "locked": "Ayarlanmadı: bu sunucunun izin vermediği kelimeler içeriyor (kural “{{rule}}”).",
+    "description": "Durum: {{status}}"
+  }
+}

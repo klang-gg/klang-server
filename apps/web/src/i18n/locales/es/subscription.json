@@ -1,0 +1,312 @@
+{
+  "plans": {
+    "free": "Gratis",
+    "plus": "Plus",
+    "pro": "Pro",
+    "tier1": "Tier 1",
+    "tier2": "Tier 2"
+  },
+  "perks": {
+    "filesUpTo": "Ficheros de hasta {{size}}",
+    "storage": "{{size}} para todos tus ficheros",
+    "yourScreen1080p60": "Tu pantalla a 1080p y 60 fps",
+    "yourVoice128": "Tu voz a 128 kbps",
+    "yourScreen1440p60": "Tu pantalla a 1440p y 60 fps",
+    "yourVoice256": "Tu voz a 256 kbps",
+    "animatedAvatarAndBanner": "Avatar y banner animados",
+    "profileTheme": "Tema de perfil con dos colores",
+    "ownThemes": "Hasta {{count}} temas propios, con degradado e imagen de fondo, y publicarlos",
+    "badge": "Insignia en tu perfil",
+    "everythingInPlus": "Todo lo de Plus",
+    "aTier1": "Un Tier 1 para el servidor que elijas",
+    "screen1080p60ForEveryone": "Pantalla a 1080p y 60 fps para todos",
+    "screen1440p60ForEveryone": "Pantalla a 1440p y 60 fps para todos",
+    "voice128": "Voz a 128 kbps",
+    "voice256": "Voz a 256 kbps",
+    "fiveScreens": "5 pantallas a la vez por canal",
+    "tenScreens": "10 pantallas a la vez por canal",
+    "animatedIconAndBanner": "Icono animado y banner",
+    "upTo500Channels": "Hasta 500 canales",
+    "customInvite": "Enlace de invitación personalizado",
+    "emojis": "Hasta {{count}} emojis del servidor, también animados",
+    "stickers": "Hasta {{count}} stickers del servidor, también animados",
+    "ticketPanels_one": "Un panel de tickets",
+    "ticketPanels_many": "Hasta {{count}} de paneles de tickets",
+    "ticketPanels_other": "Hasta {{count}} paneles de tickets",
+    "support": "Apoyar al creador de Klang y al mantenimiento de la aplicación"
+  },
+  "gift": {
+    "indefinite": "Tienes {{plan}}, regalo del equipo de Klang, sin fecha de fin.",
+    "until": "Tienes {{plan}}, regalo del equipo de Klang hasta el {{date}}."
+  },
+  "interval": {
+    "legend": "Cada cuánto pagas",
+    "monthly": "Mensual",
+    "yearly": "Anual, 2 meses gratis"
+  },
+  "price": {
+    "perMonth": "al mes",
+    "perMonthYearly": "al mes, {{price}} al año"
+  },
+  "card": {
+    "yourPlan": "Tu plan",
+    "upgradeTo": "Mejorar a {{plan}}"
+  },
+  "status": {
+    "pastDueWithGift": "No se ha podido cobrar tu {{plan}}. Actualiza el pago antes del {{date}}.",
+    "pastDue": "No se ha podido cobrar tu {{plan}}. Actualiza el pago antes del {{date}} o volverás al plan gratis.",
+    "ended": "Tu {{plan}} ha terminado.",
+    "ends": "Tu {{plan}} termina el {{date}}. Hasta entonces lo tienes todo.",
+    "renews": "Se renueva el {{date}}.",
+    "renewsYearly": "Se renueva el {{date}}, una vez al año."
+  },
+  "section": {
+    "opening": "Abriendo",
+    "yourPlan": "Tu plan: <strong>{{plan}}</strong>",
+    "guest": "Para suscribirte hace falta registrar tu cuenta: una cuenta sin registrar vive solo en este navegador, y lo que pagues tiene que ser tuyo en cualquier sitio. Conservas tu nombre, tus amigos y tus conversaciones.",
+    "claimMyAccount": "Registrar mi cuenta",
+    "plansForYou": "Planes para ti",
+    "changePlan": "Al subir, se cobra hoy la diferencia y lo tienes al momento. Al bajar o pasar a mensual, el cambio espera a la renovación.",
+    "whatIsFree": "Gratis tienes mensajes, amigos, canales de texto e historial sin límite, ficheros de {{size}} y tu pantalla a 720p.",
+    "whenGiftEnds": "Si te suscribes, al acabar el regalo sigues con lo que pagas.",
+    "paymentsDisabled": "El pago no está activo en este entorno.",
+    "paymentComplete": "Pago completado. Tu plan se activa en un momento.",
+    "serversYouUpgrade": "Servidores que mejoras",
+    "server": "Servidor",
+    "tierPaymentPending": "Pago pendiente hasta el {{date}}",
+    "tierEnds": "Termina el {{date}}",
+    "tierRenews": "Se renueva el {{date}}"
+  },
+  "includedTier": {
+    "title": "Tu Tier 1 incluido",
+    "noServers": "Entra en un servidor para darle tu Tier 1.",
+    "none": "Ninguno"
+  },
+  "upgradeServer": {
+    "title": "Mejorar el servidor",
+    "free": "{{server}} está en el plan gratis. Una mejora la paga una persona y la disfruta todo el servidor.",
+    "has": "{{server}} tiene {{tier}}.",
+    "hasUntil": "{{server}} tiene {{tier}} hasta el {{date}}.",
+    "guest": "Para mejorar un servidor hace falta registrar tu cuenta.",
+    "claimMyAccount": "Registrar mi cuenta",
+    "withPro": "Con Pro tienes un Tier 1 incluido para el servidor que elijas.",
+    "giveIt": "Dárselo a este servidor",
+    "yourTierHere": "Este servidor tiene tu Tier 1 incluido en Pro.",
+    "alreadyUpgrading": "Esta mejora la pagas tú. Puedes cambiarla aquí.",
+    "paymentsDisabled": "El pago no está activo en este entorno.",
+    "paymentComplete": "Pago completado. La mejora se activa en un momento."
+  },
+  "pastDue": {
+    "update": "Actualizar el pago"
+  },
+  "paymentDone": {
+    "complete": "Pago completado",
+    "activating": "Activando tu mejora",
+    "youNowHave": "Ya tienes {{plan}}. Puedes cerrar esta pestaña o seguir aquí.",
+    "serverNowHas": "{{server}} ya tiene {{tier}}. Puedes cerrar esta pestaña o seguir aquí.",
+    "theServerNowHas": "El servidor ya tiene {{tier}}. Puedes cerrar esta pestaña o seguir aquí.",
+    "waiting": "El pago está hecho. En unos segundos se activa, sin que tengas que hacer nada.",
+    "backToKlang": "Volver a Klang",
+    "backToServer": "Volver al servidor",
+    "yourPass": "Ya tienes tu Overture Pass. Tu número es el {{number}}.",
+    "slow": "¿Aún no llega? Si el pago no terminó, no se ha cobrado nada. Puedes volver a intentarlo desde Ajustes, Suscripción."
+  },
+  "checkout": {
+    "titleServer": "Mejorar {{server}} a {{tier}}",
+    "description": "El pago lo gestiona Stripe. Los datos de tu tarjeta no pasan por Klang.",
+    "loading": "Cargando el formulario de pago",
+    "passName": "Overture Pass",
+    "renews": {
+      "month": "Se renueva cada mes hasta que lo canceles.",
+      "year": "Se renueva cada año hasta que lo canceles."
+    },
+    "renewsFor": {
+      "month": "Para {{server}}. Se renueva cada mes hasta que lo canceles.",
+      "year": "Para {{server}}. Se renueva cada año hasta que lo canceles."
+    },
+    "taxesIncluded": "Impuestos incluidos.",
+    "taxIncluded": "Incluye {{amount}} de impuestos.",
+    "per": {
+      "month": "al mes",
+      "year": "al año"
+    },
+    "once": "pago único",
+    "subscribe": "Suscribirme",
+    "pay": "Pagar {{price}}",
+    "orCard": "O paga con tarjeta",
+    "testMode": "Modo de prueba",
+    "processing": "Confirmando el pago",
+    "code": {
+      "open": "¿Tienes un código?",
+      "label": "Código de descuento",
+      "apply": "Aplicar",
+      "checking": "Comprobando el código",
+      "applied": "Código {{code}} aplicado.",
+      "removed": "Código quitado.",
+      "remove": "Quitar el código",
+      "errors": {
+        "invalid": "Ese código no existe o ha caducado. Comprueba cómo está escrito.",
+        "minimum": "Ese código pide una compra mayor.",
+        "notApplicable": "Ese código no vale para esta compra.",
+        "failed": "No se ha podido comprobar el código. Revisa tu conexión e inténtalo otra vez.",
+        "removeFailed": "No se ha podido quitar el código. Inténtalo otra vez."
+      }
+    },
+    "discount": {
+      "label": "Descuento",
+      "once": "Solo en el primer pago.",
+      "forever": "En cada renovación.",
+      "months_one": "Durante {{count}} mes.",
+      "months_many": "Durante {{count}} meses.",
+      "months_other": "Durante {{count}} meses.",
+      "before": "Sin el descuento:"
+    },
+    "then": {
+      "month": "Después, {{price}} al mes.",
+      "year": "Después, {{price}} al año."
+    },
+    "today": "hoy"
+  },
+  "quality": {
+    "title": "Más calidad para tu pantalla",
+    "name": "{{height}}p a {{fps}} fps",
+    "comesWithOrServer": "Compartir a {{quality}} es de {{plan}}, o de cualquiera en un servidor con Tier {{tier}}.",
+    "comesWith": "Compartir a {{quality}} es de {{plan}}.",
+    "view": "Ver {{plan}}",
+    "upgradeServer": "Mejorar el servidor"
+  },
+  "errors": {
+    "unclaimedAccount": "Registra tu cuenta para suscribirte: una cuenta sin registrar vive solo en este navegador.",
+    "alreadySubscribed": "Ya tienes esta suscripción. Cámbiala desde Ajustes, Suscripción.",
+    "unavailable": "El pago no está disponible ahora mismo. Inténtalo más tarde.",
+    "couldNotOpen": "No se ha podido abrir el pago. Comprueba tu conexión e inténtalo otra vez."
+  },
+  "overture": {
+    "badge": "Overture {{number}}",
+    "planWithPass": "Con tu Overture Pass.",
+    "purchase": {
+      "text": "Overture Pass: {{price}}, una vez. Pro, una insignia con tu número y Tier 1 para un servidor que te importa. Quedan {{left, number}} de {{total, number}}.",
+      "textWithoutNumbers": "Overture Pass: {{price}}, una vez. Pro, una insignia con tu número y Tier 1 para un servidor que te importa.",
+      "button": "Consigue tu pase",
+      "learnMore": "Saber más",
+      "hint": "Serás el {{number}}. El número definitivo se da al completar el pago.",
+      "activating": "Pago recibido. Tu pase está en camino."
+    },
+    "mine": {
+      "title": "Eres Overture {{number}}",
+      "text": "Gracias por estar aquí desde el principio.",
+      "badge": {
+        "title": "Enseñar tu número en el perfil",
+        "description": "Tu insignia Overture {{number}}, junto a tu nombre."
+      },
+      "founders": {
+        "title": "Aparecer en la página de fundadores",
+        "description": "Tu número y tu nombre en klang.gg/overture. Apagado hasta que lo enciendas."
+      },
+      "server": {
+        "title": "Tier 1 para un servidor que te importa",
+        "description": "Puedes moverlo una vez cada 30 días.",
+        "next": "Podrás moverlo de nuevo el {{date}}.",
+        "none": "Ningún servidor",
+        "noServers": "Entra en un servidor o crea uno para darle el Tier 1.",
+        "failed": "No se ha podido cambiar el servidor. Prueba otra vez en un momento.",
+        "alreadyHas": "Ya tiene Tier {{tier}}",
+        "confirm": {
+          "giveTitle": "¿Dar el Tier 1 a {{server}}?",
+          "giveText": "No podrás llevarlo a otro servidor hasta el {{date}}.",
+          "moveText": "{{previous}} dejará de tenerlo, y no podrás volver a moverlo hasta el {{date}}.",
+          "give": "Darle el Tier 1",
+          "removeTitle": "¿Quitar el Tier 1 a {{server}}?",
+          "removeText": "Lo pierde ahora. Podrás dárselo a otro servidor a partir del {{date}}.",
+          "removeTextNow": "Lo pierde ahora. Podrás dárselo a otro servidor cuando quieras.",
+          "remove": "Quitar el Tier 1"
+        }
+      },
+      "codes": {
+        "title": "Tres meses de Plus para regalar",
+        "description": "Cada código es un mes de Plus para una cuenta sin Plus ni Pro, y vale una vez.",
+        "unused": "Sin usar",
+        "usedBy": "Lo ha usado {{name}}",
+        "copyLink": "Copiar enlace",
+        "copyLinkOf": "Copiar el enlace de {{code}}",
+        "copied": "Copiado"
+      },
+      "privateServer": {
+        "title": "El servidor de Overture",
+        "description": "Un espacio privado con el equipo: vota la hoja de ruta y prueba lo nuevo antes que nadie.",
+        "connect": "Entrar",
+        "joining": "Entrando",
+        "inside": "Ya estás dentro"
+      }
+    },
+    "server": {
+      "givesTier": "{{name}} le da a este servidor el Tier 1 (Overture {{number}}).",
+      "anonymous": "Alguien de Overture le da a este servidor el Tier 1 (Overture {{number}})."
+    }
+  },
+  "giftCode": {
+    "title": "¿Tienes un código de regalo?",
+    "field": "Código de regalo",
+    "redeem": "Canjear",
+    "redeeming": "Canjeando",
+    "done": "Hecho. Tienes Plus hasta el {{date}}.",
+    "failed": "No se ha podido canjear el código. Prueba otra vez en un momento."
+  },
+  "manage": {
+    "term": {
+      "month": "{{plan}} mensual",
+      "year": "{{plan}} anual"
+    },
+    "pricePerPeriod": {
+      "month": "{{price}} al mes",
+      "year": "{{price}} al año"
+    },
+    "switchTo": "Cambiar a {{plan}}",
+    "switchToYearly": "Pasar a anual",
+    "switchToMonthly": "Pasar a mensual",
+    "keep": "Quedarme con {{plan}}",
+    "from": "Desde el {{date}}",
+    "pending": "El {{date}} pasas a {{plan}}.",
+    "pendingServer": "El {{date}} pasa a {{plan}}.",
+    "undo": "Deshacer el cambio",
+    "cancel": "Cancelar la renovación",
+    "resume": "Reanudar la renovación",
+    "paymentAndInvoices": "Pago y facturas",
+    "manageTier": "Gestionar",
+    "serverTitle": "Tu mejora de {{server}}",
+    "upgradeOnYearly": "Con el anual, se sube de plan también en anual.",
+    "resumeToChange": "Reanuda la renovación para cambiar de plan.",
+    "payToChange": "Actualiza el pago para cambiar de plan.",
+    "confirm": {
+      "nowTitle": "¿Pasar a {{plan}}?",
+      "nowText": "Lo tienes desde ahora. Hoy se cobra la diferencia hasta el {{date}}: unos {{amount}}. Después, {{price}}.",
+      "yearlyText": "Empieza hoy un año de {{plan}}: se cobran {{price}}, menos lo que no has usado de lo que pagas ahora. En total, unos {{amount}}. Se renueva el {{date}}.",
+      "exactAmount": "Es lo que cobra Stripe, con los impuestos incluidos, salvo algún céntimo de redondeo.",
+      "nowAction": "Pasar a {{plan}}",
+      "renewalTitle": "¿Pasar a {{plan}} en la renovación?",
+      "renewalText": "Sigues con {{current}} hasta el {{date}}: lo pagado se disfruta entero y no se devuelve nada. Ese día pasas a {{plan}} y se cobran {{price}}. Hasta entonces puedes deshacerlo.",
+      "renewalTextServer": "{{server}} sigue con {{current}} hasta el {{date}}: lo pagado se disfruta entero y no se devuelve nada. Ese día pasa a {{plan}} y se cobran {{price}}. Hasta entonces puedes deshacerlo.",
+      "replaces": "Sustituye el cambio que tenías programado.",
+      "losesIncludedTier": "Ese día, {{server}} pierde el Tier 1 incluido en Pro.",
+      "renewalAction": "Programar el cambio",
+      "cancelTitle": "¿Cancelar la renovación?",
+      "cancelText": "Sigues con {{plan}} hasta el {{date}} y no se vuelve a cobrar. Hasta ese día puedes reanudarla.",
+      "cancelTextServer": "{{server}} sigue con {{plan}} hasta el {{date}} y no se vuelve a cobrar. Hasta ese día puedes reanudarla.",
+      "keepPlan": "Seguir con {{plan}}",
+      "alreadyHasOtherWay": "{{server}} ya tiene {{tier}} por otra vía (un Overture Pass, el Tier 1 de un Pro, un regalo del equipo u otra persona que lo paga): pagarlo tú no le añade nada. Quizá prefieras cancelar la renovación.",
+      "keepsOtherWay": "Después, {{server}} sigue con {{tier}} por otra vía.",
+      "withDiscount": "Es lo que cobra Stripe, con tu descuento y los impuestos incluidos."
+    },
+    "errors": {
+      "canceled": "Está cancelada: reanuda la renovación para cambiarla.",
+      "unpaid": "No se ha podido cobrar: actualiza el pago antes de cambiarla.",
+      "upgradeAndShorten": "Con el anual, se sube de plan también en anual.",
+      "otherFamily": "Un plan tuyo no se puede convertir en el tier de un servidor.",
+      "withPass": "Con tu Overture Pass ya tienes Pro.",
+      "previousProvider": "Esta suscripción es de nuestro proveedor de pagos anterior y no se puede cambiar aquí. Puedes suscribirte otra vez cuando termine.",
+      "paymentFailed": "No se ha podido cobrar y no ha cambiado nada. Revisa tu tarjeta en «Pago y facturas».",
+      "billing": "No se ha podido conectar con el servicio de pagos. Inténtalo otra vez en un momento.",
+      "other": "No se ha podido hacer el cambio. Inténtalo otra vez en un momento."
+    }
+  }
+}

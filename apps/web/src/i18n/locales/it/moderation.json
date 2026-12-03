@@ -1,0 +1,66 @@
+{
+  "report": {
+    "title": {
+      "message": "Segnala il messaggio",
+      "user": "Segnala questa persona",
+      "guild": "Segnala il server",
+      "application": "Segnala questo bot"
+    },
+    "thanks": "Grazie. Il team la esaminerà e ti faremo sapere cosa abbiamo deciso. Nessun altro sa che hai fatto la segnalazione.",
+    "youBlocked": "Hai bloccato <strong>{{name}}</strong>: non può più scriverti.",
+    "done": "Fatto",
+    "whatsGoingOn": "Qual è il problema?",
+    "anythingElse": "Altro (facoltativo)",
+    "anythingElsePlaceholder": "Tutto ciò che può aiutare il team a capire.",
+    "alsoBlock": "Blocca anche <strong>{{name}}</strong>",
+    "blockExplanation": "Non potrà scriverti né inviarti richieste. Non riceverà nessun avviso.",
+    "failed": "Impossibile inviare la segnalazione.",
+    "send": "Invia la segnalazione"
+  },
+  "reasons": {
+    "child_safety": "Abuso o sfruttamento di minori",
+    "illegal": "Contenuti illegali",
+    "self_harm": "Autolesionismo o suicidio",
+    "harassment": "Molestie o minacce",
+    "spam": "Spam o truffa",
+    "other": "Altro"
+  },
+  "sanctions": {
+    "warning": "Avviso",
+    "suspension": "Sospensione temporanea",
+    "ban": "Espulsione dalla piattaforma",
+    "guild_suspension": "Sospensione del server"
+  },
+  "sanction": {
+    "banned": "Il tuo account è stato espulso",
+    "suspended": "Il tuo account è sospeso",
+    "when": "{{type}} · {{from}}",
+    "whenAndUntil": "{{type}} · {{from}} · fino al {{until}}",
+    "reason": "Il motivo",
+    "canComeBack": "Puoi tornare",
+    "noLongerInEffect": "La sanzione del tuo account non è più in vigore.",
+    "connect": "Accedi",
+    "logOut": "Esci"
+  },
+  "appeal": {
+    "appealed": "Hai fatto ricorso contro questa decisione. Il team la esaminerà e ti faremo sapere qui.",
+    "form": "Fai ricorso",
+    "question": "Pensi che sia un errore? Puoi fare ricorso una volta.",
+    "placeholder": "Raccontaci perché.",
+    "failed": "Impossibile inviarlo.",
+    "send": "Invia il ricorso"
+  },
+  "notice": {
+    "official": "Avviso ufficiale del team",
+    "officialOneOf_one": "Avviso ufficiale del team · 1 di {{count}}",
+    "officialOneOf_many": "Avviso ufficiale del team · 1 di {{count}}",
+    "officialOneOf_other": "Avviso ufficiale del team · 1 di {{count}}",
+    "title": "Hai ricevuto un avviso",
+    "reason": "Motivo",
+    "onRecord": "Resta registrato nel tuo account.",
+    "ifItHappensAgain": "Se succede di nuovo, il tuo account può essere <strong>sospeso o espulso</strong> dalla piattaforma.",
+    "cannotAppeal": "Contro gli avvisi non si può fare ricorso.",
+    "read": "Ho letto l’avviso e ho capito cosa succede se si ripete.",
+    "failed": "Impossibile confermare. Riprova."
+  }
+}

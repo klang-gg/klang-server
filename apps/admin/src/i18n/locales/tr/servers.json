@@ -1,0 +1,99 @@
+{
+  "suspended": "Askıya alındı",
+  "list": {
+    "title": "Sunucular",
+    "description": "Hepsi, en yeniden en eskiye.",
+    "filtersLabel": "Hangileri",
+    "filters": {
+      "all": {
+        "label": "Tümü",
+        "empty": "Eşleşen yok."
+      },
+      "listed": {
+        "label": "Keşfet’te",
+        "empty": "Keşfet’e kaydolan sunucu yok."
+      },
+      "featured": {
+        "label": "Öne çıkanlar",
+        "empty": "Öne çıkarılan sunucu yok."
+      },
+      "hidden": {
+        "label": "Kaldırılanlar",
+        "empty": "Ekip hiçbirini kaldırmadı."
+      }
+    },
+    "search": "Ada göre ara",
+    "ownedBy": "sahibi: {{name}}",
+    "noOwner": "Sahibi yok",
+    "hidden": "Keşfet’ten kaldırıldı",
+    "listed": "Keşfet’te",
+    "inVoice_one": "{{count, number}} kişi seste",
+    "inVoice_other": "{{count, number}} kişi seste"
+  },
+  "billing": {
+    "title": "Faturalandırma",
+    "giveTier": "Tier ver",
+    "free": "Ücretsiz plan.",
+    "tierUntil": "<b>{{tier}}</b>, bitiş: {{date}}.",
+    "tierNoEnd": "<b>{{tier}}</b>, bitiş tarihi yok.",
+    "boostedBy": "Pro’sunun Tier 1’ini bu sunucuya uygulayanlar: {{names}}.",
+    "noSubscriptions": "Bu sunucu için kimse ödeme yapmıyor."
+  },
+  "page": {
+    "suspensionLiftedReason": "Askıya alma kaldırıldı",
+    "bannerHidden": "Kaydedildi: tier olmadan gösterilmez",
+    "summary": "{{members}} · oluşturulma: {{date}}",
+    "liftSuspension": "Askıya almayı kaldır",
+    "suspend": "Sunucuyu askıya al",
+    "server": "Sunucu",
+    "owner": "Sahibi",
+    "inVoiceNow": "Şu an seste",
+    "roles": "Roller",
+    "channels": "Kanallar ({{n}})",
+    "sanctionsAndReports": "Yaptırımlar ve şikâyetler",
+    "lifted": "kaldırıldı",
+    "auditLog": "Sunucunun denetim kaydı"
+  },
+  "discovery": {
+    "title": "Keşfet",
+    "feature": "Öne çıkar",
+    "unfeature": "Öne çıkanlardan kaldır",
+    "hide": "Keşfet’ten kaldır",
+    "unhide": "Keşfet’e geri döndür",
+    "hideTitle": "Keşfet’ten kaldır: {{name}}",
+    "unhideTitle": "Keşfet’e geri döndür: {{name}}",
+    "hideText": "Artık görünmez ve davet olmadan kimse katılamaz. Sahibinin yazdıkları korunur ve ayarlarında ekibin onu kaldırdığını görür. Sebep ekip denetim kaydında kalır; sahibi onu görmez.",
+    "unhideText": "Diğer koşulları karşılıyorsa (kaydolmuş, 10 üyesi var ya da öne çıkarılmış, yetişkinlere yönelik kanalı yok) yeniden görünür. Sebep ekip denetim kaydında kalır.",
+    "reason": "Sebep",
+    "hidePlaceholder": "Örneğin: “Açıklamada spam.”",
+    "unhidePlaceholder": "Örneğin: “Açıklamayı değiştirdiler.”",
+    "visible": "Şu an görünüyor",
+    "notVisible": "Görünmüyor",
+    "featured": "Öne çıkarıldı",
+    "hiddenByStaff": "Ekip kaldırdı",
+    "whyNot": {
+      "notListed": "Sahibi kaydetmedi (ya da açıklaması veya kategorisi eksik).",
+      "fewMembers": "Hesabı olan 10’dan az üyesi var (misafirler sayılmaz).",
+      "hiddenByStaff": "Ekip kaldırdı.",
+      "adultChannels": "Yetişkinlere yönelik kanalları var.",
+      "suspended": "Askıya alınmış."
+    },
+    "featuredNotListed": "Öne çıkarılmış ama sahibi kaydetmemiş: sahibi ayarlarından kaydedene kadar görünmez.",
+    "description": "Açıklama",
+    "noDescription": "Açıklama yok",
+    "categoryAndTags": "Kategori ve etiketler",
+    "noCategory": "Kategori yok",
+    "categories": {
+      "gaming": "Oyun",
+      "music": "Müzik",
+      "entertainment": "Eğlence",
+      "tech": "Teknoloji",
+      "study": "Ders çalışma",
+      "anime": "Anime ve manga",
+      "art": "Sanat",
+      "community": "Topluluk"
+    },
+    "featuredSince": "Öne çıkarılma tarihi",
+    "hiddenSince": "Kaldırılma tarihi"
+  }
+}

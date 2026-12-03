@@ -1,0 +1,64 @@
+{
+  "report": {
+    "title": {
+      "message": "メッセージを通報",
+      "user": "このユーザーを通報",
+      "guild": "サーバーを通報",
+      "application": "このボットを通報"
+    },
+    "thanks": "ありがとうございます。チームが確認し、決定した内容をお知らせします。通報したことはほかの誰にも知られません。",
+    "youBlocked": "<strong>{{name}}</strong>をブロックしました。今後メッセージは届きません。",
+    "done": "完了",
+    "whatsGoingOn": "どうしましたか？",
+    "anythingElse": "補足（任意）",
+    "anythingElsePlaceholder": "チームが状況を理解するのに役立つことを書いてください。",
+    "alsoBlock": "<strong>{{name}}</strong>もブロックする",
+    "blockExplanation": "メッセージやリクエストを送れなくなります。相手には通知されません。",
+    "failed": "通報を送信できませんでした。",
+    "send": "通報を送信"
+  },
+  "reasons": {
+    "child_safety": "未成年者への虐待・搾取",
+    "illegal": "違法なコンテンツ",
+    "self_harm": "自傷行為・自殺",
+    "harassment": "嫌がらせ・脅迫",
+    "spam": "スパム・詐欺",
+    "other": "その他"
+  },
+  "sanctions": {
+    "warning": "警告",
+    "suspension": "一時停止",
+    "ban": "プラットフォームからの追放",
+    "guild_suspension": "サーバーの停止"
+  },
+  "sanction": {
+    "banned": "アカウントは追放されました",
+    "suspended": "アカウントは停止されています",
+    "when": "{{type}} · {{from}}",
+    "whenAndUntil": "{{type}} · {{from}} · {{until}}まで",
+    "reason": "理由",
+    "canComeBack": "また利用できるようになりました",
+    "noLongerInEffect": "アカウントへの処分は解除されています。",
+    "connect": "ログイン",
+    "logOut": "ログアウト"
+  },
+  "appeal": {
+    "appealed": "この決定に異議を申し立てました。チームが確認し、結果をここでお知らせします。",
+    "form": "異議を申し立てる",
+    "question": "間違いだと思いますか？異議申し立ては1回だけできます。",
+    "placeholder": "理由を教えてください。",
+    "failed": "送信できませんでした。",
+    "send": "異議申し立てを送信"
+  },
+  "notice": {
+    "official": "チームからの公式警告",
+    "officialOneOf_other": "チームからの公式警告 · 1/{{count}}",
+    "title": "警告を受けました",
+    "reason": "理由",
+    "onRecord": "この警告はアカウントに記録されます。",
+    "ifItHappensAgain": "同じことが繰り返されると、アカウントがプラットフォームから<strong>停止または追放</strong>される場合があります。",
+    "cannotAppeal": "警告には異議を申し立てられません。",
+    "read": "警告を読み、繰り返した場合にどうなるかを理解しました。",
+    "failed": "確認できませんでした。もう一度お試しください。"
+  }
+}

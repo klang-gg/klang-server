@@ -1,0 +1,103 @@
+{
+  "person": {
+    "label": "Options de {{name}}",
+    "profile": "Voir le profil",
+    "mention": "Mentionner",
+    "message": "Envoyer un message",
+    "add": "Ajouter en ami",
+    "accept": "Accepter la demande d’ami",
+    "cancel": "Annuler la demande d’ami",
+    "remove": "Retirer des amis",
+    "roles": "Rôles",
+    "changeNickname": "Changer le pseudo",
+    "transferOwnership": "Transférer la propriété",
+    "copyUsername": "Copier le nom d’utilisateur",
+    "copyId": "Copier l’identifiant de l’utilisateur",
+    "removeFriend": {
+      "title": "Retirer {{name}} de vos amis",
+      "text": "Pour redevenir amis, l’un de vous devra envoyer une nouvelle demande."
+    },
+    "invite": "Inviter sur le serveur"
+  },
+  "channel": {
+    "label": "Options de {{name}}",
+    "openChat": "Ouvrir le chat",
+    "markRead": "Marquer comme lu",
+    "copyLink": "Copier le lien",
+    "edit": "Modifier le salon",
+    "editCategory": "Modifier la catégorie",
+    "collapse": "Replier la catégorie",
+    "expand": "Déplier la catégorie",
+    "copyId": "Copier l’identifiant"
+  },
+  "server": {
+    "label": "Options de {{name}}",
+    "markRead": "Marquer comme lu",
+    "copyId": "Copier l’identifiant du serveur"
+  },
+  "role": {
+    "label": "Options de {{name}}",
+    "copyId": "Copier l’identifiant du rôle"
+  },
+  "message": {
+    "addReactions": "Ajouter une réaction",
+    "save": "Enregistrer le message",
+    "removeFromSaved": "Retirer des enregistrés",
+    "markUnread": "Marquer comme non lu",
+    "copyId": "Copier l’identifiant du message",
+    "viewReactions": "Voir les réactions",
+    "removeReactions": "Retirer toutes les réactions"
+  },
+  "conversation": {
+    "label": "Options de {{name}}",
+    "markRead": "Marquer comme lu",
+    "pin": "Épingler la conversation",
+    "unpin": "Désépingler la conversation",
+    "pinFailed": "Impossible d’épingler la conversation. Réessayez.",
+    "unpinFailed": "Impossible de désépingler la conversation. Réessayez.",
+    "copyId": "Copier l’identifiant de la conversation"
+  },
+  "mute": {
+    "mute": {
+      "server": "Rendre le serveur muet",
+      "channel": "Rendre le salon muet",
+      "conversation": "Rendre la conversation muette",
+      "category": "Rendre la catégorie muette"
+    },
+    "remove": {
+      "server": "Rétablir le son du serveur",
+      "channel": "Rétablir le son du salon",
+      "conversation": "Rétablir le son de la conversation",
+      "category": "Rétablir le son de la catégorie"
+    },
+    "forDuration": {
+      "fifteenMinutes": "Pendant 15 minutes",
+      "oneHour": "Pendant 1 heure",
+      "eightHours": "Pendant 8 heures",
+      "oneDay": "Pendant 24 heures"
+    },
+    "untilTurnedOn": "Jusqu’à ce que je le réactive",
+    "untilToday": "En sourdine jusqu’à {{time}}",
+    "untilTomorrow": "En sourdine jusqu’à demain, {{time}}",
+    "indefinite": "En sourdine jusqu’à ce que vous le réactiviez",
+    "failed": "Impossible de modifier la sourdine. Réessayez."
+  },
+  "notificationLevel": {
+    "title": "Notifications",
+    "all": "Tous les messages",
+    "allDetail": "Chaque message sonne et vous notifie",
+    "mentions": "Mentions uniquement",
+    "mentionsDetail": "Votre nom, vos rôles et @everyone",
+    "nothing": "Rien",
+    "nothingDetail": "Silence même pour les mentions, qui restent comptées",
+    "failed": "Impossible de modifier les notifications. Réessayez."
+  },
+  "apps": {
+    "label": "Applications"
+  },
+  "privacy": {
+    "title": "Confidentialité",
+    "allowDms": "Autoriser les messages privés des membres du serveur",
+    "failed": "Impossible d’enregistrer. Réessayez."
+  }
+}

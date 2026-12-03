@@ -1,0 +1,52 @@
+{
+  "notice": {
+    "from": "Una decisione del team di Klang",
+    "statement": "Nota del team",
+    "close": "Chiudi",
+    "failed": "Impossibile caricare la decisione. Riprova tra un momento."
+  },
+  "types": {
+    "warning": "Un avviso del team di Klang",
+    "content_removal": "Contenuto rimosso",
+    "feature_limit": "Funzioni limitate",
+    "suspension": "Account sospeso",
+    "ban": "Account chiuso",
+    "guild_suspension": "Server sospeso",
+    "application_suspension": "Applicazione sospesa"
+  },
+  "limits": {
+    "view": "Vedi la decisione",
+    "direct_messages": {
+      "composer": "Fino al {{date}} non puoi scrivere nei messaggi diretti né nei gruppi."
+    },
+    "friend_requests": {
+      "add": "Fino al {{date}} non puoi inviare richieste di amicizia. Puoi comunque accettare quelle che ricevi."
+    },
+    "purchases": {
+      "here": "Fino al {{date}} non puoi acquistare piani, tier né l’Overture Pass. Quello che hai già resta, e puoi annullarlo."
+    },
+    "reports": {
+      "here": "Fino al {{date}} non puoi fare segnalazioni. Puoi comunque fare ricorso contro una decisione sul tuo account."
+    }
+  },
+  "settings": {
+    "title": "Decisioni del team",
+    "description": "Cosa ha deciso il team di Klang sul tuo account, con la comunicazione che hai ricevuto. Contro ognuna puoi fare ricorso una volta.",
+    "empty": "Il team non ha deciso niente sul tuo account.",
+    "inForceUntil": "Fino al {{date}}",
+    "inForce": "In vigore",
+    "ended": "Terminata",
+    "lifted": "Revocata",
+    "appealed": "Ricorso presentato",
+    "more": "Mostra altre"
+  },
+  "banner": {
+    "close": "Chiudi l’avviso",
+    "opens": "Apri {{domain}}"
+  },
+  "inbox": {
+    "decision": "Il team di Klang ha preso una decisione sul tuo account",
+    "lifted": "Il team di Klang ha revocato una decisione sul tuo account",
+    "open": "Leggi la comunicazione"
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "hidden": "Oculto",
+  "platform": "Sistema",
+  "igdbId": "Id de IGDB",
+  "list": {
+    "title": "Juegos",
+    "description": "El catálogo que detecta el escritorio, con sus portadas de IGDB.",
+    "filtersLabel": "Cuáles",
+    "filters": {
+      "all": {
+        "label": "Todos",
+        "empty": "El catálogo está vacío. Sincronízalo con Discord."
+      },
+      "withCover": {
+        "label": "Con portada",
+        "empty": "Ninguno tiene portada todavía."
+      },
+      "withoutCover": {
+        "label": "Sin portada",
+        "empty": "Todos los que se han mirado en IGDB tienen portada."
+      },
+      "unchecked": {
+        "label": "Sin mirar",
+        "empty": "Ya se han mirado todos en IGDB."
+      },
+      "discord": {
+        "label": "De Discord",
+        "empty": "No hay ninguno de la lista de Discord."
+      },
+      "staff": {
+        "label": "Del equipo",
+        "empty": "El equipo no ha añadido ninguno."
+      },
+      "hidden": {
+        "label": "Ocultos",
+        "empty": "No hay ninguno oculto."
+      }
+    },
+    "search": "Buscar por nombre, ejecutable o id",
+    "noMatch": "No hay ninguno que coincida.",
+    "andMore_one": "y {{count, number}} más",
+    "andMore_many": "y {{count, number}} más",
+    "andMore_other": "y {{count, number}} más",
+    "byStaff": "Del equipo",
+    "edited": "Editado",
+    "coverSetByStaff": "Fijada por el equipo",
+    "checkedInIgdb": "Mirado en IGDB",
+    "notChecked": "Sin mirar"
+  },
+  "stats": {
+    "inCatalog": "En el catálogo",
+    "inCatalogDetail": "{{byStaff}} del equipo, {{hidden}}",
+    "hidden_one": "{{count, number}} oculto",
+    "hidden_many": "{{count, number}} ocultos",
+    "hidden_other": "{{count, number}} ocultos",
+    "games_one": "{{count, number}} juego",
+    "games_many": "{{count, number}} juegos",
+    "games_other": "{{count, number}} juegos",
+    "withoutCoverDetail": "Mirados en IGDB, sin encontrar",
+    "uncheckedDetail": "Pendientes de buscar en IGDB"
+  },
+  "tasks": {
+    "names": {
+      "sync": "Sincronizar con Discord",
+      "missingCovers": "Buscar portadas que faltan",
+      "renewCovers": "Renovar todas las portadas",
+      "sweep": "Barrido automático"
+    },
+    "phases": {
+      "catalog": "Bajando la lista de Discord",
+      "covers": "Buscando portadas en IGDB"
+    },
+    "running": "En marcha",
+    "savingList": "Guardando la lista de Discord",
+    "starting": "Empezando",
+    "progress": "{{phase}}: {{done}} de {{total}}.",
+    "phaseOnly": "{{phase}}…",
+    "startedByAgo": "La lanzó {{name}} {{when}}.",
+    "progressLabel": "Progreso",
+    "noneYet": "Todavía no ha acabado ninguna tarea. El barrido automático mira cada seis horas si toca, y una vez por semana baja la lista de Discord.",
+    "last": "La última: {{task}}",
+    "failed": "Falló",
+    "done": "Hecha",
+    "finished": "Acabó {{when}}, en {{duration}}.",
+    "finishedNoDate": "Acabó.",
+    "startedBy": "La lanzó {{name}}.",
+    "failures": {
+      "steps": {
+        "catalog": "La lista de Discord",
+        "covers": "IGDB"
+      },
+      "inStep": "{{step}}: {{text}}",
+      "cutOff": "Se cortó a medias: la API se paró mientras corría. Lo hecho hasta entonces se queda; lánzala otra vez para acabarla.",
+      "unreachable": "No se ha podido contactar: no contesta o tarda demasiado.",
+      "noIgdbKeys": "Sin las claves de IGDB (IGDB_CLIENT_ID e IGDB_CLIENT_SECRET) no hay portadas.",
+      "failed": "Ha fallado."
+    },
+    "result": {
+      "discordList": "La lista de Discord",
+      "games": "Juegos",
+      "unchanged": "Sin cambios",
+      "added": "Nuevos",
+      "removed": "Quitados",
+      "igdbCovers": "Las portadas de IGDB",
+      "checked": "Mirados",
+      "found": "Encontradas",
+      "renewed": "Renovadas",
+      "notFound": "Sin encontrar",
+      "fromPeople": "De la gente"
+    }
+  },
+  "maintenance": {
+    "title": "Mantenimiento",
+    "sync": "Sincronizar ahora",
+    "syncText": "Lo mismo que el barrido semanal: baja la lista de Discord, añade los juegos nuevos y busca las portadas que tocan.",
+    "missingCovers": "Buscar portadas que faltan",
+    "missingCoversText": "Busca en IGDB los juegos sin portada, aunque se miraran hace poco. Lo que el equipo dejó sin portada, no.",
+    "noIgdb": "Sin claves de IGDB en este entorno no se pueden buscar.",
+    "renewCovers": "Renovar todas las portadas",
+    "renewCoversText": "Vuelve a pedir a IGDB las de todo el catálogo. Tarda alrededor de un minuto.",
+    "renewConfirmText": "Se vuelven a pedir a IGDB las de todos los juegos, también las que se miraron hace poco. Son unas 90 peticiones y tarda alrededor de un minuto; mientras, no se puede lanzar otra tarea.",
+    "renewAll": "Renovar todas",
+    "renewConfirmNote": "Las que el equipo eligió a mano se renuevan por su id de IGDB: no cambian de juego."
+  },
+  "newGame": {
+    "title": "Añadir un juego",
+    "description": "Uno que no está en la lista de Discord. El barrido no lo toca ni lo borra.",
+    "add": "Añadir el juego",
+    "adding": "Añadiendo…",
+    "name": "Nombre",
+    "namePlaceholder": "Como lo conoce la gente",
+    "executable": "Ejecutable",
+    "executablePlaceholder": "juego.exe",
+    "executableHelp": "El nombre del proceso o el final de su ruta. Los demás, en su ficha."
+  },
+  "cover": {
+    "title": "Portada",
+    "removedByStaff": "El equipo la quitó {{when}}. El barrido no la busca.",
+    "chosenByStaff": "Elegida por el equipo {{when}}. El barrido solo la renueva.",
+    "notChecked": "Sin mirar todavía en IGDB.",
+    "foundBySweep": "Encontrada por el barrido {{when}}.",
+    "notFoundBySweep": "El barrido no la encontró {{when}}.",
+    "noYearOrPlatforms": "Sin año ni plataformas",
+    "current": "La de ahora",
+    "noCoverInIgdb": "En IGDB no tiene portada.",
+    "useThis": "Usar esta",
+    "remove": "Quitar la portada",
+    "automatic": "Volver a la automática",
+    "set": "Fijar",
+    "search": "Buscar en IGDB",
+    "searchPlaceholder": "El nombre en IGDB",
+    "searching": "Buscando…",
+    "nothingFound": "IGDB no tiene nada que se llame «{{name}}». Prueba con su nombre en inglés o sin la edición.",
+    "candidates": "Candidatos de IGDB"
+  },
+  "page": {
+    "nameAndAliases": "Nombre y alias",
+    "aliases": "Alias",
+    "removeAlias": "Quitar el alias {{alias}}",
+    "aliasPlaceholder": "Otro nombre con el que se conoce",
+    "aliasesHelp": "Ayudan a encontrar su portada en IGDB. No se usan para detectar.",
+    "undo": "Deshacer",
+    "saving": "Guardando…",
+    "save": "Guardar cambios",
+    "executables": "Ejecutables ({{n}})",
+    "removeExecutable": "Quitar {{name}}",
+    "onlyExecutable": "Es el único: añade otro antes de quitarlo.",
+    "newExecutable": "Ejecutable nuevo",
+    "newExecutablePlaceholder": "juego.exe o win64/juego.exe",
+    "executablesHelp": "El nombre del proceso o el final de su ruta. Se guarda en minúsculas.",
+    "fromDiscord": "De la lista de Discord",
+    "addedByStaff": "Añadido por el equipo",
+    "editedByHand": "Editado a mano",
+    "coverSet": "Portada fijada",
+    "backToDiscordHint": "La siguiente sincronización le repone el nombre, los alias y los ejecutables de Discord.",
+    "backToDiscord": "Volver a lo de Discord",
+    "hide": "Ocultar",
+    "unhide": "Volver a enseñar",
+    "hiddenNote": "Oculto {{when}}: no va en el catálogo del escritorio, así que no se detecta ni sale en la presencia.",
+    "data": "Datos",
+    "discordId": "Id de Discord",
+    "steamId": "Id de Steam",
+    "seenInList": "Visto en la lista",
+    "added": "Añadido",
+    "staffLog": "Lo que le ha hecho el equipo",
+    "staffLogEmpty": "Nada: está como lo trajo el barrido.",
+    "someone": "Alguien",
+    "log": {
+      "game_create": "Lo añadió",
+      "game_update": "Lo cambió",
+      "changedWhat": "Lo cambió: {{what}}"
+    },
+    "changed": {
+      "name": "el nombre",
+      "aliases": "los alias",
+      "executables": "los ejecutables",
+      "cover": "la portada",
+      "hid": "lo ocultó",
+      "unhid": "lo volvió a enseñar",
+      "backToDiscord": "lo devolvió a Discord"
+    }
+  }
+}

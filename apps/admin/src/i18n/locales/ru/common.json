@@ -1,0 +1,118 @@
+{
+  "documentTitle": "Klang · Панель команды",
+  "brand": {
+    "title": "Панель команды",
+    "subtitle": "Модерация платформы"
+  },
+  "nav": {
+    "label": "Разделы",
+    "overview": "Сводка",
+    "reports": "Жалобы",
+    "users": "Пользователи",
+    "servers": "Серверы",
+    "administration": "Администрирование",
+    "business": "Бизнес",
+    "subscriptions": "Подписки",
+    "overture": "Overture Pass",
+    "games": "Игры",
+    "staff": "Команда",
+    "auditLog": "Журнал действий команды",
+    "beta": "Закрытая бета",
+    "developers": "Разработчики (бета)",
+    "conversation": "Беседа",
+    "application": "Приложение",
+    "openMenu": "Открыть меню",
+    "menu": "Меню панели",
+    "openReports": "Открытые жалобы: {{n}}",
+    "banners": "Общий баннер"
+  },
+  "roles": {
+    "admin": "Администратор",
+    "moderator": "Модератор"
+  },
+  "plans": {
+    "free": "Бесплатный",
+    "plus": "Plus",
+    "pro": "Pro"
+  },
+  "tier": "Tier {{n}}",
+  "signOut": "Выйти",
+  "language": "Язык",
+  "notStaff": {
+    "title": "Это только для команды",
+    "text": "У вашего аккаунта нет роли в команде платформы.",
+    "otherAccount": "Войти с другим аккаунтом"
+  },
+  "reauth": {
+    "title": "Войдите снова",
+    "text": "Этот сеанс был открыт без кода двухфакторной аутентификации. Войдите снова и введите его, чтобы пользоваться панелью.",
+    "signIn": "Войти снова"
+  },
+  "overview": {
+    "description": "Как платформа выглядит прямо сейчас.",
+    "refresh": "Обновить",
+    "openReports": "Открытые жалобы",
+    "onlineNow": "Сейчас в сети",
+    "onlineDetail": "С открытым приложением",
+    "inVoiceNow": "Сейчас в голосовых",
+    "inVoiceDetail": "В каналах и звонках",
+    "activeSanctions": "Действующие санкции",
+    "usersDetail": "Зарегистрировано: {{registered}} · новых сегодня: {{today}}",
+    "messages": "Сообщения",
+    "messagesDetail": "За последние 24 часа",
+    "toHandle": "Нужно разобрать",
+    "openQueue": "Открыть очередь",
+    "nothingPending": "Ничего не ждёт.",
+    "seeAll": "Показать все",
+    "nobodyOnline": "Никого нет в сети."
+  },
+  "presence": {
+    "online": "В сети",
+    "idle": "Неактивен",
+    "dnd": "Не беспокоить",
+    "invisible": "В сети, невидимка",
+    "offline": "Не в сети",
+    "inVoice": "в голосовом"
+  },
+  "time": {
+    "justNow": "только что",
+    "hoursLeft_one": "остался {{count, number}} ч",
+    "hoursLeft_few": "осталось {{count, number}} ч",
+    "hoursLeft_many": "осталось {{count, number}} ч",
+    "hoursLeft_other": "осталось {{count, number}} ч",
+    "minutesLeft_one": "осталась {{count, number}} мин",
+    "minutesLeft_few": "осталось {{count, number}} мин",
+    "minutesLeft_many": "осталось {{count, number}} мин",
+    "minutesLeft_other": "осталось {{count, number}} мин"
+  },
+  "members_one": "{{count, number}} участник",
+  "members_few": "{{count, number}} участника",
+  "members_many": "{{count, number}} участников",
+  "members_other": "{{count, number}} участника",
+  "quoted": "«{{text}}»",
+  "close": "Закрыть",
+  "characterCount_one": "{{written}} из {{count, number}} символа",
+  "characterCount_few": "{{written}} из {{count, number}} символов",
+  "characterCount_many": "{{written}} из {{count, number}} символов",
+  "characterCount_other": "{{written}} из {{count, number}} символа",
+  "loading": "Загрузка…",
+  "loadFailed": "Не удалось загрузить.",
+  "loadMore": "Загрузить ещё",
+  "deletedUser": "Удалённый пользователь",
+  "back": "Назад",
+  "cancel": "Отмена",
+  "add": "Добавить",
+  "remove": "Удалить",
+  "lift": "Снять",
+  "investigate": "Расследовать",
+  "empty": "Пусто.",
+  "nothing": "Ничего.",
+  "yes": "Да",
+  "no": "Нет",
+  "id": "ID",
+  "renderFailed": {
+    "title": "Не удалось показать этот экран",
+    "text": "Часть его не удалось отобразить. Попробуйте ещё раз, а если это повторится, перезагрузите панель.",
+    "retry": "Повторить"
+  }
+}

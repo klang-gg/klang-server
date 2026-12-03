@@ -1,0 +1,52 @@
+{
+  "notice": {
+    "from": "Decyzja zespołu Klang",
+    "statement": "Wyjaśnienie od zespołu",
+    "close": "Zamknij",
+    "failed": "Nie udało się wczytać decyzji. Spróbuj ponownie za chwilę."
+  },
+  "types": {
+    "warning": "Ostrzeżenie od zespołu Klang",
+    "content_removal": "Treść usunięta",
+    "feature_limit": "Funkcje ograniczone",
+    "suspension": "Konto zawieszone",
+    "ban": "Konto zamknięte",
+    "guild_suspension": "Serwer zawieszony",
+    "application_suspension": "Aplikacja zawieszona"
+  },
+  "limits": {
+    "view": "Zobacz decyzję",
+    "direct_messages": {
+      "composer": "Do {{date}} nie możesz pisać w wiadomościach prywatnych ani w grupach."
+    },
+    "friend_requests": {
+      "add": "Do {{date}} nie możesz wysyłać zaproszeń do znajomych. Otrzymane nadal możesz przyjmować."
+    },
+    "purchases": {
+      "here": "Do {{date}} nie możesz kupować planów, tierów ani Overture Pass. To, co już masz, zostaje, i możesz to anulować."
+    },
+    "reports": {
+      "here": "Do {{date}} nie możesz zgłaszać. Odwołać się od decyzji dotyczącej twojego konta nadal możesz."
+    }
+  },
+  "settings": {
+    "title": "Decyzje zespołu",
+    "description": "Co zespół Klang zdecydował w sprawie twojego konta, razem z otrzymanym powiadomieniem. Od każdej decyzji można odwołać się raz.",
+    "empty": "Zespół nie podjął żadnej decyzji w sprawie twojego konta.",
+    "inForceUntil": "Do {{date}}",
+    "inForce": "Obowiązuje",
+    "ended": "Wygasła",
+    "lifted": "Cofnięta",
+    "appealed": "Z odwołaniem",
+    "more": "Pokaż więcej"
+  },
+  "banner": {
+    "close": "Zamknij komunikat",
+    "opens": "Otwórz {{domain}}"
+  },
+  "inbox": {
+    "decision": "Zespół Klang podjął decyzję w sprawie twojego konta",
+    "lifted": "Zespół Klang cofnął decyzję w sprawie twojego konta",
+    "open": "Przeczytaj powiadomienie"
+  }
+}

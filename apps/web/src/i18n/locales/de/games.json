@@ -1,0 +1,62 @@
+{
+  "elapsed": {
+    "justNow": "Seit gerade eben",
+    "minutes_one": "Seit {{count}} Min.",
+    "minutes_other": "Seit {{count, number}} Min.",
+    "hours_one": "Seit {{count}} Std.",
+    "hours_other": "Seit {{count, number}} Std.",
+    "hoursAndMinutes": "Seit {{hours, number}} Std. {{minutes}} Min."
+  },
+  "activity": {
+    "playingGame": "<hidden>Spielt </hidden>{{name}}",
+    "playing": "Spielt",
+    "playingNow": "Spielt gerade",
+    "shareInCall": "{{name}} im Anruf teilen"
+  },
+  "settings": {
+    "saving": "Wird gespeichert",
+    "name": {
+      "nameLabel": "Name",
+      "hint": "Andere sehen ihn, während du spielst. Das Spiel wird an {{executable}} erkannt."
+    },
+    "add": {
+      "title": "Spiel hinzufügen",
+      "description": "Wähl das Spiel aus dem, was gerade offen ist. Fehlt es, öffne es und schau noch mal nach.",
+      "checkAgain": "Noch mal nachsehen",
+      "searchLabel": "Offene Programme durchsuchen",
+      "searchPlaceholder": "Suchen",
+      "nothingOpen": "Kein Programm mit Fenster offen. Öffne das Spiel und schau noch mal nach.",
+      "nothingMatches": "Nichts mit „{{query}}“.",
+      "openPrograms": "Offene Programme",
+      "alreadyAdded": "Schon in deinen Spielen",
+      "error": "Konnte nicht hinzugefügt werden."
+    },
+    "now": {
+      "title": "Gerade",
+      "download": "App herunterladen",
+      "browser": "Im Browser lässt sich nicht erkennen, was du spielst. Die Desktop-App sieht es von selbst und zeigt es den anderen.",
+      "goToPrivacy": "Zu Datenschutz",
+      "off": "Es wird nicht erkannt, was du spielst: „Zeigen, was du spielst“ ist unter Datenschutz aus.",
+      "nothing": "Nichts offen. Öffne ein Spiel und es erscheint hier; wird es nicht erkannt, füg es zu deinen Spielen hinzu."
+    },
+    "rename": "Umbenennen",
+    "renameGame": "{{name}} umbenennen",
+    "couldNotSave": "Konnte nicht gespeichert werden.",
+    "remove": {
+      "label": "{{name}} entfernen",
+      "error": "Konnte nicht entfernt werden. Versuch es noch mal.",
+      "own": "Es wird nicht mehr erkannt, wenn du es öffnest. Du kannst es jederzeit wieder hinzufügen.",
+      "fromCatalog": "Es erscheint wieder mit dem Namen aus dem Katalog."
+    },
+    "yourGames": {
+      "title": "Deine Spiele",
+      "description": "Die du hinzugefügt oder umbenannt hast. Sie werden in deinem Konto gespeichert.",
+      "emptyDesktop": "Wird ein Spiel nicht von selbst erkannt, öffne es und füg es hier hinzu.",
+      "emptyBrowser": "Du hast noch keins hinzugefügt. Das geht in der Desktop-App."
+    },
+    "attribution": "Spieldaten: <anchor>IGDB.com</anchor>"
+  },
+  "recent": {
+    "title": "Kürzlich gespielt"
+  }
+}

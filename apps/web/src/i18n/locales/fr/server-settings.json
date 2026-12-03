@@ -1,0 +1,944 @@
+{
+  "sections": {
+    "serverSettings": "Paramètres du serveur",
+    "name": "Sections",
+    "overview": "Vue d’ensemble",
+    "roles": "Rôles",
+    "members": "Membres",
+    "invites": "Invitations",
+    "bans": "Bannissements",
+    "auditLog": "Journal d’audit",
+    "emojis": "Émojis",
+    "stickers": "Autocollants",
+    "automod": "AutoMod",
+    "rolePanels": "Panneaux de rôles",
+    "tickets": "Tickets",
+    "safety": "Sécurité",
+    "integrations": "Intégrations"
+  },
+  "status": {
+    "loading": "Chargement…",
+    "loadMore": "Charger plus",
+    "saving": "Enregistrement",
+    "saved": "Enregistré",
+    "uploading": "Envoi",
+    "removing": "Suppression"
+  },
+  "banner": {
+    "title": "Bannière",
+    "noBanner": "Aucune bannière",
+    "add": "Ajouter une bannière",
+    "change": "Changer la bannière",
+    "help": "Elle s’affiche en haut de la liste des salons, recadrée au format 16:9 ; idéalement 960 × 540. PNG, JPEG, WebP ou GIF animé, jusqu’à {{size}}.",
+    "noTier": "Une image en haut de la liste des salons, pour tous ceux qui entrent. Réservée aux serveurs Tier 1 ou plus.",
+    "savedWithoutTier": "La bannière est toujours enregistrée, mais elle n’est pas visible : elle reviendra dès que le serveur aura le Tier 1 ou plus.",
+    "upgrade": "Améliorer le serveur",
+    "planLimit": "La bannière est réservée aux serveurs Tier 1 ou plus."
+  },
+  "overview": {
+    "changeIcon": "Changer l’icône",
+    "animatedIcon": "Carrée, en PNG, JPEG, WebP ou GIF animé.",
+    "staticIcon": "Carrée, en PNG, JPEG ou WebP. Animée avec le Tier 1 ou plus.",
+    "iconError": "Impossible d’envoyer l’icône.",
+    "cropTitle": "Recadrez l’icône",
+    "cropText": "Faites glisser pour la cadrer et zoomez sur ce que vous voulez montrer.",
+    "name": "Nom du serveur",
+    "welcome": "Salon de bienvenue",
+    "none": "Aucun",
+    "delete": {
+      "title": "Supprimer le serveur",
+      "text": "Il disparaît pour tout le monde, avec ses salons et ses messages. Cette action est irréversible.",
+      "button": "Supprimer le serveur",
+      "confirmTitle": "Supprimer {{name}}",
+      "confirmAction": "Supprimer définitivement",
+      "confirmText": "Tous les salons et tout ce qui s’y est dit sont supprimés, pour tout le monde."
+    },
+    "autoWelcome": {
+      "title": "Souhaiter la bienvenue aux nouveaux",
+      "description": "Un message au hasard dans le salon de bienvenue chaque fois que quelqu’un rejoint le serveur.",
+      "noChannel": "Choisissez un salon de bienvenue pour qu’il s’affiche."
+    },
+    "transfer": {
+      "title": "Transférer la propriété",
+      "text": "Confiez le serveur à l’un de ses membres. Vous gardez vos rôles.",
+      "button": "Transférer la propriété"
+    }
+  },
+  "roles": {
+    "newRoleName": "nouveau rôle",
+    "create": "Créer un rôle",
+    "locked": "Vous ne pouvez pas le modifier",
+    "aboveYou": "Ce rôle est au même niveau que le vôtre ou au-dessus : seule une personne plus haut placée peut le modifier.",
+    "everyone": "Ce qui est accordé ici, tous les membres du serveur l’ont, du simple fait d’en faire partie.",
+    "name": "Nom du rôle",
+    "color": "Couleur",
+    "noColor": "Sans couleur",
+    "colorHex": "Couleur {{hex}}",
+    "customColor": "Autre couleur",
+    "hoist": "Afficher séparément",
+    "hoistHelp": "Les personnes qui l’ont apparaissent dans leur propre groupe dans la liste des membres.",
+    "mentionable": "Mentionnable",
+    "mentionableHelp": "Tout le monde peut écrire @{{name}} pour prévenir tout le rôle.",
+    "unnamedRole": "rôle",
+    "delete": "Supprimer le rôle",
+    "unsaved": "Vous avez des modifications non enregistrées.",
+    "saveError": "Impossible d’enregistrer. Vous accordez peut-être une permission que vous n’avez pas.",
+    "confirmDeleteTitle": "Supprimer le rôle {{name}}",
+    "confirmDeleteText": "Les personnes qui l’ont le perdront, ainsi que les permissions qu’il leur donnait.",
+    "managed": {
+      "title": "C’est le rôle d’un bot",
+      "text": "Il est arrivé avec le bot. Il ne peut être attribué à personne ni supprimé tant que le bot est sur le serveur, mais vous pouvez modifier ses permissions.",
+      "locked": "Rôle de bot : ni attribuable ni supprimable"
+    }
+  },
+  "members": {
+    "search_one": "Rechercher parmi {{count}} personne",
+    "search_many": "Rechercher parmi {{count, number}} de personnes",
+    "search_other": "Rechercher parmi {{count, number}} personnes",
+    "searchMembers": "Rechercher des membres",
+    "removeRole": "Retirer {{role}} à {{name}}",
+    "giveRoleTo": "Attribuer un rôle à {{name}}",
+    "addRole": "Attribuer un rôle",
+    "optionsFor": "Options pour {{name}}",
+    "kick": "Expulser",
+    "ban": "Bannir",
+    "transfer": "Transférer la propriété",
+    "kickUser": "Expulser {{name}}",
+    "banUser": "Bannir {{name}}",
+    "hierarchyError": "Impossible : cette personne a peut-être un rôle égal ou supérieur au vôtre.",
+    "kickText": "Cette personne quittera le serveur, mais pourra revenir si quelqu’un l’invite à nouveau.",
+    "banText": "Cette personne ne pourra plus revenir, même avec une nouvelle invitation, tant que son bannissement n’est pas levé."
+  },
+  "invites": {
+    "empty": "Aucune invitation active. Créez-en une depuis « Inviter des gens », dans le menu du serveur.",
+    "deletedChannel": "salon supprimé",
+    "placeAndAuthor": "{{place}} · de {{author}}",
+    "uses_one": "{{count}}/{{max}} utilisations",
+    "uses_many": "{{count, number}}/{{max}} utilisations",
+    "uses_other": "{{count, number}}/{{max}} utilisations",
+    "neverExpires": "N’expire pas",
+    "until": "Jusqu’au {{date}}",
+    "revoke": "Révoquer {{code}}",
+    "active": "Invitations actives"
+  },
+  "customInvite": {
+    "title": "Lien d’invitation personnalisé",
+    "placeholder": "votre-serveur",
+    "help": "Toute personne qui l’ouvre rejoint le serveur. Il n’expire jamais et n’a pas de limite d’utilisations. De 3 à 32 lettres minuscules, chiffres et tirets.",
+    "copy": "Copier le lien",
+    "uses_zero": "Personne ne l’a encore utilisé pour rejoindre le serveur",
+    "uses_one": "{{count}} personne a rejoint le serveur avec",
+    "uses_many": "{{count, number}} personnes ont rejoint le serveur avec",
+    "uses_other": "{{count, number}} personnes ont rejoint le serveur avec",
+    "noTier": "Un lien au nom de votre serveur, qui n’expire jamais. Réservé aux serveurs Tier 2.",
+    "savedWithoutTier": "Le lien est toujours enregistré et personne d’autre ne peut le prendre, mais il ne mène nulle part pour l’instant : il fonctionnera de nouveau dès que le serveur aura le Tier 2.",
+    "upgrade": "Améliorer le serveur",
+    "planLimit": "Le lien d’invitation personnalisé est réservé aux serveurs Tier 2.",
+    "error": {
+      "length": "Il doit faire de 3 à 32 caractères.",
+      "characters": "Uniquement des lettres minuscules sans accents, des chiffres et des tirets.",
+      "hyphens": "Pas de tiret au début ni à la fin, ni deux à la suite.",
+      "reserved": "Ce lien est réservé. Essayez-en un autre.",
+      "looksGenerated": "Il ressemble trop à un code d’invitation normal. Ajoutez un tiret ou changez sa longueur.",
+      "taken": "Un autre serveur a déjà ce lien. Essayez-en un autre."
+    }
+  },
+  "bans": {
+    "empty": "Personne n’est banni.",
+    "noReason": "Aucun motif",
+    "remove": "Lever le bannissement"
+  },
+  "auditLog": {
+    "empty": "Rien à signaler pour l’instant.",
+    "someone": "Quelqu’un",
+    "actions": {
+      "guildUpdate": "<actor>{{actor}}</actor> <action>a modifié les paramètres du serveur</action> <target>{{target}}</target>",
+      "channelCreate": "<actor>{{actor}}</actor> <action>a créé le salon</action> <target>{{target}}</target>",
+      "channelUpdate": "<actor>{{actor}}</actor> <action>a modifié le salon</action> <target>{{target}}</target>",
+      "channelDelete": "<actor>{{actor}}</actor> <action>a supprimé un salon</action> <target>{{target}}</target>",
+      "overwriteUpdate": "<actor>{{actor}}</actor> <action>a modifié les permissions de</action> <target>{{target}}</target>",
+      "roleCreate": "<actor>{{actor}}</actor> <action>a créé le rôle</action> <target>{{target}}</target>",
+      "roleUpdate": "<actor>{{actor}}</actor> <action>a modifié le rôle</action> <target>{{target}}</target>",
+      "roleDelete": "<actor>{{actor}}</actor> <action>a supprimé un rôle</action> <target>{{target}}</target>",
+      "memberRoleUpdate": "<actor>{{actor}}</actor> <action>a modifié les rôles de</action> <target>{{target}}</target>",
+      "memberKick": "<actor>{{actor}}</actor> <action>a expulsé</action> <target>{{target}}</target>",
+      "memberBan": "<actor>{{actor}}</actor> <action>a banni</action> <target>{{target}}</target>",
+      "memberUnban": "<actor>{{actor}}</actor> <action>a levé le bannissement de</action> <target>{{target}}</target>",
+      "inviteCreate": "<actor>{{actor}}</actor> <action>a créé une invitation</action> <target>{{target}}</target>",
+      "inviteDelete": "<actor>{{actor}}</actor> <action>a révoqué une invitation</action> <target>{{target}}</target>",
+      "other": "<actor>{{actor}}</actor> <action>{{action}}</action> <target>{{target}}</target>",
+      "emojiCreate": "<actor>{{actor}}</actor> <action>a ajouté l’émoji</action> <target>{{target}}</target>",
+      "emojiUpdate": "<actor>{{actor}}</actor> <action>a renommé l’émoji</action> <target>{{target}}</target>",
+      "emojiDelete": "<actor>{{actor}}</actor> <action>a supprimé un émoji</action> <target>{{target}}</target>",
+      "stickerCreate": "<actor>{{actor}}</actor> <action>a ajouté l’autocollant</action> <target>{{target}}</target>",
+      "stickerUpdate": "<actor>{{actor}}</actor> <action>a modifié l’autocollant</action> <target>{{target}}</target>",
+      "stickerDelete": "<actor>{{actor}}</actor> <action>a supprimé un autocollant</action> <target>{{target}}</target>",
+      "memberTimeout": "<actor>{{actor}}</actor> <action>a exclu temporairement</action> <target>{{target}}</target>",
+      "memberTimeoutRemove": "<actor>{{actor}}</actor> <action>a levé l’exclusion de</action> <target>{{target}}</target>",
+      "memberTimeoutAutomod": "<action>AutoMod a exclu temporairement</action> <target>{{target}}</target><action>, avec la règle</action> <rule>{{rule}}</rule>",
+      "automodRuleCreate": "<actor>{{actor}}</actor> <action>a créé la règle AutoMod</action> <rule>{{rule}}</rule>",
+      "automodRuleUpdate": "<actor>{{actor}}</actor> <action>a modifié la règle AutoMod</action> <rule>{{rule}}</rule>",
+      "automodRuleDelete": "<actor>{{actor}}</actor> <action>a supprimé la règle AutoMod</action> <rule>{{rule}}</rule>",
+      "automodBlock": "<action>AutoMod a bloqué un message de</action> <actor>{{actor}}</actor> <action>dans</action> <target>{{target}}</target><action>, avec la règle</action> <rule>{{rule}}</rule>",
+      "guildImport": "<actor>{{actor}}</actor> <action>a importé le serveur depuis Discord</action> <target>{{target}}</target>",
+      "rolePanelCreate": "<actor>{{actor}}</actor> <action>a publié le panneau de rôles</action> <rule>{{rule}}</rule>",
+      "rolePanelUpdate": "<actor>{{actor}}</actor> <action>a modifié le panneau de rôles</action> <rule>{{rule}}</rule>",
+      "rolePanelDelete": "<actor>{{actor}}</actor> <action>a supprimé le panneau de rôles</action> <rule>{{rule}}</rule>",
+      "memberRolePanelAdd": "<actor>{{actor}}</actor> <action>a pris</action> <role>{{role}}</role> <action>avec un panneau de rôles</action>",
+      "memberRolePanelRemove": "<actor>{{actor}}</actor> <action>a retiré</action> <role>{{role}}</role> <action>avec un panneau de rôles</action>",
+      "voiceChannelStatusUpdate": "<actor>{{actor}}</actor> <action>a modifié le statut de</action> <target>{{target}}</target>",
+      "voiceChannelStatusRemove": "<actor>{{actor}}</actor> <action>a retiré le statut de</action> <target>{{target}}</target>",
+      "automodBlockStatus": "<action>AutoMod a bloqué un statut de</action> <actor>{{actor}}</actor> <action>dans</action> <target>{{target}}</target><action>, avec la règle</action> <rule>{{rule}}</rule>",
+      "ticketPanelCreate": "<actor>{{actor}}</actor> <action>a publié le panneau de tickets</action> <rule>{{rule}}</rule>",
+      "ticketPanelUpdate": "<actor>{{actor}}</actor> <action>a modifié le panneau de tickets</action> <rule>{{rule}}</rule>",
+      "ticketPanelDelete": "<actor>{{actor}}</actor> <action>a supprimé le panneau de tickets</action> <rule>{{rule}}</rule>",
+      "ticketOpen": "<actor>{{actor}}</actor> <action>a ouvert le ticket</action> <target>{{target}}</target>",
+      "ticketClaim": "<actor>{{actor}}</actor> <action>a pris en charge le ticket</action> <target>{{target}}</target>",
+      "ticketClose": "<actor>{{actor}}</actor> <action>a fermé le ticket</action> <target>{{target}}</target>",
+      "ticketCloseOpenerLeft": "<actor>{{actor}}</actor> <action>n’est plus sur le serveur, son ticket a été fermé</action> <target>{{target}}</target>",
+      "ticketReopen": "<actor>{{actor}}</actor> <action>a rouvert le ticket</action> <target>{{target}}</target>",
+      "ticketDelete": "<actor>{{actor}}</actor> <action>a supprimé le ticket</action> <target>{{target}}</target>",
+      "ticketMemberAdd": "<actor>{{actor}}</actor> <action>a ajouté</action> <person>{{person}}</person> <action>au ticket</action> <target>{{target}}</target>",
+      "ticketMemberRemove": "<actor>{{actor}}</actor> <action>a retiré</action> <person>{{person}}</person> <action>du ticket</action> <target>{{target}}</target>",
+      "ticketTransfer": "<actor>{{actor}}</actor> <action>a transmis le ticket</action> <target>{{target}}</target> <action>à</action> <person>{{person}}</person>",
+      "memberUpdate": "<actor>{{actor}}</actor> <action>a changé le pseudo de</action> <target>{{target}}</target> <action>en</action> <nickname>{{nickname}}</nickname>",
+      "memberUpdateRemove": "<actor>{{actor}}</actor> <action>a retiré le pseudo de</action> <target>{{target}}</target>",
+      "memberUpdateSelf": "<actor>{{actor}}</actor> <action>a pris le pseudo</action> <nickname>{{nickname}}</nickname>",
+      "memberUpdateSelfRemove": "<actor>{{actor}}</actor> <action>a retiré son pseudo</action>",
+      "automodBlockNickname": "<action>AutoMod a bloqué un pseudo que</action> <actor>{{actor}}</actor> <action>voulait donner à</action> <target>{{target}}</target><action>, avec la règle</action> <rule>{{rule}}</rule>",
+      "automodBlockNicknameSelf": "<action>AutoMod a bloqué un pseudo que</action> <actor>{{actor}}</actor> <action>voulait prendre, avec la règle</action> <rule>{{rule}}</rule>",
+      "guildSafetyUpdate": "<actor>{{actor}}</actor> <action>a modifié la sécurité du serveur</action>",
+      "guildJoinsPause": "<actor>{{actor}}</actor> <action>a mis les arrivées en pause jusqu’au</action> <until>{{until}}</until>",
+      "guildJoinsPauseIndefinite": "<actor>{{actor}}</actor> <action>a mis les arrivées en pause jusqu’à leur reprise</action>",
+      "guildJoinsResume": "<actor>{{actor}}</actor> <action>a repris les arrivées</action>",
+      "guildRaidAlert": "<action>L’alerte de raid a mis les arrivées en pause jusqu’au</action> <until>{{until}}</until><action> : {{joins}} personnes ont rejoint en {{window}}</action>",
+      "guildOwnerTransfer": "<actor>{{actor}}</actor> <action>a transféré la propriété du serveur à</action> <target>{{target}}</target>",
+      "webhookCreate": "<actor>{{actor}}</actor> <action>a créé le webhook</action> <webhook>{{webhook}}</webhook> <action>dans</action> <target>{{target}}</target>",
+      "webhookUpdate": "<actor>{{actor}}</actor> <action>a modifié le webhook</action> <webhook>{{webhook}}</webhook>",
+      "webhookToken": "<actor>{{actor}}</actor> <action>a régénéré l’URL du webhook</action> <webhook>{{webhook}}</webhook>",
+      "webhookDelete": "<actor>{{actor}}</actor> <action>a supprimé le webhook</action> <webhook>{{webhook}}</webhook>",
+      "automodBlockWebhook": "<action>AutoMod a bloqué un message du webhook</action> <webhook>{{webhook}}</webhook> <action>dans</action> <target>{{target}}</target><action>, avec la règle</action> <rule>{{rule}}</rule>",
+      "threadRename": "<actor>{{actor}}</actor> <action>a renommé le fil</action> <thread>{{before}}</thread> <action>en</action> <thread>{{thread}}</thread>",
+      "threadLock": "<actor>{{actor}}</actor> <action>a verrouillé le fil</action> <thread>{{thread}}</thread>",
+      "threadUnlock": "<actor>{{actor}}</actor> <action>a déverrouillé le fil</action> <thread>{{thread}}</thread>",
+      "threadDelete": "<actor>{{actor}}</actor> <action>a supprimé le fil</action> <thread>{{thread}}</thread>",
+      "botAdd": "<actor>{{actor}}</actor> <action>a ajouté le bot</action> <target>{{target}}</target>",
+      "botRemove": "<actor>{{actor}}</actor> <action>a retiré le bot</action> <target>{{target}}</target>",
+      "commandPermissionsUpdate": "<actor>{{actor}}</actor> <action>a modifié qui peut utiliser</action> <command>{{command}}</command> <action>de</action> <target>{{target}}</target>",
+      "commandPermissionsUpdateAll": "<actor>{{actor}}</actor> <action>a modifié qui peut utiliser les commandes de</action> <target>{{target}}</target>"
+    },
+    "unknown": "(n’existe plus)",
+    "webhook": {
+      "renamed": "Renommé de {{before}} en {{after}}",
+      "moved": "Déplacé dans {{channel}}",
+      "everyoneOn": "Peut maintenant mentionner @everyone",
+      "everyoneOff": "Ne peut plus mentionner @everyone",
+      "avatarSet": "Nouvel avatar",
+      "avatarRemoved": "Avatar retiré"
+    },
+    "safety": {
+      "level": "Niveau de vérification : {{level}}",
+      "accountAge": "Ancienneté pour rejoindre : {{accountAge}}",
+      "alertOn": "Alerte de raid : activée",
+      "alertOff": "Alerte de raid : désactivée"
+    }
+  },
+  "channel": {
+    "category": "Catégorie",
+    "channel": "Salon",
+    "overview": "Vue d’ensemble",
+    "permissions": "Permissions",
+    "permissionsHelp": "Ce que vous définissez ici l’emporte sur ce que dit le rôle, uniquement dans ce salon. Pour rendre un salon privé, refusez « {{permission}} » à @everyone et autorisez-le pour le rôle de votre choix.",
+    "inheritsFromCategory": "Ce salon hérite des permissions de la catégorie {{category}}. Ce que vous définissez ici l’emporte sur ce qui est hérité.",
+    "permissionsHelpCategory": "Les salons de cette catégorie héritent de ce qui est défini ici, sauf si un salon en décide autrement.",
+    "categoryName": "Nom de la catégorie",
+    "channelName": "Nom du salon",
+    "topic": "Sujet",
+    "topicPlaceholder": "De quoi parle ce salon. S’affiche à côté de son nom.",
+    "parentCategory": "Catégorie",
+    "none": "Aucune",
+    "deleteCategory": "Supprimer la catégorie",
+    "deleteChannel": "Supprimer le salon",
+    "deleteCategoryText": "Les salons qu’elle contient restent, hors catégorie, tout en haut.",
+    "deleteChannelText": "Il est supprimé avec tous ses messages. Cette action est irréversible.",
+    "confirmCategoryTitle": "Supprimer {{name}}",
+    "confirmChannelTitle": "Supprimer #{{name}}",
+    "confirmCategoryText": "La catégorie disparaît et ses salons restent hors catégorie, avec les permissions dont ils héritaient.",
+    "confirmChannelText": "Le salon et tout ce qui s’y est dit disparaissent pour tout le monde.",
+    "rolesAndMembers": "Rôles et personnes",
+    "addRole": "Ajouter un rôle",
+    "someone": "Quelqu’un",
+    "removeRole": "Retirer ce rôle du salon",
+    "saveError": "Impossible d’enregistrer. Vous modifiez peut-être une permission que vous n’avez pas.",
+    "triState": {
+      "deny": "Refuser",
+      "neutral": "Selon le rôle",
+      "allow": "Autoriser"
+    },
+    "slowmode": "Mode lent",
+    "slowmodeOff": "Désactivé",
+    "slowmodeHelp": "Le temps que chacun attend entre deux messages. Les personnes qui gèrent les messages ou le salon n’attendent pas.",
+    "integrations": "Intégrations"
+  },
+  "permissions": {
+    "groups": {
+      "general": "Général",
+      "moderation": "Modération",
+      "text": "Texte",
+      "voice": "Voix",
+      "advanced": "Avancé"
+    },
+    "viewChannels": {
+      "name": "Voir les salons",
+      "explanation": "Sans cette permission, le salon n’existe pas pour eux : ils ne le voient pas et n’en reçoivent rien."
+    },
+    "manageChannels": {
+      "name": "Gérer les salons",
+      "explanation": "Créer, modifier, réorganiser et supprimer des salons et des catégories."
+    },
+    "manageRoles": {
+      "name": "Gérer les rôles",
+      "explanation": "Créer et modifier les rôles inférieurs au sien, et changer les permissions des salons."
+    },
+    "manageServer": {
+      "name": "Gérer le serveur",
+      "explanation": "Changer le nom, l’icône et les invitations du serveur."
+    },
+    "viewAuditLog": {
+      "name": "Voir le journal d’audit",
+      "explanation": "Savoir qui a modifié quoi sur le serveur."
+    },
+    "createInvites": {
+      "name": "Inviter des gens",
+      "explanation": "Créer des liens d’invitation."
+    },
+    "kickMembers": {
+      "name": "Expulser des membres",
+      "explanation": "Faire sortir quelqu’un du serveur. Cette personne pourra revenir avec une invitation."
+    },
+    "banMembers": {
+      "name": "Bannir des membres",
+      "explanation": "Faire sortir quelqu’un sans qu’il puisse revenir, même avec une invitation."
+    },
+    "manageMessages": {
+      "name": "Gérer les messages",
+      "explanation": "Supprimer les messages des autres."
+    },
+    "manageThreads": {
+      "name": "Gérer les fils",
+      "explanation": "Renommer, verrouiller et supprimer les fils de tout le monde, et écrire dans ceux qui sont verrouillés."
+    },
+    "sendMessages": {
+      "name": "Écrire",
+      "explanation": "Envoyer des messages dans les salons textuels."
+    },
+    "createThreads": {
+      "name": "Créer des fils",
+      "explanation": "Ouvrir des fils, depuis un message ou indépendants."
+    },
+    "sendMessagesInThreads": {
+      "name": "Envoyer des messages dans les fils",
+      "explanation": "Écrire dans les fils, même quand le salon est fermé à l’écriture."
+    },
+    "attachFiles": {
+      "name": "Joindre des fichiers",
+      "explanation": "Envoyer des images, des vidéos et des fichiers."
+    },
+    "addReactions": {
+      "name": "Réagir",
+      "explanation": "Ajouter des réactions aux messages."
+    },
+    "pinMessages": {
+      "name": "Épingler des messages",
+      "explanation": "Épingler et désépingler des messages dans le salon, sans pouvoir supprimer ceux des autres."
+    },
+    "mentionEveryone": {
+      "name": "Mentionner tout le monde",
+      "explanation": "Utiliser @everyone et mentionner des rôles non mentionnables."
+    },
+    "useApplicationCommands": {
+      "name": "Utiliser les commandes d’applications",
+      "explanation": "Utiliser les commandes des bots : celles qu’on tape avec / et celles du menu d’une personne ou d’un message."
+    },
+    "connect": {
+      "name": "Se connecter",
+      "explanation": "Rejoindre les salons vocaux."
+    },
+    "speak": {
+      "name": "Parler",
+      "explanation": "Être entendu."
+    },
+    "video": {
+      "name": "Vidéo",
+      "explanation": "Activer la caméra."
+    },
+    "screenShare": {
+      "name": "Partager l’écran",
+      "explanation": "Diffuser son écran ou une fenêtre."
+    },
+    "muteMembers": {
+      "name": "Couper le micro des autres",
+      "explanation": "Couper le micro de quelqu’un qui parle."
+    },
+    "moveMembers": {
+      "name": "Déplacer des membres",
+      "explanation": "Faire passer quelqu’un d’un salon vocal à un autre."
+    },
+    "administrator": {
+      "name": "Administrateur",
+      "explanation": "Toutes les permissions, dans tous les salons, au-dessus de toute restriction. Ne l’accordez qu’à des personnes en qui vous avez entièrement confiance."
+    },
+    "manageEmojis": {
+      "name": "Gérer les émojis",
+      "explanation": "Ajouter, renommer et supprimer les émojis du serveur."
+    },
+    "manageWebhooks": {
+      "name": "Gérer les webhooks",
+      "explanation": "Créer, modifier et supprimer des webhooks, et copier leurs URL. Avec l’URL d’un webhook, un service peut publier dans son salon."
+    },
+    "viewStats": {
+      "name": "Voir les statistiques",
+      "explanation": "Ouvrir les statistiques du serveur et créer ses propres tableaux de bord. Les tableaux partagés ne peuvent être modifiés que par ceux qui gèrent aussi le serveur."
+    },
+    "timeoutMembers": {
+      "name": "Exclure temporairement des membres",
+      "explanation": "Laisser quelqu’un en dessous de vous en lecture seule pendant un moment : ni messages, ni réactions, ni vocal, ni invitations."
+    },
+    "changeNickname": {
+      "name": "Changer le pseudo",
+      "explanation": "Se donner un pseudo sur ce serveur, ou le retirer."
+    },
+    "manageNicknames": {
+      "name": "Gérer les pseudos",
+      "explanation": "Changer ou retirer le pseudo de toute personne avec un rôle inférieur."
+    }
+  },
+  "emojis": {
+    "explanation": "Les membres du serveur peuvent les utiliser partout : sur d’autres serveurs et dans leurs messages privés. Animés aussi.",
+    "drag": "Faites glisser vos images ici",
+    "drop": "Relâchez pour les ajouter",
+    "uploading": "Envoi de {{done}} sur {{total}}…",
+    "formats": "PNG, JPEG, WebP ou GIF, jusqu’à {{size}}. De préférence carrées, en 128 × 128. Le nom vient du fichier et se modifie dans la liste.",
+    "upload": "Ajouter des émojis",
+    "notUploaded": "<file>{{file}}</file> : {{reason}}",
+    "list": "Émojis du serveur",
+    "counter": "{{used}} / {{max}}",
+    "full": "Le serveur a déjà tous les émojis que permet son palier. Supprimez-en un ou améliorez le serveur pour en ajouter.",
+    "aboveYou": "Le serveur a plus d’émojis que son palier n’en permet maintenant ({{max}}). Ils restent tous utilisables ; pour en ajouter un, supprimez-en ou améliorez le serveur.",
+    "hardLimit": "Les 100 émojis, le maximum, sont utilisés. Supprimez-en un pour en ajouter un autre.",
+    "upgrade": "Améliorer le serveur",
+    "empty": "Ce serveur n’a pas encore d’émojis. Ajoutez le premier.",
+    "nameOf": "Nom de {{name}}",
+    "nameRule": "De 2 à 32 lettres sans accents, chiffres ou tirets bas.",
+    "delete": "Supprimer {{name}}",
+    "deleteTitle": "Supprimer :{{name}}: ?",
+    "deleteAction": "Supprimer l’émoji",
+    "deleteExplanation": "Là où il a déjà été utilisé, son nom s’affichera à la place de l’image. C’est définitif.",
+    "errors": {
+      "format": "Ce fichier n’est pas une image acceptée. Essayez un PNG, JPEG, WebP ou GIF.",
+      "tooBig": "Il est trop lourd : un émoji peut faire jusqu’à {{size}}.",
+      "upload": "L’envoi a échoué. Vérifiez votre connexion et réessayez."
+    },
+    "columns": {
+      "image": "Image",
+      "name": "Nom",
+      "author": "Ajouté par"
+    }
+  },
+  "stickers": {
+    "explanation": "Les membres du serveur peuvent les envoyer partout : sur d’autres serveurs et dans leurs messages privés. Animés aussi.",
+    "drag": "Faites glisser une image ici",
+    "drop": "Relâchez pour la préparer",
+    "preparing": "Préparation de l’image…",
+    "formats": "PNG, APNG, WebP ou GIF, jusqu’à {{size}} et {{side}} × {{side}} au maximum. Une image fixe plus grande est réduite automatiquement ; une image animée doit déjà être à la bonne taille.",
+    "choose": "Choisir une image",
+    "new": {
+      "title": "Nouvel autocollant",
+      "name": "Nom",
+      "emoji": "Émoji associé",
+      "chooseEmoji": "Choisir l’émoji associé",
+      "emojiHelp": "C’est grâce à lui qu’on trouve l’autocollant en cherchant dans le sélecteur.",
+      "description": "Description",
+      "descriptionPlaceholder": "Ce qu’on voit sur l’image",
+      "descriptionHelp": "Facultatif. C’est ce qu’entendent avec un lecteur d’écran les personnes qui ne voient pas l’image.",
+      "scaledDown": "Réduite à {{width}} × {{height}} pour tenir.",
+      "missingEmoji": "Choisissez un émoji pour l’autocollant.",
+      "upload": "Ajouter l’autocollant",
+      "uploading": "Envoi…",
+      "cancel": "Annuler"
+    },
+    "list": "Autocollants du serveur",
+    "counter": "{{used}} / {{max}}",
+    "full": "Le serveur a déjà tous les autocollants que permet son palier. Supprimez-en un ou améliorez le serveur pour en ajouter.",
+    "aboveYou": "Le serveur a plus d’autocollants que son palier n’en permet maintenant ({{max}}). Ils peuvent tous encore être envoyés ; pour en ajouter un, supprimez-en ou améliorez le serveur.",
+    "hardLimit": "Les 30 autocollants, le maximum, sont utilisés. Supprimez-en un pour en ajouter un autre.",
+    "upgrade": "Améliorer le serveur",
+    "empty": "Ce serveur n’a pas encore d’autocollants. Ajoutez le premier.",
+    "nameOf": "Nom de {{name}}",
+    "emojiOf": "Changer l’émoji de {{name}}",
+    "descriptionOf": "Description de {{name}}",
+    "noDescription": "Sans description",
+    "nameRule": "De 2 à 30 caractères.",
+    "delete": "Supprimer {{name}}",
+    "deleteTitle": "Supprimer « {{name}} » ?",
+    "deleteAction": "Supprimer l’autocollant",
+    "deleteExplanation": "Là où il a déjà été envoyé, « Autocollant supprimé » s’affichera à la place. C’est définitif.",
+    "errors": {
+      "format": "Ce fichier ne convient pas pour un autocollant. Essayez un PNG, APNG, WebP ou GIF.",
+      "tooBig": "Il est trop lourd : un autocollant peut faire jusqu’à {{size}}.",
+      "animatedTooBig": "Un autocollant animé fait au maximum {{side}} × {{side}}, et celui-ci ne peut pas être réduit sans perdre son animation. Réduisez-le avant de l’ajouter.",
+      "scaleDown": "Impossible de réduire l’image. Essayez-en une autre.",
+      "upload": "L’envoi a échoué. Vérifiez votre connexion et réessayez."
+    },
+    "columns": {
+      "image": "Image",
+      "name": "Nom et description",
+      "emoji": "Émoji",
+      "author": "Ajouté par"
+    }
+  },
+  "automod": {
+    "explanation": "Des règles qui vérifient chaque message avant sa publication : mots, liens, invitations et trop de mentions. Le propriétaire et les administrateurs n’y passent pas.",
+    "list_one": "{{count}} règle",
+    "list_many": "{{count, number}} de règles",
+    "list_other": "{{count, number}} règles",
+    "counter": "{{used}} / {{max}}",
+    "empty": "Pas encore de règles. Ajoute la première ci-dessous.",
+    "add": "Ajouter une règle",
+    "full": "Il y a déjà {{max}} règles, le maximum. Supprimes-en une pour en ajouter une autre.",
+    "edit": "Modifier {{name}}",
+    "enabled": "{{name}}, activée",
+    "deletedChannel": "un salon supprimé",
+    "deleted": "(n’existe plus)",
+    "overview": {
+      "keyword_one": "{{count}} mot ou expression.",
+      "keyword_many": "{{count, number}} de mots ou expressions.",
+      "keyword_other": "{{count, number}} mots ou expressions.",
+      "linksAll": "Tous les liens.",
+      "linksExcept_one": "Tous les liens sauf ceux de {{count}} domaine.",
+      "linksExcept_many": "Tous les liens sauf ceux de {{count, number}} de domaines.",
+      "linksExcept_other": "Tous les liens sauf ceux de {{count, number}} domaines.",
+      "invites": "Invitations vers d’autres serveurs.",
+      "mention_spam_one": "Plus de {{count}} mention dans un message.",
+      "mention_spam_many": "Plus de {{count, number}} de mentions dans un message.",
+      "mention_spam_other": "Plus de {{count, number}} mentions dans un message.",
+      "blocks": "Bloque le message.",
+      "blocksAndAlerts": "Bloque le message et alerte dans {{channel}}.",
+      "alerts": "Alerte dans {{channel}}.",
+      "timesOut": "Exclut pendant {{duration}}."
+    },
+    "types": {
+      "keyword": {
+        "name": "Mots interdits",
+        "description": "Des mots ou expressions, entiers ou avec joker, sans tenir compte des majuscules ni des accents."
+      },
+      "links": {
+        "name": "Liens",
+        "description": "Tous, ou tous sauf ceux de certains domaines."
+      },
+      "invites": {
+        "name": "Invitations",
+        "description": "Vers d’autres serveurs Klang et n’importe quel serveur Discord."
+      },
+      "mention_spam": {
+        "name": "Spam de mentions",
+        "description": "Trop de personnes ou de rôles mentionnés dans un message."
+      }
+    },
+    "back": "Revenir aux règles",
+    "new": "Nouvelle règle",
+    "name": "Nom de la règle",
+    "whatItChecks": "Ce qu’elle vérifie",
+    "words": "Mots ou expressions",
+    "wordsHint_one": "Un par ligne ou séparés par des virgules. Avec * au début ou à la fin : « chat* » trouve « chaton ». Sans tenir compte des majuscules ni des accents. {{count}} sur {{max}}.",
+    "wordsHint_many": "Un par ligne ou séparés par des virgules. Avec * au début ou à la fin : « chat* » trouve « chaton ». Sans tenir compte des majuscules ni des accents. {{count, number}} sur {{max}}.",
+    "wordsHint_other": "Un par ligne ou séparés par des virgules. Avec * au début ou à la fin : « chat* » trouve « chaton ». Sans tenir compte des majuscules ni des accents. {{count, number}} sur {{max}}.",
+    "wordsExample": "gros mot\nexpression interdite\nchat*",
+    "exceptions": "Exceptions",
+    "exceptionsHint": "Ce qui passe même si ça correspond : avec « *con* » et l’exception « conseil », « conseil » passe.",
+    "allowSomeDomains": "Autoriser ceux de certains domaines",
+    "allowSomeDomainsHint": "Désactivé, tous les liens sont bloqués.",
+    "domains": "Domaines autorisés",
+    "domainsHint": "Un par ligne. Leurs sous-domaines comptent aussi : « youtube.com » autorise « m.youtube.com ».",
+    "invitesText": "Bloque les invitations vers d’autres serveurs Klang et vers n’importe quel serveur Discord. Celles de ce serveur passent.",
+    "maxMentions": "Mentions au maximum",
+    "maxMentionsHint": "Personnes et rôles différents dans un message ; @everyone compte aussi. De 1 à {{max}}.",
+    "whatItDoes": "Ce qu’elle fait",
+    "block": "Bloquer le message",
+    "blockHint": "Il n’est pas publié, et son auteur voit pourquoi.",
+    "alert": "Envoyer une alerte dans un salon",
+    "alertHint": "Qui, où, quelle règle et le texte, pour la modération.",
+    "alertChannel": "Salon des alertes",
+    "timeout": "Exclure temporairement l’auteur",
+    "timeoutHint": "Pendant ce temps, la personne peut lire, mais pas écrire, réagir ni parler en vocal.",
+    "timeoutDuration": "Durée",
+    "chooseChannel": "Choisis un salon",
+    "atLeastOneAction": "Choisis-en au moins une.",
+    "exemptions": "Exemptions",
+    "exemptionsHint": "Le propriétaire et les administrateurs ne passent jamais par AutoMod.",
+    "exemptRoles": "Rôles exemptés",
+    "addRole": "Ajouter un rôle",
+    "exemptChannels": "Salons exemptés",
+    "addChannel": "Ajouter un salon ou une catégorie",
+    "removeExempt": "Retirer {{name}}",
+    "save": "Enregistrer la règle",
+    "delete": "Supprimer la règle",
+    "deleteTitle": "Supprimer {{name}}",
+    "deleteText": "Elle cesse de vérifier les messages dès sa suppression. Ce qu’elle a bloqué reste dans le journal."
+  },
+  "rolePanels": {
+    "explanation": "Un message avec des boutons pour que chacun se donne ou se retire un rôle, sans bot. Seuls les rôles sous le vôtre et sous ceux de modération, sans permission de gestion ni de modération, peuvent y figurer.",
+    "list_one": "{{count}} panneau",
+    "list_many": "{{count, number}} de panneaux",
+    "list_other": "{{count, number}} panneaux",
+    "counter": "{{used}} / {{max}}",
+    "empty": "Il n’y en a pas encore. Créez-en un pour que chacun choisisse ses rôles en un clic.",
+    "create": "Créer un panneau",
+    "full": "Il y a déjà {{max}} panneaux, le maximum. Supprimez-en un pour en créer un autre.",
+    "noChannels": "Pour publier un panneau, il faut un salon textuel où vous pouvez envoyer des messages.",
+    "overview": {
+      "channel": "Dans {{channel}}.",
+      "roles_one": "{{count}} rôle.",
+      "roles_many": "{{count, number}} de rôles.",
+      "roles_other": "{{count, number}} rôles.",
+      "one": "On en choisit un.",
+      "multiple": "On en choisit autant qu’on veut."
+    },
+    "disabled_one": "Un bouton ne peut plus donner son rôle.",
+    "disabled_many": "{{count, number}} de boutons ne peuvent plus donner leur rôle.",
+    "disabled_other": "{{count, number}} boutons ne peuvent plus donner leur rôle.",
+    "deletedChannel": "un salon supprimé",
+    "edit": "Modifier le panneau {{title}}",
+    "locked": "Il contient des rôles à votre niveau ou au-dessus, vous ne pouvez pas le modifier",
+    "back": "Retour aux panneaux",
+    "new": "Nouveau panneau",
+    "channel": "Salon",
+    "fixedChannel": "Un panneau publié reste dans son salon. Pour un autre salon, créez un autre panneau.",
+    "title": "Titre",
+    "titleExample": "Plateforme",
+    "description": "Description",
+    "descriptionHint": "Facultatif. La mise en forme des messages fonctionne ici.",
+    "mode": "Comment on choisit",
+    "modeMultiple": "Plusieurs",
+    "modeMultipleHint": "Chaque bouton est indépendant, on peut prendre plusieurs rôles.",
+    "modeOne": "Un seul",
+    "modeOneHint": "En choisir un retire les autres du panneau, comme une région.",
+    "buttons": "Boutons",
+    "buttonsHint": "Un bouton par rôle. Sans texte, il affiche le nom du rôle.",
+    "emojiOf": "Émoji du bouton {{role}}",
+    "removeEmoji": "Retirer l’émoji",
+    "labelFor": "Texte du bouton {{role}}",
+    "removeRole": "Retirer {{role}} du panneau",
+    "addRole": "Ajouter un rôle",
+    "noRoles": "Aucun rôle ne peut aller dans un panneau. Créez-en un dans Rôles, sous le vôtre et sous ceux de modération, sans permission de gestion ni de modération.",
+    "preview": "Aperçu",
+    "previewEmpty": "Donnez-lui un titre et un rôle pour voir le résultat.",
+    "publish": "Publier le panneau",
+    "save": "Enregistrer les modifications",
+    "delete": "Supprimer le panneau",
+    "deleteTitle": "Supprimer {{title}}",
+    "deleteText": "Son message est supprimé du salon et ses boutons ne donnent plus de rôles. Ceux qui ont déjà les rôles les gardent.",
+    "notAllowed": {
+      "dangerous": "{{role}} donne des permissions de gestion ou de modération, et un panneau ne les donne pas.",
+      "aboveYou": "{{role}} est à votre niveau ou au-dessus : seuls les rôles sous le vôtre vont dans un panneau.",
+      "everyone": "Tout le monde a déjà @everyone : il ne va pas dans un panneau.",
+      "noPermission": "Pour mettre {{role}} dans un panneau, il faut pouvoir gérer les rôles.",
+      "roleDeleted": "Ce rôle n’existe plus : retirez-le du panneau.",
+      "aboveModeration": "{{role}} est au niveau d’un rôle de modération ou au-dessus : qui le prendrait serait hors de portée de la modération. Descendez-le dans Rôles."
+    }
+  },
+  "tickets": {
+    "explanation": "Un message avec des boutons pour que chacun puisse ouvrir un salon privé avec l’équipe d’assistance, sans bot. Chaque bouton est un type de ticket, avec son équipe et ses questions.",
+    "list_one": "{{count}} panneau",
+    "list_many": "{{count, number}} de panneaux",
+    "list_other": "{{count, number}} panneaux",
+    "counter": "{{used}} / {{max}}",
+    "empty": "Il n’y en a pas encore. Créez-en un pour que les gens puissent demander de l’aide à l’équipe.",
+    "create": "Créer un panneau",
+    "full": "Ce serveur a déjà tous les panneaux de tickets que permet son offre. Supprimez-en un ou améliorez le serveur pour en créer d’autres.",
+    "hardLimit": "Il y a déjà {{max}} panneaux, le maximum. Supprimez-en un pour en créer un autre.",
+    "aboveYou": "Le serveur a plus de panneaux que son offre ne le permet maintenant ({{max}}). Ils ouvrent toujours des tickets ; pour en créer un autre, supprimez-en un ou améliorez le serveur.",
+    "upgrade": "Améliorer le serveur",
+    "noChannels": "Pour publier un panneau, il faut un salon textuel où vous pouvez écrire.",
+    "overview": {
+      "channel": "Dans {{channel}}.",
+      "types_one": "{{count}} type de ticket.",
+      "types_many": "{{count, number}} de types de ticket.",
+      "types_other": "{{count, number}} types de ticket."
+    },
+    "disabled_one": "Un bouton ne peut pas ouvrir de ticket pour le moment.",
+    "disabled_many": "{{count, number}} de boutons ne peuvent pas ouvrir de ticket pour le moment.",
+    "disabled_other": "{{count, number}} boutons ne peuvent pas ouvrir de ticket pour le moment.",
+    "deletedChannel": "un salon supprimé",
+    "edit": "Modifier le panneau {{title}}",
+    "back": "Retour aux panneaux",
+    "new": "Nouveau panneau",
+    "channel": "Salon",
+    "fixedChannel": "Un panneau publié reste dans son salon. Pour un autre salon, créez un autre panneau.",
+    "title": "Titre",
+    "titleExample": "Assistance",
+    "description": "Description",
+    "descriptionHint": "Facultatif. La mise en forme des messages fonctionne ici.",
+    "types": "Types de ticket",
+    "typesHint": "Chaque type est un bouton du panneau, avec son équipe et ses questions.",
+    "label": "Texte du bouton",
+    "labelExample": "Demander de l’aide",
+    "emojiOf": "Emoji du bouton {{type}}",
+    "removeEmoji": "Retirer l’emoji",
+    "removeType": "Retirer le type {{type}}",
+    "addType": "Ajouter un type",
+    "category": "Catégorie des tickets",
+    "noCategory": "Sans catégorie",
+    "deletedCategory": "Une catégorie supprimée",
+    "max": "Ouverts en même temps par personne",
+    "maxOption_one": "{{count}} à la fois",
+    "maxOption_many": "{{count, number}} à la fois",
+    "maxOption_other": "{{count, number}} à la fois",
+    "team": "Équipe d’assistance",
+    "teamHint": "Elle verra les tickets de ce type et pourra les prendre en charge, les fermer, les rouvrir et les supprimer. Comme toute personne qui peut gérer les salons.",
+    "deletedRole": "Rôle supprimé",
+    "removeRole": "Retirer {{role}} de l’équipe",
+    "addRole": "Ajouter un rôle",
+    "problems": {
+      "category": "Cette catégorie n’existe plus : choisissez-en une autre.",
+      "role": "Un rôle de l’équipe n’existe plus : retirez-le."
+    },
+    "questions": "Questions à l’ouverture",
+    "questionsHint": "Facultatif. La personne qui ouvre le ticket y répond d’abord, et ses réponses apparaissent dans l’accueil du ticket.",
+    "question": "Question",
+    "questionExample": "Que s’est-il passé ?",
+    "removeQuestion": "Retirer la question {{question}}",
+    "hint": "Texte d’exemple",
+    "hintHelp": "Facultatif. Il s’affiche en gris dans le champ tant que rien n’est écrit.",
+    "answerStyle": "Type de réponse",
+    "short": "Réponse courte",
+    "long": "Réponse longue",
+    "required": "Obligatoire",
+    "addQuestion": "Ajouter une question",
+    "preview": "Aperçu",
+    "previewEmpty": "Donnez-lui un titre et un bouton pour voir le rendu.",
+    "publish": "Publier le panneau",
+    "save": "Enregistrer les modifications",
+    "delete": "Supprimer le panneau",
+    "deleteTitle": "Supprimer {{title}}",
+    "deleteText": "Son message est supprimé du salon et il n’ouvre plus de tickets. Les tickets existants restent tels quels."
+  },
+  "safety": {
+    "explanation": "Ce qui protège le serveur d’un raid : les arrivées en masse et les comptes tout juste créés. Gratuit sur tous les serveurs.",
+    "pause": {
+      "title": "Arrivées",
+      "explanation": "En plein raid, mets les arrivées en pause : personne de nouveau ne pourra rejoindre, et les invitations restent valables pour plus tard.",
+      "pause": "Mettre les arrivées en pause",
+      "forDuration": "Pendant {{duration}}",
+      "untilResumed": "Jusqu’à ce que je les reprenne",
+      "paused": "Les arrivées sont en pause",
+      "byAlert": "L’alerte de raid a mis les arrivées en pause",
+      "resume": "Reprendre les arrivées",
+      "invitesRemain": "Les invitations restent ; personne de nouveau ne peut rejoindre d’ici là.",
+      "indefinite": "Jusqu’à ce que quelqu’un les reprenne.",
+      "untilTime": "Jusqu’à {{time}}.",
+      "untilDate": "Jusqu’au {{date}}."
+    },
+    "alert": {
+      "title": "Alerte de raid",
+      "description": "Si {{min}} personnes ou plus rejoignent en {{window}} (ou {{percent}} des membres, jusqu’à {{max}}), les arrivées sont mises en pause pendant {{pause}} et les personnes qui gèrent le serveur sont prévenues. Elle ne se déclenche pas tant que le serveur a moins de {{grace}}, le moment où une communauté qui déménage arrive d’un coup."
+    },
+    "level": {
+      "title": "Niveau de vérification",
+      "description": "Ce qu’il faut pour écrire, réagir et ouvrir des tickets. Ça n’empêche personne de rejoindre ni de lire. Chaque niveau inclut les précédents.",
+      "exempt": "Le propriétaire, les administrateurs et toute personne ayant un rôle ne sont pas concernés.",
+      "options": {
+        "none": {
+          "title": "Aucun",
+          "description": "Toute personne qui rejoint peut écrire."
+        },
+        "registered": {
+          "title": "Compte inscrit",
+          "description": "Les invités sans compte peuvent lire, mais pas écrire."
+        },
+        "email": {
+          "title": "E-mail vérifié",
+          "description": "Avec un compte inscrit et l’e-mail vérifié."
+        },
+        "account_age": {
+          "title": "Compte de plus de 10 minutes",
+          "description": "En plus, le compte doit avoir plus de 10 minutes."
+        },
+        "member_age": {
+          "title": "Membre depuis plus de 10 minutes",
+          "description": "En plus, il faut être sur le serveur depuis plus de 10 minutes."
+        }
+      }
+    },
+    "accountAge": {
+      "title": "Ancienneté du compte pour rejoindre",
+      "description": "Les comptes plus récents ne pourront pas rejoindre, ni par invitation ni par Découvrir, et on leur dit quand ils pourront.",
+      "label": "Ancienneté minimale",
+      "noMinimum": "Pas de minimum",
+      "atLeast": "Au moins {{duration}}"
+    }
+  },
+  "transfer": {
+    "title": "Transférer la propriété de {{server}}",
+    "pick": "Choisissez qui le reçoit : un membre du serveur avec un compte enregistré.",
+    "search": "Rechercher des membres",
+    "candidates": "Qui le reçoit",
+    "nobody": "Personne d’autre sur le serveur n’a de compte enregistré.",
+    "nobodyHint": "Invitez la personne qui doit le gérer : dès qu’elle l’aura rejoint avec un compte enregistré, vous pourrez le lui transférer.",
+    "noMatch": "Personne ne porte ce nom.",
+    "consequences": {
+      "owner": "Le serveur passe à {{name}}, qui pourra le supprimer ou le transférer à quelqu’un d’autre.",
+      "you": "Vous restez sur le serveur avec vos rôles.",
+      "tier": "Le tier ne change pas : la personne qui le paie continue de le payer depuis son abonnement.",
+      "undo": "Pour le récupérer, {{name}} devra vous le retransférer."
+    },
+    "button": "Transférer la propriété",
+    "transferring": "Transfert en cours…",
+    "done": "Vous avez transféré {{server}} à {{name}}.",
+    "refused": {
+      "self": "Ce serveur est déjà à vous.",
+      "not_member": "{{name}} n’est plus sur le serveur.",
+      "anonymous": "{{name}} utilise un compte invité : il faut d’abord l’enregistrer.",
+      "bot": "Un bot ne peut pas posséder de serveur.",
+      "unavailable": "Le compte de {{name}} ne peut pas posséder de serveur pour le moment."
+    }
+  },
+  "integrations": {
+    "title": "Intégrations",
+    "explanation": "Un webhook permet à un service de publier dans un salon sans compte : GitHub, une CI, un serveur de jeu ou tout ce qui sait publier sur un webhook Discord. Créez-en un et collez-y son URL.",
+    "learnMore": "En savoir plus sur les webhooks",
+    "create": {
+      "title": "Créer un webhook",
+      "action": "Créer le webhook",
+      "creating": "Création…"
+    },
+    "created": "Webhook créé. Copiez son URL dans votre service.",
+    "name": {
+      "label": "Nom",
+      "placeholder": "Par exemple, GitHub",
+      "hint": "Jusqu’à 80 caractères, et sans « Klang » : un webhook ne peut pas se faire passer pour l’équipe.",
+      "errors": {
+        "empty": "Donnez-lui un nom.",
+        "too_long": "Un nom peut compter jusqu’à 80 caractères.",
+        "reserved": "Un webhook ne peut pas s’appeler « everyone » ni « here ».",
+        "impersonation": "Le nom d’un webhook ne peut pas contenir « Klang »."
+      }
+    },
+    "channel": {
+      "label": "Salon"
+    },
+    "list": "Webhooks",
+    "counter": "{{used}} / {{max}}",
+    "full": {
+      "guild": "Ce serveur a 50 webhooks, le maximum. Supprimez-en un pour en créer un autre.",
+      "channel": "Ce salon a 15 webhooks, le maximum. Supprimez-en un pour en créer un autre."
+    },
+    "empty": {
+      "guild": "Aucun webhook pour l’instant. Créez-en un ci-dessus et collez son URL dans le service qui doit publier ici.",
+      "channel": "Ce salon n’a pas encore de webhook. Créez-en un ci-dessus et collez son URL dans le service qui doit publier ici."
+    },
+    "createdBy": "Créé par {{name}} le {{date}}",
+    "createdOn": "Créé le {{date}}",
+    "copyUrl": "Copier l’URL",
+    "urlCopied": "URL du webhook copiée",
+    "secret": "Toute personne qui a l’URL peut publier en tant que ce webhook. Gardez-la privée et régénérez-la si elle fuite.",
+    "edit": {
+      "label": "Modifier {{name}}",
+      "title": "Modifier le webhook"
+    },
+    "avatar": {
+      "change": "Changer l’avatar",
+      "remove": "Retirer l’avatar",
+      "hint": "PNG, JPEG ou WebP. Il s’affiche sur ses messages, sauf si un message indique le sien.",
+      "failed": "L’avatar n’a pas pu être envoyé. Réessayez."
+    },
+    "everyone": {
+      "title": "Peut mentionner @everyone",
+      "description": "Son @everyone notifie tout le salon. Désactivé, il s’affiche comme du texte et ne notifie personne.",
+      "noPermission": "Pour l’activer, il vous faut « {{permission}} » dans ce salon."
+    },
+    "regenerate": {
+      "action": "Régénérer l’URL",
+      "title": "Régénérer l’URL ?",
+      "text": "L’URL actuelle cesse de fonctionner immédiatement. Collez la nouvelle dans chaque service qui l’utilise.",
+      "done": "Nouvelle URL prête. Copiez-la dans vos services."
+    },
+    "delete": {
+      "action": "Supprimer le webhook",
+      "title": "Supprimer {{name}} ?",
+      "text": "Son URL cesse de fonctionner. Les messages qu’il a déjà publiés restent."
+    },
+    "github": "Pour GitHub, ajoutez <code>/github</code> à la fin de l’URL et choisissez <code>application/json</code> comme type de contenu.",
+    "githubLink": "Connecter GitHub",
+    "failed": "Ça n’a pas pu être fait. Réessayez.",
+    "webhooksTitle": "Webhooks"
+  },
+  "bots": {
+    "title": "Bots",
+    "explanation": "Les bots de ce serveur, qui les a ajoutés et ce que leur rôle leur permet. En retirer un le fait sortir du serveur avec son rôle.",
+    "learnMore": "À propos des bots",
+    "list": "Bots du serveur",
+    "addedBy": "Ajouté par {{name}} le {{date}}",
+    "addedOn": "Ajouté le {{date}}",
+    "suspended": "Suspendu par l’équipe de Klang : il reste sur le serveur, muet.",
+    "permissionsOf": "Ce que {{name}} peut faire",
+    "noPermissions": "Aucune permission propre.",
+    "morePermissions_one": "et {{count}} autre",
+    "morePermissions_many": "et {{count, number}} autres",
+    "morePermissions_other": "et {{count, number}} autres",
+    "empty": "Il n’y a aucun bot sur ce serveur. Un bot s’ajoute avec son lien d’installation.",
+    "failed": "Impossible de charger les bots. Réessayez.",
+    "remove": {
+      "action": "Retirer",
+      "label": "Retirer {{name}}",
+      "title": "Retirer {{name}}",
+      "confirm": "Retirer le bot",
+      "text": "{{name}} quittera le serveur et son rôle sera supprimé. Vous pourrez l’ajouter à nouveau avec son lien d’installation."
+    },
+    "commands": {
+      "open": "Commandes",
+      "openLabel": "Commandes de {{name}}",
+      "title": "Commandes",
+      "back": "Revenir aux intégrations",
+      "backToList": "Revenir aux commandes de {{name}}",
+      "explanation": "Choisissez qui peut utiliser les commandes de {{name}} sur ce serveur, et où. Ce que vous ne changez pas suit ce que demande chaque commande.",
+      "all": "Toutes les commandes",
+      "allDescription": "Pour les commandes qui n’ont pas leurs propres réglages.",
+      "allExplanation": "Ce que vous définissez ici s’applique à toutes les commandes de ce bot, sauf celles qui ont leurs propres réglages.",
+      "empty": "{{name}} n’a pas encore de commandes sur ce serveur.",
+      "failed": "Impossible de charger les commandes. Réessayez.",
+      "saveFailed": "Impossible d’enregistrer. Réessayez.",
+      "custom": "Modifié",
+      "locked": "Pour la modifier, vous devez pouvoir l’utiliser.",
+      "edit": "Qui peut utiliser {{command}}",
+      "kinds": {
+        "user": "Clic droit sur une personne, dans Applications",
+        "message": "Clic droit sur un message, dans Applications"
+      },
+      "default": {
+        "everyone": "Par défaut : tout le monde",
+        "admins": "Par défaut : seulement les administrateurs",
+        "permissions": "Par défaut : qui peut {{permissions}}",
+        "special": "Par défaut : qui a les permissions demandées"
+      },
+      "editor": {
+        "explanation": "Ce que vous définissez ici l’emporte.",
+        "roles": "Rôles",
+        "rolesHint": "Qui peut l’utiliser. Avec plusieurs rôles, il suffit qu’un seul l’autorise. Les administrateurs le peuvent toujours.",
+        "channels": "Salons",
+        "channelsHint": "Où on peut l’utiliser. Dans un fil, c’est son salon qui compte.",
+        "addRole": "Ajouter un rôle",
+        "addChannel": "Ajouter un salon",
+        "allChannels": "Tous les salons",
+        "noRoles": "Aucun changement : la valeur par défaut s’applique.",
+        "noChannels": "Aucun changement : utilisable dans tous les salons.",
+        "allow": "Autoriser",
+        "deny": "Refuser",
+        "remove": "Retirer {{name}}",
+        "unknownChannel": "Un salon que vous ne voyez pas",
+        "save": "Enregistrer les modifications",
+        "reset": "Revenir aux valeurs par défaut"
+      }
+    }
+  }
+}

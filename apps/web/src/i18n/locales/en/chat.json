@@ -1,0 +1,717 @@
+{
+  "message": {
+    "deleted": "This message was deleted",
+    "removeTombstone": "Remove",
+    "edited": "(edited)",
+    "spoiler": "Spoiler: click to reveal",
+    "deletedUser": "Deleted user",
+    "viewProfileOf": "View {{name}}’s profile",
+    "pinned": "Pinned",
+    "optionsFor": "Options for {{name}}’s message",
+    "markUnreadFailed": "Couldn’t mark it unread. Try again.",
+    "editing": {
+      "label": "Edit message",
+      "keybinds": "<key>Enter</key> to save, <key>Shift+Enter</key> for a new line, <key>Escape</key> to cancel.",
+      "noFiles": "Files can't be added when editing a message"
+    },
+    "actions": {
+      "removeReaction": "Remove {{emoji}}",
+      "reactWith": "React with {{emoji}}",
+      "reactWithOther": "React with another emoji",
+      "reply": "Reply",
+      "more": "More actions",
+      "edit": "Edit message",
+      "removeEmbeds": "Remove previews",
+      "pin": "Pin message",
+      "unpin": "Unpin message",
+      "copyText": "Copy text",
+      "delete": "Delete message",
+      "report": "Report message"
+    },
+    "reaction": {
+      "label_one": "{{emoji}} {{count}}",
+      "label_other": "{{emoji}} {{count}}",
+      "labelWithYours_one": "{{emoji}} {{count}}, including yours",
+      "labelWithYours_other": "{{emoji}} {{count}}, including yours",
+      "who": {
+        "you": "You",
+        "more_one": "{{count}} other",
+        "more_other": "{{count, number}} others",
+        "people_one": "{{names}} reacted with {{emoji}}",
+        "people_other": "{{names}} reacted with {{emoji}}",
+        "withYou_one": "You reacted with {{emoji}}",
+        "withYou_other": "{{names}} reacted with {{emoji}}",
+        "loading": "Loading who reacted…"
+      },
+      "failed": "Couldn’t save your reaction. Try again.",
+      "view": {
+        "title": "Reactions",
+        "emojis": "Emojis",
+        "error": "Couldn’t load who reacted. Try again.",
+        "nobody": "No one has this reaction anymore."
+      },
+      "remove": {
+        "one": "Remove",
+        "fromSomeone": "Remove {{name}}’s reaction",
+        "overview_one": "{{count}} reaction with {{emoji}}",
+        "overview_other": "{{count, number}} reactions with {{emoji}}",
+        "all": "Remove all",
+        "ofEmoji": {
+          "title": "Remove the {{emoji}} reactions",
+          "text_one": "The {{emoji}} reaction will be removed from this message. This can’t be undone.",
+          "text_other": "All {{count, number}} {{emoji}} reactions will be removed from this message. This can’t be undone.",
+          "action": "Remove all"
+        },
+        "ofMessage": {
+          "title": "Remove all reactions",
+          "text_one": "The only reaction on this message will be removed. This can’t be undone.",
+          "text_other": "All {{count, number}} reactions on this message will be removed, for every emoji. This can’t be undone.",
+          "action": "Remove all"
+        },
+        "failed": "Couldn’t remove the reaction. Try again.",
+        "failedMany": "Couldn’t remove the reactions. Try again."
+      }
+    }
+  },
+  "poll": {
+    "inline": "Poll: {{question}}",
+    "chooseOne": "Select one answer",
+    "chooseMany": "Select one or more answers",
+    "vote": "Vote",
+    "showResults": "Show results",
+    "backToVoting": "Back to voting",
+    "keepVote": "Cancel",
+    "changeVote": "Change vote",
+    "removeVote": "Remove vote",
+    "viewVotes": "View votes",
+    "close": "End now",
+    "ended": "Ended",
+    "votes_one": "{{count}} vote",
+    "votes_other": "{{count, number}} votes",
+    "daysLeft_one": "{{count}} day left",
+    "daysLeft_other": "{{count}} days left",
+    "hoursLeft_one": "{{count}} hour left",
+    "hoursLeft_other": "{{count}} hours left",
+    "minutesLeft_one": "{{count}} minute left",
+    "minutesLeft_other": "{{count}} minutes left",
+    "lessThanAMinuteLeft": "Less than a minute left",
+    "result_one": "{{answer}}: {{count}} vote, {{percent}}.",
+    "result_other": "{{answer}}: {{count, number}} votes, {{percent}}.",
+    "isYourVote": "It’s your vote.",
+    "isWinner": "It’s the winner.",
+    "voteFailed": "Couldn’t vote. Try again.",
+    "endFailed": "Couldn’t end the poll. Try again.",
+    "end": {
+      "title": "End poll",
+      "text": "It ends now for everyone, with the votes it has. It can’t be reopened.",
+      "action": "End poll"
+    },
+    "votesOf": {
+      "title": "Votes",
+      "replies": "Answers",
+      "loading": "Loading who voted…",
+      "error": "Couldn’t load who voted. Try again.",
+      "nobody": "No one has voted for this answer yet."
+    },
+    "create": {
+      "open": "Create a poll",
+      "title": "Create a poll",
+      "question": "Question",
+      "questionPlaceholder": "What do you want to ask?",
+      "charactersLeft_one": "{{count}} character left",
+      "charactersLeft_other": "{{count}} characters left",
+      "replies": "Answers",
+      "answerPlaceholder": "Type an answer",
+      "answerN": "Answer {{number}}",
+      "emojiOf": "Choose an emoji for answer {{number}}",
+      "removeEmoji": "Remove the emoji",
+      "removeAnswer": "Remove answer {{number}}",
+      "add": "Add another answer",
+      "duration": "Duration",
+      "durations": {
+        "h1": "1 hour",
+        "h4": "4 hours",
+        "h8": "8 hours",
+        "h24": "24 hours",
+        "h72": "3 days",
+        "h168": "1 week"
+      },
+      "multiple": "Allow multiple answers",
+      "multipleHelp": "Each person can pick more than one.",
+      "publish": "Post"
+    }
+  },
+  "pollResult": {
+    "ended": "The poll <question>{{question}}</question> has ended.",
+    "endedWithoutVotes": "The poll <question>{{question}}</question> has ended with no votes.",
+    "winner_one": "Winner: <answers>{{answers}}</answers> ({{count}} vote, {{percent}}).",
+    "winner_other": "Winner: <answers>{{answers}}</answers> ({{count, number}} votes, {{percent}}).",
+    "tie_one": "Tie between <answers>{{answers}}</answers> ({{count}} vote each, {{percent}}).",
+    "tie_other": "Tie between <answers>{{answers}}</answers> ({{count, number}} votes each, {{percent}}).",
+    "unknown": "A poll has ended.",
+    "viewPoll": "View poll",
+    "pollDeleted": "The poll was deleted.",
+    "delete": "Delete notice"
+  },
+  "mention": {
+    "deletedRole": "deleted role",
+    "someone": "someone",
+    "unknownChannel": "unknown-channel"
+  },
+  "quote": {
+    "viewOriginal": "View original message",
+    "originalDeleted": "The original message was deleted",
+    "someone": "Someone",
+    "viewAttachment": "View attachment",
+    "gif": "GIF",
+    "jumpToOriginal": "Jump to the message this replies to",
+    "jumpToOriginalOf": "Jump to the message this replies to (from {{author}})"
+  },
+  "day": {
+    "today": "Today",
+    "yesterday": "Yesterday"
+  },
+  "shortDate": {
+    "today": "Today at {{time}}",
+    "yesterday": "Yesterday at {{time}}",
+    "otherDay": "{{day}}, {{time}}"
+  },
+  "typing": {
+    "people_one": "<strong>{{names}}</strong> is typing",
+    "people_other": "<strong>{{names}}</strong> are typing",
+    "multiple": "Several people are typing"
+  },
+  "conversation": {
+    "dropToAttach": "Drop to attach to {{title}}",
+    "cannotAttach": "You can’t attach files in {{title}}",
+    "addedToMessage": "They’ll be added to your message, so you can write something before sending.",
+    "messagesIn": "Messages in {{title}}",
+    "loadingEarlier": "Loading earlier messages",
+    "empty": "Nothing here yet. Say something.",
+    "emptyReadOnly": "Nothing here yet.",
+    "jumpToPresent": "Jump to present",
+    "newMessages": "New",
+    "noSendPermission": "You don’t have permission to send messages in this channel.",
+    "someone": "someone",
+    "timedOut": "You’re timed out: you can read, but you can’t send messages, react or join voice. {{timeLeft}} left.",
+    "timedOutInTicket": "You’re timed out, but you can write to the team in your ticket. Everywhere else in the server, you can only read. {{timeLeft}} left.",
+    "verification": {
+      "registered": "This server requires a registered account to send messages. You can read everything.",
+      "email": "This server requires a verified email to send messages. Open the link we sent you.",
+      "account_age": "This server requires accounts older than 10 minutes to send messages. {{timeLeft}} left.",
+      "member_age": "This server requires you to be a member for 10 minutes before sending messages. {{timeLeft}} left.",
+      "verifyEmail": "Verify email"
+    }
+  },
+  "composer": {
+    "whoToMention": "Who to mention",
+    "replyingTo": "Replying to <strong>{{name}}</strong>",
+    "cancelReply": "Cancel reply",
+    "seePlans": "See plans",
+    "attach": "Attach a file",
+    "add": "Attach a file or create a poll",
+    "addWithThread": "Attach a file, create a poll or start a thread",
+    "uploadFile": "Upload a file",
+    "label": "Write a message",
+    "gifs": "GIFs",
+    "gif": "GIF",
+    "stickers": "Stickers",
+    "emojis": "Emoji",
+    "whichEmoji": "Which emoji to add",
+    "cannotAttach": "You can't attach files here",
+    "tooLong_one": "{{count}} character too many: a message can have up to {{max, number}}. Shorten it to send it.",
+    "tooLong_other": "{{count, number}} characters too many: a message can have up to {{max, number}}. Shorten it to send it.",
+    "tooLongSent": "A message can have up to {{max, number}} characters. Shorten it and try again.",
+    "slowmode": {
+      "enabled": "Slowmode is on",
+      "every": "Everyone can send one message every {{duration}}.",
+      "waitToSend": "You can send another message in"
+    }
+  },
+  "attachments": {
+    "gif": "GIF",
+    "view": "View {{name}}",
+    "expandVideo": "Expand video",
+    "remove": "Remove {{name}}",
+    "error": {
+      "size": "Your plan allows files up to {{size}}.",
+      "storage": "Your attachments already use all {{size}} of your plan’s storage.",
+      "sizeHere": "Files here can be up to {{size}}.",
+      "storageHere": "Your attachments already use all {{size}} of storage you have here.",
+      "uploadFailed": "Couldn’t upload the file.",
+      "uploadFailedRetry": "Couldn’t upload the file. Try again."
+    }
+  },
+  "viewer": {
+    "couldNotOpen": "Couldn’t open the file.",
+    "opening": "Opening…",
+    "cannotPreview": "This file can’t be previewed here.",
+    "download": "Download",
+    "position": "{{current}} of {{total}}",
+    "openInNewTab": "Open in new tab",
+    "previous": "Previous",
+    "next": "Next"
+  },
+  "emojis": {
+    "loading": "Loading emoji…",
+    "search": "Search for an emoji",
+    "skinTone": "Change skin tone",
+    "empty": "No emoji by that name.",
+    "hint": "Shift-click to add several in a row",
+    "servers": "Emoji by server",
+    "standard": "Emoji",
+    "searchIn": "Search in {{server}}",
+    "fromYourServers": "From your servers"
+  },
+  "gifs": {
+    "placeholder": "Search KLIPY",
+    "search": "Search for a GIF",
+    "unavailable": "GIFs aren’t available right now.",
+    "error": "Couldn’t load GIFs. Try again in a moment.",
+    "empty": "No GIFs for that.",
+    "list": "GIFs",
+    "sendThis": "Send this GIF",
+    "sendTitle": "Send “{{title}}”",
+    "poweredByKlipy": "Powered by KLIPY",
+    "saved": "Saved GIFs",
+    "removeFromSaved": "Remove from saved",
+    "noLongerLoads": "This GIF no longer loads",
+    "savedError": "Couldn’t load your saved GIFs. Try again in a moment.",
+    "savedEmpty": "Save the GIFs you use most with the heart that shows up when you hover over them.",
+    "savedFull_one": "You already have {{count}} saved. Remove one to save this one.",
+    "savedFull_other": "You already have {{count, number}} saved. Remove one to save this one."
+  },
+  "stickers": {
+    "deleted": "Sticker deleted",
+    "inline": "Sticker: {{name}}",
+    "search": "Search for a sticker",
+    "searchIn": "Search in {{server}}",
+    "servers": "Stickers by server",
+    "everyone": "All your stickers",
+    "empty": "No stickers match that.",
+    "none": "Your servers don’t have any stickers yet",
+    "noneHint": "Server managers upload them in the server settings, under Stickers.",
+    "send": "Send {{name}}",
+    "hint": "Pick one to send it"
+  },
+  "embeds": {
+    "label": "Preview",
+    "videoFrom": "{{site}} video",
+    "webVideo": "Video from the web",
+    "play": "Play “{{name}}”",
+    "openImage": "Open image",
+    "linkedImage": "Linked image",
+    "remove": {
+      "title": "Remove previews",
+      "action": "Remove previews",
+      "text": "They’re removed for everyone and won’t come back, even if you edit the message. The links stay."
+    }
+  },
+  "private": {
+    "avatarOf": "{{title}}’s avatar",
+    "groupBeginning_one": "This is the beginning of the <strong>{{title}}</strong> group, with {{count}} member.",
+    "groupBeginning_other": "This is the beginning of the <strong>{{title}}</strong> group, with {{count}} members.",
+    "dmBeginning": "This is the beginning of your conversation with <strong>{{name}}</strong>.",
+    "thisPerson": "this person",
+    "viewProfile": "View profile",
+    "viewProfileOf": "View {{name}}’s profile",
+    "groupOptions": "Group options",
+    "group": "Group",
+    "nameGroup": "Name the group",
+    "rename": "Rename group",
+    "changeIcon": "Change icon",
+    "leaveGroup": "Leave group",
+    "closeDm": "Close DM",
+    "logOut": {
+      "title": "Leave {{name}}?",
+      "text": "You’ll stop seeing its messages. To come back, someone in the group will have to add you.",
+      "passesTo": "The group will go to {{name}}, who has been in it the longest.",
+      "leftEmpty": "No one else is in it: the group will be left empty.",
+      "error": "Couldn’t leave the group. Try again."
+    },
+    "close": {
+      "title": "Close your DM with {{name}}?",
+      "text": "It disappears from your list. The messages stay, and it comes back as soon as someone writes.",
+      "error": "Couldn’t close the DM. Try again."
+    },
+    "owner": "Owner",
+    "removeFromGroup": "Remove {{name}} from the group",
+    "peopleInConversation": "People in this conversation",
+    "online": "Online",
+    "offline": "Offline",
+    "groupFull_one": "The group is full: {{count}} member.",
+    "groupFull_other": "The group is full: {{count}} members.",
+    "allInside": "All your friends are already in the group.",
+    "addSomeone": "Add someone",
+    "yourFriends": "Your friends",
+    "addFailed": "Couldn’t add that person.",
+    "backToList": "Back to the list",
+    "groupName": "Group name",
+    "emptyRemovesName": "Leave it empty to remove the name",
+    "showMembers": "Show members",
+    "hideMembers": "Hide members",
+    "showProfile": "Show profile",
+    "hideProfile": "Hide profile",
+    "people_one": "{{count}} member",
+    "people_other": "{{count}} members",
+    "messageTo": "Message {{title}}",
+    "messageConversation": "Message this conversation",
+    "someone": "Someone"
+  },
+  "automod": {
+    "locked": "AutoMod blocked a message from <author>{{name}}</author> in <channel>{{channel}}</channel>",
+    "flagged": "AutoMod flagged a message from <author>{{name}}</author> in <channel>{{channel}}</channel>",
+    "rule": "Rule: <rule>{{rule}}</rule>",
+    "match": {
+      "keyword": "Word: {{match}}",
+      "links": "Link: {{match}}",
+      "invites": "Invite: {{match}}",
+      "mention_spam": "Mentions: {{match}}"
+    },
+    "someone": "someone",
+    "hiddenChannel": "a channel you can’t see",
+    "delete": "Delete alert",
+    "blockedStatus": "AutoMod blocked a channel status from <author>{{name}}</author> in <channel>{{channel}}</channel>",
+    "flaggedStatus": "AutoMod flagged a channel status from <author>{{name}}</author> in <channel>{{channel}}</channel>"
+  },
+  "welcome": {
+    "phrases": {
+      "0": "<name>{{name}}</name> just showed up! Make some room on the couch.",
+      "1": "<name>{{name}}</name> just landed!",
+      "2": "<name>{{name}}</name> is here! Let the game begin.",
+      "3": "<name>{{name}}</name> joined! Everyone, act natural.",
+      "4": "Hi, <name>{{name}}</name>! We hope you brought snacks.",
+      "5": "A round of applause for <name>{{name}}</name>, who just walked in!",
+      "6": "<name>{{name}}</name> appeared! Quick, someone put on some music.",
+      "7": "Heads up: <name>{{name}}</name> is in the server!",
+      "8": "<name>{{name}}</name> joined the party!",
+      "9": "Welcome, <name>{{name}}</name>!",
+      "10": "<name>{{name}}</name> just arrived, ready to chat!",
+      "11": "Look who’s here: <name>{{name}}</name>!"
+    },
+    "someone": "Someone",
+    "delete": "Delete the welcome message"
+  },
+  "rolePanel": {
+    "inline": "Role panel: {{title}}",
+    "chooseMany": "Pick as many roles as you like",
+    "chooseOne": "Pick one",
+    "deletedRole": "Deleted role",
+    "noLongerCan": "This panel can no longer give this role.",
+    "someCannot": "Buttons with a lock can no longer give their role.",
+    "failed": "Your role couldn’t be changed. Try again.",
+    "reasons": {
+      "roleDeleted": "This panel can no longer give this role: it was deleted.",
+      "everyone": "This panel can’t give @everyone: everyone already has it.",
+      "dangerous": "This panel can no longer give this role: it gives management or moderation permissions.",
+      "aboveModeration": "This panel can no longer give this role: it’s at or above a moderation role, so whoever took it would be out of moderators’ reach.",
+      "noOwner": "This panel can no longer give this role: whoever published it isn’t on the server anymore.",
+      "noPermission": "This panel can no longer give this role: whoever published it can’t manage roles anymore.",
+      "aboveYou": "This panel can no longer give this role: it’s at or above the highest role of whoever published it."
+    }
+  },
+  "ticketPanel": {
+    "inline": "Ticket panel: {{title}}",
+    "cannotOpen": "This button can’t open tickets right now.",
+    "someCannotOpen": "Buttons with a padlock can’t open tickets right now.",
+    "failed": "The ticket couldn’t be opened. Try again.",
+    "reasons": {
+      "categoryDeleted": "This button can’t open tickets right now: its category has been deleted.",
+      "noOwner": "This button can’t open tickets right now: whoever posted the panel is no longer on the server.",
+      "noPermission": "This button can’t open tickets right now: whoever posted the panel can no longer manage the server."
+    },
+    "form": {
+      "description": "The team will see your answers in your ticket.",
+      "optional": "Optional",
+      "open": "Open ticket"
+    }
+  },
+  "ticket": {
+    "someone": "Someone",
+    "number": "Ticket {{number}}",
+    "open": "Open",
+    "closed": "Closed",
+    "openedBy": "Opened by",
+    "handledBy": "Handled by",
+    "nobody": "Nobody yet",
+    "lines": {
+      "opened": "<name>{{name}}</name> opened a ticket",
+      "claimed": "<name>{{name}}</name> claimed the ticket",
+      "closed": "<name>{{name}}</name> closed the ticket",
+      "reopened": "<name>{{name}}</name> reopened the ticket",
+      "added": "<name>{{name}}</name> added <person>{{person}}</person> to the ticket",
+      "removed": "<name>{{name}}</name> removed <person>{{person}}</person> from the ticket",
+      "transferred": "<name>{{name}}</name> handed the ticket over to <person>{{person}}</person>",
+      "opener_left": "The ticket was closed because <name>{{name}}</name> is no longer in the server"
+    },
+    "actions": {
+      "claim": "Claim",
+      "close": "Close ticket",
+      "reopen": "Reopen",
+      "delete": "Delete ticket",
+      "people": "Add someone",
+      "transfer": "Hand over to…"
+    },
+    "closeTitle": "Close ticket {{number}}",
+    "closeTextStaff": "Whoever opened it and anyone added will stop seeing it. The team can reopen or delete it.",
+    "closeTextOwn": "You’ll stop seeing this channel. If you need anything else, open another ticket.",
+    "deleteTitle": "Delete ticket {{number}}",
+    "deleteText": "The channel is deleted with all its messages. This can’t be undone.",
+    "deleteLine": "Delete notice",
+    "failed": "That couldn’t be done. Try again.",
+    "people": {
+      "title": "People in ticket {{number}}",
+      "description": "Anyone you add will see the ticket and can write in it, like whoever opened it.",
+      "added": "Added",
+      "noneAdded": "Nobody has been added yet.",
+      "remove": "Remove {{name}}",
+      "search": "Search for someone on the server",
+      "noResults": "There’s nobody with that name on the server.",
+      "add": "Add {{name}}",
+      "canSee": "Can see it"
+    },
+    "transfer": {
+      "title": "Hand over ticket {{number}}",
+      "description": "Pick someone on the team: they’ll handle it from now on and get a notification.",
+      "search": "Search the team",
+      "noResults": "There’s nobody on the team with that name.",
+      "nobody": "There’s nobody else on the team to hand it over to.",
+      "to": "Hand it over to {{name}}",
+      "reasons": {
+        "alreadyHandling": "That person is already handling it.",
+        "isYou": "To take it yourself, use “Claim”.",
+        "notInServer": "That person isn’t on the server anymore.",
+        "notInTeam": "That person isn’t on this ticket’s team.",
+        "timedOut": "That person is timed out and can’t handle it right now."
+      }
+    }
+  },
+  "webhook": {
+    "label": "Webhook",
+    "explanation": "Posted by a service through a webhook, not by a person."
+  },
+  "richEmbeds": {
+    "label": "Embedded content"
+  },
+  "threads": {
+    "create": "Create thread",
+    "open": "Open thread",
+    "locked": "Locked",
+    "chip": {
+      "open": "Open thread",
+      "replies_one": "{{count}} reply",
+      "replies_other": "{{count, number}} replies",
+      "last": "Last reply {{time}}"
+    },
+    "notice": {
+      "yours": "You opened a thread: <thread>{{thread}}</thread>",
+      "fromOther": "<author>{{name}}</author> opened a thread: <thread>{{thread}}</thread>",
+      "someone": "Someone",
+      "delete": "Delete notice"
+    },
+    "dialog": {
+      "titleFromMessage": "Create thread",
+      "titleStandalone": "New thread",
+      "description": "Everyone who sees #{{channel}} can read and join it.",
+      "name": "Thread name",
+      "namePlaceholder": "What’s it about?",
+      "firstMessage": "First message",
+      "firstMessageHint": "Optional. You can also write it in the thread.",
+      "create": "Create thread",
+      "failed": "The thread couldn’t be created. Try again."
+    },
+    "list": {
+      "title": "Threads",
+      "active": "Active",
+      "inactive": "Inactive",
+      "new": "New thread",
+      "loadError": "The threads couldn’t be loaded. Close the list and try again.",
+      "emptyActive": "No active threads here. Start one from a message, or with New thread.",
+      "emptyInactive": "Threads that go 7 days without messages wait here until someone writes.",
+      "more": "Show more",
+      "following": "Following"
+    },
+    "panel": {
+      "label": "Thread {{name}}",
+      "back": "Back to the channel",
+      "close": "Close thread",
+      "more": "Thread options",
+      "follow": "Follow",
+      "unfollow": "Unfollow",
+      "rename": "Rename thread",
+      "lock": "Lock thread",
+      "unlock": "Unlock thread",
+      "delete": "Delete thread",
+      "copyId": "Copy thread ID",
+      "deleteTitle": "Delete “{{name}}”?",
+      "deleteText": "Its replies are deleted for everyone. The message it started from stays in the channel.",
+      "beginning": "This is the beginning of the thread.",
+      "originalDeleted": "The original message was deleted",
+      "placeholder": "Message {{name}}",
+      "renamed": "Thread renamed",
+      "lockedDone": "Thread locked",
+      "unlocked": "Thread unlocked",
+      "deleted": "Thread deleted",
+      "failed": "That didn’t work. Try again."
+    },
+    "sidebar": {
+      "label": "Thread {{name}}",
+      "unread": "Unread",
+      "mentions_one": "{{count}} mention",
+      "mentions_other": "{{count, number}} mentions"
+    },
+    "search": {
+      "inThread": "thread {{thread}}"
+    }
+  },
+  "commands": {
+    "picker": {
+      "label": "Commands",
+      "empty": "No commands here yet. They come with the bots added to this server.",
+      "nothing": "No command matches “{{query}}”.",
+      "failed": "The commands couldn’t be loaded. Check your connection and type / again.",
+      "needsFile": "It asks for a file, and commands can’t send files yet.",
+      "keys": {
+        "choose": "choose",
+        "use": "use",
+        "enterKey": "Enter"
+      }
+    },
+    "editor": {
+      "label": "Using /{{command}}",
+      "remove": "Remove the command",
+      "add": "Add {{name}}",
+      "removeOption": "Remove {{name}}",
+      "required": "Required",
+      "optional": "Optional",
+      "fieldRequired": "{{name}} (required)",
+      "fieldOptional": "{{name}} (optional)",
+      "yes": "Yes",
+      "no": "No",
+      "searching": "Looking for suggestions…",
+      "noSuggestions": "No suggestions. You can type your own.",
+      "nothing": "Nothing matches “{{query}}”.",
+      "nothingHere": "Nothing to choose here.",
+      "suggestions": "Choices for {{name}}",
+      "keys": {
+        "tab": "Tab",
+        "next": "next option",
+        "enterKey": "Enter",
+        "send": "send"
+      }
+    },
+    "hint": {
+      "text": "Text",
+      "textMax_one": "Text, up to {{count, number}} character",
+      "textMax_other": "Text, up to {{count, number}} characters",
+      "textMin_one": "Text, at least {{count, number}} character",
+      "textMin_other": "Text, at least {{count, number}} characters",
+      "textRange": "Text, between {{min}} and {{max}} characters",
+      "integer": "A whole number",
+      "integerRange": "A whole number from {{min}} to {{max}}",
+      "integerMin": "A whole number, {{min}} or more",
+      "integerMax": "A whole number, {{max}} or less",
+      "number": "A number",
+      "numberRange": "A number from {{min}} to {{max}}",
+      "numberMin": "A number, {{min}} or more",
+      "numberMax": "A number, {{max}} or less",
+      "boolean": "Yes or no",
+      "user": "A person",
+      "channel": "A channel",
+      "role": "A role",
+      "mentionable": "A person or a role",
+      "choice": "One from the list"
+    },
+    "problem": {
+      "missing": "“{{name}}” is missing.",
+      "integer": "“{{name}}” has to be a whole number.",
+      "number": "“{{name}}” has to be a number.",
+      "range": "“{{name}}” has to be between {{min}} and {{max}}.",
+      "min": "“{{name}}” has to be {{min}} or more.",
+      "max": "“{{name}}” has to be {{max}} or less.",
+      "tooShort_one": "“{{name}}” needs at least {{count, number}} character.",
+      "tooShort_other": "“{{name}}” needs at least {{count, number}} characters.",
+      "tooLong_one": "“{{name}}” can have {{count, number}} character at most.",
+      "tooLong_other": "“{{name}}” can have {{count, number}} characters at most.",
+      "pick": "Choose “{{name}}” from the list.",
+      "unknownReference": "What’s in “{{name}}” isn’t available here any more. Choose it again.",
+      "other": "Check “{{name}}”.",
+      "command": "This command can’t be used like this. Choose it again."
+    },
+    "row": {
+      "sending": "Sending /{{command}}…",
+      "thinking": "{{name}} is thinking…",
+      "failed": "The application didn’t respond.",
+      "dismiss": "Dismiss",
+      "sendingContextMenu": "Sending “{{command}}”…"
+    },
+    "ephemeral": {
+      "onlyYou": "Only you can see this.",
+      "dismiss": "Dismiss",
+      "dismissLabel": "Dismiss this message"
+    },
+    "used": {
+      "slash": "<user>{{name}}</user> used <command>/{{command}}</command>",
+      "contextMenu": "<user>{{name}}</user> used <command>“{{command}}”</command>"
+    },
+    "apps": {
+      "failed": "Couldn’t use “{{name}}”. Try again."
+    }
+  },
+  "components": {
+    "preview": "View message",
+    "viewImage": "View image",
+    "spoiler": "Spoiler",
+    "failed": "Couldn’t send that to the app. Try again.",
+    "select": {
+      "placeholder": "Make a selection",
+      "search": "Search"
+    }
+  },
+  "modals": {
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "sending": "Sending…",
+    "optional": "Optional",
+    "gone": "This form isn’t open any more: it expired or was already sent. Use the command or the button again.",
+    "failed": "The form couldn’t be sent. Try again.",
+    "problem": {
+      "requiredText": "Fill in this field.",
+      "requiredSelect": "Choose an option.",
+      "tooShort_one": "Write at least {{count}} character.",
+      "tooShort_other": "Write at least {{count}} characters.",
+      "tooLong_one": "At most {{count}} character.",
+      "tooLong_other": "At most {{count}} characters.",
+      "tooFew_one": "Choose at least {{count}}.",
+      "tooFew_other": "Choose at least {{count}}.",
+      "tooMany_one": "Choose at most {{count}}.",
+      "tooMany_other": "Choose at most {{count}}.",
+      "unavailable": "Something you chose isn’t available here any more. Choose something else.",
+      "invalid": "The app doesn’t accept this field. Check it.",
+      "requiredFiles": "Upload a file.",
+      "fileType": "The app doesn’t take this type of file.",
+      "fileTooLarge": "A file is bigger than your plan allows here.",
+      "unknownFile": "A file isn’t available any more. Remove it and upload it again.",
+      "tooFewFiles_one": "Upload at least {{count}} file.",
+      "tooFewFiles_other": "Upload at least {{count}} files.",
+      "tooManyFiles_one": "{{count}} file at most.",
+      "tooManyFiles_other": "{{count}} files at most."
+    },
+    "files": {
+      "chooseOne": "Choose a file",
+      "chooseMany": "Choose files",
+      "dropOne": "or drop it here",
+      "dropMany": "or drop them here",
+      "only": "only {{types}}",
+      "group": {
+        "image": "images",
+        "video": "videos",
+        "audio": "audio"
+      },
+      "uploading": "Uploading…",
+      "waiting": "Uploading files…",
+      "limit_one": "Up to {{count}} file",
+      "limit_other": "Up to {{count}} files"
+    }
+  }
+}

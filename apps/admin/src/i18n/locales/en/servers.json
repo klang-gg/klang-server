@@ -1,0 +1,99 @@
+{
+  "suspended": "Suspended",
+  "list": {
+    "title": "Servers",
+    "description": "All of them, from newest to oldest.",
+    "filtersLabel": "Which",
+    "filters": {
+      "all": {
+        "label": "All",
+        "empty": "None match."
+      },
+      "listed": {
+        "label": "In Discovery",
+        "empty": "No server has signed up."
+      },
+      "featured": {
+        "label": "Featured",
+        "empty": "None are featured."
+      },
+      "hidden": {
+        "label": "Removed",
+        "empty": "The staff hasn’t removed any."
+      }
+    },
+    "search": "Search by name",
+    "ownedBy": "owned by {{name}}",
+    "noOwner": "No owner",
+    "hidden": "Removed from Discovery",
+    "listed": "In Discovery",
+    "inVoice_one": "{{count, number}} in voice",
+    "inVoice_other": "{{count, number}} in voice"
+  },
+  "billing": {
+    "title": "Billing",
+    "giveTier": "Give a tier",
+    "free": "Free plan.",
+    "tierUntil": "<b>{{tier}}</b> until {{date}}.",
+    "tierNoEnd": "<b>{{tier}}</b>, with no end date.",
+    "boostedBy": "Applying their Pro Tier 1 to it: {{names}}.",
+    "noSubscriptions": "Nobody pays for this server."
+  },
+  "page": {
+    "suspensionLiftedReason": "Suspension lifted",
+    "bannerHidden": "Saved: not shown without a tier",
+    "summary": "{{members}} · created {{date}}",
+    "liftSuspension": "Lift the suspension",
+    "suspend": "Suspend the server",
+    "server": "The server",
+    "owner": "Owner",
+    "inVoiceNow": "In voice now",
+    "roles": "Roles",
+    "channels": "Channels ({{n}})",
+    "sanctionsAndReports": "Sanctions and reports",
+    "lifted": "lifted",
+    "auditLog": "Its audit log"
+  },
+  "discovery": {
+    "title": "Discovery",
+    "feature": "Feature",
+    "unfeature": "Remove from featured",
+    "hide": "Remove from Discovery",
+    "unhide": "Return to Discovery",
+    "hideTitle": "Remove {{name}} from Discovery",
+    "unhideTitle": "Return {{name}} to Discovery",
+    "hideText": "It stops showing up and nobody can join without an invite. What the owner wrote is kept, and in their settings they’ll see the staff removed it. The reason stays in the staff audit log; the owner doesn’t see it.",
+    "unhideText": "It shows up again if it meets the rest (signed up, 10 members or featured, no adult channels). The reason stays in the staff audit log.",
+    "reason": "Reason",
+    "hidePlaceholder": "For example: “Description with spam.”",
+    "unhidePlaceholder": "For example: “They’ve already changed it.”",
+    "visible": "Showing now",
+    "notVisible": "Not showing",
+    "featured": "Featured",
+    "hiddenByStaff": "Removed by the staff",
+    "whyNot": {
+      "notListed": "The owner hasn’t signed it up (or it’s missing the description or the category).",
+      "fewMembers": "It has fewer than 10 members with an account (guests don’t count).",
+      "hiddenByStaff": "The staff removed it.",
+      "adultChannels": "It has adult channels.",
+      "suspended": "It’s suspended."
+    },
+    "featuredNotListed": "It’s featured, but the owner hasn’t signed it up: it won’t show up until they do in their settings.",
+    "description": "Description",
+    "noDescription": "No description",
+    "categoryAndTags": "Category and tags",
+    "noCategory": "No category",
+    "categories": {
+      "gaming": "Gaming",
+      "music": "Music",
+      "entertainment": "Entertainment",
+      "tech": "Technology",
+      "study": "Study",
+      "anime": "Anime and manga",
+      "art": "Art",
+      "community": "Community"
+    },
+    "featuredSince": "Featured since",
+    "hiddenSince": "Removed since"
+  }
+}

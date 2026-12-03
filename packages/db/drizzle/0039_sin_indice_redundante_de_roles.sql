@@ -1,0 +1,1 @@
+DROP INDEX "member_roles_guild_user_idx";

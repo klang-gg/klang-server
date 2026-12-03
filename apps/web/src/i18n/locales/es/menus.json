@@ -1,0 +1,103 @@
+{
+  "person": {
+    "label": "Opciones de {{name}}",
+    "profile": "Ver el perfil",
+    "mention": "Mencionar",
+    "message": "Enviar un mensaje",
+    "add": "Añadir como amigo",
+    "accept": "Aceptar la solicitud",
+    "cancel": "Cancelar la solicitud",
+    "remove": "Quitar de amigos",
+    "roles": "Roles",
+    "changeNickname": "Cambiar apodo",
+    "transferOwnership": "Transferir la propiedad",
+    "copyUsername": "Copiar el nombre de usuario",
+    "copyId": "Copiar el ID de usuario",
+    "removeFriend": {
+      "title": "Quitar a {{name}} de tus amigos",
+      "text": "Para volver a ser amigos, uno de los dos tendrá que mandar otra solicitud."
+    },
+    "invite": "Invitar al servidor"
+  },
+  "channel": {
+    "label": "Opciones de {{name}}",
+    "openChat": "Abrir el chat",
+    "markRead": "Marcar como leído",
+    "copyLink": "Copiar el enlace",
+    "edit": "Editar el canal",
+    "editCategory": "Editar la categoría",
+    "collapse": "Plegar la categoría",
+    "expand": "Desplegar la categoría",
+    "copyId": "Copiar el ID"
+  },
+  "server": {
+    "label": "Opciones de {{name}}",
+    "markRead": "Marcar como leído",
+    "copyId": "Copiar el ID del servidor"
+  },
+  "role": {
+    "label": "Opciones de {{name}}",
+    "copyId": "Copiar el ID del rol"
+  },
+  "message": {
+    "addReactions": "Añadir reacción",
+    "save": "Guardar mensaje",
+    "removeFromSaved": "Quitar de guardados",
+    "markUnread": "Marcar como no leído",
+    "copyId": "Copiar ID del mensaje",
+    "viewReactions": "Ver reacciones",
+    "removeReactions": "Quitar todas las reacciones"
+  },
+  "conversation": {
+    "label": "Opciones de {{name}}",
+    "markRead": "Marcar como leído",
+    "pin": "Fijar conversación",
+    "unpin": "Desfijar conversación",
+    "pinFailed": "No se ha podido fijar la conversación. Inténtalo otra vez.",
+    "unpinFailed": "No se ha podido desfijar la conversación. Inténtalo otra vez.",
+    "copyId": "Copiar el ID de la conversación"
+  },
+  "mute": {
+    "mute": {
+      "server": "Silenciar el servidor",
+      "channel": "Silenciar el canal",
+      "conversation": "Silenciar la conversación",
+      "category": "Silenciar la categoría"
+    },
+    "remove": {
+      "server": "Quitar el silencio del servidor",
+      "channel": "Quitar el silencio del canal",
+      "conversation": "Quitar el silencio de la conversación",
+      "category": "Quitar el silencio de la categoría"
+    },
+    "forDuration": {
+      "fifteenMinutes": "Durante 15 minutos",
+      "oneHour": "Durante 1 hora",
+      "eightHours": "Durante 8 horas",
+      "oneDay": "Durante 24 horas"
+    },
+    "untilTurnedOn": "Hasta que lo vuelva a activar",
+    "untilToday": "En silencio hasta {{time}}",
+    "untilTomorrow": "En silencio hasta mañana, {{time}}",
+    "indefinite": "En silencio hasta que lo vuelvas a activar",
+    "failed": "No se ha podido cambiar el silencio. Inténtalo otra vez."
+  },
+  "notificationLevel": {
+    "title": "Avisos",
+    "all": "Todos los mensajes",
+    "allDetail": "Suena y avisa con cada mensaje",
+    "mentions": "Solo menciones",
+    "mentionsDetail": "Tu nombre, tus roles y @everyone",
+    "nothing": "Nada",
+    "nothingDetail": "Ni siquiera con menciones, aunque las verás contadas",
+    "failed": "No se han podido cambiar los avisos. Inténtalo otra vez."
+  },
+  "apps": {
+    "label": "Aplicaciones"
+  },
+  "privacy": {
+    "title": "Privacidad",
+    "allowDms": "Permitir mensajes directos de miembros del servidor",
+    "failed": "No se ha podido guardar. Inténtalo otra vez."
+  }
+}

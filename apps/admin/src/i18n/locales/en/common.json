@@ -1,0 +1,110 @@
+{
+  "documentTitle": "Klang · Staff panel",
+  "brand": {
+    "title": "Staff panel",
+    "subtitle": "Platform moderation"
+  },
+  "nav": {
+    "label": "Sections",
+    "overview": "Overview",
+    "reports": "Reports",
+    "users": "Users",
+    "servers": "Servers",
+    "administration": "Administration",
+    "business": "Business",
+    "subscriptions": "Subscriptions",
+    "overture": "Overture Pass",
+    "games": "Games",
+    "staff": "Staff",
+    "auditLog": "Staff audit log",
+    "beta": "Closed beta",
+    "developers": "Developers (beta)",
+    "conversation": "Conversation",
+    "application": "Application",
+    "openMenu": "Open the menu",
+    "menu": "Panel menu",
+    "openReports": "Open reports: {{n}}",
+    "banners": "Global banner"
+  },
+  "roles": {
+    "admin": "Admin",
+    "moderator": "Moderator"
+  },
+  "plans": {
+    "free": "Free",
+    "plus": "Plus",
+    "pro": "Pro"
+  },
+  "tier": "Tier {{n}}",
+  "signOut": "Sign out",
+  "language": "Language",
+  "notStaff": {
+    "title": "This is for the staff only",
+    "text": "Your account has no role on the platform’s staff.",
+    "otherAccount": "Sign in with another account"
+  },
+  "reauth": {
+    "title": "Sign in again",
+    "text": "This session was opened without your two-factor code. Sign in again and enter it to use the panel.",
+    "signIn": "Sign in again"
+  },
+  "overview": {
+    "description": "How the platform is right now.",
+    "refresh": "Refresh",
+    "openReports": "Open reports",
+    "onlineNow": "Online now",
+    "onlineDetail": "With the app open",
+    "inVoiceNow": "In voice now",
+    "inVoiceDetail": "In channels and calls",
+    "activeSanctions": "Sanctions in force",
+    "usersDetail": "{{registered}} registered · {{today}} new today",
+    "messages": "Messages",
+    "messagesDetail": "Last 24 hours",
+    "toHandle": "To handle",
+    "openQueue": "Open the queue",
+    "nothingPending": "Nothing pending.",
+    "seeAll": "See all",
+    "nobodyOnline": "Nobody is online."
+  },
+  "presence": {
+    "online": "Online",
+    "idle": "Idle",
+    "dnd": "Do Not Disturb",
+    "invisible": "Online, invisible",
+    "offline": "Offline",
+    "inVoice": "in voice"
+  },
+  "time": {
+    "justNow": "just now",
+    "hoursLeft_one": "{{count, number}} h left",
+    "hoursLeft_other": "{{count, number}} h left",
+    "minutesLeft_one": "{{count, number}} min left",
+    "minutesLeft_other": "{{count, number}} min left"
+  },
+  "members_one": "{{count, number}} member",
+  "members_other": "{{count, number}} members",
+  "quoted": "“{{text}}”",
+  "close": "Close",
+  "characterCount_one": "{{written}} of {{count, number}} character",
+  "characterCount_other": "{{written}} of {{count, number}} characters",
+  "loading": "Loading…",
+  "loadFailed": "Couldn’t load this.",
+  "loadMore": "Load more",
+  "deletedUser": "Deleted user",
+  "back": "Back",
+  "cancel": "Cancel",
+  "add": "Add",
+  "remove": "Remove",
+  "lift": "Lift",
+  "investigate": "Investigate",
+  "empty": "Empty.",
+  "nothing": "Nothing.",
+  "yes": "Yes",
+  "no": "No",
+  "id": "ID",
+  "renderFailed": {
+    "title": "This screen couldn’t be shown",
+    "text": "Part of it failed to display. Try again, and if it keeps happening, reload the panel.",
+    "retry": "Try again"
+  }
+}

@@ -1,0 +1,304 @@
+{
+  "loading": "Caricamento delle statistiche",
+  "column": {
+    "title": "Statistiche",
+    "shared": "Condivise",
+    "yours": "Tue",
+    "createShared": "Crea una dashboard condivisa",
+    "createPersonal": "Crea una dashboard tua",
+    "noShared": "Ancora nessuna dashboard condivisa.",
+    "noPersonal": "Creane una su misura: la vedrai solo tu."
+  },
+  "header": {
+    "shared": "Condivisa",
+    "onlyYou": "Solo tu",
+    "compare": "Confronta con prima",
+    "updated": "Aggiornato {{when}}",
+    "refresh": "Aggiorna ora",
+    "edit": "Modifica",
+    "add": "Aggiungi un widget",
+    "save": "Salva la dashboard",
+    "saved": "Dashboard salvata",
+    "saveFailed": "Impossibile salvare la dashboard. Riprova.",
+    "backfilling": "Calcolo dell’attività precedente…",
+    "backfillingText": "Stiamo contando l’attività degli ultimi 90 giorni. I numeri si completano da soli appena finisce."
+  },
+  "range": {
+    "label": "Periodo",
+    "7d": "Ultimi 7 giorni",
+    "30d": "Ultimi 30 giorni",
+    "90d": "Ultimi 90 giorni",
+    "365d": "Ultimo anno",
+    "tooShort": {
+      "7d": "7 giorni",
+      "30d": "30 giorni",
+      "90d": "90 giorni",
+      "365d": "1 anno"
+    },
+    "custom": "Personalizzato",
+    "fromTo": "Dal {{from}} al {{until}}",
+    "from": "Dal",
+    "until": "Al",
+    "inUtc": "I giorni sono in UTC; la mappa di calore, nel tuo fuso orario.",
+    "apply": "Mostra questo periodo"
+  },
+  "number": {
+    "vsPrevious": "rispetto al periodo precedente",
+    "before": "Prima: {{value}}",
+    "same": "Uguale al periodo precedente"
+  },
+  "tooltip": {
+    "previous": "Prima: {{value}}",
+    "dayAndHour": "{{day}}, {{time}}"
+  },
+  "legend": {
+    "others": "Altri",
+    "total": "In totale",
+    "deleted": "Account eliminato",
+    "deletedChannel": "Canale eliminato"
+  },
+  "invites": {
+    "fromWhom": "Da {{name}}, per #{{channel}}",
+    "channelOnly": "Per #{{channel}}",
+    "custom": "Link d’invito personalizzato del server",
+    "uses_one": "{{uses}} utilizzo",
+    "uses_many": "{{uses}} di utilizzi",
+    "uses_other": "{{uses}} utilizzi",
+    "usesOf": "{{uses}} su {{max}}"
+  },
+  "widget": {
+    "options": "Opzioni di «{{title}}»",
+    "ownPeriod": "Dal {{from}} al {{until}}",
+    "edit": "Modifica il widget",
+    "duplicate": "Duplica",
+    "export": "Scarica in CSV",
+    "remove": "Rimuovi dalla dashboard"
+  },
+  "grid": {
+    "announcePosition": "Colonna {{column}}, riga {{row}}",
+    "announceSize": "{{width}} colonne per {{height}} righe",
+    "canceled": "Rimesso al suo posto"
+  },
+  "empty": {
+    "noData": "Niente da contare in questo periodo.",
+    "newServer": "Le statistiche iniziano a contare da quando sono state attivate: tra poco, con un po’ di chiacchiere, qui ci saranno dei numeri.",
+    "emptyDashboard": "Questa dashboard è vuota",
+    "emptyDashboardText": "Aggiungi un widget dal catalogo: messaggi, membri, voce, inviti e altro.",
+    "emptyDashboardNoPermission": "Chi gestisce il server può aggiungere dei widget.",
+    "noDashboards": "Nessuna dashboard",
+    "noDashboardsText": "Creane una tua dalla colonna a sinistra."
+  },
+  "error": {
+    "text": "Impossibile caricare le statistiche.",
+    "retry": "Riprova"
+  },
+  "noPermission": {
+    "title": "Non puoi vedere le statistiche di questo server",
+    "text": "Serve il permesso «Visualizza le statistiche». Chiedilo a chi gestisce il server.",
+    "back": "Torna al server"
+  },
+  "editor": {
+    "addTitle": "Aggiungi un widget",
+    "editTitle": "Modifica il widget",
+    "catalog": "Metriche",
+    "chart": "Grafico",
+    "groupBy": "Raggruppa per",
+    "stackBy": "Impila per",
+    "period": "Periodo",
+    "dashboardPeriod": "Quello della dashboard",
+    "rows": "Righe",
+    "filters": "Filtri",
+    "channels": "Solo questi canali",
+    "role": "Solo chi ha il ruolo",
+    "anyRole": "Qualsiasi ruolo",
+    "people": "Solo queste persone",
+    "searchPerson": "Cerca qualcuno",
+    "removePerson": "Rimuovi {{name}} dal filtro",
+    "title": "Titolo",
+    "preview": "Anteprima",
+    "invalid": "Questa combinazione non si può disegnare. Prova un altro grafico.",
+    "cancel": "Annulla",
+    "add": "Aggiungi alla dashboard",
+    "save": "Salva il widget",
+    "help": "Trascina un widget dall’intestazione per spostarlo e dall’angolo per ridimensionarlo. Da tastiera: le frecce lo spostano e Maiusc con le frecce lo ridimensiona. Esc lo rimette al suo posto."
+  },
+  "create": {
+    "title": "Crea una dashboard",
+    "name": "Nome",
+    "whoCanSee": "Chi la vede",
+    "shared": "Condivisa",
+    "sharedText": "La vede chiunque possa vedere le statistiche del server.",
+    "personal": "Solo tu",
+    "personalText": "Non la vede nessun altro, nemmeno chi gestisce il server.",
+    "template": "Inizia con",
+    "button": "Crea la dashboard",
+    "error": "Impossibile creare la dashboard. Riprova."
+  },
+  "templates": {
+    "overview": {
+      "name": "Panoramica",
+      "text": "L’essenziale a colpo d’occhio."
+    },
+    "growth": {
+      "name": "Crescita",
+      "text": "Ingressi, uscite e inviti."
+    },
+    "conversation": {
+      "name": "Conversazione",
+      "text": "Messaggi, canali e chi scrive."
+    },
+    "voice": {
+      "name": "Voce",
+      "text": "Minuti, picchi e chi parla."
+    },
+    "activity": {
+      "name": "Attività",
+      "text": "Membri attivi, online e giochi."
+    },
+    "blank": {
+      "name": "Vuota",
+      "text": "Niente di niente: la costruisci tu."
+    }
+  },
+  "rename": {
+    "title": "Rinomina la dashboard",
+    "button": "Salva il nome",
+    "error": "Impossibile rinominare la dashboard. Riprova."
+  },
+  "delete": {
+    "title": "Eliminare «{{name}}»?",
+    "text": "La dashboard sparisce. I dati no: restano nelle statistiche del server.",
+    "sharedText": "Sparisce per tutti quelli che la vedono. I dati no: restano nelle statistiche del server.",
+    "button": "Elimina la dashboard",
+    "error": "Impossibile eliminare la dashboard. Riprova."
+  },
+  "menu": {
+    "options": "Opzioni di «{{name}}»",
+    "rename": "Rinomina",
+    "duplicate": "Duplica nelle tue",
+    "duplicated": "Dashboard duplicata nelle tue",
+    "copyOf": "{{name}} (copia)",
+    "upload": "Sposta su",
+    "moveDown": "Sposta giù",
+    "delete": "Elimina la dashboard"
+  },
+  "groups": {
+    "messages": "Messaggi",
+    "members": "Membri",
+    "voice": "Voce",
+    "invites": "Inviti",
+    "activity": "Attività",
+    "games": "Giochi"
+  },
+  "types": {
+    "number": "Numero",
+    "line": "Linea",
+    "area": "Area",
+    "bar": "Barre",
+    "stacked_bar": "Impilate",
+    "donut": "Ciambella",
+    "ranking": "Classifica",
+    "heatmap": "Mappa di calore",
+    "list": "Elenco"
+  },
+  "groupings": {
+    "none": "Nessun raggruppamento",
+    "hour": "Ora",
+    "day": "Giorno",
+    "week": "Settimana",
+    "month": "Mese",
+    "channel": "Canale",
+    "member": "Persona",
+    "game": "Gioco",
+    "weekday_hour": "Giorno e ora"
+  },
+  "title": {
+    "none": "{{metric}}",
+    "hour": "{{metric}} per ora",
+    "day": "{{metric}} per giorno",
+    "week": "{{metric}} per settimana",
+    "month": "{{metric}} per mese",
+    "channel": "{{metric}} per canale",
+    "member": "{{metric}} per persona",
+    "game": "{{metric}} per gioco",
+    "weekday_hour": "{{metric}} per giorno e ora"
+  },
+  "metrics": {
+    "messages": {
+      "name": "Messaggi",
+      "description": "I messaggi inviati, senza contare gli avvisi della conversazione."
+    },
+    "attachments": {
+      "name": "Messaggi con allegati",
+      "description": "I messaggi che contengono un’immagine, un video o un file."
+    },
+    "reactions": {
+      "name": "Reazioni",
+      "description": "Le reazioni aggiunte ai messaggi."
+    },
+    "active_writers": {
+      "name": "Persone che scrivono",
+      "description": "Quante persone diverse hanno scritto qualcosa."
+    },
+    "voice_minutes": {
+      "name": "Tempo in vocale",
+      "description": "Il tempo passato dalle persone nei canali vocali, sommato."
+    },
+    "voice_users": {
+      "name": "Persone in vocale",
+      "description": "Quante persone diverse sono entrate in vocale."
+    },
+    "voice_peak": {
+      "name": "Picco in vocale",
+      "description": "Il massimo di persone presenti nello stesso momento nei canali vocali."
+    },
+    "member_joins": {
+      "name": "Ingressi",
+      "description": "Chi è entrato nel server: con un invito, da Esplora o creandolo."
+    },
+    "member_leaves": {
+      "name": "Uscite",
+      "description": "Chi se n’è andato di sua iniziativa."
+    },
+    "member_kicks": {
+      "name": "Espulsioni",
+      "description": "Le espulsioni e, per persona, chi le ha fatte."
+    },
+    "member_bans": {
+      "name": "Ban",
+      "description": "I ban e, per persona, chi li ha dati."
+    },
+    "member_net": {
+      "name": "Crescita netta",
+      "description": "Ingressi meno uscite, espulsioni e ban."
+    },
+    "member_total": {
+      "name": "Membri",
+      "description": "I membri presenti alla fine di ogni giorno."
+    },
+    "recent_joins": {
+      "name": "Ultimi ingressi",
+      "description": "Chi è entrato più di recente, e quando."
+    },
+    "invite_uses": {
+      "name": "Ingressi con invito",
+      "description": "Chi è entrato con un invito e, per persona, chi invita di più."
+    },
+    "top_invites": {
+      "name": "Inviti più usati",
+      "description": "Gli inviti ancora validi, dal più usato al meno usato."
+    },
+    "active_members": {
+      "name": "Membri attivi",
+      "description": "Quante persone hanno scritto o sono state in vocale. Per giorno, gli attivi giornalieri; per settimana, quelli settimanali."
+    },
+    "online_peak": {
+      "name": "Picco online",
+      "description": "Il massimo di persone online nello stesso momento. Si misura da quando qualcuno apre le statistiche per la prima volta."
+    },
+    "game_hours": {
+      "name": "Ore di gioco",
+      "description": "A cosa gioca la gente del server, in ore sommate tra tutti. Solo di chi mostra a cosa sta giocando."
+    }
+  }
+}

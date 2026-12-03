@@ -1,0 +1,52 @@
+{
+  "notice": {
+    "from": "Une décision de l’équipe Klang",
+    "statement": "Note de l’équipe",
+    "close": "Fermer",
+    "failed": "Impossible de charger la décision. Réessayez dans un instant."
+  },
+  "types": {
+    "warning": "Un avertissement de l’équipe Klang",
+    "content_removal": "Contenu retiré",
+    "feature_limit": "Fonctionnalités limitées",
+    "suspension": "Compte suspendu",
+    "ban": "Compte fermé",
+    "guild_suspension": "Serveur suspendu",
+    "application_suspension": "Application suspendue"
+  },
+  "limits": {
+    "view": "Voir la décision",
+    "direct_messages": {
+      "composer": "Jusqu’au {{date}}, vous ne pouvez pas écrire dans les messages privés ni dans les groupes."
+    },
+    "friend_requests": {
+      "add": "Jusqu’au {{date}}, vous ne pouvez pas envoyer de demandes d’ami. Vous pouvez toujours accepter celles que vous recevez."
+    },
+    "purchases": {
+      "here": "Jusqu’au {{date}}, vous ne pouvez pas acheter d’offres, de tiers ni l’Overture Pass. Ce que vous avez déjà reste, et vous pouvez l’annuler."
+    },
+    "reports": {
+      "here": "Jusqu’au {{date}}, vous ne pouvez pas faire de signalements. Vous pouvez toujours faire appel d’une décision concernant votre compte."
+    }
+  },
+  "settings": {
+    "title": "Décisions de l’équipe",
+    "description": "Ce que l’équipe Klang a décidé au sujet de votre compte, avec la notification que vous avez reçue. Vous pouvez faire appel de chacune une fois.",
+    "empty": "L’équipe n’a rien décidé au sujet de votre compte.",
+    "inForceUntil": "Jusqu’au {{date}}",
+    "inForce": "En vigueur",
+    "ended": "Terminée",
+    "lifted": "Levée",
+    "appealed": "Contestée",
+    "more": "Voir plus"
+  },
+  "banner": {
+    "close": "Fermer l’annonce",
+    "opens": "Ouvrir {{domain}}"
+  },
+  "inbox": {
+    "decision": "L’équipe Klang a pris une décision concernant votre compte",
+    "lifted": "L’équipe Klang a levé une décision concernant votre compte",
+    "open": "Lire la notification"
+  }
+}

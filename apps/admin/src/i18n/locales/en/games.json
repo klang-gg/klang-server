@@ -1,0 +1,200 @@
+{
+  "hidden": "Hidden",
+  "platform": "Operating system",
+  "igdbId": "IGDB ID",
+  "list": {
+    "title": "Games",
+    "description": "The catalog the desktop app detects, with its IGDB covers.",
+    "filtersLabel": "Which",
+    "filters": {
+      "all": {
+        "label": "All",
+        "empty": "The catalog is empty. Sync it with Discord."
+      },
+      "withCover": {
+        "label": "With cover",
+        "empty": "None has a cover yet."
+      },
+      "withoutCover": {
+        "label": "Without cover",
+        "empty": "All the ones checked in IGDB have a cover."
+      },
+      "unchecked": {
+        "label": "Not checked",
+        "empty": "They’ve all been checked in IGDB."
+      },
+      "discord": {
+        "label": "From Discord",
+        "empty": "There are none from Discord’s list."
+      },
+      "staff": {
+        "label": "By the staff",
+        "empty": "The staff hasn’t added any."
+      },
+      "hidden": {
+        "label": "Hidden",
+        "empty": "None are hidden."
+      }
+    },
+    "search": "Search by name, executable or ID",
+    "noMatch": "None match.",
+    "andMore_one": "and {{count, number}} more",
+    "andMore_other": "and {{count, number}} more",
+    "byStaff": "By the staff",
+    "edited": "Edited",
+    "coverSetByStaff": "Set by the staff",
+    "checkedInIgdb": "Checked in IGDB",
+    "notChecked": "Not checked"
+  },
+  "stats": {
+    "inCatalog": "In the catalog",
+    "inCatalogDetail": "{{byStaff}} by the staff, {{hidden}}",
+    "hidden_one": "{{count, number}} hidden",
+    "hidden_other": "{{count, number}} hidden",
+    "games_one": "{{count, number}} game",
+    "games_other": "{{count, number}} games",
+    "withoutCoverDetail": "Checked in IGDB, not found",
+    "uncheckedDetail": "Waiting to be looked up in IGDB"
+  },
+  "tasks": {
+    "names": {
+      "sync": "Sync with Discord",
+      "missingCovers": "Find missing covers",
+      "renewCovers": "Renew all covers",
+      "sweep": "Automatic sweep"
+    },
+    "phases": {
+      "catalog": "Downloading Discord’s list",
+      "covers": "Looking up covers in IGDB"
+    },
+    "running": "Running",
+    "savingList": "Saving Discord’s list",
+    "starting": "Starting",
+    "progress": "{{phase}}: {{done}} of {{total}}.",
+    "phaseOnly": "{{phase}}…",
+    "startedByAgo": "Started by {{name}} {{when}}.",
+    "progressLabel": "Progress",
+    "noneYet": "No task has finished yet. The automatic sweep checks every six hours whether it’s due, and downloads Discord’s list once a week.",
+    "last": "The last one: {{task}}",
+    "failed": "Failed",
+    "done": "Done",
+    "finished": "Finished {{when}}, in {{duration}}.",
+    "finishedNoDate": "Finished.",
+    "startedBy": "Started by {{name}}.",
+    "failures": {
+      "steps": {
+        "catalog": "Discord’s list",
+        "covers": "IGDB"
+      },
+      "inStep": "{{step}}: {{text}}",
+      "cutOff": "It was cut off halfway: the API stopped while it was running. What it had done stays; start it again to finish it.",
+      "unreachable": "Couldn’t connect: it doesn’t answer or takes too long.",
+      "noIgdbKeys": "Without IGDB keys (IGDB_CLIENT_ID and IGDB_CLIENT_SECRET) there are no covers.",
+      "failed": "It failed."
+    },
+    "result": {
+      "discordList": "Discord’s list",
+      "games": "Games",
+      "unchanged": "No changes",
+      "added": "New",
+      "removed": "Removed",
+      "igdbCovers": "IGDB covers",
+      "checked": "Checked",
+      "found": "Found",
+      "renewed": "Renewed",
+      "notFound": "Not found",
+      "fromPeople": "From people"
+    }
+  },
+  "maintenance": {
+    "title": "Maintenance",
+    "sync": "Sync now",
+    "syncText": "The same as the weekly sweep: downloads Discord’s list, adds the new games and looks up the covers that are due.",
+    "missingCovers": "Find missing covers",
+    "missingCoversText": "Looks up the games without a cover in IGDB, even if they were checked recently. Not the ones the staff left without a cover.",
+    "noIgdb": "Without IGDB keys in this environment, they can’t be looked up.",
+    "renewCovers": "Renew all covers",
+    "renewCoversText": "Asks IGDB again for the whole catalog’s covers. It takes about a minute.",
+    "renewConfirmText": "IGDB is asked again for every game’s cover, including the ones checked recently. It’s about 90 requests and takes about a minute; meanwhile, no other task can be started.",
+    "renewAll": "Renew all",
+    "renewConfirmNote": "The ones the staff chose by hand are renewed by their IGDB ID: they don’t change game."
+  },
+  "newGame": {
+    "title": "Add a game",
+    "description": "One that isn’t on Discord’s list. The sweep doesn’t touch it or delete it.",
+    "add": "Add the game",
+    "adding": "Adding…",
+    "name": "Name",
+    "namePlaceholder": "As people know it",
+    "executable": "Executable",
+    "executablePlaceholder": "game.exe",
+    "executableHelp": "The process name or the end of its path. The rest, on its page."
+  },
+  "cover": {
+    "title": "Cover",
+    "removedByStaff": "The staff removed it {{when}}. The sweep doesn’t look for it.",
+    "chosenByStaff": "Chosen by the staff {{when}}. The sweep only renews it.",
+    "notChecked": "Not checked in IGDB yet.",
+    "foundBySweep": "Found by the sweep {{when}}.",
+    "notFoundBySweep": "The sweep didn’t find it {{when}}.",
+    "noYearOrPlatforms": "No year or platforms",
+    "current": "Current one",
+    "noCoverInIgdb": "It has no cover in IGDB.",
+    "useThis": "Use this one",
+    "remove": "Remove the cover",
+    "automatic": "Back to the automatic one",
+    "set": "Set",
+    "search": "Search IGDB",
+    "searchPlaceholder": "The name in IGDB",
+    "searching": "Searching…",
+    "nothingFound": "IGDB has nothing called “{{name}}”. Try its English name or without the edition.",
+    "candidates": "IGDB candidates"
+  },
+  "page": {
+    "nameAndAliases": "Name and aliases",
+    "aliases": "Aliases",
+    "removeAlias": "Remove the alias {{alias}}",
+    "aliasPlaceholder": "Another name it’s known by",
+    "aliasesHelp": "They help find its cover in IGDB. They aren’t used for detecting it.",
+    "undo": "Undo",
+    "saving": "Saving…",
+    "save": "Save changes",
+    "executables": "Executables ({{n}})",
+    "removeExecutable": "Remove {{name}}",
+    "onlyExecutable": "It’s the only one: add another before removing it.",
+    "newExecutable": "New executable",
+    "newExecutablePlaceholder": "game.exe or win64/game.exe",
+    "executablesHelp": "The process name or the end of its path. It’s saved in lowercase.",
+    "fromDiscord": "From Discord’s list",
+    "addedByStaff": "Added by the staff",
+    "editedByHand": "Edited by hand",
+    "coverSet": "Cover set",
+    "backToDiscordHint": "The next sync puts back Discord’s name, aliases and executables.",
+    "backToDiscord": "Go back to Discord’s",
+    "hide": "Hide",
+    "unhide": "Show again",
+    "hiddenNote": "Hidden {{when}}: it isn’t in the desktop app’s catalog, so it isn’t detected or shown in presence.",
+    "data": "Data",
+    "discordId": "Discord ID",
+    "steamId": "Steam ID",
+    "seenInList": "Seen in the list",
+    "added": "Added",
+    "staffLog": "What the staff has done to it",
+    "staffLogEmpty": "Nothing: it’s as the sweep brought it.",
+    "someone": "Someone",
+    "log": {
+      "game_create": "Added it",
+      "game_update": "Changed it",
+      "changedWhat": "Changed it: {{what}}"
+    },
+    "changed": {
+      "name": "the name",
+      "aliases": "the aliases",
+      "executables": "the executables",
+      "cover": "the cover",
+      "hid": "hid it",
+      "unhid": "showed it again",
+      "backToDiscord": "returned it to Discord’s"
+    }
+  }
+}

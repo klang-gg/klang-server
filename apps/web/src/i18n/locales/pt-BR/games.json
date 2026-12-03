@@ -1,0 +1,64 @@
+{
+  "elapsed": {
+    "justNow": "Começou agora",
+    "minutes_one": "Há {{count}} min",
+    "minutes_many": "Há {{count, number}} min",
+    "minutes_other": "Há {{count, number}} min",
+    "hours_one": "Há {{count}} h",
+    "hours_many": "Há {{count, number}} h",
+    "hours_other": "Há {{count, number}} h",
+    "hoursAndMinutes": "Há {{hours, number}} h {{minutes}} min"
+  },
+  "activity": {
+    "playingGame": "<hidden>Jogando </hidden>{{name}}",
+    "playing": "Jogando",
+    "playingNow": "Jogando agora",
+    "shareInCall": "Compartilhar {{name}} na chamada"
+  },
+  "settings": {
+    "saving": "Salvando",
+    "name": {
+      "nameLabel": "Nome",
+      "hint": "Os outros veem enquanto você joga. É reconhecido por {{executable}}."
+    },
+    "add": {
+      "title": "Adicionar um jogo",
+      "description": "Escolha o jogo entre o que você tem aberto. Se ele não aparecer, abra e verifique de novo.",
+      "checkAgain": "Verificar de novo",
+      "searchLabel": "Pesquisar entre o que está aberto",
+      "searchPlaceholder": "Pesquisar",
+      "nothingOpen": "Não há nada aberto com janela. Abra o jogo e verifique de novo.",
+      "nothingMatches": "Nada com “{{query}}”.",
+      "openPrograms": "Programas abertos",
+      "alreadyAdded": "Já está nos seus jogos",
+      "error": "Não foi possível adicionar."
+    },
+    "now": {
+      "title": "Agora",
+      "download": "Baixar o app",
+      "browser": "Pelo navegador não dá para saber o que você está jogando. O app para desktop detecta sozinho e mostra para os outros.",
+      "goToPrivacy": "Ir para Privacidade",
+      "off": "Não verificamos o que você está jogando: “Mostrar o que você está jogando” está desativado em Privacidade.",
+      "nothing": "Nada aberto. Abra um jogo e ele aparece aqui; se não for reconhecido, adicione aos seus jogos."
+    },
+    "rename": "Renomear",
+    "renameGame": "Renomear {{name}}",
+    "couldNotSave": "Não foi possível salvar.",
+    "remove": {
+      "label": "Remover {{name}}",
+      "error": "Não foi possível remover. Tente de novo.",
+      "own": "Ele não vai mais ser reconhecido quando você abrir. Você pode adicionar de novo quando quiser.",
+      "fromCatalog": "Ele volta a aparecer com o nome do catálogo."
+    },
+    "yourGames": {
+      "title": "Seus jogos",
+      "description": "Os que você adicionou ou renomeou. Ficam salvos na sua conta.",
+      "emptyDesktop": "Se um jogo não aparecer sozinho, abra e adicione daqui.",
+      "emptyBrowser": "Você ainda não adicionou nenhum. Eles são adicionados pelo app para desktop."
+    },
+    "attribution": "Dados de jogos: <anchor>IGDB.com</anchor>"
+  },
+  "recent": {
+    "title": "Jogados recentemente"
+  }
+}

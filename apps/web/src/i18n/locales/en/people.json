@@ -1,0 +1,308 @@
+{
+  "friends": {
+    "title": "Friends",
+    "tabs": {
+      "whatToShow": "Friends view",
+      "everyone": "All",
+      "requests": "Requests",
+      "newGroup": "New group",
+      "blocked": "Blocked",
+      "addFriend": "Add friend"
+    },
+    "allFriends": "All your friends",
+    "messageTo": "Message {{name}}",
+    "empty": {
+      "title": "You’re not talking to anyone yet",
+      "text": "Ask someone for their username and send them a friend request."
+    },
+    "requests": {
+      "emptyTitle": "Nothing pending",
+      "emptyText": "Friend requests you receive and the ones you’ve sent show up here.",
+      "incoming": "Incoming",
+      "outgoing": "Waiting for a reply",
+      "pending": "Pending",
+      "acceptUser": "Accept {{name}}",
+      "declineUser": "Decline {{name}}"
+    },
+    "groupWithoutFriends": {
+      "title": "You need friends to start a group",
+      "text": "Add at least one person, and then you can get together in a group."
+    },
+    "blocked": {
+      "emptyTitle": "You haven’t blocked anyone",
+      "emptyText": "You can block someone from their profile. They won’t be able to message you or send you requests, and they won’t be notified.",
+      "unblock": "Unblock"
+    }
+  },
+  "add": {
+    "title": "Add a friend",
+    "explanation": "Type their username exactly, with no spaces. They’ll get your request right away.",
+    "label": "Username",
+    "placeholder": "user.name",
+    "send": "Send friend request",
+    "sending": "Sending",
+    "sent": "Friend request sent to {{username}}",
+    "error": "Couldn’t send the friend request. Try again."
+  },
+  "newGroup": {
+    "title": "New group",
+    "explanation": "Choose who you want to bring together. You can add more people later.",
+    "whoIsIn": "Who’s in",
+    "selected_one": "{{count}} selected",
+    "selected_other": "{{count}} selected",
+    "name": "Group name",
+    "optionalName": "Group name (optional)",
+    "nameRequired": "With just one person, the group needs a name. Otherwise, it’s a direct message.",
+    "create": "Create group",
+    "creating": "Creating",
+    "startOver": "Start over",
+    "error": "Couldn’t create the group. Try again."
+  },
+  "list": {
+    "title": "Messages",
+    "conversations": "Conversations",
+    "friends": "Friends",
+    "upgradeToPlus": "Upgrade to Plus",
+    "yourPro": "Your Pro",
+    "yourPlus": "Your Plus",
+    "directMessages": "Direct messages",
+    "pinned": "Pinned",
+    "pinnedOne": "Pinned",
+    "empty": "Your conversations will show up here as soon as you start one.",
+    "people_one": "{{count}} member",
+    "people_other": "{{count}} members",
+    "unread": "Unread"
+  },
+  "rail": {
+    "servers": "Servers",
+    "directMessages": "Direct messages",
+    "addServer": "Add a server",
+    "download": "Download the app",
+    "mentions_one": "{{count}} mention",
+    "mentions_other": "{{count, number}} mentions",
+    "unreadMessages_one": "{{count}} unread message",
+    "unreadMessages_other": "{{count, number}} unread messages",
+    "online_one": "{{count}} online",
+    "online_other": "{{count, number}} online",
+    "members_one": "{{count}} member",
+    "members_other": "{{count, number}} members"
+  },
+  "card": {
+    "yourStatusAndProfile": "Your status and profile",
+    "status": {
+      "online": "Online",
+      "idle": "Idle",
+      "dnd": "Do not disturb",
+      "invisible": "Invisible"
+    },
+    "explanation": {
+      "dnd": "No notifications or ringtone.",
+      "invisible": "You’ll appear offline to others."
+    },
+    "editProfile": "Edit profile",
+    "editServerProfile": "Edit server profile",
+    "settings": "Settings",
+    "setCustomStatus": "Set a custom status",
+    "editCustomStatus": "Edit custom status",
+    "clearCustomStatus": "Clear custom status"
+  },
+  "profile": {
+    "subscriber": "Klang subscriber",
+    "rolesIn": "Roles in {{server}}",
+    "moreOptions": "More options",
+    "block": "Block",
+    "unblock": "Unblock",
+    "report": "Report",
+    "avatarOf": "{{name}}’s avatar",
+    "memberSinceDate": "Member since {{date}}",
+    "friendsSinceDate": "Friends since {{date}}",
+    "note": "Note",
+    "noteHelp": "Click to add a note",
+    "notePrivate": "Only you can see this.",
+    "noteSaveFailed": "Couldn’t save the note. Try again.",
+    "noteCharactersLeft_one": "{{count}} character left.",
+    "noteCharactersLeft_other": "{{count, number}} characters left.",
+    "sendMessage": "Send message",
+    "tabs": {
+      "activity": "Activity",
+      "friends_one": "{{count}} mutual friend",
+      "friends_other": "{{count, number}} mutual friends",
+      "servers_one": "{{count}} mutual server",
+      "servers_other": "{{count, number}} mutual servers"
+    },
+    "noActivity": "Not playing anything, and hasn’t played anything lately.",
+    "noActivityOwn": "When you play something, it’ll show up here.",
+    "noMutualFriends": "You don’t have any mutual friends.",
+    "noMutualServers": "You don’t share any servers.",
+    "links": "Links"
+  },
+  "dmProfilePanel": {
+    "profileOf": "{{name}}’s profile",
+    "mutualError": "Couldn’t load what you have in common.",
+    "mutualServers": "Mutual servers",
+    "mutualFriends": "Mutual friends",
+    "viewFullProfile": "View full profile"
+  },
+  "friendship": {
+    "add": "Add friend",
+    "sent": "Friend request sent",
+    "cancel": "Cancel request",
+    "sentYouRequest": "{{name}} sent you a friend request",
+    "accept": "Accept",
+    "dmClosed": {
+      "blocked": "You can’t message {{name}}.",
+      "friendsOnly": "{{name}} only accepts direct messages from friends. Send them a friend request to message them.",
+      "friendsOnlyPending": "{{name}} only accepts direct messages from friends. You can talk once they accept your request.",
+      "mutualServer": "{{name}} only accepts direct messages from friends and people they share a server with. Send them a friend request to message them.",
+      "mutualServerPending": "{{name}} only accepts direct messages from friends and people they share a server with. You can talk once they accept your request.",
+      "alreadyFriends": "You’re friends now. Send it again."
+    }
+  },
+  "connection": {
+    "connecting": "Connecting",
+    "recovering": "Reconnecting",
+    "retrying": "No connection. Retrying",
+    "offline": "No connection"
+  },
+  "desktop": {
+    "screenShare": "Share your screen",
+    "withAudio": "Also share audio",
+    "share": "Share",
+    "macPermission": "To share your screen, macOS needs to give Klang permission to record it. Without it, screens show up black. Once you’ve allowed it, quit and reopen the app.",
+    "openSystemSettings": "Open System Settings",
+    "whatToShare": "What to share",
+    "screens": "Screens",
+    "windows": "Windows",
+    "nothingToShare": "There’s nothing to share here.",
+    "update": "Update",
+    "updateReady": "Version {{version}} is ready. Restart Klang to install it.",
+    "restart": "Restart to update",
+    "startup": "Open Klang when your computer starts",
+    "startupExplanation": "It starts hidden in the tray, so you still get your messages.",
+    "closeWindow": "Closing the window",
+    "closeWindowExplanation": "Hides it in the tray, and you stay connected. To quit completely, choose “Quit Klang” from the tray icon.",
+    "notifications": "Notifications",
+    "notificationsExplanation": "What your system notifies you about, from whom, and whether calls bring Klang to the front.",
+    "configureNotifications": "Set up",
+    "version": "Version {{version}} · updates automatically.",
+    "updates": "Updates",
+    "checkForUpdates": "Check for updates",
+    "checkingForUpdates": "Checking for updates…",
+    "upToDate": "Version {{version}} · you’re up to date.",
+    "checkFailed": "Couldn’t check. Check your connection and try again.",
+    "downloading": "Downloading version {{version}} · {{percent}}%",
+    "ready": "Version {{version}} is ready.",
+    "pinnedAMessage": "Pinned a message."
+  },
+  "modifiedClient": {
+    "text": "This copy of Klang has been modified. Download the official app from klang.gg to stay safe and up to date.",
+    "download": "Download Klang",
+    "close": "Dismiss"
+  },
+  "forcedUpdate": {
+    "title": "Klang needs to update",
+    "explanation": "This version of the app is too old to keep working. Your account and settings stay as they are.",
+    "checking": "Looking for the new version…",
+    "downloading": "Downloading version {{version}}",
+    "percent": "{{percent}}%",
+    "progress": "New version download",
+    "manual": "It couldn’t update by itself. Download the app again and install it over this one.",
+    "versions": "You have version {{current}}, and {{minimum}} or later is needed."
+  },
+  "confirm": {
+    "typeToConfirm": "Type <strong>{{text}}</strong> to confirm"
+  },
+  "crop": {
+    "framing": "Image framing. Drag or use the arrow keys to move it, and + and − to zoom.",
+    "zoomOut": "Zoom out",
+    "zoomIn": "Zoom in",
+    "zoomInMore": "Zoom in more",
+    "cropping": "Cropping",
+    "apply": "Apply",
+    "failed": "Couldn’t crop the image.",
+    "cannotOpen": "That image can’t be opened. Try a PNG, JPEG, or WebP."
+  },
+  "image": {
+    "invalid": "That image doesn’t work. Use a PNG, JPEG, or WebP.",
+    "uploadFailed": "Couldn’t upload the image. Try again.",
+    "bannerTooBig": "Your banner can’t be larger than {{size}}.",
+    "tooBig": "This image can’t be larger than {{size}}."
+  },
+  "activeNow": {
+    "title": "Active now",
+    "list": "What your friends are up to",
+    "empty": {
+      "title": "It’s quiet for now",
+      "text": "When a friend starts playing a game or joins a call, you’ll see it here.",
+      "noFriends": "Add your friends to see what they’re playing and where they’re talking."
+    },
+    "game": {
+      "label": "{{name}}, playing {{game}}"
+    },
+    "call": {
+      "label": "Call in {{place}}",
+      "dmLabel": "Call with {{name}}",
+      "withYou": "Call with you",
+      "group": "Group call",
+      "whoIsIn_one": "{{count}} person in the call",
+      "whoIsIn_other": "{{count}} people in the call",
+      "more_one": "And {{count}} more",
+      "more_other": "And {{count}} more",
+      "watchScreen": "Watch screen",
+      "watchScreenOf": "Watch {{name}}’s screen",
+      "live": "Live",
+      "youAreIn": "You’re in",
+      "full": "Full",
+      "noPermission": "You can’t join",
+      "join": "Join"
+    }
+  },
+  "streamer": {
+    "banner": "Streamer mode",
+    "byProgram": "{{program}} is open",
+    "disable": "Turn off",
+    "enableMode": "Turn on streamer mode",
+    "disableMode": "Turn off streamer mode"
+  },
+  "bot": {
+    "label": "Bot",
+    "explanation": "An automated account run by an app, not a person.",
+    "about": "About this app",
+    "verified": "Verified",
+    "verifiedExplanation": "An automated account run by an app the Klang team has verified."
+  },
+  "customStatus": {
+    "title": "Set a custom status",
+    "editTitle": "Edit your custom status",
+    "label": "What are you up to?",
+    "placeholder": "On holiday",
+    "chooseEmoji": "Choose an emoji",
+    "changeEmoji": "Change the emoji",
+    "clear": "Clear",
+    "clearAfter": "Clear after",
+    "remove": "Remove status",
+    "expiry": {
+      "30m": "30 minutes",
+      "1h": "1 hour",
+      "4h": "4 hours",
+      "today": "Today",
+      "never": "Don’t clear"
+    }
+  },
+  "messageRequests": {
+    "title": "Message requests",
+    "explanation": "The first messages from people who aren’t your friends wait here, without notifying you. Accept one to move it to your messages. Nobody is told what you choose.",
+    "waiting": "Waiting for you",
+    "emptyTitle": "No message requests",
+    "emptyText": "When someone who isn’t your friend messages you for the first time, the conversation waits here.",
+    "accept": "Accept",
+    "ignore": "Ignore",
+    "block": "Block",
+    "acceptUser": "Accept {{name}}’s request",
+    "ignoreUser": "Ignore {{name}}’s request",
+    "blockUser": "Block {{name}}",
+    "barLabel": "Message request",
+    "bar": "{{name}} isn’t your friend. This conversation is a message request: it won’t notify you until you accept it or reply.",
+    "failed": "Couldn’t update the request. Try again."
+  }
+}

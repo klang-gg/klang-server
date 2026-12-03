@@ -1,0 +1,183 @@
+{
+  "appearance": {
+    "ours": {
+      "midnight": "Midnight",
+      "oled": "Pure black",
+      "sakura": "Sakura",
+      "forest": "Forest",
+      "ember": "Ember",
+      "high-contrast": "High contrast",
+      "sand": "Sand",
+      "mist": "Mist",
+      "overture": "Overture",
+      "overture-dawn": "Overture · Dawn",
+      "overture-velvet": "Overture · Velvet"
+    },
+    "yours": "Your themes",
+    "browse": "Browse themes",
+    "create": "Create theme",
+    "withPlus": "With Plus or Pro",
+    "published_zero": "Published",
+    "published_one": "Published, {{count}} install",
+    "published_other": "Published, {{count, number}} installs",
+    "private": "Only you",
+    "from": "By {{name}}",
+    "full_one": "You have {{count}} theme, as many as your plan allows. Delete it to create another.",
+    "full_other": "You have {{count, number}} themes, as many as your plan allows. Delete one to create another.",
+    "noPlan": "Your themes keep working. To edit them or create more, go back to Plus or Pro.",
+    "whatIsPaid": "Creating themes with your own colors, a gradient or a background image is part of Plus and Pro. Installing the ones people share is free.",
+    "actions": {
+      "menu": "Options for {{name}}",
+      "edit": "Edit",
+      "duplicate": "Duplicate",
+      "publish": "Publish",
+      "unpublish": "Unpublish",
+      "copyLink": "Copy link",
+      "delete": "Delete",
+      "remove": "Remove from your themes"
+    },
+    "accent": {
+      "title": "Accent color",
+      "hint": "Used for the main action, focus and whatever needs your attention. It goes on top of any theme.",
+      "fromTheme": "Theme’s own",
+      "swatch": "Accent {{color}}",
+      "other": "Other color"
+    },
+    "fontSize": {
+      "title": "Text size",
+      "small": "Smaller",
+      "tooBig": "Larger",
+      "example": "This is how messages read at this size."
+    },
+    "corners": {
+      "title": "Corners",
+      "square": "Square",
+      "round": "Round"
+    },
+    "reset": {
+      "button": "Go back to Klang’s appearance",
+      "hint": "Removes the theme, your accent, the text size and the corners. If a theme makes the app unreadable, open Klang with <code>?theme=default</code> at the end of the address."
+    },
+    "delete": {
+      "title": "Delete “{{name}}”",
+      "confirm": "Delete theme",
+      "text": "It’s deleted for good.",
+      "textPublished_one": "It’s deleted for good and for everyone: the person who installed it goes back to Klang’s theme.",
+      "textPublished_other": "It’s deleted for good and for everyone: the {{count, number}} people who installed it go back to Klang’s theme."
+    },
+    "overture": "Overture themes",
+    "overtureText": "Only for Overture Pass members."
+  },
+  "editor": {
+    "defaultName": "My theme",
+    "copy": "{{name}} (copy)",
+    "back": "Back to Appearance",
+    "createTitle": "Create theme",
+    "editTitle": "Edit “{{name}}”",
+    "name": "Name",
+    "from": "Start from",
+    "groups": {
+      "backgrounds": "Backgrounds",
+      "text": "Text",
+      "accent": "Accent",
+      "states": "States",
+      "borders": "Borders"
+    },
+    "derive": "Adjust the rest automatically",
+    "colors": {
+      "surfaceGround": "Frame",
+      "surfaceBase": "Panel",
+      "surfaceRaised": "Cards and composer",
+      "surfaceOverlay": "Menus and dialogs",
+      "surfaceHover": "On hover",
+      "surfaceSelected": "Selected",
+      "textPrimary": "Main text",
+      "textSecondary": "Secondary text",
+      "textMuted": "Muted text",
+      "accent": "Accent",
+      "accentHover": "Accent on hover",
+      "accentText": "Accent-colored text",
+      "accentSoft": "Mentions",
+      "onAccent": "Text on accent",
+      "online": "Online",
+      "idle": "Idle",
+      "dnd": "Do not disturb",
+      "danger": "Danger",
+      "dangerText": "Error text",
+      "success": "Done",
+      "warning": "Warning",
+      "border": "Dividers",
+      "borderStrong": "Field outlines"
+    },
+    "code": "{{color}} code",
+    "opacity": "Divider opacity",
+    "gradient": {
+      "title": "Gradient",
+      "hint": "In the frame, behind the server rail and the list, instead of a flat color.",
+      "angle": "Angle",
+      "color": "Color {{n}}",
+      "remove": "Remove this color",
+      "add": "Add a color"
+    },
+    "background": {
+      "title": "Background image",
+      "hint": "In the frame, under a veil of its color so text stays readable. PNG, JPEG or WebP up to {{size}}.",
+      "upload": "Upload image",
+      "change": "Change",
+      "uploading": "Uploading…",
+      "remove": "Remove",
+      "visibility": "Visibility",
+      "blur": "Blur",
+      "tooMuch": "With this much image, the text in the frame may be hard to read.",
+      "invalid": "Use a PNG, JPEG or WebP image.",
+      "tooBig": "The image is larger than {{size}}.",
+      "uploadFailed": "The image couldn’t be uploaded. Try again."
+    },
+    "preview": "Preview",
+    "previewHint": "The whole app wears the theme while you edit it. If you leave without saving, the previous one comes back.",
+    "contrast": {
+      "title": "Readability",
+      "good": "Everything reads well.",
+      "unreadable": "The main text can’t be read on the panel, the frame or the gradient. Raise the contrast to be able to save it.",
+      "pair": "{{foreground}} on {{background}}: {{ratio}}:1, needs {{min}}:1",
+      "more_one": "And {{count}} more.",
+      "more_other": "And {{count, number}} more."
+    },
+    "create": "Create theme",
+    "save": "Save changes"
+  },
+  "gallery": {
+    "title": "Browse themes",
+    "description": "The ones people publish. Try them before installing.",
+    "empty": "Nobody has published a theme yet. The first one could be yours.",
+    "more": "Show more",
+    "byAndCount_zero": "By {{name}}",
+    "byAndCount_one": "By {{name}}, {{count}} install",
+    "byAndCount_other": "By {{name}}, {{count, number}} installs"
+  },
+  "shared": {
+    "title": "Theme",
+    "notFound": "This theme doesn’t exist or isn’t shared anymore.",
+    "from": "By {{name}}",
+    "trying": "You’re trying it across the whole app. Yours comes back when you close this.",
+    "installs_zero": "Nobody has installed it yet.",
+    "installs_one": "{{installs}} person has it installed.",
+    "installs_other": "{{installs}} people have it installed.",
+    "test": "Try it",
+    "stopTrying": "Stop trying",
+    "copy": "Copy link",
+    "copied": "Link copied",
+    "remove": "Remove",
+    "inUse": "In use",
+    "use": "Use",
+    "installAndUse": "Install and use"
+  },
+  "card": {
+    "sharedWithYou": "Someone shared a theme",
+    "youShared": "You shared a theme",
+    "view": "View theme",
+    "label": "Theme {{name}}",
+    "loading": "Loading theme",
+    "unavailable": "Theme unavailable"
+  }
+}

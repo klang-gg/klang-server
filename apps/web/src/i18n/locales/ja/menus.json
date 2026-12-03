@@ -1,0 +1,103 @@
+{
+  "person": {
+    "label": "{{name}}のオプション",
+    "profile": "プロフィールを見る",
+    "mention": "メンション",
+    "message": "メッセージを送る",
+    "add": "フレンドに追加",
+    "accept": "フレンド申請を承認",
+    "cancel": "フレンド申請を取り消す",
+    "remove": "フレンドを解除",
+    "roles": "ロール",
+    "changeNickname": "ニックネームを変更",
+    "transferOwnership": "所有権を移譲",
+    "copyUsername": "ユーザー名をコピー",
+    "copyId": "ユーザーIDをコピー",
+    "removeFriend": {
+      "title": "{{name}}をフレンドから外す",
+      "text": "またフレンドになるには、どちらかがもう一度申請を送る必要があります。"
+    },
+    "invite": "サーバーに招待"
+  },
+  "channel": {
+    "label": "{{name}}のオプション",
+    "openChat": "チャットを開く",
+    "markRead": "既読にする",
+    "copyLink": "リンクをコピー",
+    "edit": "チャンネルを編集",
+    "editCategory": "カテゴリーを編集",
+    "collapse": "カテゴリーを折りたたむ",
+    "expand": "カテゴリーを展開",
+    "copyId": "IDをコピー"
+  },
+  "server": {
+    "label": "{{name}}のオプション",
+    "markRead": "既読にする",
+    "copyId": "サーバーIDをコピー"
+  },
+  "role": {
+    "label": "{{name}}のオプション",
+    "copyId": "ロールIDをコピー"
+  },
+  "message": {
+    "addReactions": "リアクションを追加",
+    "save": "メッセージを保存",
+    "removeFromSaved": "保存から外す",
+    "markUnread": "未読にする",
+    "copyId": "メッセージIDをコピー",
+    "viewReactions": "リアクションを表示",
+    "removeReactions": "すべてのリアクションを削除"
+  },
+  "conversation": {
+    "label": "{{name}}のオプション",
+    "markRead": "既読にする",
+    "pin": "会話をピン留め",
+    "unpin": "会話のピン留めを外す",
+    "pinFailed": "会話をピン留めできませんでした。もう一度お試しください。",
+    "unpinFailed": "会話のピン留めを外せませんでした。もう一度お試しください。",
+    "copyId": "会話IDをコピー"
+  },
+  "mute": {
+    "mute": {
+      "server": "サーバーをミュート",
+      "channel": "チャンネルをミュート",
+      "conversation": "会話をミュート",
+      "category": "カテゴリーをミュート"
+    },
+    "remove": {
+      "server": "サーバーのミュートを解除",
+      "channel": "チャンネルのミュートを解除",
+      "conversation": "会話のミュートを解除",
+      "category": "カテゴリーのミュートを解除"
+    },
+    "forDuration": {
+      "fifteenMinutes": "15分間",
+      "oneHour": "1時間",
+      "eightHours": "8時間",
+      "oneDay": "24時間"
+    },
+    "untilTurnedOn": "解除するまで",
+    "untilToday": "{{time}}までミュート中",
+    "untilTomorrow": "明日の{{time}}までミュート中",
+    "indefinite": "解除するまでミュート中",
+    "failed": "ミュートを変更できませんでした。もう一度お試しください。"
+  },
+  "notificationLevel": {
+    "title": "通知",
+    "all": "すべてのメッセージ",
+    "allDetail": "すべてのメッセージで音と通知",
+    "mentions": "メンションのみ",
+    "mentionsDetail": "あなたの名前、ロール、@everyone",
+    "nothing": "なし",
+    "nothingDetail": "メンションでも鳴らしません（件数は表示されます）",
+    "failed": "通知を変更できませんでした。もう一度お試しください。"
+  },
+  "apps": {
+    "label": "アプリ"
+  },
+  "privacy": {
+    "title": "プライバシー",
+    "allowDms": "サーバーメンバーからのダイレクトメッセージを許可",
+    "failed": "保存できませんでした。もう一度お試しください。"
+  }
+}

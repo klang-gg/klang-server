@@ -1,0 +1,271 @@
+{
+  "tokens": {
+    "from": "送信者",
+    "mentions": "メンション",
+    "has": "含む",
+    "before": "以前",
+    "after": "以降",
+    "during": "日付",
+    "in": "チャンネル",
+    "pinned": "ピン留め"
+  },
+  "content": {
+    "link": "リンク",
+    "image": "画像",
+    "video": "動画",
+    "file": "ファイル",
+    "embed": "埋め込み"
+  },
+  "values": {
+    "yes": "はい",
+    "no": "いいえ",
+    "today": "今日",
+    "yesterday": "昨日"
+  },
+  "box": {
+    "search": "検索",
+    "searchIn": "{{title}}内を検索",
+    "searchMessages": "メッセージを検索",
+    "clear": "検索をクリア",
+    "suggestions": "検索の候補",
+    "removeFilter": "フィルター「{{label}}：{{value}}」を外す",
+    "editFilter": "フィルター「{{label}}：{{value}}」を編集"
+  },
+  "chips": {
+    "withColon": "{{label}}：",
+    "from": "送信者",
+    "mentions": "メンション",
+    "has": "含む",
+    "before": "以前",
+    "after": "以降",
+    "during": "日付",
+    "in": "チャンネル",
+    "pinned": "ピン留め"
+  },
+  "sections": {
+    "search": "検索",
+    "filters": "フィルター",
+    "history": "履歴"
+  },
+  "filters": {
+    "from": {
+      "title": "特定のユーザーから",
+      "detail": "{{key}}:ユーザー"
+    },
+    "has": {
+      "title": "特定の種類のデータを含む",
+      "detail": "{{key}}:{{link}}、{{embed}}、{{file}}"
+    },
+    "mentions": {
+      "title": "特定のユーザーへのメンション",
+      "detail": "{{key}}:ユーザー"
+    },
+    "before": {
+      "title": "指定した日付より前",
+      "detail": "{{key}}:日付"
+    },
+    "after": {
+      "title": "指定した日付より後",
+      "detail": "{{key}}:日付"
+    },
+    "during": {
+      "title": "指定した日または月",
+      "detail": "{{key}}:日付"
+    },
+    "in": {
+      "title": "特定のチャンネル内",
+      "detail": "{{key}}:チャンネル"
+    },
+    "pinned": {
+      "title": "ピン留めされたものだけ",
+      "detail": "{{key}}:{{yes}}"
+    },
+    "more": {
+      "title": "その他のフィルター",
+      "detail": "日付とピン留め",
+      "detailWithChannel": "日付、チャンネル、ピン留め"
+    }
+  },
+  "suggestions": {
+    "title": {
+      "from": "送信したユーザー",
+      "mentions": "メンションされたユーザー",
+      "has": "含むもの",
+      "before": "この日付より前",
+      "after": "この日付より後",
+      "during": "この日付",
+      "in": "チャンネル",
+      "pinned": "ピン留め"
+    },
+    "searchText": "<strong>「{{text}}」</strong>を検索",
+    "onlyPinned": "はい、ピン留めされたものだけ",
+    "withoutPinned": "いいえ、ピン留めされたものを除く"
+  },
+  "notes": {
+    "people": "その名前の人はここにはいません。",
+    "date": "日付を入力してください（2026-12-31、または月なら2026-12）。",
+    "inSingle": "ここには会話が1つしかないので、指定する必要はありません。",
+    "inNone": "閲覧できるチャンネルに、その名前のものはありません。"
+  },
+  "errors": {
+    "content": "「{{value}}」では検索できません。リンク、画像、動画、ファイル、埋め込みのいずれかを試してください。",
+    "date": "「{{value}}」は日付ではありません。今日、昨日、2026-12-31、2026-12などを試してください。",
+    "pinned": "「{{value}}」は{{key}}に使えません。{{yes}}か{{no}}を入力してください。",
+    "channel": "ここに、閲覧できる「{{value}}」というチャンネルはありません。",
+    "person": "「{{value}}」という名前の人はここにはいません。"
+  },
+  "history": {
+    "delete": "履歴を削除"
+  },
+  "keybinds": {
+    "text": "<key>Enter</key>で検索、<key>↑ ↓</key>で選択。",
+    "choose": "<key>Enter</key>か<key>Tab</key>で選択、<key>Esc</key>で閉じる。",
+    "onlyHere": "この会話内のみ。"
+  },
+  "results": {
+    "label": "検索結果",
+    "searching": "検索中…",
+    "none": "結果なし",
+    "total_other": "{{count, number}}件の結果",
+    "moreThan_other": "{{count, number}}件以上の結果",
+    "noResults": "結果なし",
+    "filters": "フィルター",
+    "onlyWith": "含むものだけ",
+    "quick": {
+      "pinned": "ピン留めされたものだけ",
+      "link": "リンクあり",
+      "image": "画像あり",
+      "video": "動画あり",
+      "file": "ファイルあり",
+      "embed": "埋め込みあり"
+    },
+    "applied": "（適用中）",
+    "sort": "並べ替え",
+    "orders": {
+      "recent": {
+        "name": "新しい順",
+        "detail": "最新のものから表示します。"
+      },
+      "oldest": {
+        "name": "古い順",
+        "detail": "最初のものから表示します。"
+      },
+      "relevance": {
+        "name": "関連性の高い順",
+        "detail": "キーワードに最も合うものから表示します。"
+      }
+    },
+    "options": "検索のオプション",
+    "hideBlocked": "ブロックした人のメッセージを隠す",
+    "clearHistory": "検索履歴を削除",
+    "close": "検索を閉じる",
+    "errors": {
+      "tooMany": "続けて何度も検索しています。数秒待ってから、もう一度お試しください。",
+      "offline": "検索できませんでした。接続を確認して、もう一度お試しください。"
+    },
+    "empty": {
+      "title": "別のキーワードを試してください",
+      "text": "閲覧できるメッセージの中に、この検索に一致するものはありません。",
+      "withFilters": "フィルターを外すと見つかるかもしれません。",
+      "withoutFilters": "キーワードは前方一致で、アクセント記号を区別せずに検索されます。",
+      "removeFilters": "フィルターを外す"
+    },
+    "channel": "チャンネル",
+    "goToMessageOf": "{{name}}のメッセージへ移動",
+    "someone": "誰か",
+    "loadingMore": "さらに読み込み中"
+  },
+  "pinned": {
+    "title": "ピン留めされたメッセージ",
+    "empty": {
+      "dm": "このダイレクトメッセージには、まだピン留めされたメッセージがありません。",
+      "group": "このグループには、まだピン留めされたメッセージがありません。",
+      "server": "このチャンネルには、まだピン留めされたメッセージがありません。"
+    },
+    "loadError": "一覧を読み込めませんでした。閉じてから、もう一度開いてください。",
+    "listTip": "<strong>ヒント：</strong>メッセージは、右クリックやメッセージのバーにある三点アイコンから開くメニューでピン留めできます。",
+    "jump": "移動",
+    "unpin": "ピン留めを外す",
+    "confirm": {
+      "pinTitle": "メッセージをピン留め",
+      "unpinTitle": "ピン留めを外す",
+      "pin": "ピン留め",
+      "unpin": "外す",
+      "pinText": {
+        "dm": "この会話のピン留めに追加され、全員に表示されます。",
+        "group": "このグループのピン留めに追加され、全員に表示されます。",
+        "server": "このチャンネルのピン留めに追加され、全員に表示されます。"
+      },
+      "unpinText": {
+        "dm": "この会話のピン留めから外れます。メッセージ自体は削除されません。",
+        "group": "このグループのピン留めから外れます。メッセージ自体は削除されません。",
+        "server": "このチャンネルのピン留めから外れます。メッセージ自体は削除されません。"
+      },
+      "tip": "<strong>ヒント：</strong><key>Shift</key>を押しながら操作すると、確認は表示されません。"
+    },
+    "notice": {
+      "yours": {
+        "dm": "この会話で<message>メッセージ</message>をピン留めしました。",
+        "group": "このグループで<message>メッセージ</message>をピン留めしました。",
+        "server": "このチャンネルで<message>メッセージ</message>をピン留めしました。"
+      },
+      "fromOther": {
+        "dm": "<author>{{name}}</author>がこの会話で<message>メッセージ</message>をピン留めしました。",
+        "group": "<author>{{name}}</author>がこのグループで<message>メッセージ</message>をピン留めしました。",
+        "server": "<author>{{name}}</author>がこのチャンネルで<message>メッセージ</message>をピン留めしました。"
+      },
+      "someone": "誰か",
+      "seeAll": "すべて表示",
+      "delete": "お知らせを削除"
+    },
+    "error": {
+      "offline": "できませんでした。接続を確認して、もう一度お試しください。"
+    }
+  },
+  "saved": {
+    "title": "保存したメッセージ",
+    "empty": "手元に置いておきたいメッセージを保存しましょう。",
+    "tip": "<strong>ヒント：</strong>メッセージは、右クリックやメッセージのバーにある三点アイコンから開くメニューで保存できます。保存したメッセージは、あなたにしか見えません。",
+    "loadError": "一覧を読み込めませんでした。閉じてから、もう一度開いてください。",
+    "jump": "移動",
+    "remove": "保存から外す",
+    "place": {
+      "server": "{{server}}の{{channel}}",
+      "dm": "{{name}}とのダイレクトメッセージ",
+      "group": "グループ「{{name}}」",
+      "unknown": "会話"
+    },
+    "notices": {
+      "saved": "メッセージを保存しました",
+      "removed": "保存から外しました",
+      "offline": "できませんでした。接続を確認して、もう一度お試しください。"
+    }
+  },
+  "switcher": {
+    "title": "クイックスイッチャー",
+    "open": "チャンネルや会話に移動（{{shortcut}}）",
+    "label": "移動先",
+    "placeholder": "どこに移動しますか？",
+    "results": "移動先",
+    "empty": "まだ何もありません。フレンドを追加するか、サーバーに参加しましょう。",
+    "nothing": "「{{query}}」に一致するものはありません。別の名前で試してください。",
+    "openFailed": "{{name}}との会話を開けませんでした。もう一度お試しください。",
+    "unread": "未読",
+    "mentions_other": "メンション{{count, number}}件",
+    "kind": {
+      "group": "グループ",
+      "server": "サーバー"
+    },
+    "prefix": {
+      "channels": "チャンネル",
+      "voice": "ボイス",
+      "people": "ユーザー",
+      "servers": "サーバー"
+    },
+    "keys": {
+      "choose": "選択",
+      "go": "移動",
+      "enterKey": "Enter"
+    }
+  }
+}

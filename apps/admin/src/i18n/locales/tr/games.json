@@ -1,0 +1,200 @@
+{
+  "hidden": "Gizli",
+  "platform": "İşletim sistemi",
+  "igdbId": "IGDB ID",
+  "list": {
+    "title": "Oyunlar",
+    "description": "Masaüstü uygulamasının algıladığı katalog, IGDB kapaklarıyla.",
+    "filtersLabel": "Hangileri",
+    "filters": {
+      "all": {
+        "label": "Tümü",
+        "empty": "Katalog boş. Discord ile eşitle."
+      },
+      "withCover": {
+        "label": "Kapaklı",
+        "empty": "Henüz hiçbirinin kapağı yok."
+      },
+      "withoutCover": {
+        "label": "Kapaksız",
+        "empty": "IGDB’de kontrol edilenlerin hepsinin kapağı var."
+      },
+      "unchecked": {
+        "label": "Kontrol edilmemiş",
+        "empty": "Hepsi IGDB’de kontrol edildi."
+      },
+      "discord": {
+        "label": "Discord’dan",
+        "empty": "Discord’un listesinden gelen oyun yok."
+      },
+      "staff": {
+        "label": "Ekipten",
+        "empty": "Ekip hiç oyun eklemedi."
+      },
+      "hidden": {
+        "label": "Gizli",
+        "empty": "Gizli oyun yok."
+      }
+    },
+    "search": "Ad, yürütülebilir dosya ya da ID ile ara",
+    "noMatch": "Eşleşen yok.",
+    "andMore_one": "ve {{count, number}} tane daha",
+    "andMore_other": "ve {{count, number}} tane daha",
+    "byStaff": "Ekipten",
+    "edited": "Düzenlendi",
+    "coverSetByStaff": "Ekip ayarladı",
+    "checkedInIgdb": "IGDB’de kontrol edildi",
+    "notChecked": "Kontrol edilmedi"
+  },
+  "stats": {
+    "inCatalog": "Katalogda",
+    "inCatalogDetail": "{{byStaff}} ekipten, {{hidden}}",
+    "hidden_one": "{{count, number}} gizli",
+    "hidden_other": "{{count, number}} gizli",
+    "games_one": "{{count, number}} oyun",
+    "games_other": "{{count, number}} oyun",
+    "withoutCoverDetail": "IGDB’de kontrol edildi, bulunamadı",
+    "uncheckedDetail": "IGDB’de aranmayı bekliyor"
+  },
+  "tasks": {
+    "names": {
+      "sync": "Discord ile eşitle",
+      "missingCovers": "Eksik kapakları bul",
+      "renewCovers": "Tüm kapakları yenile",
+      "sweep": "Otomatik tarama"
+    },
+    "phases": {
+      "catalog": "Discord’un listesi indiriliyor",
+      "covers": "IGDB’de kapaklar aranıyor"
+    },
+    "running": "Çalışıyor",
+    "savingList": "Discord’un listesi kaydediliyor",
+    "starting": "Başlatılıyor",
+    "progress": "{{phase}}: {{done}} / {{total}}.",
+    "phaseOnly": "{{phase}}…",
+    "startedByAgo": "{{name}} {{when}} başlattı.",
+    "progressLabel": "İlerleme",
+    "noneYet": "Henüz biten bir görev yok. Otomatik tarama altı saatte bir zamanının gelip gelmediğine bakar ve Discord’un listesini haftada bir indirir.",
+    "last": "Sonuncusu: {{task}}",
+    "failed": "Başarısız",
+    "done": "Tamamlandı",
+    "finished": "{{when}} bitti, {{duration}} sürdü.",
+    "finishedNoDate": "Bitti.",
+    "startedBy": "{{name}} başlattı.",
+    "failures": {
+      "steps": {
+        "catalog": "Discord’un listesi",
+        "covers": "IGDB"
+      },
+      "inStep": "{{step}}: {{text}}",
+      "cutOff": "Yarıda kesildi: görev çalışırken API durdu. O ana kadar yapılanlar kalır; bitirmek için yeniden başlat.",
+      "unreachable": "Bağlanılamadı: yanıt vermiyor ya da çok uzun sürüyor.",
+      "noIgdbKeys": "IGDB anahtarları (IGDB_CLIENT_ID ve IGDB_CLIENT_SECRET) olmadan kapak yok.",
+      "failed": "Başarısız oldu."
+    },
+    "result": {
+      "discordList": "Discord’un listesi",
+      "games": "Oyunlar",
+      "unchanged": "Değişmeyen",
+      "added": "Yeni",
+      "removed": "Kaldırılan",
+      "igdbCovers": "IGDB kapakları",
+      "checked": "Kontrol edilen",
+      "found": "Bulunan",
+      "renewed": "Yenilenen",
+      "notFound": "Bulunamayan",
+      "fromPeople": "Kişilerden"
+    }
+  },
+  "maintenance": {
+    "title": "Bakım",
+    "sync": "Şimdi eşitle",
+    "syncText": "Haftalık taramayla aynı: Discord’un listesini indirir, yeni oyunları ekler ve zamanı gelen kapakları arar.",
+    "missingCovers": "Eksik kapakları bul",
+    "missingCoversText": "Kapağı olmayan oyunları, yakın zamanda kontrol edilmiş olsalar bile IGDB’de arar. Ekibin kapaksız bıraktıklarını aramaz.",
+    "noIgdb": "Bu ortamda IGDB anahtarları olmadığı için aranamazlar.",
+    "renewCovers": "Tüm kapakları yenile",
+    "renewCoversText": "Tüm kataloğun kapaklarını IGDB’den yeniden ister. Yaklaşık bir dakika sürer.",
+    "renewConfirmText": "Yakın zamanda kontrol edilenler dahil her oyunun kapağı IGDB’den yeniden istenir. Yaklaşık 90 istek eder ve bir dakika kadar sürer; bu sırada başka görev başlatılamaz.",
+    "renewAll": "Hepsini yenile",
+    "renewConfirmNote": "Ekibin elle seçtikleri IGDB ID’leriyle yenilenir: başka bir oyunun kapağına geçmezler."
+  },
+  "newGame": {
+    "title": "Oyun ekle",
+    "description": "Discord’un listesinde olmayan bir oyun. Tarama ona dokunmaz ve onu silmez.",
+    "add": "Oyunu ekle",
+    "adding": "Ekleniyor…",
+    "name": "Ad",
+    "namePlaceholder": "İnsanların bildiği adıyla",
+    "executable": "Yürütülebilir dosya",
+    "executablePlaceholder": "game.exe",
+    "executableHelp": "İşlemin adı ya da yolunun sonu. Gerisi oyunun sayfasında."
+  },
+  "cover": {
+    "title": "Kapak",
+    "removedByStaff": "Ekip {{when}} kaldırdı. Tarama onu aramaz.",
+    "chosenByStaff": "Ekip {{when}} seçti. Tarama yalnızca yeniler.",
+    "notChecked": "Henüz IGDB’de kontrol edilmedi.",
+    "foundBySweep": "Tarama {{when}} buldu.",
+    "notFoundBySweep": "Tarama {{when}} bulamadı.",
+    "noYearOrPlatforms": "Yıl ya da platform yok",
+    "current": "Şu anki",
+    "noCoverInIgdb": "IGDB’de kapağı yok.",
+    "useThis": "Bunu kullan",
+    "remove": "Kapağı kaldır",
+    "automatic": "Otomatiğe dön",
+    "set": "Ayarla",
+    "search": "IGDB’de ara",
+    "searchPlaceholder": "IGDB’deki adı",
+    "searching": "Aranıyor…",
+    "nothingFound": "IGDB’de “{{name}}” adında bir şey yok. İngilizce adını ya da sürüm adı olmadan dene.",
+    "candidates": "IGDB adayları"
+  },
+  "page": {
+    "nameAndAliases": "Ad ve diğer adlar",
+    "aliases": "Diğer adlar",
+    "removeAlias": "{{alias}} adını kaldır",
+    "aliasPlaceholder": "Bilinen başka bir adı",
+    "aliasesHelp": "IGDB’de kapağını bulmaya yardımcı olurlar. Algılamada kullanılmazlar.",
+    "undo": "Geri al",
+    "saving": "Kaydediliyor…",
+    "save": "Değişiklikleri kaydet",
+    "executables": "Yürütülebilir dosyalar ({{n}})",
+    "removeExecutable": "{{name}} dosyasını kaldır",
+    "onlyExecutable": "Tek dosya bu: kaldırmadan önce başka birini ekle.",
+    "newExecutable": "Yeni yürütülebilir dosya",
+    "newExecutablePlaceholder": "game.exe ya da win64/game.exe",
+    "executablesHelp": "İşlemin adı ya da yolunun sonu. Küçük harfle kaydedilir.",
+    "fromDiscord": "Discord’un listesinden",
+    "addedByStaff": "Ekip ekledi",
+    "editedByHand": "Elle düzenlendi",
+    "coverSet": "Kapak ayarlandı",
+    "backToDiscordHint": "Bir sonraki eşitleme Discord’daki adı, diğer adları ve yürütülebilir dosyaları geri getirir.",
+    "backToDiscord": "Discord’dakine dön",
+    "hide": "Gizle",
+    "unhide": "Yeniden göster",
+    "hiddenNote": "{{when}} gizlendi: masaüstü uygulamasının kataloğunda değil, bu yüzden algılanmaz ve durumda gösterilmez.",
+    "data": "Veriler",
+    "discordId": "Discord ID",
+    "steamId": "Steam ID",
+    "seenInList": "Listede görülme",
+    "added": "Eklenme",
+    "staffLog": "Ekibin bu oyunda yaptıkları",
+    "staffLogEmpty": "Hiçbir şey: tarama nasıl getirdiyse öyle.",
+    "someone": "Biri",
+    "log": {
+      "game_create": "Ekledi",
+      "game_update": "Değiştirdi",
+      "changedWhat": "Değiştirdi: {{what}}"
+    },
+    "changed": {
+      "name": "adı",
+      "aliases": "diğer adları",
+      "executables": "yürütülebilir dosyaları",
+      "cover": "kapağı",
+      "hid": "gizledi",
+      "unhid": "yeniden gösterdi",
+      "backToDiscord": "Discord’dakine döndürdü"
+    }
+  }
+}

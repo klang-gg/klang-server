@@ -1,0 +1,96 @@
+{
+  "title": "見つける",
+  "rail": "サーバーを見つける",
+  "landing": {
+    "title": "あなたのコミュニティを見つけよう",
+    "text": "招待なしで参加できる公開サーバーです。"
+  },
+  "search": {
+    "label": "サーバーを検索",
+    "placeholder": "名前やタグで検索",
+    "clear": "検索をクリア"
+  },
+  "categories": {
+    "title": "カテゴリー",
+    "all": "すべて",
+    "gaming": "ゲーム",
+    "music": "音楽",
+    "entertainment": "エンタメ",
+    "tech": "テクノロジー",
+    "study": "勉強",
+    "anime": "アニメ・マンガ",
+    "art": "アート",
+    "community": "コミュニティ"
+  },
+  "sort": {
+    "label": "並べ替え",
+    "members": "メンバーが多い順",
+    "activity": "アクティブな順"
+  },
+  "sections": {
+    "featured": "おすすめ",
+    "everyone": "すべてのサーバー",
+    "results": "「{{search}}」の結果"
+  },
+  "card": {
+    "featured": "おすすめ",
+    "online_other": "{{count, number}}人がオンライン",
+    "members_other": "メンバー{{count, number}}人",
+    "tags": "タグ",
+    "join": "参加",
+    "joinServer": "{{name}}に参加",
+    "joining": "参加中…",
+    "joined": "参加済み",
+    "goTo": "{{name}}へ移動",
+    "report": "{{name}}を報告"
+  },
+  "loadMore": "さらに読み込む",
+  "loading": "サーバーを読み込み中…",
+  "empty": {
+    "title": "該当するものがありません",
+    "text": "別のキーワードを試すか、すべてのカテゴリーを見てみましょう。",
+    "seeAll": "すべてのサーバーを見る",
+    "noneTitle": "まだサーバーがありません",
+    "noneText": "10人以上のサーバーがあれば、サーバー設定から掲載できます。"
+  },
+  "error": {
+    "title": "読み込めませんでした",
+    "text": "接続を確認して、もう一度お試しください。",
+    "retry": "再試行"
+  },
+  "signedOut": {
+    "connect": "ログイン",
+    "signUp": "登録"
+  },
+  "joiningServer": "サーバーに参加中…",
+  "errors": {
+    "noLongerListed": "このサーバーは掲載が終了しました。",
+    "banned": "このサーバーからBANされています。",
+    "tooManyServers": "すでに上限の{{max}}サーバーに参加しています。別のサーバーに参加するには、どれかから退出してください。",
+    "tooManyAttempts": "続けて多くのサーバーに参加しようとしました。数分待ってください。",
+    "other": "参加できませんでした。もう一度お試しください。"
+  },
+  "settings": {
+    "section": "見つける",
+    "explanation": "誰でも「見つける」でサーバーを見つけ、招待なしで参加できるようになります。Klangのアカウントがなくても見られます。",
+    "toggle": "「見つける」に掲載する",
+    "description": "説明",
+    "descriptionHint": "ここで何をしているか、1〜2文で。10〜{{max}}文字。",
+    "category": "カテゴリー",
+    "chooseOne": "選択してください",
+    "tags": "タグ",
+    "tagsHint": "{{max}}個まで、カンマ区切りで。見つけてもらいやすくなります。",
+    "preview": "表示イメージ",
+    "requirements": "掲載するには説明とカテゴリーが必要です。",
+    "saved": "保存しました",
+    "error": "保存できませんでした。説明とタグを確認してください。",
+    "status": {
+      "visible": "「見つける」に掲載中です。",
+      "off": "「見つける」に掲載されていません。",
+      "tooFewMembers_other": "アカウントのあるメンバーが{{min}}人になると掲載されます（ゲストは数えません）。現在{{count, number}}人です。",
+      "hiddenByStaff": "Klangのチームが「見つける」から削除しました。ここでの設定は保存されますが、掲載はされません。",
+      "nsfw": "成人向けチャンネルがあるため掲載されません。",
+      "suspended": "サーバーが停止中のため掲載されません。"
+    }
+  }
+}

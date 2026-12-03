@@ -1,0 +1,210 @@
+{
+  "unregistered": "Nicht registriert",
+  "signals": {
+    "klangcord_flag": "Klangcord-Flag",
+    "klangcord_pill": "Klangcord-Pill",
+    "klangcord_theme": "Klangcord-Stil",
+    "json_parse_patched": "JSON.parse verändert",
+    "response_json_patched": "Response.json verändert",
+    "rtc_set_parameters_patched": "setParameters verändert",
+    "get_display_media_patched": "getDisplayMedia verändert"
+  },
+  "list": {
+    "title": "Nutzer",
+    "description": "Die Konten der Plattform und wie es gerade um sie steht.",
+    "filtersLabel": "Wer",
+    "filters": {
+      "all": {
+        "label": "Alle",
+        "empty": "Keine Treffer."
+      },
+      "online": {
+        "label": "Jetzt online",
+        "empty": "Gerade ist niemand online."
+      },
+      "inVoice": {
+        "label": "Im Sprachkanal",
+        "empty": "Gerade ist niemand im Sprachkanal."
+      },
+      "sanctioned": {
+        "label": "Sanktioniert",
+        "empty": "Gegen niemanden gilt eine Sanktion."
+      },
+      "modified": {
+        "label": "Veränderter Client",
+        "empty": "Niemand hat sich mit einer veränderten Version von Klang angemeldet."
+      },
+      "flagged": {
+        "label": "Markierte Registrierungen",
+        "empty": "Keine neuen Konten zu prüfen."
+      },
+      "refused": {
+        "label": "Abgelehnte Registrierungen",
+        "empty": "Keine abgelehnte Registrierung mit dieser E-Mail oder IP in den letzten 30 Tagen."
+      }
+    },
+    "search": "Nach Name, Benutzername, E-Mail oder ID suchen",
+    "sanctioned": "Sanktioniert",
+    "joined": "Dabei seit {{date}}",
+    "modifiedLabel": "Veränderte Clients",
+    "lastSeen": "Zuletzt gesehen {{when}}",
+    "since": "Seit {{date}}",
+    "flaggedLabel": "Markierte neue Konten",
+    "reviewLabel": "Welche",
+    "review": {
+      "pending": "Zu prüfen",
+      "cleared": "Geprüft"
+    },
+    "clearedEmpty": "Keine geprüfte Markierung in den letzten 30 Tagen.",
+    "fromIpOf": "Von {{ip}}, einer IP von {{name}}",
+    "signedUp": "Registriert {{when}}",
+    "reviewedBy": "Geprüft von {{name}}",
+    "refusedSearch": "E-Mail oder IP",
+    "refusedHint": "Suche nach der E-Mail oder der IP der Person, die an {{contact}} geschrieben hat. Abgelehnte Registrierungen werden 30 Tage aufbewahrt.",
+    "refusedHintNoContact": "Suche nach der E-Mail oder der IP der Person, die sich gemeldet hat. Abgelehnte Registrierungen werden 30 Tage aufbewahrt.",
+    "refusedInvalid": "Gib eine vollständige E-Mail oder eine IP ein.",
+    "refusedLabel": "Abgelehnte Registrierungen",
+    "anonymousSignup": "Ohne Registrierung",
+    "refusedBy": "Gerät gesperrt durch die Sanktion gegen {{name}}",
+    "someoneSanctioned": "eine sanktionierte Person"
+  },
+  "sanction": {
+    "lifted": "Aufgehoben",
+    "inForce": "Gilt",
+    "expired": "Abgelaufen",
+    "read": "Gelesen {{when}}",
+    "unread": "Noch nicht gelesen",
+    "liftedFromPage": "Auf der Seite der Person aufgehoben"
+  },
+  "signupBlock": {
+    "heading": "Registrierungssperren: Von ihren Geräten keine Konten, neue von ihren IPs werden markiert",
+    "kinds": {
+      "ip": "IP",
+      "device": "Gerät"
+    },
+    "period": "Vom {{from}} bis {{to}}",
+    "lifted": "Aufgehoben",
+    "liftedBy": "Aufgehoben von {{name}}",
+    "active": "Aktiv",
+    "expired": "Abgelaufen",
+    "liftTitle": "Registrierungssperre aufheben",
+    "liftText": {
+      "ip": "Neue Konten von der IP {{value}} werden nicht mehr markiert. Die Sanktion bleibt, wie sie ist.",
+      "device": "Vom Gerät {{value}} können wieder Konten erstellt werden. Die Sanktion bleibt, wie sie ist."
+    },
+    "liftAction": "Sperre aufheben",
+    "liftPlaceholder": "Warum: eine geteilte IP, eine Universität…",
+    "flags": "Markiert Registrierungen",
+    "shared": "Geteilt",
+    "sharedTitle_one": "{{count}} anderes Gerät hat sie in den 30 Tagen davor benutzt: Sie markiert nichts.",
+    "sharedTitle_other": "{{count}} andere Geräte haben sie in den 30 Tagen davor benutzt: Sie markiert nichts."
+  },
+  "billing": {
+    "plan": "Plan:",
+    "givePlan": "Plan schenken",
+    "subscriptions": "Abos",
+    "noSubscriptions": "Die Person hat noch nichts bezahlt.",
+    "gifts": "Geschenke vom Team",
+    "noGifts": "Das Team hat der Person nichts geschenkt.",
+    "payments": "Zahlungen",
+    "noPayments": "Die Person hat nichts über Stripe bezahlt."
+  },
+  "conversations": {
+    "lastMessage": "Letzte Nachricht am {{date}}",
+    "closed": "Geschlossen am {{date}}",
+    "note": "Mit wem und wann. Um eine zu lesen, musst du eine Untersuchung mit Grund eröffnen.",
+    "empty": "Keine privaten Unterhaltungen."
+  },
+  "page": {
+    "sanction": "Sanktionieren",
+    "email": "E-Mail",
+    "joined": "Dabei seit",
+    "twoFactor": "Zwei-Faktor-Authentifizierung",
+    "reportsMade": "Eigene Meldungen",
+    "modifiedClient": "Veränderter Client: zuletzt gesehen {{when}}",
+    "firstSeen": "Zuerst gesehen am {{date}}",
+    "sanctionUntil": "{{sanction}} bis {{date}}",
+    "tabsLabel": "Ansicht",
+    "tabs": {
+      "moderation": "Moderation",
+      "conversations": "Unterhaltungen",
+      "servers": "Server",
+      "sessions": "Sitzungen",
+      "billing": "Zahlungen"
+    },
+    "sanctions": "Sanktionen",
+    "noSanctions": "Keine Sanktionen.",
+    "reportsAbout": "Meldungen über diese Person",
+    "noReports": "Niemand hat die Person gemeldet.",
+    "noServers": "Die Person ist auf keinem Server.",
+    "owner": "Eigentümer",
+    "noSessions": "Keine offenen Sitzungen.",
+    "unknownBrowser": "Unbekannter Browser",
+    "sessionSince": "Seit {{date}}"
+  },
+  "staff": {
+    "title": "Team",
+    "description": "Moderatoren und Admins. Sie brauchen die Zwei-Faktor-Authentifizierung, um ins Panel zu kommen.",
+    "noTwoFactor": "Ohne 2FA",
+    "since": "seit {{date}}",
+    "you": "Du",
+    "roleOf": "Rolle von {{name}}",
+    "addTitle": "Jemanden hinzufügen",
+    "addText": "Füg die ID ein (du findest sie auf der Seite der Person unter Nutzer). Die Person kommt als Moderator dazu; das kannst du später ändern.",
+    "accountId": "Konto-ID"
+  },
+  "auditLog": {
+    "title": "Team-Protokoll",
+    "description": "Alles, was das Team tut oder ansieht. Es lässt sich weder bearbeiten noch löschen.",
+    "label": "Protokoll",
+    "actions": {
+      "login": "Hat sich im Panel angemeldet",
+      "staff_update": "Hat das Team geändert",
+      "report_view": "Hat eine Meldung geöffnet",
+      "report_resolve": "Hat eine Meldung erledigt",
+      "report_dismiss": "Hat eine Meldung verworfen",
+      "content_view": "Hat eine Unterhaltung gelesen",
+      "investigation_open": "Hat eine Untersuchung eröffnet",
+      "user_view": "Hat die Seite eines Nutzers geöffnet",
+      "guild_view": "Hat die Seite eines Servers geöffnet",
+      "sanction_create": "Hat eine Sanktion verhängt",
+      "sanction_revoke": "Hat eine Sanktion aufgehoben",
+      "message_remove": "Hat eine Nachricht entfernt",
+      "avatar_remove": "Hat einen Avatar entfernt",
+      "banner_remove": "Hat ein Profilbanner entfernt",
+      "bio_remove": "Hat einen Über-mich-Text entfernt",
+      "display_name_reset": "Hat einen Anzeigenamen zurückgesetzt",
+      "guild_icon_remove": "Hat ein Serversymbol entfernt",
+      "guild_banner_remove": "Hat ein Serverbanner entfernt",
+      "beta_invite_create": "Hat Beta-Codes erstellt",
+      "beta_invite_revoke": "Hat einen Beta-Code widerrufen",
+      "billing_view": "Hat Zahlungsdaten angesehen",
+      "subscription_cancel": "Hat ein Abo zum Ende des Zeitraums gekündigt",
+      "subscription_revoke": "Hat ein Abo widerrufen",
+      "order_refund": "Hat eine Zahlung erstattet",
+      "plan_grant_create": "Hat einen Plan geschenkt",
+      "plan_grant_revoke": "Hat einen geschenkten Plan entfernt",
+      "game_create": "Hat ein Spiel zum Katalog hinzugefügt",
+      "game_update": "Hat ein Spiel im Katalog geändert",
+      "game_task_start": "Hat eine Aufgabe im Spielekatalog gestartet",
+      "discovery_hide": "Hat einen Server aus Entdecken entfernt",
+      "discovery_unhide": "Hat einen Server wieder in Entdecken aufgenommen",
+      "discovery_feature": "Hat einen Server in Entdecken empfohlen",
+      "discovery_unfeature": "Hat einen Server in Entdecken nicht mehr empfohlen",
+      "overture_revoke": "Hat einen Overture Pass widerrufen",
+      "channel_view": "Hat nachgesehen, was für eine Unterhaltung es ist",
+      "investigation_close": "Hat eine Untersuchung geschlossen"
+    }
+  },
+  "signupFlag": {
+    "title": "Neues Konto von der IP einer sanktionierten Person",
+    "text": "Erstellt {{when}} von {{ip}}, einer IP, die {{name}} vor der Sanktion benutzt hat.",
+    "open": "Sanktion ansehen",
+    "clear": "Als geprüft markieren",
+    "clearTitle": "Konto als geprüft markieren",
+    "clearText": "Es verschwindet aus der Liste der markierten Registrierungen. Das Konto ändert sich nicht, die Sanktion auch nicht.",
+    "clearPlaceholder": "Warum: Geschwister, ein geteiltes Netz, schon entschieden…",
+    "reviewed": "Geprüft von {{name}} {{when}}",
+    "reviewedNoName": "Geprüft {{when}}"
+  }
+}

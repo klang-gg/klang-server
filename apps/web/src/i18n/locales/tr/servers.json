@@ -1,0 +1,457 @@
+{
+  "status": {
+    "creating": "Oluşturuluyor",
+    "joining": "Giriliyor"
+  },
+  "sidebar": {
+    "channels": "Kanallar: {{name}}",
+    "voice": {
+      "label": "{{name}}, ses kanalı",
+      "fullLabel": "{{name}}, ses kanalı, dolu",
+      "edit": "Düzenle: {{name}}",
+      "invite": "{{name}} kanalına davet et",
+      "openChat": "{{name}} sohbetini aç"
+    },
+    "channel": {
+      "unread": "Okunmamış",
+      "mentions_one": "{{count}} bahsetme",
+      "mentions_other": "{{count, number}} bahsetme",
+      "invite": "Davet et: #{{name}}",
+      "edit": "Düzenle: #{{name}}",
+      "ticket": {
+        "closed": "Kapalı talep",
+        "handledByYou": "Bu taleple sen ilgileniyorsun",
+        "handledBy": "İlgilenen: {{name}}",
+        "handledBySomeone": "Ekipten biri ilgileniyor"
+      }
+    },
+    "category": {
+      "edit": "{{name}} kategorisini düzenle",
+      "createChannel": "Kanal oluştur: {{name}}"
+    },
+    "tier": {
+      "label": "Tier {{tier}}",
+      "labelUntil": "Tier {{tier}} · bitiş: {{date}}"
+    },
+    "menu": {
+      "invite": "Kişileri davet et",
+      "upgrade": "Sunucuyu yükselt",
+      "settings": "Sunucu ayarları",
+      "createChannel": "Kanal oluştur",
+      "createCategory": "Kategori oluştur",
+      "logOut": "Sunucudan ayrıl",
+      "report": "Sunucuyu şikâyet et",
+      "stats": "İstatistikler",
+      "nickname": "Takma adı değiştir",
+      "serverProfile": "Sunucu profilini düzenle"
+    },
+    "logOut": {
+      "title": "Sunucudan ayrıl: {{name}}",
+      "text": "Yeniden katılmak için birinin seni tekrar davet etmesi gerekecek."
+    },
+    "pause": {
+      "paused": "Katılımlar duraklatıldı",
+      "byAlert": "Baskın uyarısı: katılımlar duraklatıldı",
+      "resume": "Devam ettir"
+    }
+  },
+  "createServer": {
+    "title": "Sunucunu oluştur",
+    "description": "Kendi insanların için bir yer. Her şeyi sonra değiştirebilirsin.",
+    "cropTitle": "Simgeyi kırp",
+    "cropDescription": "Çerçevelemek için sürükle, görünmesini istediğin kadar yakınlaştır.",
+    "guest": "Sunucu oluşturmak için hesabını kaydetmen gerekiyor: bir sunucunun bir sahibi olur ve kayıtlı olmayan bir hesap yalnızca bu tarayıcıda yaşar. Kayıt olmadan istediğin sunuculara katılabilirsin.",
+    "claim": "Hesabımı kaydet",
+    "name": "Sunucu adı",
+    "nameTooShort": "En az iki harf olmalı.",
+    "defaultName": "{{name}} sunucusu",
+    "defaultNameAnonymous": "Birinin sunucusu",
+    "create": "Sunucu oluştur",
+    "joinWithInvite": "Davetle katıl",
+    "back": "Geri",
+    "startWith": "Şununla başla",
+    "comesWith": "Şunlarla oluşturulur",
+    "channelsCreated": "Oluşturulacak kanallar",
+    "templates": {
+      "blank": {
+        "title": "Sıfırdan",
+        "text": "Yalnızca bir #general"
+      },
+      "friends": {
+        "title": "Arkadaşlar",
+        "text": "Buluşmak, oynamak, sohbet etmek"
+      },
+      "study": {
+        "title": "Ders çalışma",
+        "text": "Notlar, sorular ve çalışma odası"
+      },
+      "community": {
+        "title": "Topluluk",
+        "text": "Duyurular ve sohbet"
+      }
+    },
+    "icon": {
+      "change": "Simgeyi değiştir",
+      "upload": "Simge yükle",
+      "changeShort": "Değiştir",
+      "icon": "Simge",
+      "remove": "Simgeyi kaldır",
+      "choose": "Simge için görsel seç",
+      "invalid": "Bu görsel olmaz. PNG, JPEG, WebP ya da GIF kullan."
+    }
+  },
+  "join": {
+    "title": "Bir sunucuya katıl",
+    "description": "Sana gönderilen davet bağlantısını ya da kodunu yapıştır.",
+    "code": "Davet bağlantısı ya da kodu",
+    "hint": "Bağlantının tamamı da olur, yalnızca sondaki kod da (ör. ab3k9xyz).",
+    "invalid": "Bu davet geçersiz: süresi dolmuş ya da kullanım hakkı bitmiş olabilir.",
+    "join": "Katıl"
+  },
+  "import": {
+    "entry": {
+      "title": "Discord’dan içe aktar",
+      "text": "Sunucunun kanalları, rolleri ve izinleri"
+    },
+    "title": "Discord sunucunu getir",
+    "description": "Sunucunun bir şablon bağlantısını yapıştır. Kanalları, rolleri ve izinleriyle yeni bir sunucu oluşturulur.",
+    "link": "Şablon bağlantısı",
+    "hint": "Discord’da: Sunucu Ayarları › Sunucu Şablonu. Şablonu oluştur ve bağlantısını kopyala.",
+    "whatComesOver": "Bir şey oluşturmadan önce neyin gelip neyin gelmediğini göreceksin. Mesajlar ve üyeler gelmez: şablon bunları içermez.",
+    "notALink": "Bu bir Discord şablonu bağlantısı değil. Şöyle görünür: discord.new/kod.",
+    "seeWhatComesOver": "Neyin geldiğini gör",
+    "reading": "Şablon okunuyor",
+    "tooManyAttempts": "Arka arkaya çok fazla deneme. Birkaç dakika bekle ve tekrar dene.",
+    "previewTitle": "Gelenler bunlar",
+    "previewDescription": "“{{template}}” şablonundan. Her şeyi sonra değiştirebilirsin.",
+    "channels": "Kanallar",
+    "roles": "Roller",
+    "noChannels": "Kanal yok: sunucu boş başlar.",
+    "noRoles": "@everyone dışında yok; o da izinleriyle gelir.",
+    "rolesCreated": "Oluşturulacak roller",
+    "private": "Özel",
+    "review": "İzinlerini kontrol et",
+    "administrator": "Yönetici",
+    "nsfw": "Yaş sınırlı",
+    "slowmode": "Yavaş mod",
+    "converted": {
+      "announcement": "duyuru kanalıydı",
+      "stage": "sahne kanalıydı",
+      "forum": "forumdu",
+      "media": "medya kanalıydı"
+    },
+    "approximated_one": "{{count}} kanalda izinler Discord’dakinden biraz daha kapalı kalıyor, asla daha açık değil. İşaretlendi: girince kontrol et.",
+    "approximated_other": "{{count, number}} kanalda izinler Discord’dakinden biraz daha kapalı kalıyor, asla daha açık değil. İşaretlendiler: girince kontrol et.",
+    "whatDoesNotComeOver": "Gelmeyenler",
+    "alwaysLeftOut": "Mesajlar, üyeler, emojiler, çıkartmalar ve botlar: Discord şablonu bunları içermez. Simgeyi sonra ekleyebilirsin.",
+    "typesLeftOut_one": "Klang’de olmayan türde {{count}} kanal, örneğin alt başlıklar veya dizinler:",
+    "typesLeftOut_other": "Klang’de olmayan türlerde {{count, number}} kanal, örneğin alt başlıklar veya dizinler:",
+    "channelsWithoutRoom_one": "{{count}} kanal sığmıyor: yeni bir sunucuda en fazla {{max}} olur. Listenin sonundaki dışarıda kalıyor:",
+    "channelsWithoutRoom_other": "{{count, number}} kanal sığmıyor: yeni bir sunucuda en fazla {{max}} olur. Listenin sonundakiler dışarıda kalıyor:",
+    "rolesWithoutRoom_one": "{{count}} rol sığmıyor: en fazla {{max}} olur. En alttaki dışarıda kalıyor:",
+    "rolesWithoutRoom_other": "{{count, number}} rol sığmıyor: en fazla {{max}} olur. En alttakiler dışarıda kalıyor:",
+    "permissions": "Bazı Discord izinleri burada yok (geçmişi okuma, bağlantı yerleştirme, alt başlıklar, etkinlikler ve diğerleri), bu yüzden gelmiyorlar.",
+    "people_one": "Belirli bir kişiye verilmiş {{count}} izin: yeni sunucuda henüz kimse yok.",
+    "people_other": "Belirli kişilere verilmiş {{count, number}} izin: yeni sunucuda henüz kimse yok.",
+    "andMore_one": "ve {{count}} tane daha",
+    "andMore_other": "ve {{count, number}} tane daha",
+    "level": "Discord’da yazmak için “{{level}}” gerekiyordu. Burada seviyesiz başlar, böylece topluluğun taşınırken misafir olarak katılıp yazabilir; dilediğinde Sunucu ayarları › Güvenlik’ten yükselt."
+  },
+  "errors": {
+    "create": {
+      "dailyLimitHours_one": "Bir günde en fazla beş sunucu oluşturabilirsin ve bu sınıra ulaştın. Yenisini {{count}} saat sonra oluşturabilirsin.",
+      "dailyLimitHours_other": "Bir günde en fazla beş sunucu oluşturabilirsin ve bu sınıra ulaştın. Yenisini {{count, number}} saat sonra oluşturabilirsin.",
+      "dailyLimitMinutes_one": "Bir günde en fazla beş sunucu oluşturabilirsin ve bu sınıra ulaştın. Yenisini {{count}} dakika sonra oluşturabilirsin.",
+      "dailyLimitMinutes_other": "Bir günde en fazla beş sunucu oluşturabilirsin ve bu sınıra ulaştın. Yenisini {{count, number}} dakika sonra oluşturabilirsin.",
+      "tooManyServers": "Zaten en fazla sayıda sunucudasın (sınır: {{max}}). Yenisini oluşturmak için birinden ayrıl.",
+      "other": "Sunucu oluşturulamadı. Tekrar dene."
+    },
+    "connect": {
+      "tooManyServers": "Zaten en fazla sayıda sunucudasın (sınır: {{max}}). Buna katılmak için birinden ayrıl.",
+      "banned": "Katılamazsın: bu sunucudan yasaklandın.",
+      "tooManyAttempts": "Art arda çok fazla deneme. Biraz bekle ve tekrar dene."
+    }
+  },
+  "invite": {
+    "title": "Davet et: {{name}}",
+    "description": "Arkadaşlarına gönder ya da bağlantıyı paylaş.",
+    "noFriends": "Arkadaşların olduğunda onları buradan tek tıkla davet edebilirsin. O zamana kadar bağlantıyı paylaş.",
+    "searchLabel": "Arkadaşlarında ve gruplarında ara",
+    "searchPlaceholder": "Arkadaş ara",
+    "noResults": "Arkadaşların ve grupların arasında bu adda kimse yok.",
+    "friendsAndGroups": "Arkadaşlar ve gruplar",
+    "row": {
+      "alreadyIn": "Zaten sunucuda",
+      "group_one": "Grup, {{count}} kişi",
+      "group_other": "Grup, {{count}} kişi",
+      "sent": "Gönderildi",
+      "inviteUser": "Davet et: {{name}}",
+      "sending": "Gönderiliyor",
+      "invite": "Davet et"
+    },
+    "sending": {
+      "tooManyInARow": "Art arda çok fazla gönderdin. Biraz bekle.",
+      "noLongerAllowed": "Artık bu sunucuya davet edemezsin.",
+      "error": "Gönderilemedi."
+    },
+    "shareLink": "Ya da bağlantıyı paylaş",
+    "overview": {
+      "expiresUnlimited": "Süre: {{duration}}, kullanım sınırı yok.",
+      "expiresWithUses_one": "Süre: {{duration}}, {{count}} kullanımlık.",
+      "expiresWithUses_other": "Süre: {{duration}}, {{count, number}} kullanımlık.",
+      "neverExpiresUnlimited": "Süresi dolmaz, kullanım sınırı yok.",
+      "neverExpiresWithUses_one": "Süresi dolmaz, {{count}} kullanımlık.",
+      "neverExpiresWithUses_other": "Süresi dolmaz, {{count, number}} kullanımlık.",
+      "custom": "Sunucunun bağlantısı: süresi dolmaz, kullanım sınırı yok."
+    },
+    "keepAsIs": "Böyle kalsın",
+    "change": "Değiştir",
+    "createAnother": "Süreli ya da sınırlı bir tane oluştur",
+    "useCustom": "Sunucunun bağlantısını kullan",
+    "creatingLink": "Bağlantı oluşturuluyor…",
+    "link": "Davet bağlantısı",
+    "error": "Bağlantı oluşturulamadı. Burada davet etme iznin olmayabilir.",
+    "tooManyError": "Bu sunucuda az önce çok fazla bağlantı oluşturuldu. Birkaç dakika sonra tekrar dene.",
+    "expiresAfter": "Süre",
+    "expiry": {
+      "thirtyMinutes": "30 dakika",
+      "oneHour": "1 saat",
+      "sixHours": "6 saat",
+      "oneDay": "1 gün",
+      "sevenDays": "7 gün",
+      "never": "Sınırsız"
+    },
+    "uses": "Kullanım",
+    "unlimited": "Sınırsız",
+    "usesCount_one": "{{count}} kullanım",
+    "usesCount_other": "{{count, number}} kullanım",
+    "createWithThis": "Bu ayarlarla bağlantı oluştur",
+    "titleVoice": "{{channel}} kanalına davet et",
+    "descriptionVoice": "Kabul eden, {{name}} sunucusundaki {{channel}} ses kanalına katılır.",
+    "pause": "Katılımlar duraklatıldı. {{until}} Davet kullanan kişi o zamana kadar katılamaz."
+  },
+  "card": {
+    "labelMine": "Bir sunucuya davet gönderdin",
+    "labelOthers": "Bir sunucuya katılmaya davet edildin",
+    "loading": "Davet yükleniyor",
+    "invalid": "Geçersiz davet",
+    "notLoaded": "Davet yüklenmedi",
+    "loadFailed": "Yüklenemedi",
+    "expiredMine": "Süresi dolmuş ya da iptal edilmiş. Yenisini oluştur.",
+    "expiredOthers": "Süresi dolmuş ya da iptal edilmiş. Yenisini iste.",
+    "checkConnection": "Bağlantını kontrol et.",
+    "inviteTo": "Davet: {{name}}",
+    "online_one": "{{count, number}} çevrimiçi",
+    "online_other": "{{count, number}} çevrimiçi",
+    "members_one": "{{count, number}} üye",
+    "members_other": "{{count, number}} üye",
+    "joinedGoTo": "Katıldın: {{name}} sunucusuna git",
+    "joined": "Katıldın",
+    "joining": "Katılıyorsun",
+    "join": "Katıl",
+    "labelFrom": "{{name}} seni bir sunucuya davet etti",
+    "voice": {
+      "labelMine": "Bir ses kanalına davet gönderdin",
+      "labelOthers": "Bir ses kanalına davet edildin",
+      "labelFrom": "{{name}} seni bir ses kanalına davet etti",
+      "privateChannel": "Bir ses kanalı",
+      "inside_one": "İçeride {{count, number}} kişi",
+      "inside_other": "İçeride {{count, number}} kişi",
+      "inviteTo": "{{name}} sunucusundaki {{channel}} kanalına davet",
+      "joinServer": "{{channel}} kanalına katıl",
+      "youAreIn": "İçeridesin"
+    }
+  },
+  "createChannel": {
+    "channelTitle": "Kanal oluştur",
+    "categoryTitle": "Kategori oluştur",
+    "type": "Tür",
+    "text": "Metin",
+    "textDetail": "Mesajlar, fotoğraflar, dosyalar ve bahsetmeler",
+    "voice": "Ses",
+    "voiceDetail": "Konuşma, ekran paylaşımı ve aynı anda yazmak için sohbet",
+    "categoryName": "Kategori adı",
+    "channelName": "Kanal adı",
+    "categoryExample": "projeler",
+    "channelExample": "yeni-kanal",
+    "nameHint": "Boşluk ve büyük harf olmadan: tireler kendiliğinden eklenir.",
+    "inCategory": "Kategori",
+    "noCategory": "Kategori yok",
+    "error": "Oluşturulamadı. Adı kontrol et ve tekrar dene."
+  },
+  "members": {
+    "panel": "Sunucu üyeleri",
+    "loading": "Üyeler yükleniyor…",
+    "online": "Çevrimiçi",
+    "offline": "Çevrimdışı",
+    "owner": "Sunucu sahibi",
+    "options": "Seçenekler: {{name}}",
+    "kick": {
+      "action": "Sunucudan at",
+      "title": "Sunucudan at: {{name}}",
+      "error": "Sunucudan atılamadı. Bu kişinin rolü seninkiyle aynı seviyede ya da daha yüksek olabilir.",
+      "text": "Sunucudan çıkar ama biri onu yeniden davet ederse geri dönebilir."
+    },
+    "ban": {
+      "action": "Yasakla",
+      "title": "Yasakla: {{name}}",
+      "error": "Yasaklanamadı. Bu kişinin rolü seninkiyle aynı seviyede ya da daha yüksek olabilir.",
+      "text": "Sunucudan çıkar ve biri ayarlardan yasağı kaldırana kadar yeni bir davetle bile geri giremez."
+    },
+    "timedOut": "{{time}} tarihine kadar zaman aşımında"
+  },
+  "sort": {
+    "name": {
+      "category": "{{name}} kategorisi",
+      "channel": "#{{name}}",
+      "end": "liste sonu",
+      "role": "rol"
+    },
+    "move": "Taşı: {{name}}",
+    "moveCategory": "Kategoriyi taşı: {{name}}",
+    "announcement": {
+      "pickedUp": "Alındı: {{name}}.",
+      "over": "{{name}} şimdi şunun üzerinde: {{destination}}.",
+      "overNothing": "{{name}} artık hiçbir yerin üzerinde değil.",
+      "droppedOver": "{{name}} bırakıldı. Konum: {{destination}}.",
+      "dropped": "Bırakıldı: {{name}}.",
+      "canceled": "İptal edildi: {{name}} eski yerine döndü."
+    },
+    "instructions": {
+      "list": "Taşımak için Boşluk tuşuna bas, ok tuşlarıyla yerine götür ve bırakmak için yeniden Boşluk tuşuna bas. Escape iptal eder.",
+      "tree": "Taşımak için Boşluk tuşuna bas. Yukarı ve aşağı ok tuşlarıyla yeri seçersin; bir kategorinin kenarında sol ve sağ ok tuşlarıyla dışarıda mı içeride mi kalacağını seçersin. Boşluk bırakır, Escape iptal eder."
+    },
+    "target": {
+      "atEnd": "{{name}} en sona gidecek.",
+      "before": "{{name}} şundan önce gidecek: {{destination}}.",
+      "insideAtEnd": "{{name}} şu kategorinin içine, en sona gidecek: {{category}}.",
+      "insideBefore": "{{name}} şu kategorinin içine gidecek: {{category}}. Önünde: {{destination}}.",
+      "outsideAtEnd": "{{name}} kategorilerin dışına, en sona gidecek.",
+      "outsideBefore": "{{name}} kategorilerin dışına gidecek. Önünde: {{destination}}.",
+      "hintLeaveOutside": "Dışarıda bırakmak için sol ok.",
+      "hintPutInside": "Kategorinin içine koymak için sağ ok."
+    },
+    "chip": {
+      "noCategory": "Kategorisiz",
+      "in": "Kategori: {{category}}"
+    }
+  },
+  "channel": {
+    "back": "Kanallara dön",
+    "hideMembers": "Üye listesini gizle",
+    "showMembers": "Üye listesini göster",
+    "messageIn": "#{{name}} kanalına mesaj gönder",
+    "messageInVoice": "{{name}} kanalına mesaj gönder",
+    "searchIn": "Ara: {{name}}",
+    "joinVoice": "Sese katıl",
+    "welcome": "#{{name}} kanalına hoş geldin",
+    "welcomeVoice": "{{name}} kanalına hoş geldin",
+    "beginning": "#{{name}} kanalının başlangıcı.",
+    "beginningVoice": "{{name}} sohbetinin başlangıcı. Buraya yazdıkların, seste kimse olmasa da kalır.",
+    "someone": "Biri",
+    "notifiesEveryone": "Tüm sunucuya haber verir",
+    "nothingToRead": {
+      "title": "Burada okuyabileceğin bir şey yok",
+      "text": "Bu sunucuda sana açık bir metin kanalı yok. Bir hata olduğunu düşünüyorsan sunucuyu yöneten kişiye sor."
+    }
+  },
+  "invitePage": {
+    "signedOut": {
+      "description": "Şimdi gir, aynı adımda katıl. Sonra hesabını saklamak istersen hiçbir şey kaybetmeden kayıt olursun.",
+      "haveAccount": "Zaten hesabın var mı? <anchor>Giriş yap</anchor> ve bu davete geri dönersin.",
+      "continueAndJoin": "Kayıt olmadan gir ve katıl",
+      "logInFailed": "Giriş yapılamadı. Tekrar dene.",
+      "error": "Olmadı: davetin süresi dolmuş olabilir.",
+      "logIn": "Hesabımla giriş yap"
+    },
+    "checking": "Davet kontrol ediliyor…",
+    "invalid": {
+      "title": "Bu davet geçersiz",
+      "text": "Süresi dolmuş, kullanım hakkı bitmiş ya da iptal edilmiş olabilir. Sana gönderen kişiden yeni bir bağlantı iste.",
+      "goToMessages": "Mesajlarıma git",
+      "goToKlang": "Klang’a git"
+    },
+    "youAreInvited": "Bir sunucuya katılmaya davet edildin",
+    "accept": "Daveti kabul et",
+    "invitesYou": "<name>{{name}}</name> seni bu sunucuya davet etti",
+    "goToServer": "Sunucuya git",
+    "app": {
+      "label": "Masaüstü uygulamasında aç",
+      "question": "Bilgisayarında Klang var mı?",
+      "opening": "Davet uygulamada açılıyor. Bir şey olmazsa buradan devam et.",
+      "open": "Uygulamada aç",
+      "continue": "Tarayıcıda devam et"
+    },
+    "voice": {
+      "leadsTo": "Seni ses kanalına götürür",
+      "join": "Ses kanalına katıl",
+      "accept": "Kabul et ve sese katıl"
+    },
+    "raids": {
+      "pause": "Bu sunucu katılımları duraklattı. {{timeLeft}} sonra katılabilirsin.",
+      "pauseIndefinite": "Bu sunucu katılımları şimdilik duraklattı. Daha sonra tekrar dene.",
+      "accountAge": "Bu sunucu en az {{accountAge}} eski hesaplar istiyor, bu yüzden yeni bir misafir hesabı henüz katılamaz. Zaten bir hesabın varsa giriş yap."
+    }
+  },
+  "preview": {
+    "title": "Klang’da {{name}} sunucusuna katıl",
+    "description": "{{name}} sunucusuna davet edildin: {{members}}, {{online}}.",
+    "online_one": "{{count, number}} çevrimiçi",
+    "online_other": "{{count, number}} çevrimiçi",
+    "members_one": "{{count, number}} üye",
+    "members_other": "{{count, number}} üye",
+    "titleVoice": "Klang’de {{name}} sunucusundaki {{channel}} kanalına katıl",
+    "descriptionVoice": "{{name}} sunucusundaki {{channel}} ses kanalına davet edildin: {{members}}, {{online}}."
+  },
+  "timeout": {
+    "timeout": "Zaman aşımı ver",
+    "howLong": "Ne kadar süreyle",
+    "remove": "Zaman aşımını kaldır",
+    "done": "{{name}} adlı kişiye {{duration}} zaman aşımı verdin.",
+    "removed": "{{name}} adlı kişinin zaman aşımını kaldırdın.",
+    "error": "Zaman aşımı verilemedi. Tekrar dene.",
+    "timedOutNotice": "{{server}} sunucusunda {{duration}} zaman aşımı aldın. Okuyabilirsin ama mesaj gönderemez, tepki veremez ve sese katılamazsın.",
+    "releasedNotice": "{{server}} sunucusundaki zaman aşımın kaldırıldı."
+  },
+  "nickname": {
+    "titleOwn": "Takma adı değiştir",
+    "titleOther": "{{name}} için takma adı değiştir",
+    "descriptionOwn": "Yalnızca {{server}} sunucusunda görünür. Başka her yerde adın aynı kalır.",
+    "descriptionOther": "Yalnızca {{server}} sunucusunda görünecek. Dışında adı değişmez.",
+    "label": "Takma ad",
+    "helpOwn": "Boş bırakırsan {{name}} olarak görünürsün.",
+    "helpOther": "Boş bırakırsan {{name}} olarak görünür.",
+    "preview": "Önizleme",
+    "remove": "Takma adı kaldır",
+    "tooLong": "En fazla {{max}} karakter.",
+    "oneLine": "Takma ad tek satırdır ve görünen bir şey içermelidir.",
+    "locked": "Bu sunucu o takma ada izin vermiyor (kural “{{rule}}”). Başka bir tane dene.",
+    "noPermission": "Bu takma adı artık değiştiremezsin: iznin kaldırıldı ya da hiyerarşi değişti."
+  },
+  "serverProfile": {
+    "title": "Sunucu profilini düzenle",
+    "description": "{{server}} sunucusunda böyle görünürsün. Başka her yerde normal profilin.",
+    "avatar": "Avatar",
+    "banner": "Afiş",
+    "changeAvatar": "Avatarı değiştir",
+    "addBanner": "Afiş ekle",
+    "changeBanner": "Afişi değiştir",
+    "useGlobal": "Profildekini kullan",
+    "uploading": "Yükleniyor…",
+    "removing": "Kaldırılıyor…",
+    "formats": "PNG, JPEG veya WebP, en fazla {{size}}.",
+    "formatsWithAnimated": "PNG, JPEG, WebP veya hareketli GIF, en fazla {{size}}.",
+    "animatedIsPaid": "Hareketli avatar ve afişler Plus ve Pro içindir.",
+    "animatedUpsell": "Hareketli avatar ve afişler Plus veya Pro ile gelir.",
+    "seePlans": "Planlara bak",
+    "guestBanner": "Kayıtlı bir hesapla buraya da afiş koyabilirsin.",
+    "bio": "Hakkımda",
+    "bioHint": "Boş bırakırsan normal “Hakkımda” yazın görünür.",
+    "preview": "{{server}} içinde",
+    "elsewhere": "Başka her yerde normal profilin",
+    "saved": "Kaydedildi"
+  },
+  "raids": {
+    "notice": "{{server}} sunucusunda baskın uyarısı: katılımlar {{pause}} boyunca duraklatıldı."
+  }
+}

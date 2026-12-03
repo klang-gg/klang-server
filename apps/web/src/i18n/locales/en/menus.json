@@ -1,0 +1,103 @@
+{
+  "person": {
+    "label": "Options for {{name}}",
+    "profile": "Profile",
+    "mention": "Mention",
+    "message": "Message",
+    "add": "Add friend",
+    "accept": "Accept friend request",
+    "cancel": "Cancel friend request",
+    "remove": "Remove friend",
+    "roles": "Roles",
+    "changeNickname": "Change nickname",
+    "transferOwnership": "Transfer ownership",
+    "copyUsername": "Copy username",
+    "copyId": "Copy user ID",
+    "removeFriend": {
+      "title": "Remove {{name}} from your friends",
+      "text": "To be friends again, one of you will have to send a new request."
+    },
+    "invite": "Invite to server"
+  },
+  "channel": {
+    "label": "Options for {{name}}",
+    "openChat": "Open chat",
+    "markRead": "Mark as read",
+    "copyLink": "Copy link",
+    "edit": "Edit channel",
+    "editCategory": "Edit category",
+    "collapse": "Collapse category",
+    "expand": "Expand category",
+    "copyId": "Copy ID"
+  },
+  "server": {
+    "label": "Options for {{name}}",
+    "markRead": "Mark as read",
+    "copyId": "Copy server ID"
+  },
+  "role": {
+    "label": "Options for {{name}}",
+    "copyId": "Copy role ID"
+  },
+  "message": {
+    "addReactions": "Add reaction",
+    "save": "Save message",
+    "removeFromSaved": "Remove from saved",
+    "markUnread": "Mark unread",
+    "copyId": "Copy message ID",
+    "viewReactions": "View reactions",
+    "removeReactions": "Remove all reactions"
+  },
+  "conversation": {
+    "label": "Options for {{name}}",
+    "markRead": "Mark as read",
+    "pin": "Pin conversation",
+    "unpin": "Unpin conversation",
+    "pinFailed": "Couldn’t pin the conversation. Try again.",
+    "unpinFailed": "Couldn’t unpin the conversation. Try again.",
+    "copyId": "Copy conversation ID"
+  },
+  "mute": {
+    "mute": {
+      "server": "Mute server",
+      "channel": "Mute channel",
+      "conversation": "Mute conversation",
+      "category": "Mute category"
+    },
+    "remove": {
+      "server": "Unmute server",
+      "channel": "Unmute channel",
+      "conversation": "Unmute conversation",
+      "category": "Unmute category"
+    },
+    "forDuration": {
+      "fifteenMinutes": "For 15 minutes",
+      "oneHour": "For 1 hour",
+      "eightHours": "For 8 hours",
+      "oneDay": "For 24 hours"
+    },
+    "untilTurnedOn": "Until I turn it back on",
+    "untilToday": "Muted until {{time}}",
+    "untilTomorrow": "Muted until tomorrow at {{time}}",
+    "indefinite": "Muted until you turn it back on",
+    "failed": "Couldn’t change the mute. Try again."
+  },
+  "notificationLevel": {
+    "title": "Notifications",
+    "all": "All messages",
+    "allDetail": "Every message plays a sound and notifies you",
+    "mentions": "Only mentions",
+    "mentionsDetail": "Your name, your roles and @everyone",
+    "nothing": "Nothing",
+    "nothingDetail": "Silent even for mentions, which still show their count",
+    "failed": "Couldn’t change the notifications. Try again."
+  },
+  "apps": {
+    "label": "Apps"
+  },
+  "privacy": {
+    "title": "Privacy",
+    "allowDms": "Allow direct messages from server members",
+    "failed": "Couldn’t save it. Try again."
+  }
+}

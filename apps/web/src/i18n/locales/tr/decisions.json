@@ -1,0 +1,52 @@
+{
+  "notice": {
+    "from": "Klang ekibinden bir karar",
+    "statement": "Ekipten not",
+    "close": "Kapat",
+    "failed": "Karar yüklenemedi. Birazdan tekrar dene."
+  },
+  "types": {
+    "warning": "Klang ekibinden bir uyarı",
+    "content_removal": "İçerik kaldırıldı",
+    "feature_limit": "Özellikler sınırlandı",
+    "suspension": "Hesap askıya alındı",
+    "ban": "Hesap kapatıldı",
+    "guild_suspension": "Sunucu askıya alındı",
+    "application_suspension": "Uygulama askıya alındı"
+  },
+  "limits": {
+    "view": "Kararı gör",
+    "direct_messages": {
+      "composer": "{{date}} tarihine kadar özel mesajlarda ya da gruplarda yazamazsın."
+    },
+    "friend_requests": {
+      "add": "{{date}} tarihine kadar arkadaşlık isteği gönderemezsin. Gelenleri yine de kabul edebilirsin."
+    },
+    "purchases": {
+      "here": "{{date}} tarihine kadar plan, tier ya da Overture Pass satın alamazsın. Zaten sahip olduğun şeyler kalır ve onları iptal edebilirsin."
+    },
+    "reports": {
+      "here": "{{date}} tarihine kadar şikâyette bulunamazsın. Hesabınla ilgili bir karara yine de itiraz edebilirsin."
+    }
+  },
+  "settings": {
+    "title": "Ekip kararları",
+    "description": "Klang ekibinin hesabınla ilgili verdiği kararlar ve aldığın bildirimler. Her birine bir kez itiraz edebilirsin.",
+    "empty": "Ekip hesabınla ilgili bir karar vermedi.",
+    "inForceUntil": "Bitiş: {{date}}",
+    "inForce": "Yürürlükte",
+    "ended": "Sona erdi",
+    "lifted": "Kaldırıldı",
+    "appealed": "İtiraz edildi",
+    "more": "Daha fazla göster"
+  },
+  "banner": {
+    "close": "Duyuruyu kapat",
+    "opens": "{{domain}} adresini aç"
+  },
+  "inbox": {
+    "decision": "Klang ekibi hesabınla ilgili bir karar verdi",
+    "lifted": "Klang ekibi hesabınla ilgili bir kararı kaldırdı",
+    "open": "Bildirimi oku"
+  }
+}

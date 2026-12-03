@@ -1,0 +1,212 @@
+{
+  "unregistered": "Niezarejestrowane",
+  "signals": {
+    "klangcord_flag": "Flaga Klangcord",
+    "klangcord_pill": "Plakietka Klangcord",
+    "klangcord_theme": "Styl Klangcord",
+    "json_parse_patched": "Zmieniony JSON.parse",
+    "response_json_patched": "Zmieniony Response.json",
+    "rtc_set_parameters_patched": "Zmieniony setParameters",
+    "get_display_media_patched": "Zmieniony getDisplayMedia"
+  },
+  "list": {
+    "title": "Użytkownicy",
+    "description": "Konta na platformie i ich stan w tej chwili.",
+    "filtersLabel": "Kto",
+    "filters": {
+      "all": {
+        "label": "Wszyscy",
+        "empty": "Nikt nie pasuje."
+      },
+      "online": {
+        "label": "Teraz online",
+        "empty": "Nikt nie jest teraz online."
+      },
+      "inVoice": {
+        "label": "Na głosowym",
+        "empty": "Nikt nie jest teraz na głosowym."
+      },
+      "sanctioned": {
+        "label": "Z sankcją",
+        "empty": "Nikt nie ma obowiązującej sankcji."
+      },
+      "modified": {
+        "label": "Zmodyfikowany klient",
+        "empty": "Nikt nie zalogował się zmodyfikowaną kopią Klang."
+      },
+      "flagged": {
+        "label": "Oznaczone rejestracje",
+        "empty": "Brak nowych kont do sprawdzenia."
+      },
+      "refused": {
+        "label": "Odrzucone rejestracje",
+        "empty": "Brak odrzuconych rejestracji z tym e-mailem lub IP w ostatnich 30 dniach."
+      }
+    },
+    "search": "Szukaj po nazwie, nazwie użytkownika, e-mailu lub ID",
+    "sanctioned": "Z sankcją",
+    "joined": "Dołączenie: {{date}}",
+    "modifiedLabel": "Zmodyfikowane klienty",
+    "lastSeen": "Ostatnia aktywność {{when}}",
+    "since": "Od {{date}}",
+    "flaggedLabel": "Oznaczone nowe konta",
+    "reviewLabel": "Które",
+    "review": {
+      "pending": "Do sprawdzenia",
+      "cleared": "Sprawdzone"
+    },
+    "clearedEmpty": "Brak sprawdzonych oznaczeń w ostatnich 30 dniach.",
+    "fromIpOf": "Z {{ip}}, adresu IP osoby {{name}}",
+    "signedUp": "Rejestracja {{when}}",
+    "reviewedBy": "Sprawdza: {{name}}",
+    "refusedSearch": "E-mail lub IP",
+    "refusedHint": "Wyszukaj e-mail lub IP osoby, która napisała na {{contact}}. Odrzucone rejestracje są przechowywane 30 dni.",
+    "refusedHintNoContact": "Wyszukaj e-mail lub IP osoby, która się z tobą skontaktowała. Odrzucone rejestracje są przechowywane 30 dni.",
+    "refusedInvalid": "Wpisz pełny e-mail lub adres IP.",
+    "refusedLabel": "Odrzucone rejestracje",
+    "anonymousSignup": "Bez rejestracji",
+    "refusedBy": "Urządzenie zablokowane przez sankcję dla {{name}}",
+    "someoneSanctioned": "osoba z sankcją"
+  },
+  "sanction": {
+    "lifted": "Uchylona",
+    "inForce": "Obowiązuje",
+    "expired": "Wygasła",
+    "read": "Przeczytana {{when}}",
+    "unread": "Jeszcze nieprzeczytana",
+    "liftedFromPage": "Uchylona na stronie tej osoby"
+  },
+  "signupBlock": {
+    "heading": "Blokady rejestracji: z urządzeń tej osoby nie da się zakładać kont, a nowe z jej adresów IP są oznaczane",
+    "kinds": {
+      "ip": "IP",
+      "device": "Urządzenie"
+    },
+    "period": "Od {{from}} do {{to}}",
+    "lifted": "Uchylona",
+    "liftedBy": "Uchylona przez {{name}}",
+    "active": "Aktywna",
+    "expired": "Wygasła",
+    "liftTitle": "Uchyl blokadę rejestracji",
+    "liftText": {
+      "ip": "Nowe konta z adresu IP {{value}} nie będą już oznaczane. Sankcja pozostaje bez zmian.",
+      "device": "Z urządzenia {{value}} znów można zakładać konta. Sankcja pozostaje bez zmian."
+    },
+    "liftAction": "Uchyl blokadę",
+    "liftPlaceholder": "Dlaczego: wspólne IP, uczelnia…",
+    "flags": "Oznacza rejestracje",
+    "shared": "Wspólny",
+    "sharedTitle_one": "W 30 dniach wcześniej używało go jeszcze {{count}} urządzenie: niczego nie oznacza.",
+    "sharedTitle_few": "W 30 dniach wcześniej używały go jeszcze {{count}} urządzenia: niczego nie oznacza.",
+    "sharedTitle_many": "W 30 dniach wcześniej używało go jeszcze {{count}} urządzeń: niczego nie oznacza.",
+    "sharedTitle_other": "W 30 dniach wcześniej używało go jeszcze {{count}} urządzenia: niczego nie oznacza."
+  },
+  "billing": {
+    "plan": "Plan:",
+    "givePlan": "Daj plan",
+    "subscriptions": "Subskrypcje",
+    "noSubscriptions": "Ta osoba za nic nie zapłaciła.",
+    "gifts": "Prezenty od zespołu",
+    "noGifts": "Zespół nic tej osobie nie podarował.",
+    "payments": "Płatności",
+    "noPayments": "Ta osoba nic nie zapłaciła przez Stripe."
+  },
+  "conversations": {
+    "lastMessage": "Ostatnia wiadomość {{date}}",
+    "closed": "Zamknięta {{date}}",
+    "note": "Z kim i kiedy. Aby przeczytać rozmowę, trzeba otworzyć dochodzenie z podaniem powodu.",
+    "empty": "Brak rozmów prywatnych."
+  },
+  "page": {
+    "sanction": "Nałóż sankcję",
+    "email": "E-mail",
+    "joined": "Dołączenie",
+    "twoFactor": "Uwierzytelnianie dwuskładnikowe",
+    "reportsMade": "Zgłoszenia tej osoby",
+    "modifiedClient": "Zmodyfikowany klient: ostatnio wykryty {{when}}",
+    "firstSeen": "Pierwsze wykrycie: {{date}}",
+    "sanctionUntil": "{{sanction}} do {{date}}",
+    "tabsLabel": "Co pokazać",
+    "tabs": {
+      "moderation": "Moderacja",
+      "conversations": "Rozmowy",
+      "servers": "Serwery",
+      "sessions": "Sesje",
+      "billing": "Płatności"
+    },
+    "sanctions": "Sankcje",
+    "noSanctions": "Brak sankcji.",
+    "reportsAbout": "Zgłoszenia dotyczące tej osoby",
+    "noReports": "Nikt jej nie zgłosił.",
+    "noServers": "Nie jest na żadnym serwerze.",
+    "owner": "Właściciel",
+    "noSessions": "Brak otwartych sesji.",
+    "unknownBrowser": "Nieznana przeglądarka",
+    "sessionSince": "Od {{date}}"
+  },
+  "staff": {
+    "title": "Zespół",
+    "description": "Moderatorzy i administratorzy. Aby wejść do panelu, potrzebują uwierzytelniania dwuskładnikowego.",
+    "noTwoFactor": "Bez 2FA",
+    "since": "od {{date}}",
+    "you": "Ty",
+    "roleOf": "Rola: {{name}}",
+    "addTitle": "Dodaj kogoś",
+    "addText": "Wklej ID tej osoby (znajdziesz je na jej stronie w sekcji Użytkownicy). Dołącza jako moderator; możesz to później zmienić.",
+    "accountId": "ID konta"
+  },
+  "auditLog": {
+    "title": "Dziennik zespołu",
+    "description": "Wszystko, co zespół robi lub przegląda. Nie można go edytować ani usuwać.",
+    "label": "Dziennik",
+    "actions": {
+      "login": "Logowanie do panelu",
+      "staff_update": "Zmiana w zespole",
+      "report_view": "Otwarcie zgłoszenia",
+      "report_resolve": "Rozpatrzenie zgłoszenia",
+      "report_dismiss": "Odrzucenie zgłoszenia",
+      "content_view": "Odczyt rozmowy",
+      "investigation_open": "Otwarcie dochodzenia",
+      "user_view": "Otwarcie strony użytkownika",
+      "guild_view": "Otwarcie strony serwera",
+      "sanction_create": "Nałożenie sankcji",
+      "sanction_revoke": "Uchylenie sankcji",
+      "message_remove": "Usunięcie wiadomości",
+      "avatar_remove": "Usunięcie awatara",
+      "banner_remove": "Usunięcie banera profilu",
+      "bio_remove": "Usunięcie sekcji „O mnie”",
+      "display_name_reset": "Reset wyświetlanej nazwy",
+      "guild_icon_remove": "Usunięcie ikony serwera",
+      "guild_banner_remove": "Usunięcie banera serwera",
+      "beta_invite_create": "Utworzenie kodów bety",
+      "beta_invite_revoke": "Unieważnienie kodu bety",
+      "billing_view": "Wgląd w dane płatności",
+      "subscription_cancel": "Anulowanie subskrypcji z końcem okresu",
+      "subscription_revoke": "Unieważnienie subskrypcji",
+      "order_refund": "Zwrot za płatność",
+      "plan_grant_create": "Przyznanie planu",
+      "plan_grant_revoke": "Usunięcie podarowanego planu",
+      "game_create": "Dodanie gry do katalogu",
+      "game_update": "Zmiana gry w katalogu",
+      "game_task_start": "Uruchomienie zadania katalogu gier",
+      "discovery_hide": "Usunięcie serwera z Odkrywaj",
+      "discovery_unhide": "Przywrócenie serwera do Odkrywaj",
+      "discovery_feature": "Polecenie serwera w Odkrywaj",
+      "discovery_unfeature": "Usunięcie serwera z polecanych w Odkrywaj",
+      "overture_revoke": "Unieważnienie Overture Pass",
+      "channel_view": "Sprawdzenie, czym jest rozmowa",
+      "investigation_close": "Zamknięcie dochodzenia"
+    }
+  },
+  "signupFlag": {
+    "title": "Nowe konto z adresu IP osoby z sankcją",
+    "text": "Utworzone {{when}} z {{ip}}, adresu IP, którego {{name}} używał(a) przed sankcją.",
+    "open": "Zobacz sankcję",
+    "clear": "Oznacz jako sprawdzone",
+    "clearTitle": "Oznacz konto jako sprawdzone",
+    "clearText": "Zniknie z listy oznaczonych rejestracji. Konto się nie zmienia, sankcja też nie.",
+    "clearPlaceholder": "Dlaczego: rodzeństwo, wspólna sieć, już rozstrzygnięte…",
+    "reviewed": "Sprawdzone przez {{name}} {{when}}",
+    "reviewedNoName": "Sprawdzone {{when}}"
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "hidden": "Masqué",
+  "platform": "Système d’exploitation",
+  "igdbId": "ID IGDB",
+  "list": {
+    "title": "Jeux",
+    "description": "Le catalogue que détecte l’app de bureau, avec ses jaquettes IGDB.",
+    "filtersLabel": "Lesquels",
+    "filters": {
+      "all": {
+        "label": "Tous",
+        "empty": "Le catalogue est vide. Synchronisez-le avec Discord."
+      },
+      "withCover": {
+        "label": "Avec jaquette",
+        "empty": "Aucun n’a encore de jaquette."
+      },
+      "withoutCover": {
+        "label": "Sans jaquette",
+        "empty": "Tous ceux vérifiés dans IGDB ont une jaquette."
+      },
+      "unchecked": {
+        "label": "Non vérifiés",
+        "empty": "Ils ont tous été vérifiés dans IGDB."
+      },
+      "discord": {
+        "label": "De Discord",
+        "empty": "Il n’y en a aucun de la liste de Discord."
+      },
+      "staff": {
+        "label": "Par l’équipe",
+        "empty": "L’équipe n’en a ajouté aucun."
+      },
+      "hidden": {
+        "label": "Masqués",
+        "empty": "Aucun n’est masqué."
+      }
+    },
+    "search": "Rechercher par nom, exécutable ou ID",
+    "noMatch": "Aucun ne correspond.",
+    "andMore_one": "et {{count, number}} de plus",
+    "andMore_many": "et {{count, number}} de plus",
+    "andMore_other": "et {{count, number}} de plus",
+    "byStaff": "Par l’équipe",
+    "edited": "Modifié",
+    "coverSetByStaff": "Choisie par l’équipe",
+    "checkedInIgdb": "Vérifié dans IGDB",
+    "notChecked": "Non vérifié"
+  },
+  "stats": {
+    "inCatalog": "Dans le catalogue",
+    "inCatalogDetail": "{{byStaff}} par l’équipe, {{hidden}}",
+    "hidden_one": "{{count, number}} masqué",
+    "hidden_many": "{{count, number}} masqués",
+    "hidden_other": "{{count, number}} masqués",
+    "games_one": "{{count, number}} jeu",
+    "games_many": "{{count, number}} de jeux",
+    "games_other": "{{count, number}} jeux",
+    "withoutCoverDetail": "Vérifiés dans IGDB, introuvables",
+    "uncheckedDetail": "En attente d’une recherche dans IGDB"
+  },
+  "tasks": {
+    "names": {
+      "sync": "Synchroniser avec Discord",
+      "missingCovers": "Chercher les jaquettes manquantes",
+      "renewCovers": "Renouveler toutes les jaquettes",
+      "sweep": "Balayage automatique"
+    },
+    "phases": {
+      "catalog": "Téléchargement de la liste de Discord",
+      "covers": "Recherche des jaquettes dans IGDB"
+    },
+    "running": "En cours",
+    "savingList": "Enregistrement de la liste de Discord",
+    "starting": "Démarrage",
+    "progress": "{{phase}} : {{done}} sur {{total}}.",
+    "phaseOnly": "{{phase}}…",
+    "startedByAgo": "Lancée par {{name}} {{when}}.",
+    "progressLabel": "Progression",
+    "noneYet": "Aucune tâche n’est encore terminée. Le balayage automatique vérifie toutes les six heures s’il doit s’exécuter, et télécharge la liste de Discord une fois par semaine.",
+    "last": "La dernière : {{task}}",
+    "failed": "Échec",
+    "done": "Terminée",
+    "finished": "Terminée {{when}}, en {{duration}}.",
+    "finishedNoDate": "Terminée.",
+    "startedBy": "Lancée par {{name}}.",
+    "failures": {
+      "steps": {
+        "catalog": "Liste de Discord",
+        "covers": "IGDB"
+      },
+      "inStep": "{{step}} : {{text}}",
+      "cutOff": "Interrompue en cours de route : l’API s’est arrêtée pendant l’exécution. Ce qui a été fait est conservé ; relance-la pour la terminer.",
+      "unreachable": "Connexion impossible : pas de réponse ou délai trop long.",
+      "noIgdbKeys": "Sans clés IGDB (IGDB_CLIENT_ID et IGDB_CLIENT_SECRET), pas de jaquettes.",
+      "failed": "Échec."
+    },
+    "result": {
+      "discordList": "Liste de Discord",
+      "games": "Jeux",
+      "unchanged": "Sans changement",
+      "added": "Nouveaux",
+      "removed": "Retirés",
+      "igdbCovers": "Jaquettes IGDB",
+      "checked": "Vérifiés",
+      "found": "Trouvées",
+      "renewed": "Renouvelées",
+      "notFound": "Introuvables",
+      "fromPeople": "Venant des utilisateurs"
+    }
+  },
+  "maintenance": {
+    "title": "Maintenance",
+    "sync": "Synchroniser maintenant",
+    "syncText": "Comme le balayage hebdomadaire : télécharge la liste de Discord, ajoute les nouveaux jeux et cherche les jaquettes à mettre à jour.",
+    "missingCovers": "Chercher les jaquettes manquantes",
+    "missingCoversText": "Cherche dans IGDB les jeux sans jaquette, même s’ils ont été vérifiés récemment. Pas ceux que l’équipe a laissés sans jaquette.",
+    "noIgdb": "Sans clés IGDB dans cet environnement, impossible de les chercher.",
+    "renewCovers": "Renouveler toutes les jaquettes",
+    "renewCoversText": "Redemande à IGDB les jaquettes de tout le catalogue. Cela prend environ une minute.",
+    "renewConfirmText": "IGDB est de nouveau interrogé pour la jaquette de chaque jeu, y compris ceux vérifiés récemment. Cela représente environ 90 requêtes et prend environ une minute ; pendant ce temps, aucune autre tâche ne peut être lancée.",
+    "renewAll": "Tout renouveler",
+    "renewConfirmNote": "Celles que l’équipe a choisies à la main sont renouvelées par leur ID IGDB : elles ne changent pas de jeu."
+  },
+  "newGame": {
+    "title": "Ajouter un jeu",
+    "description": "Un jeu qui n’est pas dans la liste de Discord. Le balayage n’y touche pas et ne le supprime pas.",
+    "add": "Ajouter le jeu",
+    "adding": "Ajout…",
+    "name": "Nom",
+    "namePlaceholder": "Tel que les gens le connaissent",
+    "executable": "Exécutable",
+    "executablePlaceholder": "game.exe",
+    "executableHelp": "Le nom du processus ou la fin de son chemin. Le reste, sur sa page."
+  },
+  "cover": {
+    "title": "Jaquette",
+    "removedByStaff": "L’équipe l’a retirée {{when}}. Le balayage ne la cherche pas.",
+    "chosenByStaff": "Choisie par l’équipe {{when}}. Le balayage se contente de la renouveler.",
+    "notChecked": "Pas encore vérifié dans IGDB.",
+    "foundBySweep": "Trouvée par le balayage {{when}}.",
+    "notFoundBySweep": "Le balayage ne l’a pas trouvée {{when}}.",
+    "noYearOrPlatforms": "Sans année ni plateformes",
+    "current": "Actuelle",
+    "noCoverInIgdb": "Il n’a pas de jaquette dans IGDB.",
+    "useThis": "Utiliser celle-ci",
+    "remove": "Retirer la jaquette",
+    "automatic": "Revenir à la jaquette automatique",
+    "set": "Définir",
+    "search": "Rechercher dans IGDB",
+    "searchPlaceholder": "Le nom dans IGDB",
+    "searching": "Recherche…",
+    "nothingFound": "IGDB n’a rien qui s’appelle « {{name}} ». Essayez son nom anglais ou sans l’édition.",
+    "candidates": "Résultats IGDB"
+  },
+  "page": {
+    "nameAndAliases": "Nom et alias",
+    "aliases": "Alias",
+    "removeAlias": "Retirer l’alias {{alias}}",
+    "aliasPlaceholder": "Un autre nom sous lequel il est connu",
+    "aliasesHelp": "Ils aident à trouver sa jaquette dans IGDB. Ils ne servent pas à le détecter.",
+    "undo": "Annuler",
+    "saving": "Enregistrement…",
+    "save": "Enregistrer les modifications",
+    "executables": "Exécutables ({{n}})",
+    "removeExecutable": "Retirer {{name}}",
+    "onlyExecutable": "C’est le seul : ajoutez-en un autre avant de le retirer.",
+    "newExecutable": "Nouvel exécutable",
+    "newExecutablePlaceholder": "game.exe ou win64/game.exe",
+    "executablesHelp": "Le nom du processus ou la fin de son chemin. Il est enregistré en minuscules.",
+    "fromDiscord": "De la liste de Discord",
+    "addedByStaff": "Ajouté par l’équipe",
+    "editedByHand": "Modifié à la main",
+    "coverSet": "Jaquette choisie",
+    "backToDiscordHint": "La prochaine synchronisation remet le nom, les alias et les exécutables de Discord.",
+    "backToDiscord": "Revenir à la version de Discord",
+    "hide": "Masquer",
+    "unhide": "Afficher de nouveau",
+    "hiddenNote": "Masqué {{when}} : il n’est pas dans le catalogue de l’app de bureau, il n’est donc ni détecté ni affiché dans la présence.",
+    "data": "Données",
+    "discordId": "ID Discord",
+    "steamId": "ID Steam",
+    "seenInList": "Vu dans la liste",
+    "added": "Ajouté",
+    "staffLog": "Ce que l’équipe en a fait",
+    "staffLogEmpty": "Rien : il est tel que le balayage l’a apporté.",
+    "someone": "Quelqu’un",
+    "log": {
+      "game_create": "L’a ajouté",
+      "game_update": "L’a modifié",
+      "changedWhat": "L’a modifié : {{what}}"
+    },
+    "changed": {
+      "name": "le nom",
+      "aliases": "les alias",
+      "executables": "les exécutables",
+      "cover": "la jaquette",
+      "hid": "l’a masqué",
+      "unhid": "l’a réaffiché",
+      "backToDiscord": "l’a remis à la version de Discord"
+    }
+  }
+}

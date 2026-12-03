@@ -1,0 +1,189 @@
+{
+  "appearance": {
+    "ours": {
+      "midnight": "Mezzanotte",
+      "oled": "Nero puro",
+      "sakura": "Sakura",
+      "forest": "Bosco",
+      "ember": "Brace",
+      "high-contrast": "Contrasto elevato",
+      "sand": "Sabbia",
+      "mist": "Nebbia",
+      "overture": "Overture",
+      "overture-dawn": "Overture · Alba",
+      "overture-velvet": "Overture · Velluto"
+    },
+    "yours": "I tuoi temi",
+    "browse": "Esplora i temi",
+    "create": "Crea tema",
+    "withPlus": "Con Plus o Pro",
+    "published_zero": "Pubblicato",
+    "published_one": "Pubblicato, {{count}} installazione",
+    "published_many": "Pubblicato, {{count, number}} installazioni",
+    "published_other": "Pubblicato, {{count, number}} installazioni",
+    "private": "Solo tuo",
+    "from": "Di {{name}}",
+    "full_one": "Hai {{count}} tema, quanti ne consente il tuo piano. Eliminalo per crearne un altro.",
+    "full_many": "Hai {{count, number}} temi, quanti ne consente il tuo piano. Eliminane uno per crearne un altro.",
+    "full_other": "Hai {{count, number}} temi, quanti ne consente il tuo piano. Eliminane uno per crearne un altro.",
+    "noPlan": "I tuoi temi continuano a funzionare. Per modificarli o crearne altri, torna a Plus o Pro.",
+    "whatIsPaid": "Creare temi con i tuoi colori, una sfumatura o un’immagine di sfondo fa parte di Plus e Pro. Installare quelli che condividono gli altri è gratis.",
+    "actions": {
+      "menu": "Opzioni di {{name}}",
+      "edit": "Modifica",
+      "duplicate": "Duplica",
+      "publish": "Pubblica",
+      "unpublish": "Ritira la pubblicazione",
+      "copyLink": "Copia il link",
+      "delete": "Elimina",
+      "remove": "Rimuovi dai tuoi temi"
+    },
+    "accent": {
+      "title": "Colore principale",
+      "hint": "Quello dell’azione principale, del focus e di ciò che richiede la tua attenzione. Va sopra qualsiasi tema.",
+      "fromTheme": "Quello del tema",
+      "swatch": "Colore {{color}}",
+      "other": "Altro colore"
+    },
+    "fontSize": {
+      "title": "Dimensione del testo",
+      "small": "Più piccolo",
+      "tooBig": "Più grande",
+      "example": "Ecco come si leggono i messaggi con questa dimensione."
+    },
+    "corners": {
+      "title": "Angoli",
+      "square": "Squadrati",
+      "round": "Arrotondati"
+    },
+    "reset": {
+      "button": "Torna all’aspetto di Klang",
+      "hint": "Rimuove il tema, il tuo colore, la dimensione del testo e gli angoli. Se un tema rende l’app illeggibile, apri Klang con <code>?theme=default</code> alla fine dell’indirizzo."
+    },
+    "delete": {
+      "title": "Elimina «{{name}}»",
+      "confirm": "Elimina il tema",
+      "text": "Viene eliminato per sempre.",
+      "textPublished_one": "Viene eliminato per sempre e per tutti: la persona che l’ha installato torna al tema di Klang.",
+      "textPublished_many": "Viene eliminato per sempre e per tutti: le {{count, number}} persone che l’hanno installato tornano al tema di Klang.",
+      "textPublished_other": "Viene eliminato per sempre e per tutti: le {{count, number}} persone che l’hanno installato tornano al tema di Klang."
+    },
+    "overture": "Temi Overture",
+    "overtureText": "Solo per chi ha l’Overture Pass."
+  },
+  "editor": {
+    "defaultName": "Il mio tema",
+    "copy": "{{name}} (copia)",
+    "back": "Torna ad Aspetto",
+    "createTitle": "Crea tema",
+    "editTitle": "Modifica «{{name}}»",
+    "name": "Nome",
+    "from": "Parti da",
+    "groups": {
+      "backgrounds": "Sfondi",
+      "text": "Testo",
+      "accent": "Colore principale",
+      "states": "Stati",
+      "borders": "Bordi"
+    },
+    "derive": "Regola il resto da solo",
+    "colors": {
+      "surfaceGround": "Cornice",
+      "surfaceBase": "Pannello",
+      "surfaceRaised": "Schede e campo di scrittura",
+      "surfaceOverlay": "Menu e finestre",
+      "surfaceHover": "Al passaggio del mouse",
+      "surfaceSelected": "Selezionato",
+      "textPrimary": "Testo principale",
+      "textSecondary": "Testo secondario",
+      "textMuted": "Testo attenuato",
+      "accent": "Colore principale",
+      "accentHover": "Colore principale al passaggio",
+      "accentText": "Testo nel colore principale",
+      "accentSoft": "Menzioni",
+      "onAccent": "Testo sul colore principale",
+      "online": "Online",
+      "idle": "Inattivo",
+      "dnd": "Non disturbare",
+      "danger": "Pericolo",
+      "dangerText": "Testo di errore",
+      "success": "Fatto",
+      "warning": "Avviso",
+      "border": "Separatori",
+      "borderStrong": "Contorno dei campi"
+    },
+    "code": "Codice di {{color}}",
+    "opacity": "Opacità dei separatori",
+    "gradient": {
+      "title": "Sfumatura",
+      "hint": "Nella cornice, dietro la barra dei server e l’elenco, al posto del colore pieno.",
+      "angle": "Angolo",
+      "color": "Colore {{n}}",
+      "remove": "Rimuovi questo colore",
+      "add": "Aggiungi un colore"
+    },
+    "background": {
+      "title": "Immagine di sfondo",
+      "hint": "Nella cornice, sotto un velo del suo colore perché i testi restino leggibili. PNG, JPEG o WebP fino a {{size}}.",
+      "upload": "Carica immagine",
+      "change": "Cambia",
+      "uploading": "Caricamento…",
+      "remove": "Rimuovi",
+      "visibility": "Visibilità",
+      "blur": "Sfocatura",
+      "tooMuch": "Con così tanta immagine, i testi della cornice potrebbero essere difficili da leggere.",
+      "invalid": "Usa un’immagine PNG, JPEG o WebP.",
+      "tooBig": "L’immagine supera {{size}}.",
+      "uploadFailed": "Non è stato possibile caricare l’immagine. Riprova."
+    },
+    "preview": "Anteprima",
+    "previewHint": "Tutta l’app usa il tema mentre lo modifichi. Se esci senza salvare, torna quello di prima.",
+    "contrast": {
+      "title": "Leggibilità",
+      "good": "Tutto si legge bene.",
+      "unreadable": "Il testo principale non si legge sul pannello, sulla cornice o sulla sfumatura. Aumenta il contrasto per poterlo salvare.",
+      "pair": "{{foreground}} su {{background}}: {{ratio}}:1, ne servono {{min}}:1",
+      "more_one": "E {{count}} altro.",
+      "more_many": "E altri {{count, number}}.",
+      "more_other": "E altri {{count, number}}."
+    },
+    "create": "Crea tema",
+    "save": "Salva le modifiche"
+  },
+  "gallery": {
+    "title": "Esplora i temi",
+    "description": "Quelli che pubblicano gli altri. Provali prima di installarli.",
+    "empty": "Nessuno ha ancora pubblicato un tema. Il primo potrebbe essere il tuo.",
+    "more": "Mostra altri",
+    "byAndCount_zero": "Di {{name}}",
+    "byAndCount_one": "Di {{name}}, {{count}} installazione",
+    "byAndCount_many": "Di {{name}}, {{count, number}} installazioni",
+    "byAndCount_other": "Di {{name}}, {{count, number}} installazioni"
+  },
+  "shared": {
+    "title": "Tema",
+    "notFound": "Questo tema non esiste o non è più condiviso.",
+    "from": "Di {{name}}",
+    "trying": "Lo stai provando in tutta l’app. Quando chiudi torna il tuo.",
+    "installs_zero": "Nessuno l’ha ancora installato.",
+    "installs_one": "L’ha installato {{installs}} persona.",
+    "installs_many": "L’hanno installato {{installs}} persone.",
+    "installs_other": "L’hanno installato {{installs}} persone.",
+    "test": "Prova",
+    "stopTrying": "Smetti di provare",
+    "copy": "Copia il link",
+    "copied": "Link copiato",
+    "remove": "Rimuovi",
+    "inUse": "In uso",
+    "use": "Usa",
+    "installAndUse": "Installa e usa"
+  },
+  "card": {
+    "sharedWithYou": "Ti hanno condiviso un tema",
+    "youShared": "Hai condiviso un tema",
+    "view": "Vedi tema",
+    "label": "Tema {{name}}",
+    "loading": "Caricamento del tema",
+    "unavailable": "Tema non disponibile"
+  }
+}

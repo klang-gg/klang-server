@@ -1,0 +1,303 @@
+{
+  "title": "Sviluppatori",
+  "failed": "Qualcosa non è andato a buon fine. Controlla la connessione e riprova.",
+  "unsaved": "Hai modifiche non salvate.",
+  "unavailable": "I bot non sono disponibili su questo sito.",
+  "beta": {
+    "closedTitle": "I bot sono in beta chiusa",
+    "closedText": "Per ora solo gli account nella lista della beta possono creare applicazioni e aggiungere bot. La documentazione è aperta a tutti.",
+    "readDocs": "Leggi la documentazione dei bot",
+    "off": "Al momento i bot sono disattivati su Klang. Le tue applicazioni restano salvate, ma non si connettono finché i bot non tornano attivi."
+  },
+  "request": {
+    "action": "Richiedi l’accesso",
+    "title": "Richiedi l’accesso alla beta",
+    "intro": "Raccontaci cosa vuoi fare con i bot. Il team di Klang legge ogni richiesta e ti risponde nella posta in arrivo.",
+    "what": "Cosa vuoi creare",
+    "whatPlaceholder": "Un bot che avvisa nel mio server quando esce una nuova patch del gioco…",
+    "whatHint": "Almeno 20 caratteri.",
+    "tooShort": "Raccontaci un po’ di più: almeno 20 caratteri.",
+    "link": "Link (facoltativo)",
+    "linkHint": "Un sito, un repository o un server.",
+    "linkInvalid": "Deve essere un link che inizia con http:// o https://.",
+    "consent": "Accetto che il team di Klang mi scriva a <email>{{email}}</email> riguardo a questa richiesta.",
+    "send": "Invia richiesta",
+    "sending": "Invio in corso…",
+    "pending": "Richiesta inviata il {{date}} · in attesa",
+    "pendingText": "Ti avviseremo nella posta in arrivo appena il team l’avrà guardata.",
+    "rejected": "Questa volta non abbiamo potuto darti l’accesso",
+    "retry": "Puoi chiederlo di nuovo dal {{date}}.",
+    "guest": "Per richiedere l’accesso ti serve un account registrato, con l’email confermata.",
+    "unverified": "Per richiedere l’accesso, conferma prima la tua email.",
+    "openAccount": "Vai a Impostazioni › Account"
+  },
+  "name": {
+    "label": "Nome",
+    "hint": "È anche il nome del tuo bot. Puoi cambiarlo in seguito.",
+    "errors": {
+      "empty": "Dalle un nome.",
+      "too_short": "Il nome deve avere almeno 2 caratteri.",
+      "too_long": "Il nome può avere al massimo 32 caratteri.",
+      "reserved": "Questo nome non si può usare.",
+      "impersonation": "Il nome di un’applicazione non può contenere «Klang»."
+    }
+  },
+  "create": {
+    "title": "Nuova applicazione",
+    "text": "Ogni applicazione ha il suo bot. Dalle un nome e subito dopo avrai il suo token.",
+    "action": "Crea applicazione",
+    "creating": "Creazione…",
+    "terms": "Ho letto e accetto i <terms>termini per sviluppatori</terms>."
+  },
+  "list": {
+    "new": "Nuova applicazione",
+    "intro": "Un’applicazione ti dà un bot da aggiungere ai tuoi server. Funziona con le librerie per bot che conosci già: nella maggior parte dei casi basta cambiare l’URL di base e il token.",
+    "docs": "Come funziona",
+    "title": "Le tue applicazioni",
+    "counter": "{{used}} / {{max}}",
+    "suspended": "Sospesa",
+    "noServers": "Non è ancora in nessun server",
+    "servers_one": "In {{count}} server",
+    "servers_many": "In {{count, number}} server",
+    "servers_other": "In {{count, number}} server",
+    "emptyTitle": "Crea la tua prima applicazione",
+    "emptyText": "Il suo bot può rispondere nei tuoi server, pubblicare messaggi e reagire, con i permessi che gli dai.",
+    "full": "Hai raggiunto le 10 applicazioni della beta. Eliminane una per crearne un’altra."
+  },
+  "page": {
+    "back": "Torna alle tue applicazioni",
+    "sections": "Sezioni dell’applicazione",
+    "general": "Generale",
+    "bot": "Bot",
+    "install": "Installazione",
+    "notFound": "Questa applicazione non esiste o non è tua",
+    "backToList": "Vai alle tue applicazioni",
+    "suspended": "Il team di Klang ha sospeso questa applicazione. Il suo token non funziona e il suo bot resta nei suoi server senza fare nulla. Ti abbiamo mandato il motivo nella posta in arrivo.",
+    "verification": "Verifica"
+  },
+  "general": {
+    "icon": {
+      "change": "Cambia icona",
+      "uploading": "Caricamento…",
+      "remove": "Rimuovi",
+      "hint": "PNG, JPG o WebP. È anche l’immagine del profilo del tuo bot.",
+      "failed": "Non è stato possibile caricare l’icona. Prova con un’altra immagine."
+    },
+    "description": {
+      "label": "Descrizione",
+      "hint": "Compare nel profilo del tuo bot e quando qualcuno lo aggiunge."
+    },
+    "id": {
+      "label": "ID dell’applicazione",
+      "hint": "È anche l’ID utente del tuo bot. È quello che usano le librerie per bot e i link di installazione."
+    },
+    "publicKey": {
+      "label": "Chiave pubblica",
+      "hint": "Se il tuo bot usa un URL endpoint delle interazioni, verifica con questa chiave che ogni richiesta arrivi da Klang."
+    },
+    "endpoint": {
+      "label": "URL endpoint delle interazioni",
+      "hint": "Facoltativo. Klang invia i tuoi comandi a questo URL invece che alla connessione del tuo bot al gateway: per i bot su Cloudflare Workers o AWS Lambda. Prima di salvarlo, Klang controlla che risponda.",
+      "save": "Salva URL",
+      "checking": "Controllo…",
+      "remove": "Non usarlo più",
+      "saved": "Salvato. Ora le interazioni vanno a questo URL.",
+      "removed": "Rimosso. Le interazioni tornano a passare dal gateway.",
+      "errors": {
+        "invalid_url": "Usa un indirizzo https, senza nome utente né password, sulla porta solita.",
+        "closed_address": "Quell’indirizzo è in una rete privata. Usane uno raggiungibile da internet.",
+        "unreachable": "Klang non è riuscito a raggiungere quell’indirizzo. Controlla che sia giusto e che il tuo bot sia in funzione.",
+        "timeout": "Il tuo bot ha impiegato più di 5 secondi a rispondere.",
+        "ping": "Il tuo bot deve rispondere a un PING firmato con 200 e un PONG (type 1). Ha risposto {{status}}.",
+        "bad_signature": "Il tuo bot ha accettato una richiesta con una firma sbagliata (ha risposto {{status}}). Deve verificare ogni richiesta con la chiave pubblica e rispondere 401 quando non corrisponde."
+      }
+    },
+    "delete": {
+      "title": "Elimina l’applicazione",
+      "text": "Il suo bot esce da tutti i server in cui si trova, insieme al suo ruolo, e il suo token smette di funzionare. Non si può annullare.",
+      "action": "Elimina applicazione",
+      "confirmTitle": "Elimina {{name}}",
+      "confirmText": "Il suo bot uscirà da tutti i server e il suo token smetterà subito di funzionare. Non si può annullare."
+    }
+  },
+  "bot": {
+    "profile": {
+      "title": "Il tuo bot",
+      "text": "Ecco come lo vedono gli altri: il nome e l’icona dell’applicazione, sempre con l’etichetta bot accanto."
+    },
+    "username": {
+      "label": "Nome utente",
+      "hint": "Le stesse regole di tutti: lettere, numeri, punti e trattini bassi.",
+      "save": "Salva nome utente"
+    },
+    "token": {
+      "title": "Token",
+      "text": "Fa da password al tuo bot: chi ce l’ha può parlare a suo nome. Non condividerlo e non metterlo in un repository.",
+      "createdOn": "Creato il {{date}}",
+      "neverUsed": "Non ancora usato.",
+      "lastUsed": "Usato l’ultima volta {{when}}.",
+      "none": "Questo bot non ha un token. Reimpostalo per averne uno.",
+      "reset": "Reimposta token",
+      "onceWarning": "Copialo ora e conservalo in un posto sicuro. Non verrà più mostrato: se lo perdi, reimpostalo.",
+      "copy": "Copia token",
+      "saved": "L’ho salvato",
+      "resetTitle": "Reimposta il token",
+      "resetText": "Il token attuale smetterà subito di funzionare e il tuo bot si disconnetterà. Il nuovo lo vedrai una volta sola."
+    },
+    "intents": {
+      "title": "Intent privilegiati",
+      "text": "Quello che il tuo bot riceve oltre alle basi. Puoi attivarli liberamente finché è in non più di {{servers}} server.",
+      "later": "Più avanti",
+      "reviewed": "Revisionato",
+      "reviewNeeded": "Serve la revisione",
+      "reviewNeededText": "Il tuo bot è in più di {{servers}} server, quindi il team di Klang deve revisionare questo intent prima che tu possa attivarlo.",
+      "askReview": "Chiedi la revisione",
+      "members": {
+        "title": "Membri del server",
+        "text": "Chi entra, esce o cambia, e l’elenco completo dei membri."
+      },
+      "content": {
+        "title": "Contenuto dei messaggi",
+        "text": "Il testo dei messaggi. Senza questo intent arrivano vuoti, tranne quelli che menzionano il tuo bot e i suoi messaggi diretti."
+      },
+      "presences": {
+        "title": "Presenze",
+        "text": "Chi è online. Arriverà in una prossima versione."
+      }
+    }
+  },
+  "verification": {
+    "title": "Verifica",
+    "text": "Senza verifica, il tuo bot può essere in al massimo {{servers}} server. Quando il team di Klang lo verifica, può entrare in fino a {{verified}} e mostra un segno di spunta accanto all’etichetta Bot.",
+    "servers_one": "In {{used}} server su {{max}}",
+    "servers_many": "In {{used}} server su {{max}}",
+    "servers_other": "In {{used}} server su {{max}}",
+    "verified": "Verificato il {{date}}",
+    "verifiedText": "Il tuo bot può essere in al massimo {{servers}} server, e gli intent privilegiati che hai spiegato continuano a funzionare oltre i 100.",
+    "markLooks": "Ecco come appare:",
+    "pending": "Inviata il {{date}} · in attesa di revisione",
+    "pendingText": "Il team di Klang la controlla a mano. Riceverai la risposta nella posta in arrivo.",
+    "rejected": "Questa volta non siamo riusciti a verificarlo",
+    "rejectedAgain": "Sistema quello che ti abbiamo indicato e inviala di nuovo.",
+    "review": {
+      "title": "Revisione degli intent privilegiati",
+      "text": "Oltre i {{servers}} server continuano a funzionare solo gli intent privilegiati revisionati dal team di Klang. Raccontaci a cosa servono gli altri al tuo bot.",
+      "allReviewed": "Il team di Klang ha revisionato tutti gli intent privilegiati del tuo bot.",
+      "hint": "Attiva quelli di cui il tuo bot ha bisogno e raccontaci a cosa gli servono.",
+      "pending": "Revisione degli intent inviata il {{date}} · in attesa",
+      "rejected": "Questa volta non siamo riusciti ad approvare questi intent"
+    },
+    "askTitle": "Chiedi la verifica",
+    "askText": "Chiediamo poche cose perché si sappia chi c’è dietro il bot e cosa fa con i dati delle persone. Nessun documento d’identità.",
+    "requirements": {
+      "email_verified": "L’email del tuo account è confermata",
+      "two_factor": "Il tuo account ha la verifica in due passaggi attiva",
+      "description": "L’app ha una descrizione",
+      "done": "fatto",
+      "missing": "manca",
+      "fix": {
+        "email_verified": "Conferma email",
+        "two_factor": "Attivala",
+        "description": "Scrivila"
+      }
+    },
+    "form": {
+      "privacy": "URL dell’informativa sulla privacy",
+      "terms": "URL dei termini di servizio",
+      "urlInvalid": "Usa un indirizzo https completo, come https://esempio.it/privacy.",
+      "intents": "Intent privilegiati",
+      "intentsHint": "Attiva quelli di cui il tuo bot ha bisogno oltre i {{servers}} server e raccontaci a cosa gli servono.",
+      "why": {
+        "guildMembers": "A cosa serve al tuo bot l’elenco dei membri?",
+        "messageContent": "Perché il tuo bot legge i messaggi?"
+      },
+      "whyPlaceholder": {
+        "guildMembers": "Saluta ogni nuova persona e le dà un ruolo…",
+        "messageContent": "Risponde ai comandi scritti con un prefisso, come !dado…"
+      },
+      "reasonShort": "Raccontaci qualcosa in più: almeno {{min}} caratteri.",
+      "send": "Invia per la revisione",
+      "sending": "Invio…",
+      "notReady": "Completa prima l’elenco qui sopra."
+    },
+    "reasons": {
+      "privacy_policy": "L’informativa sulla privacy manca, non si apre o non parla del tuo bot.",
+      "terms_of_service": "I termini di servizio mancano, non si aprono o non parlano del tuo bot.",
+      "intents_not_justified": "Quello che hai scritto non spiega perché il tuo bot ha bisogno degli intent privilegiati.",
+      "unclear_purpose": "Dalla descrizione e dalla richiesta non abbiamo capito cosa fa il tuo bot.",
+      "rules": "Il tuo bot, o l’uso che se ne fa, va contro le regole di Klang."
+    }
+  },
+  "install": {
+    "link": {
+      "title": "Link di installazione",
+      "text": "Condividilo per aggiungere il tuo bot. Chi lo apre sceglie uno dei suoi server e vede questi permessi prima di aggiungerlo.",
+      "copy": "Copia il link",
+      "where_one": "In {{used}} server su {{max}}",
+      "where_many": "In {{used}} server su {{max}}",
+      "where_other": "In {{used}} server su {{max}}"
+    },
+    "permissions": {
+      "title": "Permessi richiesti",
+      "text": "Sono inclusi nel link. Chi aggiunge il bot può deselezionarne qualsiasi, e non può mai darne uno che non ha."
+    }
+  },
+  "permissions": {
+    "stream": {
+      "name": "Videocamera e schermo",
+      "explanation": "Accendere la videocamera e condividere lo schermo nei canali vocali."
+    }
+  },
+  "authorize": {
+    "label": "Aggiungi un bot",
+    "wantsToJoin": "Aggiungi a un server",
+    "madeBy": "Creato da {{name}}",
+    "server": "Server",
+    "noServers": "Non gestisci nessun server in cui aggiungerlo. Ti serve il permesso «Gestisci il server».",
+    "serverFullOption": "{{name}} (limite di bot raggiunto)",
+    "alreadyThereOption": "{{name}} (già presente)",
+    "alreadyThere": "È già in questo server: autorizzarlo di nuovo aggiorna solo i suoi permessi.",
+    "permissions": "Cosa potrà fare in {{server}}",
+    "noPermissions": "Non chiede nessun permesso: vedrà solo quello che vedono tutti.",
+    "notYours": "Non hai questo permesso in questo server, quindi non puoi darlo.",
+    "withoutEquivalent_one": "Chiede anche {{number}} permesso che Klang non ha. Non gli serve a nulla.",
+    "withoutEquivalent_many": "Chiede anche {{number}} permessi che Klang non ha. Non gli servono a nulla.",
+    "withoutEquivalent_other": "Chiede anche {{number}} permessi che Klang non ha. Non gli servono a nulla.",
+    "removeAnytime": "Puoi rimuoverlo quando vuoi in Impostazioni del server › Integrazioni.",
+    "action": "Autorizza",
+    "authorizing": "Autorizzazione…",
+    "errors": {
+      "botFull": "Questo bot è già in tutti i server in cui può essere.",
+      "serverFull": "Questo server ha già {{max}} bot. Rimuovine uno per aggiungerne un altro.",
+      "needsVerification": "Questo bot è già in {{max}} server, il massimo finché il team di Klang non lo verifica."
+    },
+    "beta": {
+      "title": "L’aggiunta di bot è in beta chiusa",
+      "text": "Per ora solo gli account nella lista della beta possono aggiungere bot. Quando si aprirà, questo link funzionerà anche per te così com’è."
+    },
+    "suspended": {
+      "title": "Questo bot non si può aggiungere",
+      "text": "Il team di Klang ha sospeso la sua applicazione."
+    },
+    "invalid": {
+      "title": "Questo link non porta a nessun bot",
+      "text": "Forse è incompleto o l’applicazione è stata eliminata. Chiedi di nuovo il link a chi te l’ha passato."
+    },
+    "failed": {
+      "title": "Non è stato possibile aprire questo bot"
+    },
+    "done": {
+      "title": "{{name}} è in {{server}}",
+      "text": "Il suo ruolo è in fondo all’elenco: spostalo più in alto se deve gestire altri ruoli.",
+      "go": "Vai al server"
+    }
+  },
+  "settings": {
+    "text": "Crea applicazioni con il loro bot, guarda il loro token e ottieni il link per aggiungerle a un server.",
+    "about": "I bot sono account automatici gestiti da un’applicazione: danno il benvenuto, moderano, portano aggiornamenti da altri siti o rispondono ai comandi nel tuo server. Ogni applicazione si crea nel portale per sviluppatori, con il suo bot, il suo token e il link per aggiungerla a un server.",
+    "count": "Applicazioni: {{used}} su {{max}}",
+    "open": "Apri il portale",
+    "beta": "Sei nella beta chiusa dei bot.",
+    "terms": "Termini per sviluppatori"
+  }
+}

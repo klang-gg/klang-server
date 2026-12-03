@@ -1,0 +1,303 @@
+{
+  "loading": "Statistiken werden geladen",
+  "column": {
+    "title": "Statistiken",
+    "shared": "Geteilt",
+    "yours": "Deine",
+    "createShared": "Geteiltes Dashboard erstellen",
+    "createPersonal": "Eigenes Dashboard erstellen",
+    "noShared": "Noch keine geteilten Dashboards.",
+    "noPersonal": "Bau dir eins nach deinem Geschmack: Nur du siehst es."
+  },
+  "header": {
+    "shared": "Geteilt",
+    "onlyYou": "Nur du",
+    "compare": "Vergleichen",
+    "updated": "Aktualisiert {{when}}",
+    "refresh": "Aktualisieren",
+    "edit": "Bearbeiten",
+    "add": "Widget hinzufügen",
+    "save": "Speichern",
+    "saved": "Dashboard gespeichert",
+    "saveFailed": "Das Dashboard konnte nicht gespeichert werden. Versuch es noch mal.",
+    "backfilling": "Frühere Aktivität wird berechnet …",
+    "backfillingText": "Die Aktivität der letzten 90 Tage wird gezählt. Die Zahlen vervollständigen sich von selbst, sobald das fertig ist."
+  },
+  "range": {
+    "label": "Zeitraum",
+    "7d": "Letzte 7 Tage",
+    "30d": "Letzte 30 Tage",
+    "90d": "Letzte 90 Tage",
+    "365d": "Letztes Jahr",
+    "tooShort": {
+      "7d": "7 Tage",
+      "30d": "30 Tage",
+      "90d": "90 Tage",
+      "365d": "1 Jahr"
+    },
+    "custom": "Eigener",
+    "fromTo": "{{from}} bis {{until}}",
+    "from": "Von",
+    "until": "Bis",
+    "inUtc": "Die Tage sind in UTC, die Heatmap in deiner Zeitzone.",
+    "apply": "Zeitraum anzeigen"
+  },
+  "number": {
+    "vsPrevious": "im Vergleich zum Vorzeitraum",
+    "before": "Vorher: {{value}}",
+    "same": "Wie im Vorzeitraum"
+  },
+  "tooltip": {
+    "previous": "Vorher: {{value}}",
+    "dayAndHour": "{{day}}, {{time}}"
+  },
+  "legend": {
+    "others": "Andere",
+    "total": "Insgesamt",
+    "deleted": "Gelöschtes Konto",
+    "deletedChannel": "Gelöschter Kanal"
+  },
+  "invites": {
+    "fromWhom": "Von {{name}}, nach #{{channel}}",
+    "channelOnly": "Nach #{{channel}}",
+    "custom": "Eigener Einladungslink des Servers",
+    "uses_one": "{{uses}} Nutzung",
+    "uses_other": "{{uses}} Nutzungen",
+    "usesOf": "{{uses}} von {{max}}"
+  },
+  "widget": {
+    "options": "Optionen für „{{title}}“",
+    "ownPeriod": "{{from}} bis {{until}}",
+    "edit": "Widget bearbeiten",
+    "duplicate": "Duplizieren",
+    "export": "Als CSV herunterladen",
+    "remove": "Vom Dashboard entfernen"
+  },
+  "grid": {
+    "announcePosition": "Spalte {{column}}, Zeile {{row}}",
+    "announceSize": "{{width}} Spalten mal {{height}} Zeilen",
+    "canceled": "Zurück an der alten Stelle"
+  },
+  "empty": {
+    "noData": "In diesem Zeitraum gibt es nichts zu zählen.",
+    "newServer": "Die Statistiken zählen ab dem Moment, in dem sie aktiviert wurden: Mit etwas Zeit und ein bisschen Unterhaltung stehen hier bald Zahlen.",
+    "emptyDashboard": "Dieses Dashboard ist leer",
+    "emptyDashboardText": "Füg ein Widget aus dem Katalog hinzu: Nachrichten, Mitglieder, Sprache, Einladungen und mehr.",
+    "emptyDashboardNoPermission": "Wer den Server verwaltet, kann Widgets hinzufügen.",
+    "noDashboards": "Keine Dashboards",
+    "noDashboardsText": "Erstell dir in der linken Spalte ein eigenes."
+  },
+  "error": {
+    "text": "Die Statistiken konnten nicht geladen werden.",
+    "retry": "Erneut versuchen"
+  },
+  "noPermission": {
+    "title": "Du kannst die Statistiken dieses Servers nicht sehen",
+    "text": "Dafür brauchst du die Berechtigung „Statistiken ansehen“. Frag jemanden, der den Server verwaltet.",
+    "back": "Zurück zum Server"
+  },
+  "editor": {
+    "addTitle": "Widget hinzufügen",
+    "editTitle": "Widget bearbeiten",
+    "catalog": "Metriken",
+    "chart": "Diagramm",
+    "groupBy": "Gruppieren nach",
+    "stackBy": "Stapeln nach",
+    "period": "Zeitraum",
+    "dashboardPeriod": "Wie im Dashboard",
+    "rows": "Zeilen",
+    "filters": "Filter",
+    "channels": "Nur diese Kanäle",
+    "role": "Nur wer die Rolle hat",
+    "anyRole": "Jede Rolle",
+    "people": "Nur diese Personen",
+    "searchPerson": "Jemanden suchen",
+    "removePerson": "{{name}} aus dem Filter entfernen",
+    "title": "Titel",
+    "preview": "Vorschau",
+    "invalid": "Diese Kombination lässt sich nicht darstellen. Probier ein anderes Diagramm.",
+    "cancel": "Abbrechen",
+    "add": "Zum Dashboard hinzufügen",
+    "save": "Widget speichern",
+    "help": "Zieh ein Widget an der Kopfzeile, um es zu verschieben, und an der Ecke, um die Größe zu ändern. Mit der Tastatur: Die Pfeiltasten verschieben es, Umschalt mit den Pfeiltasten ändert die Größe. Escape setzt es zurück."
+  },
+  "create": {
+    "title": "Dashboard erstellen",
+    "name": "Name",
+    "whoCanSee": "Wer es sieht",
+    "shared": "Geteilt",
+    "sharedText": "Alle, die die Statistiken des Servers sehen dürfen, sehen es.",
+    "personal": "Nur du",
+    "personalText": "Niemand sonst sieht es, auch nicht, wer den Server betreibt.",
+    "template": "Beginnen mit",
+    "button": "Dashboard erstellen",
+    "error": "Das Dashboard konnte nicht erstellt werden. Versuch es noch mal."
+  },
+  "templates": {
+    "overview": {
+      "name": "Übersicht",
+      "text": "Das Wichtigste auf einen Blick."
+    },
+    "growth": {
+      "name": "Wachstum",
+      "text": "Beitritte, Austritte und Einladungen."
+    },
+    "conversation": {
+      "name": "Unterhaltung",
+      "text": "Nachrichten, Kanäle und wer schreibt."
+    },
+    "voice": {
+      "name": "Sprache",
+      "text": "Minuten, Spitzen und wer spricht."
+    },
+    "activity": {
+      "name": "Aktivität",
+      "text": "Aktive Mitglieder, online und Spiele."
+    },
+    "blank": {
+      "name": "Leer",
+      "text": "Noch nichts drin: Du baust es selbst."
+    }
+  },
+  "rename": {
+    "title": "Dashboard umbenennen",
+    "button": "Namen speichern",
+    "error": "Das Dashboard konnte nicht umbenannt werden. Versuch es noch mal."
+  },
+  "delete": {
+    "title": "„{{name}}“ löschen?",
+    "text": "Das Dashboard verschwindet. Die Daten nicht: Sie bleiben in den Statistiken des Servers.",
+    "sharedText": "Es verschwindet für alle, die es sehen. Die Daten nicht: Sie bleiben in den Statistiken des Servers.",
+    "button": "Dashboard löschen",
+    "error": "Das Dashboard konnte nicht gelöscht werden. Versuch es noch mal."
+  },
+  "menu": {
+    "options": "Optionen für „{{name}}“",
+    "rename": "Umbenennen",
+    "duplicate": "In deine duplizieren",
+    "duplicated": "Dashboard in deine dupliziert",
+    "copyOf": "{{name}} (Kopie)",
+    "upload": "Nach oben",
+    "moveDown": "Nach unten",
+    "delete": "Dashboard löschen"
+  },
+  "groups": {
+    "messages": "Nachrichten",
+    "members": "Mitglieder",
+    "voice": "Sprache",
+    "invites": "Einladungen",
+    "activity": "Aktivität",
+    "games": "Spiele"
+  },
+  "types": {
+    "number": "Zahl",
+    "line": "Linie",
+    "area": "Fläche",
+    "bar": "Balken",
+    "stacked_bar": "Gestapelt",
+    "donut": "Ring",
+    "ranking": "Rangliste",
+    "heatmap": "Heatmap",
+    "list": "Liste"
+  },
+  "groupings": {
+    "none": "Ohne Gruppierung",
+    "hour": "Stunde",
+    "day": "Tag",
+    "week": "Woche",
+    "month": "Monat",
+    "channel": "Kanal",
+    "member": "Person",
+    "game": "Spiel",
+    "weekday_hour": "Tag und Stunde"
+  },
+  "title": {
+    "none": "{{metric}}",
+    "hour": "{{metric}} pro Stunde",
+    "day": "{{metric}} pro Tag",
+    "week": "{{metric}} pro Woche",
+    "month": "{{metric}} pro Monat",
+    "channel": "{{metric}} pro Kanal",
+    "member": "{{metric}} pro Person",
+    "game": "{{metric}} pro Spiel",
+    "weekday_hour": "{{metric}} nach Tag und Stunde"
+  },
+  "metrics": {
+    "messages": {
+      "name": "Nachrichten",
+      "description": "Gesendete Nachrichten, ohne die Hinweise in der Unterhaltung."
+    },
+    "attachments": {
+      "name": "Nachrichten mit Anhängen",
+      "description": "Nachrichten mit einem Bild, einem Video oder einer Datei."
+    },
+    "reactions": {
+      "name": "Reaktionen",
+      "description": "Reaktionen auf Nachrichten."
+    },
+    "active_writers": {
+      "name": "Schreibende",
+      "description": "Wie viele verschiedene Personen etwas geschrieben haben."
+    },
+    "voice_minutes": {
+      "name": "Zeit im Sprachchat",
+      "description": "Die Zeit, die alle zusammen in Sprachkanälen verbracht haben."
+    },
+    "voice_users": {
+      "name": "Personen im Sprachchat",
+      "description": "Wie viele verschiedene Personen einem Sprachkanal beigetreten sind."
+    },
+    "voice_peak": {
+      "name": "Spitze im Sprachchat",
+      "description": "Die meisten Personen gleichzeitig in den Sprachkanälen."
+    },
+    "member_joins": {
+      "name": "Beitritte",
+      "description": "Wer dem Server beigetreten ist: mit einer Einladung, über Entdecken oder beim Erstellen."
+    },
+    "member_leaves": {
+      "name": "Austritte",
+      "description": "Wer von sich aus gegangen ist."
+    },
+    "member_kicks": {
+      "name": "Kicks",
+      "description": "Die Kicks und, pro Person, wer sie ausgeführt hat."
+    },
+    "member_bans": {
+      "name": "Banns",
+      "description": "Die Banns und, pro Person, wer sie ausgesprochen hat."
+    },
+    "member_net": {
+      "name": "Nettowachstum",
+      "description": "Beitritte minus Austritte, Kicks und Banns."
+    },
+    "member_total": {
+      "name": "Mitglieder",
+      "description": "Die Mitglieder am Ende jedes Tages."
+    },
+    "recent_joins": {
+      "name": "Neueste Beitritte",
+      "description": "Wer zuletzt beigetreten ist, und wann."
+    },
+    "invite_uses": {
+      "name": "Beitritte per Einladung",
+      "description": "Wer mit einer Einladung beigetreten ist und, pro Person, wer am meisten einlädt."
+    },
+    "top_invites": {
+      "name": "Meistgenutzte Einladungen",
+      "description": "Die noch gültigen Einladungen, von der meistgenutzten zur am wenigsten genutzten."
+    },
+    "active_members": {
+      "name": "Aktive Mitglieder",
+      "description": "Wie viele Personen geschrieben haben oder im Sprachchat waren. Pro Tag die täglich Aktiven, pro Woche die wöchentlich Aktiven."
+    },
+    "online_peak": {
+      "name": "Spitze online",
+      "description": "Die meisten Personen gleichzeitig online. Gemessen ab dem Moment, in dem jemand die Statistiken zum ersten Mal öffnet."
+    },
+    "game_hours": {
+      "name": "Spielstunden",
+      "description": "Was die Leute auf dem Server spielen, in Stunden über alle zusammen. Nur von denen, die zeigen, was sie spielen."
+    }
+  }
+}

@@ -1,0 +1,59 @@
+name: Bug report
+description: Something in Klang Server doesn't work as it should.
+labels: ['bug']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting it. Issues are for **bugs** in this code only: no questions, support or feature requests.
+        **Security problems never go here**: see [SECURITY.md](https://github.com/klang-gg/klang-server/blob/main/SECURITY.md).
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The release you run (the tag, like `v0.0.31`).
+      placeholder: v0.0.31
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where
+      options:
+        - Installing or updating
+        - Chat and messages
+        - Voice, video or screen sharing
+        - Files and uploads
+        - Accounts, sign-in or email
+        - Bots and the API
+        - Staff panel
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens
+      description: What you did, what you expected and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. …
+        2. …
+    validations:
+      required: true
+  - type: textarea
+    id: setup
+    attributes:
+      label: Your setup
+      description: Operating system, how you run it (the `selfhost/` compose or otherwise), browser, and anything you changed.
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: The relevant lines of the logs. **Remove secrets, emails and IP addresses first.**
+      render: text

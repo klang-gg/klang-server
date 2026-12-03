@@ -1,0 +1,170 @@
+/*
+ * Design tokens. Source: docs/08-diseno.md.
+ *
+ * Three rules order everything:
+ *
+ * 1. **Frame and panel.** The app is a dark frame —rail and list— with the content
+ *    inside a rounded panel floating over it. What you're doing lives in the panel;
+ *    what takes you from one place to another, in the frame.
+ * 2. **Shadows are for what sits on top.** The panel has a hairline and a minimal
+ *    shadow; menus and dialogs, a real shadow. In dark the shadow is barely visible, so
+ *    each layer also carries a one-pixel ring of light.
+ * 3. **Violet is the accent and only three things carry it**: the main action, focus
+ *    and what calls for your attention (unread, requests, mentions). What's selected is
+ *    marked with light, not colour: in a list of forty rows, a violet row shouts. The
+ *    numbers of what calls for you go in red (`--counter`, below).
+ *
+ * Never write a loose hex value in a component: if a colour isn't here, it doesn't
+ * exist. The exception is the colours the user picks (their accent), which is why
+ * everything else around is neutral.
+ *
+ * Dark is designed first and light is derived, because most people will live in dark.
+ */
+
+:root,
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  /* Neutrals with a pinch of coolness, just enough to match the violet without the grey
+     reading blue. From furthest back to topmost. */
+  --surface-ground: #0b0b0e;
+  --surface-base: #131317;
+  --surface-raised: #1a1a1f;
+  --surface-overlay: #1c1c21;
+  --surface-hover: #232329;
+  /* What's selected in the frame: light, not colour. */
+  --surface-selected: #202026;
+
+  --text-primary: #ececf1;
+  --text-secondary: #a3a3ad;
+  --text-muted: #8a8a95;
+
+  /* Accent. `--accent` fills; `--accent-text` is the same violet lightened as much as
+     text needs to be readable. */
+  --accent: #6d4aff;
+  --accent-hover: #7452ff;
+  --accent-text: #a99bff;
+  /* The violet dissolved into the panel: mentions and what calls for you. */
+  --accent-soft: #1f1b36;
+
+  /* Presence. It doesn't share colour with the accent: they're two different languages. */
+  --online: #3ba55d;
+  --idle: #e0a33c;
+  --dnd: #e5484d;
+
+  /* A notch darker than the presence red: this one has white text on top and needs
+     4.5:1, while the "do not disturb" dot only needs 3:1. */
+  --danger: #d63c42;
+  --danger-text: #ff6b70;
+  --success: #3ba55d;
+  --warning: #e0a33c;
+
+  /* `--border` is a hairline of light that separates without drawing attention;
+     `--border-strong` draws a control's outline, and that's why it reaches 3:1. */
+  --border: rgb(255 255 255 / 0.07);
+  --border-strong: #6b6b78;
+
+  --on-accent: #ffffff;
+  --on-danger: #ffffff;
+  /* A filled green with white on top (the desktop's "Update" button, like Discord's): the
+     presence green is too light for 4.5:1 with white text. */
+  --success-fill: #248046;
+  --on-success: #ffffff;
+
+  /* Elevation. The one-pixel ring goes first: in dark it's what really separates the
+     layer, and the shadow only gives it weight. */
+  --shadow-panel: 0 0 0 1px rgb(255 255 255 / 0.06), 0 1px 3px rgb(0 0 0 / 0.5);
+  --shadow-raised: 0 0 0 1px rgb(255 255 255 / 0.06), 0 1px 2px rgb(0 0 0 / 0.4);
+  --shadow-overlay:
+    0 0 0 1px rgb(255 255 255 / 0.08), 0 24px 48px -12px rgb(0 0 0 / 0.75),
+    0 8px 16px -8px rgb(0 0 0 / 0.5);
+  /* The top highlight of a filled button: light falling on it from above. */
+  --highlight: inset 0 1px 0 rgb(255 255 255 / 0.14);
+
+  /* Stats charts (docs/08, stats): six hues in a fixed order, checked for colour
+     blindness on the panel (ΔE ≥ 8 between neighbours) and at 3:1. They aren't the
+     accent: a series isn't an action. What doesn't fit goes into "others", in grey. */
+  --chart-1: #3987e5;
+  --chart-2: #d95926;
+  --chart-3: #199e70;
+  --chart-4: #c98500;
+  --chart-5: #d55181;
+  --chart-6: #9085e9;
+  --chart-other: #5c5c66;
+}
+
+[data-theme='light'] {
+  color-scheme: light;
+
+  --surface-ground: #efeff2;
+  --surface-base: #ffffff;
+  --surface-raised: #f7f7f9;
+  --surface-overlay: #ffffff;
+  --surface-hover: #ececf0;
+  --surface-selected: #e3e3e9;
+
+  --text-primary: #18181b;
+  --text-secondary: #52525b;
+  --text-muted: #6b6b76;
+
+  /* The same violet, darkened just enough to keep the contrast floor on a light
+     background. It's the same accent, not another colour. */
+  --accent: #5b34e0;
+  --accent-hover: #4a28c4;
+  --accent-text: #4f2ad0;
+  --accent-soft: #efebff;
+
+  --online: #1f7a3d;
+  --idle: #8a5d0d;
+  --dnd: #c02a2f;
+
+  --danger: #c02a2f;
+  --danger-text: #a8232a;
+  --success: #1f7a3d;
+  --warning: #8a5d0d;
+
+  --border: rgb(15 15 25 / 0.09);
+  --border-strong: #84848f;
+
+  --on-accent: #ffffff;
+  --on-danger: #ffffff;
+  --success-fill: #1f7a3d;
+  --on-success: #ffffff;
+
+  --shadow-panel: 0 0 0 1px rgb(15 15 25 / 0.07), 0 1px 3px rgb(15 15 25 / 0.06);
+  --shadow-raised: 0 0 0 1px rgb(15 15 25 / 0.08), 0 1px 2px rgb(15 15 25 / 0.05);
+  --shadow-overlay:
+    0 0 0 1px rgb(15 15 25 / 0.08), 0 24px 48px -12px rgb(15 15 25 / 0.22),
+    0 8px 16px -8px rgb(15 15 25 / 0.12);
+  --highlight: inset 0 1px 0 rgb(255 255 255 / 0.18);
+
+  --chart-1: #2a78d6;
+  --chart-2: #eb6834;
+  --chart-3: #1baf7a;
+  --chart-4: #eda100;
+  --chart-5: #e87ba4;
+  --chart-6: #4a3aa7;
+  --chart-other: #a1a1aa;
+}
+
+/*
+ * Counters (docs/08, counters): the number of what calls for you —mentions, unread direct
+ * messages, notifications, requests— goes in red, as in Discord, with the same white on top
+ * as a destructive button (that pair reaches 4.5:1 in `tokens.test.ts`). It's an
+ * alias and not a value: a theme that changes `--danger` carries the counters with it.
+ * Violet stays for unread without a number and the rest of what calls for you.
+ */
+:root {
+  --counter: var(--danger);
+  --on-counter: var(--on-danger);
+}
+
+/*
+ * What isn't colour. The type scale, radii and fonts live in `theme.css`, inside
+ * Tailwind's `@theme` block, because they're exactly the names Tailwind uses to generate
+ * utilities.
+ */
+:root {
+  /* Maximum line width in messages: if the window grows, the margin grows. */
+  --measure: 72ch;
+}

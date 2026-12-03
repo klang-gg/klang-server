@@ -1,0 +1,74 @@
+{
+  "actions": {
+    "accept": "Annehmen",
+    "add": "Hinzufügen",
+    "delete": "Löschen",
+    "cancel": "Abbrechen",
+    "close": "Schließen",
+    "confirm": "Bestätigen",
+    "continue": "Weiter",
+    "copy": "Kopieren",
+    "copied": "Kopiert",
+    "undo": "Rückgängig",
+    "edit": "Bearbeiten",
+    "send": "Senden",
+    "save": "Speichern",
+    "saveChanges": "Änderungen speichern",
+    "saving": "Wird gespeichert…",
+    "remove": "Entfernen",
+    "retry": "Erneut versuchen",
+    "logOut": "Verlassen",
+    "back": "Zurück"
+  },
+  "presence": {
+    "online": "Online",
+    "idle": "Abwesend",
+    "dnd": "Bitte nicht stören",
+    "invisible": "Offline",
+    "offline": "Offline"
+  },
+  "language": {
+    "sameAsDevice": "Wie auf dem Gerät"
+  },
+  "characterCount_one": "{{written}} von {{count}} Zeichen",
+  "characterCount_other": "{{written}} von {{count, number}} Zeichen",
+  "startupFailed": {
+    "title": "Klang konnte nicht geöffnet werden",
+    "noNetwork": "Der Server ist nicht erreichbar. Prüf deine Verbindung und versuch es erneut.",
+    "limit": "Zu viele Anfragen hintereinander. Warte kurz und versuch es erneut.",
+    "failed": "Der Server hat dein Konto nicht geliefert. Das legt sich meist gleich wieder – versuch es erneut.",
+    "status": "Antwort des Servers: {{status}}",
+    "retrying": "Neuer Versuch…"
+  },
+  "notices": {
+    "idCopied": "ID kopiert",
+    "usernameCopied": "Benutzername kopiert",
+    "linkCopied": "Link kopiert",
+    "textCopied": "Text kopiert",
+    "copyFailed": "Kopieren fehlgeschlagen. Versuch es noch einmal.",
+    "markReadFailed": "Konnte nicht als gelesen markiert werden. Versuch es noch einmal.",
+    "requestSent": "Freundschaftsanfrage an {{name}} gesendet",
+    "nowFriends": "Du und {{name}} seid jetzt Freunde",
+    "requestCanceled": "Freundschaftsanfrage zurückgezogen",
+    "friendRemoved": "Du hast {{name}} aus deinen Freunden entfernt",
+    "locked": "Du hast {{name}} blockiert",
+    "unblocked": "Du hast die Blockierung von {{name}} aufgehoben",
+    "friendshipFailed": "Die Freundschaft konnte nicht geändert werden. Versuch es noch einmal.",
+    "roleFailed": "Die Rolle konnte nicht geändert werden. Versuch es noch einmal.",
+    "groupFailed": "Konnte nicht aus der Gruppe entfernt werden. Versuch es noch einmal.",
+    "inviteSent": "Einladung zu {{server}} an {{name}} gesendet.",
+    "inviteFailed": "Die Einladung konnte nicht gesendet werden."
+  },
+  "streamer": {
+    "hidden": "Verborgen",
+    "inviteHidden": "Einladung verborgen"
+  },
+  "renderFailed": {
+    "title": "Diese Ansicht konnte nicht angezeigt werden",
+    "text": "Ein Teil davon ließ sich nicht darstellen. Versuch es noch einmal und lade Klang neu, wenn es wieder passiert.",
+    "message": "Diese Nachricht kann nicht angezeigt werden."
+  },
+  "sidebar": {
+    "resize": "Breite der Kanalliste ändern"
+  }
+}

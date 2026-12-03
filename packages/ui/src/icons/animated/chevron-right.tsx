@@ -1,0 +1,102 @@
+// From lucide-animated (MIT, https://lucide-animated.com), adapted: see ../index.tsx.
+/* eslint-disable */
+import type { Transition } from 'motion/react';
+import { motion, useAnimation } from 'motion/react';
+import type { HTMLAttributes, Ref } from 'react';
+import { forwardRef, useCallback, useImperativeHandle, useRef } from 'react';
+
+import { cn } from '../../cn.js';
+
+export interface ChevronRightIconHandle {
+  startAnimation: () => void;
+  stopAnimation: () => void;
+}
+
+interface ChevronRightIconProps extends HTMLAttributes<HTMLDivElement> {
+  size?: number;
+  /** The container (no box of its own), so `@klang/ui/icons` can find what animates it. */
+  anchor?: Ref<HTMLDivElement>;
+  strokeWidth?: number | string;
+}
+
+const DEFAULT_TRANSITION: Transition = {
+  times: [0, 0.4, 1],
+  duration: 0.5,
+};
+
+const ChevronRightIcon = forwardRef<ChevronRightIconHandle, ChevronRightIconProps>(
+  (
+    { onMouseEnter, onMouseLeave, className, size = 24, strokeWidth = 2, anchor, ...props },
+    ref,
+  ) => {
+    const controls = useAnimation();
+    const isControlledRef = useRef(false);
+
+    useImperativeHandle(ref, () => {
+      isControlledRef.current = true;
+      return {
+        startAnimation: () => controls.start('animate'),
+        stopAnimation: () => controls.start('normal'),
+      };
+    });
+
+    const handleMouseEnter = useCallback(
+      (e: React.MouseEvent<HTMLDivElement>) => {
+        if (isControlledRef.current) {
+          onMouseEnter?.(e);
+        } else {
+          controls.start('animate');
+        }
+      },
+      [controls, onMouseEnter],
+    );
+
+    const handleMouseLeave = useCallback(
+      (e: React.MouseEvent<HTMLDivElement>) => {
+        if (isControlledRef.current) {
+          onMouseLeave?.(e);
+        } else {
+          controls.start('normal');
+        }
+      },
+      [controls, onMouseLeave],
+    );
+
+    return (
+      <div
+        ref={anchor}
+        className="contents"
+        onMouseEnter={handleMouseEnter}
+        onMouseLeave={handleMouseLeave}
+        {...props}
+      >
+        <svg
+          className={cn('own-icon', className)}
+          fill="none"
+          height={size}
+          stroke="currentColor"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          strokeWidth={strokeWidth}
+          viewBox="0 0 24 24"
+          width={size}
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <motion.path
+            animate={controls}
+            d="m9 18 6-6-6-6"
+            transition={DEFAULT_TRANSITION}
+            variants={{
+              normal: { x: 0 },
+              animate: { x: [0, 2, 0] },
+            }}
+          />
+        </svg>
+      </div>
+    );
+  },
+);
+
+ChevronRightIcon.displayName = 'ChevronRightIcon';
+
+export { ChevronRightIcon };

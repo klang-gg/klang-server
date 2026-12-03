@@ -1,0 +1,65 @@
+{
+  "inbox": {
+    "title": "Posteingang",
+    "open": "Posteingang ({{shortcut}})",
+    "new_one": "{{count}} neue Benachrichtigung",
+    "new_other": "{{count, number}} neue Benachrichtigungen",
+    "tabs": {
+      "notifications": "Benachrichtigungen",
+      "saved": "Gespeichert"
+    }
+  },
+  "panel": {
+    "markAllRead": "Alle als gelesen markieren",
+    "settings": "Benachrichtigungseinstellungen",
+    "emptyTitle": "Hier ist noch nichts",
+    "emptyText": "Wenn dich jemand erwähnt, dir antwortet oder dich hinzufügt, siehst du es hier.",
+    "showMore": "Mehr anzeigen"
+  },
+  "row": {
+    "someone": "Jemand",
+    "now": "jetzt",
+    "new": "Neu",
+    "mentionInServer": "<strong>{{name}}</strong> hat dich <place>in {{channel}} · {{server}}</place> erwähnt",
+    "mentionInDm": "<strong>{{name}}</strong> hat dich <place>in einer Direktnachricht</place> erwähnt",
+    "replyInServer": "<strong>{{name}}</strong> hat dir <place>in {{channel}} · {{server}}</place> geantwortet",
+    "replyInDm": "<strong>{{name}}</strong> hat dir <place>in einer Direktnachricht</place> geantwortet",
+    "request": "<strong>{{name}}</strong> möchte mit dir befreundet sein",
+    "requestAccepted": "<strong>{{name}}</strong> hat deine Freundschaftsanfrage angenommen",
+    "decline": "Ablehnen",
+    "staffNotice": "Hinweis vom Team",
+    "appealAccepted": "Wir haben deinen Einspruch geprüft und ihm stattgegeben.",
+    "appealUpheld": "Wir haben deinen Einspruch geprüft. Die Entscheidung bleibt bestehen.",
+    "reportActioned": "Wir haben deine Meldung geprüft und Maßnahmen ergriffen. Danke für den Hinweis.",
+    "reportNoViolation": "Wir haben deine Meldung geprüft: Sie verstößt nicht gegen die Regeln. Danke trotzdem für den Hinweis.",
+    "betaApproved": "Du bist jetzt in der Bot-Beta",
+    "betaApprovedText": "Du kannst jetzt deine erste Anwendung erstellen.",
+    "betaRejected": "Deine Anfrage für die Bot-Beta wurde nicht angenommen",
+    "tokenLeaked": "Der Token von „{{application}}“ wurde öffentlich gefunden",
+    "tokenLeakedText": "Wir haben ihn widerrufen und dein Bot wurde getrennt. Setze ihn zurück, um einen neuen zu bekommen.",
+    "verificationApproved": "{{name}} ist verifiziert",
+    "verificationApprovedText": "Er kann jetzt auf mehr Server und zeigt ein Häkchen neben seinem Bot-Label.",
+    "verificationRejected": "Wir konnten {{name}} nicht verifizieren",
+    "intentsOff": "{{name}} ist auf mehr als 100 Servern",
+    "intentsOffText_one": "{{intents}} ist aus, bis das Klang-Team den Intent prüft. Beantrage die Prüfung unter Verifizierung.",
+    "intentsOffText_other": "{{intents}} sind aus, bis das Klang-Team die Intents prüft. Beantrage die Prüfung unter Verifizierung.",
+    "intentsReviewApproved": "Die Intents von {{name}} sind geprüft",
+    "intentsReviewApprovedText": "Sie funktionieren auf allen seinen Servern.",
+    "intentsReviewRejected": "Wir konnten die Intents von {{name}} nicht freigeben"
+  },
+  "system": {
+    "titleInServer": "{{author}} in {{channel}} · {{server}}",
+    "someone": "Jemand",
+    "request": "Möchte mit dir befreundet sein.",
+    "file": "Hat eine Datei gesendet.",
+    "someoneMention": "@jemand",
+    "roleMention": "@rolle",
+    "channel": "#kanal",
+    "hiddenMessage": "Neue Nachricht"
+  },
+  "invite": {
+    "text": "Dir wurde geschrieben, während Klang im Hintergrund war. Aktiviere Browser-Benachrichtigungen, damit du nichts verpasst.",
+    "enable": "Benachrichtigungen aktivieren",
+    "notNow": "Nicht jetzt"
+  }
+}

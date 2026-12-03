@@ -1,0 +1,103 @@
+{
+  "person": {
+    "label": "Optionen für {{name}}",
+    "profile": "Profil ansehen",
+    "mention": "Erwähnen",
+    "message": "Nachricht senden",
+    "add": "Als Freund hinzufügen",
+    "accept": "Freundschaftsanfrage annehmen",
+    "cancel": "Freundschaftsanfrage zurückziehen",
+    "remove": "Freund entfernen",
+    "roles": "Rollen",
+    "changeNickname": "Nickname ändern",
+    "transferOwnership": "Eigentumsrechte übertragen",
+    "copyUsername": "Benutzernamen kopieren",
+    "copyId": "Benutzer-ID kopieren",
+    "removeFriend": {
+      "title": "{{name}} aus deinen Freunden entfernen",
+      "text": "Um wieder befreundet zu sein, muss einer von euch eine neue Anfrage senden."
+    },
+    "invite": "Auf Server einladen"
+  },
+  "channel": {
+    "label": "Optionen für {{name}}",
+    "openChat": "Chat öffnen",
+    "markRead": "Als gelesen markieren",
+    "copyLink": "Link kopieren",
+    "edit": "Kanal bearbeiten",
+    "editCategory": "Kategorie bearbeiten",
+    "collapse": "Kategorie einklappen",
+    "expand": "Kategorie ausklappen",
+    "copyId": "ID kopieren"
+  },
+  "server": {
+    "label": "Optionen für {{name}}",
+    "markRead": "Als gelesen markieren",
+    "copyId": "Server-ID kopieren"
+  },
+  "role": {
+    "label": "Optionen für {{name}}",
+    "copyId": "Rollen-ID kopieren"
+  },
+  "message": {
+    "addReactions": "Reaktion hinzufügen",
+    "save": "Nachricht speichern",
+    "removeFromSaved": "Aus Gespeicherten entfernen",
+    "markUnread": "Als ungelesen markieren",
+    "copyId": "Nachrichten-ID kopieren",
+    "viewReactions": "Reaktionen anzeigen",
+    "removeReactions": "Alle Reaktionen entfernen"
+  },
+  "conversation": {
+    "label": "Optionen für {{name}}",
+    "markRead": "Als gelesen markieren",
+    "pin": "Unterhaltung anheften",
+    "unpin": "Unterhaltung lösen",
+    "pinFailed": "Die Unterhaltung ließ sich nicht anheften. Versuch es noch einmal.",
+    "unpinFailed": "Die Unterhaltung ließ sich nicht lösen. Versuch es noch einmal.",
+    "copyId": "Unterhaltungs-ID kopieren"
+  },
+  "mute": {
+    "mute": {
+      "server": "Server stummschalten",
+      "channel": "Kanal stummschalten",
+      "conversation": "Unterhaltung stummschalten",
+      "category": "Kategorie stummschalten"
+    },
+    "remove": {
+      "server": "Stummschaltung des Servers aufheben",
+      "channel": "Stummschaltung des Kanals aufheben",
+      "conversation": "Stummschaltung der Unterhaltung aufheben",
+      "category": "Stummschaltung der Kategorie aufheben"
+    },
+    "forDuration": {
+      "fifteenMinutes": "Für 15 Minuten",
+      "oneHour": "Für 1 Stunde",
+      "eightHours": "Für 8 Stunden",
+      "oneDay": "Für 24 Stunden"
+    },
+    "untilTurnedOn": "Bis ich sie wieder aufhebe",
+    "untilToday": "Stummgeschaltet bis {{time}} Uhr",
+    "untilTomorrow": "Stummgeschaltet bis morgen, {{time}} Uhr",
+    "indefinite": "Stummgeschaltet, bis du sie aufhebst",
+    "failed": "Die Stummschaltung ließ sich nicht ändern. Versuch es noch einmal."
+  },
+  "notificationLevel": {
+    "title": "Benachrichtigungen",
+    "all": "Alle Nachrichten",
+    "allDetail": "Jede Nachricht klingelt und benachrichtigt dich",
+    "mentions": "Nur Erwähnungen",
+    "mentionsDetail": "Dein Name, deine Rollen und @everyone",
+    "nothing": "Nichts",
+    "nothingDetail": "Auch bei Erwähnungen still; gezählt werden sie trotzdem",
+    "failed": "Die Benachrichtigungen ließen sich nicht ändern. Versuch es noch einmal."
+  },
+  "apps": {
+    "label": "Apps"
+  },
+  "privacy": {
+    "title": "Privatsphäre",
+    "allowDms": "Direktnachrichten von Servermitgliedern erlauben",
+    "failed": "Konnte nicht gespeichert werden. Versuch es noch einmal."
+  }
+}

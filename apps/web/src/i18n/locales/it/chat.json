@@ -1,0 +1,752 @@
+{
+  "message": {
+    "deleted": "Questo messaggio è stato eliminato",
+    "removeTombstone": "Rimuovi",
+    "edited": "(modificato)",
+    "spoiler": "Spoiler: clicca per vederlo",
+    "deletedUser": "Utente eliminato",
+    "viewProfileOf": "Vedi il profilo di {{name}}",
+    "pinned": "Fissato",
+    "optionsFor": "Opzioni del messaggio di {{name}}",
+    "markUnreadFailed": "Non è stato possibile segnarlo come non letto. Riprova.",
+    "editing": {
+      "label": "Modifica il messaggio",
+      "keybinds": "<key>Invio</key> per salvare, <key>Maiusc+Invio</key> per andare a capo, <key>Esc</key> per annullare.",
+      "noFiles": "Non si possono aggiungere file mentre modifichi un messaggio"
+    },
+    "actions": {
+      "removeReaction": "Rimuovi {{emoji}}",
+      "reactWith": "Reagisci con {{emoji}}",
+      "reactWithOther": "Reagisci con un’altra emoji",
+      "reply": "Rispondi",
+      "more": "Altre azioni",
+      "edit": "Modifica messaggio",
+      "removeEmbeds": "Rimuovi anteprime",
+      "pin": "Fissa messaggio",
+      "unpin": "Rimuovi dai fissati",
+      "copyText": "Copia testo",
+      "delete": "Elimina messaggio",
+      "report": "Segnala messaggio"
+    },
+    "reaction": {
+      "label_one": "{{emoji}} {{count}}",
+      "label_many": "{{emoji}} {{count, number}}",
+      "label_other": "{{emoji}} {{count}}",
+      "labelWithYours_one": "{{emoji}} {{count}}, compresa la tua",
+      "labelWithYours_many": "{{emoji}} {{count, number}}, compresa la tua",
+      "labelWithYours_other": "{{emoji}} {{count}}, compresa la tua",
+      "who": {
+        "you": "Tu",
+        "more_one": "{{count}} altra persona",
+        "more_many": "altre {{count, number}} persone",
+        "more_other": "altre {{count}} persone",
+        "people_one": "{{names}} ha reagito con {{emoji}}",
+        "people_many": "{{names}} hanno reagito con {{emoji}}",
+        "people_other": "{{names}} hanno reagito con {{emoji}}",
+        "withYou_one": "Hai reagito con {{emoji}}",
+        "withYou_many": "{{names}} avete reagito con {{emoji}}",
+        "withYou_other": "{{names}} avete reagito con {{emoji}}",
+        "loading": "Caricamento di chi ha reagito…"
+      },
+      "failed": "Non è stato possibile salvare la tua reazione. Riprova.",
+      "view": {
+        "title": "Reazioni",
+        "emojis": "Emoji",
+        "error": "Non è stato possibile caricare chi ha reagito. Riprova.",
+        "nobody": "Nessuno ha più questa reazione."
+      },
+      "remove": {
+        "one": "Rimuovi",
+        "fromSomeone": "Rimuovi la reazione di {{name}}",
+        "overview_one": "{{count}} reazione con {{emoji}}",
+        "overview_many": "{{count, number}} di reazioni con {{emoji}}",
+        "overview_other": "{{count, number}} reazioni con {{emoji}}",
+        "all": "Rimuovi tutte",
+        "ofEmoji": {
+          "title": "Rimuovi le reazioni con {{emoji}}",
+          "text_one": "La reazione con {{emoji}} verrà rimossa da questo messaggio. Non si può annullare.",
+          "text_many": "{{count, number}} di reazioni con {{emoji}} verranno rimosse da questo messaggio. Non si può annullare.",
+          "text_other": "Le {{count, number}} reazioni con {{emoji}} verranno rimosse da questo messaggio. Non si può annullare.",
+          "action": "Rimuovi tutte"
+        },
+        "ofMessage": {
+          "title": "Rimuovi tutte le reazioni",
+          "text_one": "L’unica reazione di questo messaggio verrà rimossa. Non si può annullare.",
+          "text_many": "{{count, number}} di reazioni di questo messaggio verranno rimosse, con tutti gli emoji. Non si può annullare.",
+          "text_other": "Le {{count, number}} reazioni di questo messaggio verranno rimosse, con tutti gli emoji. Non si può annullare.",
+          "action": "Rimuovi tutte"
+        },
+        "failed": "Non è stato possibile rimuovere la reazione. Riprova.",
+        "failedMany": "Non è stato possibile rimuovere le reazioni. Riprova."
+      }
+    }
+  },
+  "poll": {
+    "inline": "Sondaggio: {{question}}",
+    "chooseOne": "Scegli una risposta",
+    "chooseMany": "Scegli una o più risposte",
+    "vote": "Vota",
+    "showResults": "Vedi i risultati",
+    "backToVoting": "Torna a votare",
+    "keepVote": "Annulla",
+    "changeVote": "Cambia voto",
+    "removeVote": "Togli il voto",
+    "viewVotes": "Vedi i voti",
+    "close": "Chiudi ora",
+    "ended": "Chiuso",
+    "votes_one": "{{count}} voto",
+    "votes_many": "{{count, number}} di voti",
+    "votes_other": "{{count, number}} voti",
+    "daysLeft_one": "Manca {{count}} giorno",
+    "daysLeft_many": "Mancano {{count, number}} di giorni",
+    "daysLeft_other": "Mancano {{count}} giorni",
+    "hoursLeft_one": "Manca {{count}} ora",
+    "hoursLeft_many": "Mancano {{count, number}} di ore",
+    "hoursLeft_other": "Mancano {{count}} ore",
+    "minutesLeft_one": "Manca {{count}} minuto",
+    "minutesLeft_many": "Mancano {{count, number}} di minuti",
+    "minutesLeft_other": "Mancano {{count}} minuti",
+    "lessThanAMinuteLeft": "Manca meno di un minuto",
+    "result_one": "{{answer}}: {{count}} voto, {{percent}}.",
+    "result_many": "{{answer}}: {{count, number}} di voti, {{percent}}.",
+    "result_other": "{{answer}}: {{count, number}} voti, {{percent}}.",
+    "isYourVote": "È il tuo voto.",
+    "isWinner": "È la risposta vincente.",
+    "voteFailed": "Non è stato possibile votare. Riprova.",
+    "endFailed": "Non è stato possibile chiudere il sondaggio. Riprova.",
+    "end": {
+      "title": "Chiudi sondaggio",
+      "text": "Si chiude subito per tutti, con i voti che ha. Non si può riaprire.",
+      "action": "Chiudi sondaggio"
+    },
+    "votesOf": {
+      "title": "Voti",
+      "replies": "Risposte",
+      "loading": "Caricamento di chi ha votato…",
+      "error": "Non è stato possibile caricare chi ha votato. Riprova.",
+      "nobody": "Nessuno ha ancora votato questa risposta."
+    },
+    "create": {
+      "open": "Crea un sondaggio",
+      "title": "Crea un sondaggio",
+      "question": "Domanda",
+      "questionPlaceholder": "Cosa vuoi chiedere?",
+      "charactersLeft_one": "Resta {{count}} carattere",
+      "charactersLeft_many": "Restano {{count, number}} di caratteri",
+      "charactersLeft_other": "Restano {{count}} caratteri",
+      "replies": "Risposte",
+      "answerPlaceholder": "Scrivi una risposta",
+      "answerN": "Risposta {{number}}",
+      "emojiOf": "Scegli un’emoji per la risposta {{number}}",
+      "removeEmoji": "Togli l’emoji",
+      "removeAnswer": "Togli la risposta {{number}}",
+      "add": "Aggiungi un’altra risposta",
+      "duration": "Durata",
+      "durations": {
+        "h1": "1 ora",
+        "h4": "4 ore",
+        "h8": "8 ore",
+        "h24": "24 ore",
+        "h72": "3 giorni",
+        "h168": "1 settimana"
+      },
+      "multiple": "Consenti più risposte",
+      "multipleHelp": "Ognuno può sceglierne più di una.",
+      "publish": "Pubblica"
+    }
+  },
+  "pollResult": {
+    "ended": "Il sondaggio <question>{{question}}</question> è terminato.",
+    "endedWithoutVotes": "Il sondaggio <question>{{question}}</question> è terminato senza voti.",
+    "winner_one": "Vincitrice: <answers>{{answers}}</answers> ({{count}} voto, {{percent}}).",
+    "winner_many": "Vincitrice: <answers>{{answers}}</answers> ({{count, number}} di voti, {{percent}}).",
+    "winner_other": "Vincitrice: <answers>{{answers}}</answers> ({{count, number}} voti, {{percent}}).",
+    "tie_one": "Parità tra <answers>{{answers}}</answers> ({{count}} voto ciascuna, {{percent}}).",
+    "tie_many": "Parità tra <answers>{{answers}}</answers> ({{count, number}} di voti ciascuna, {{percent}}).",
+    "tie_other": "Parità tra <answers>{{answers}}</answers> ({{count, number}} voti ciascuna, {{percent}}).",
+    "unknown": "Un sondaggio è terminato.",
+    "viewPoll": "Vedi il sondaggio",
+    "pollDeleted": "Il sondaggio è stato eliminato.",
+    "delete": "Elimina avviso"
+  },
+  "mention": {
+    "deletedRole": "ruolo eliminato",
+    "someone": "qualcuno",
+    "unknownChannel": "canale-sconosciuto"
+  },
+  "quote": {
+    "viewOriginal": "Vedi il messaggio originale",
+    "originalDeleted": "Il messaggio originale è stato eliminato",
+    "someone": "Qualcuno",
+    "viewAttachment": "Vedi l’allegato",
+    "gif": "GIF",
+    "jumpToOriginal": "Vai al messaggio a cui risponde",
+    "jumpToOriginalOf": "Vai al messaggio a cui risponde (di {{author}})"
+  },
+  "day": {
+    "today": "Oggi",
+    "yesterday": "Ieri"
+  },
+  "shortDate": {
+    "today": "Oggi, {{time}}",
+    "yesterday": "Ieri, {{time}}",
+    "otherDay": "{{day}}, {{time}}"
+  },
+  "typing": {
+    "people_one": "<strong>{{names}}</strong> sta scrivendo",
+    "people_many": "<strong>{{names}}</strong> stanno scrivendo",
+    "people_other": "<strong>{{names}}</strong> stanno scrivendo",
+    "multiple": "Diverse persone stanno scrivendo"
+  },
+  "conversation": {
+    "dropToAttach": "Rilascia per allegare a {{title}}",
+    "cannotAttach": "Non puoi allegare file in {{title}}",
+    "addedToMessage": "Vengono aggiunti al messaggio: puoi scrivere qualcosa prima di inviare.",
+    "messagesIn": "Messaggi di {{title}}",
+    "loadingEarlier": "Caricamento dei messaggi precedenti",
+    "empty": "Qui è ancora tutto tranquillo. Scrivi qualcosa.",
+    "emptyReadOnly": "Qui è ancora tutto tranquillo.",
+    "jumpToPresent": "Vai ai più recenti",
+    "newMessages": "Nuovi",
+    "noSendPermission": "Non hai il permesso di scrivere in questo canale.",
+    "someone": "qualcuno",
+    "timedOut": "Sei in isolamento: puoi leggere, ma non scrivere, reagire o entrare nei canali vocali. Mancano {{timeLeft}}.",
+    "timedOutInTicket": "Sei in isolamento, ma nel tuo ticket puoi scrivere al team. Nel resto del server puoi solo leggere. Mancano {{timeLeft}}.",
+    "verification": {
+      "registered": "Questo server richiede un account registrato per scrivere. Puoi leggere tutto.",
+      "email": "Questo server richiede l’email verificata per scrivere. Apri il link che ti abbiamo mandato.",
+      "account_age": "Questo server richiede account con più di 10 minuti per scrivere. Mancano {{timeLeft}}.",
+      "member_age": "Questo server richiede di essere dentro da 10 minuti per scrivere. Mancano {{timeLeft}}.",
+      "verifyEmail": "Verifica l’email"
+    }
+  },
+  "composer": {
+    "whoToMention": "Chi menzionare",
+    "replyingTo": "Stai rispondendo a <strong>{{name}}</strong>",
+    "cancelReply": "Annulla la risposta",
+    "seePlans": "Vedi i piani",
+    "attach": "Allega un file",
+    "add": "Allega un file o crea un sondaggio",
+    "addWithThread": "Allega un file, crea un sondaggio o un thread",
+    "uploadFile": "Carica un file",
+    "label": "Scrivi un messaggio",
+    "gifs": "GIF",
+    "gif": "GIF",
+    "stickers": "Sticker",
+    "emojis": "Emoji",
+    "whichEmoji": "Quale emoji inserire",
+    "cannotAttach": "Non puoi allegare file qui",
+    "tooLong_one": "{{count}} carattere di troppo: un messaggio può averne al massimo {{max, number}}. Accorcialo per inviarlo.",
+    "tooLong_many": "{{count, number}} di caratteri di troppo: un messaggio può averne al massimo {{max, number}}. Accorcialo per inviarlo.",
+    "tooLong_other": "{{count, number}} caratteri di troppo: un messaggio può averne al massimo {{max, number}}. Accorcialo per inviarlo.",
+    "tooLongSent": "Un messaggio può avere al massimo {{max, number}} caratteri. Accorcialo e riprova.",
+    "slowmode": {
+      "enabled": "Modalità lenta attiva",
+      "every": "Ognuno può inviare un messaggio ogni {{duration}}.",
+      "waitToSend": "Potrai inviare un altro messaggio tra"
+    }
+  },
+  "attachments": {
+    "gif": "GIF",
+    "view": "Vedi {{name}}",
+    "expandVideo": "Ingrandisci il video",
+    "remove": "Rimuovi {{name}}",
+    "error": {
+      "size": "Il tuo piano consente file fino a {{size}}.",
+      "storage": "I tuoi allegati occupano già i {{size}} del tuo piano.",
+      "sizeHere": "Qui i file possono arrivare a {{size}}.",
+      "storageHere": "I tuoi allegati occupano già i {{size}} che hai qui.",
+      "uploadFailed": "Impossibile caricare il file.",
+      "uploadFailedRetry": "Impossibile caricare il file. Riprova."
+    }
+  },
+  "viewer": {
+    "couldNotOpen": "Impossibile aprire il file.",
+    "opening": "Apertura…",
+    "cannotPreview": "Questo file non si può visualizzare qui.",
+    "download": "Scarica",
+    "position": "{{current}} di {{total}}",
+    "openInNewTab": "Apri in un’altra scheda",
+    "previous": "Precedente",
+    "next": "Successivo"
+  },
+  "emojis": {
+    "loading": "Caricamento emoji…",
+    "search": "Cerca un’emoji",
+    "skinTone": "Cambia il tono della pelle",
+    "empty": "Nessuna emoji con questo nome.",
+    "hint": "Maiusc + clic per aggiungerne diverse di fila",
+    "servers": "Emoji per server",
+    "standard": "Emoji",
+    "searchIn": "Cerca in {{server}}",
+    "fromYourServers": "Dai tuoi server"
+  },
+  "gifs": {
+    "placeholder": "Cerca su KLIPY",
+    "search": "Cerca una GIF",
+    "unavailable": "Le GIF non sono disponibili in questo momento.",
+    "error": "Impossibile caricare le GIF. Riprova tra un momento.",
+    "empty": "Nessuna GIF per questa ricerca.",
+    "list": "GIF",
+    "sendThis": "Invia questa GIF",
+    "sendTitle": "Invia «{{title}}»",
+    "poweredByKlipy": "Con KLIPY",
+    "saved": "GIF salvate",
+    "removeFromSaved": "Rimuovi dalle salvate",
+    "noLongerLoads": "Questa GIF non si carica più",
+    "savedError": "Impossibile caricare le tue GIF salvate. Riprova tra un momento.",
+    "savedEmpty": "Salva le GIF che usi di più con il cuore che appare passandoci sopra.",
+    "savedFull_one": "Hai già {{count}} GIF salvata. Rimuovine una per salvare questa.",
+    "savedFull_many": "Hai già {{count, number}} di GIF salvate. Rimuovine una per salvare questa.",
+    "savedFull_other": "Hai già {{count, number}} GIF salvate. Rimuovine una per salvare questa."
+  },
+  "stickers": {
+    "deleted": "Sticker eliminato",
+    "inline": "Sticker: {{name}}",
+    "search": "Cerca uno sticker",
+    "searchIn": "Cerca in {{server}}",
+    "servers": "Sticker per server",
+    "everyone": "Tutti i tuoi sticker",
+    "empty": "Nessuno sticker per questa ricerca.",
+    "none": "I tuoi server non hanno ancora sticker",
+    "noneHint": "Chi gestisce un server li carica nelle sue impostazioni, in Sticker.",
+    "send": "Invia {{name}}",
+    "hint": "Scegline uno per inviarlo"
+  },
+  "embeds": {
+    "label": "Anteprima",
+    "videoFrom": "Video da {{site}}",
+    "webVideo": "Video dal web",
+    "play": "Riproduci «{{name}}»",
+    "openImage": "Apri l’immagine",
+    "linkedImage": "Immagine collegata",
+    "remove": {
+      "title": "Rimuovi anteprime",
+      "action": "Rimuovi anteprime",
+      "text": "Spariscono per tutti e non tornano, anche se modifichi il messaggio. I link restano."
+    }
+  },
+  "private": {
+    "avatarOf": "Avatar di {{title}}",
+    "groupBeginning_one": "Questo è l’inizio del gruppo <strong>{{title}}</strong>, con {{count}} persona.",
+    "groupBeginning_many": "Questo è l’inizio del gruppo <strong>{{title}}</strong>, con {{count, number}} di persone.",
+    "groupBeginning_other": "Questo è l’inizio del gruppo <strong>{{title}}</strong>, con {{count}} persone.",
+    "dmBeginning": "Questo è l’inizio della tua conversazione con <strong>{{name}}</strong>.",
+    "thisPerson": "questa persona",
+    "viewProfile": "Vedi il profilo",
+    "viewProfileOf": "Vedi il profilo di {{name}}",
+    "groupOptions": "Opzioni del gruppo",
+    "group": "Gruppo",
+    "nameGroup": "Dai un nome",
+    "rename": "Cambia il nome",
+    "changeIcon": "Cambia l’icona",
+    "leaveGroup": "Esci dal gruppo",
+    "closeDm": "Chiudi conversazione",
+    "logOut": {
+      "title": "Uscire da {{name}}?",
+      "text": "Non vedrai più i suoi messaggi. Per tornare, qualcuno del gruppo dovrà aggiungerti.",
+      "passesTo": "Il gruppo passerà a {{name}}, la persona che ne fa parte da più tempo.",
+      "leftEmpty": "Non resta nessun altro: il gruppo rimarrà vuoto.",
+      "error": "Non è stato possibile uscire dal gruppo. Riprova."
+    },
+    "close": {
+      "title": "Chiudere la conversazione con {{name}}?",
+      "text": "Scompare dalla tua lista. I messaggi restano e torna appena qualcuno scrive.",
+      "error": "Non è stato possibile chiudere la conversazione. Riprova."
+    },
+    "owner": "Creatore",
+    "removeFromGroup": "Rimuovi {{name}} dal gruppo",
+    "peopleInConversation": "Persone nella conversazione",
+    "online": "Online",
+    "offline": "Offline",
+    "groupFull_one": "Il gruppo è al completo: {{count}} persona.",
+    "groupFull_many": "Il gruppo è al completo: {{count, number}} di persone.",
+    "groupFull_other": "Il gruppo è al completo: {{count}} persone.",
+    "allInside": "Tutti i tuoi amici sono già nel gruppo.",
+    "addSomeone": "Aggiungi qualcuno",
+    "yourFriends": "I tuoi amici",
+    "addFailed": "Impossibile aggiungere questa persona.",
+    "backToList": "Torna all’elenco",
+    "groupName": "Nome del gruppo",
+    "emptyRemovesName": "Se lo lasci vuoto, il nome viene rimosso",
+    "showMembers": "Mostra chi c’è",
+    "hideMembers": "Nascondi chi c’è",
+    "showProfile": "Mostra il suo profilo",
+    "hideProfile": "Nascondi il suo profilo",
+    "people_one": "{{count}} persona",
+    "people_many": "{{count, number}} di persone",
+    "people_other": "{{count}} persone",
+    "messageTo": "Scrivi a {{title}}",
+    "messageConversation": "Scrivi nella conversazione",
+    "someone": "Qualcuno"
+  },
+  "automod": {
+    "locked": "L’AutoMod ha bloccato un messaggio di <author>{{name}}</author> in <channel>{{channel}}</channel>",
+    "flagged": "L’AutoMod ha segnalato un messaggio di <author>{{name}}</author> in <channel>{{channel}}</channel>",
+    "rule": "Regola: <rule>{{rule}}</rule>",
+    "match": {
+      "keyword": "Parola: {{match}}",
+      "links": "Link: {{match}}",
+      "invites": "Invito: {{match}}",
+      "mention_spam": "Menzioni: {{match}}"
+    },
+    "someone": "qualcuno",
+    "hiddenChannel": "un canale che non vedi",
+    "delete": "Elimina l’avviso",
+    "blockedStatus": "L’AutoMod ha bloccato uno stato del canale di <author>{{name}}</author> in <channel>{{channel}}</channel>",
+    "flaggedStatus": "L’AutoMod ha segnalato uno stato del canale di <author>{{name}}</author> in <channel>{{channel}}</channel>"
+  },
+  "welcome": {
+    "phrases": {
+      "0": "Ecco <name>{{name}}</name>! Fate spazio sul divano.",
+      "1": "<name>{{name}}</name> è qui con noi!",
+      "2": "C’è <name>{{name}}</name>! Che la partita abbia inizio.",
+      "3": "Arriva <name>{{name}}</name>! Comportatevi con naturalezza.",
+      "4": "Ciao, <name>{{name}}</name>! Speriamo tu abbia portato qualcosa da sgranocchiare.",
+      "5": "Un applauso per <name>{{name}}</name>, che entra adesso!",
+      "6": "Ecco che spunta <name>{{name}}</name>! Presto, qualcuno metta un po’ di musica.",
+      "7": "Attenzione: <name>{{name}}</name> è nel server!",
+      "8": "<name>{{name}}</name> si unisce alla festa!",
+      "9": "Ti diamo il benvenuto, <name>{{name}}</name>!",
+      "10": "<name>{{name}}</name> arriva con voglia di chiacchierare!",
+      "11": "Guardate chi c’è: <name>{{name}}</name>!"
+    },
+    "someone": "Qualcuno",
+    "delete": "Elimina il messaggio di benvenuto"
+  },
+  "rolePanel": {
+    "inline": "Pannello dei ruoli: {{title}}",
+    "chooseMany": "Scegli tutti i ruoli che vuoi",
+    "chooseOne": "Scegline uno",
+    "deletedRole": "Ruolo eliminato",
+    "noLongerCan": "Questo pannello non può più dare questo ruolo.",
+    "someCannot": "I pulsanti con il lucchetto non possono più dare il loro ruolo.",
+    "failed": "Non è stato possibile cambiare il tuo ruolo. Riprova.",
+    "reasons": {
+      "roleDeleted": "Questo pannello non può più dare questo ruolo: è stato eliminato.",
+      "everyone": "Questo pannello non può dare @everyone: ce l’hanno già tutti.",
+      "dangerous": "Questo pannello non può più dare questo ruolo: dà permessi di gestione o di moderazione.",
+      "aboveModeration": "Questo pannello non può più dare questo ruolo: è al livello di un ruolo di moderazione o sopra, e chi lo prendesse sarebbe fuori dalla portata della moderazione.",
+      "noOwner": "Questo pannello non può più dare questo ruolo: chi l’ha pubblicato non è più nel server.",
+      "noPermission": "Questo pannello non può più dare questo ruolo: chi l’ha pubblicato non può più gestire i ruoli.",
+      "aboveYou": "Questo pannello non può più dare questo ruolo: è al livello di chi l’ha pubblicato o sopra."
+    }
+  },
+  "ticketPanel": {
+    "inline": "Pannello dei ticket: {{title}}",
+    "cannotOpen": "Questo pulsante non può aprire ticket in questo momento.",
+    "someCannotOpen": "I pulsanti con il lucchetto non possono aprire ticket in questo momento.",
+    "failed": "Non è stato possibile aprire il ticket. Riprova.",
+    "reasons": {
+      "categoryDeleted": "Questo pulsante non può aprire ticket in questo momento: la sua categoria è stata eliminata.",
+      "noOwner": "Questo pulsante non può aprire ticket in questo momento: chi ha pubblicato il pannello non è più nel server.",
+      "noPermission": "Questo pulsante non può aprire ticket in questo momento: chi ha pubblicato il pannello non può più gestire il server."
+    },
+    "form": {
+      "description": "Il team vedrà le tue risposte nel tuo ticket.",
+      "optional": "Facoltativa",
+      "open": "Apri il ticket"
+    }
+  },
+  "ticket": {
+    "someone": "Qualcuno",
+    "number": "Ticket {{number}}",
+    "open": "Aperto",
+    "closed": "Chiuso",
+    "openedBy": "Aperto da",
+    "handledBy": "Preso in carico da",
+    "nobody": "Ancora nessuno",
+    "lines": {
+      "opened": "<name>{{name}}</name> ha aperto un ticket",
+      "claimed": "<name>{{name}}</name> ha preso in carico il ticket",
+      "closed": "<name>{{name}}</name> ha chiuso il ticket",
+      "reopened": "<name>{{name}}</name> ha riaperto il ticket",
+      "added": "<name>{{name}}</name> ha aggiunto <person>{{person}}</person> al ticket",
+      "removed": "<name>{{name}}</name> ha rimosso <person>{{person}}</person> dal ticket",
+      "transferred": "<name>{{name}}</name> ha passato il ticket a <person>{{person}}</person>",
+      "opener_left": "Il ticket è stato chiuso perché <name>{{name}}</name> non è più nel server"
+    },
+    "actions": {
+      "claim": "Prendi in carico",
+      "close": "Chiudi il ticket",
+      "reopen": "Riapri",
+      "delete": "Elimina il ticket",
+      "people": "Aggiungi qualcuno",
+      "transfer": "Passa a…"
+    },
+    "closeTitle": "Chiudi il ticket {{number}}",
+    "closeTextStaff": "Chi l’ha aperto e le persone aggiunte non lo vedranno più. Il team potrà riaprirlo o eliminarlo.",
+    "closeTextOwn": "Non vedrai più questo canale. Se ti serve altro, apri un altro ticket.",
+    "deleteTitle": "Elimina il ticket {{number}}",
+    "deleteText": "Il canale viene eliminato con tutti i suoi messaggi. Non si può annullare.",
+    "deleteLine": "Elimina l’avviso",
+    "failed": "Non è stato possibile farlo. Riprova.",
+    "people": {
+      "title": "Persone nel ticket {{number}}",
+      "description": "Chi aggiungi vedrà il ticket e potrà scriverci, come chi l’ha aperto.",
+      "added": "Aggiunte",
+      "noneAdded": "Non è stato ancora aggiunto nessuno.",
+      "remove": "Rimuovi {{name}}",
+      "search": "Cerca qualcuno del server",
+      "noResults": "Nel server non c’è nessuno con quel nome.",
+      "add": "Aggiungi {{name}}",
+      "canSee": "Lo vede già"
+    },
+    "transfer": {
+      "title": "Passa il ticket {{number}}",
+      "description": "Scegli qualcuno del team: lo prenderà in carico e riceverà una notifica.",
+      "search": "Cerca qualcuno del team",
+      "noResults": "Nel team non c’è nessuno con quel nome.",
+      "nobody": "Non c’è nessun altro nel team a cui passarlo.",
+      "to": "Passalo a {{name}}",
+      "reasons": {
+        "alreadyHandling": "Quella persona lo ha già in carico.",
+        "isYou": "Per prenderlo tu, usa «Prendi in carico».",
+        "notInServer": "Quella persona non è più nel server.",
+        "notInTeam": "Quella persona non fa parte del team di questo ticket.",
+        "timedOut": "Quella persona è in isolamento e ora non può prenderlo in carico."
+      }
+    }
+  },
+  "webhook": {
+    "label": "Webhook",
+    "explanation": "Pubblicato da un servizio tramite un webhook, non da una persona."
+  },
+  "richEmbeds": {
+    "label": "Contenuto incorporato"
+  },
+  "threads": {
+    "create": "Crea thread",
+    "open": "Apri thread",
+    "locked": "Bloccato",
+    "chip": {
+      "open": "Apri thread",
+      "replies_one": "{{count}} risposta",
+      "replies_many": "{{count, number}} di risposte",
+      "replies_other": "{{count, number}} risposte",
+      "last": "Ultima risposta {{time}}"
+    },
+    "notice": {
+      "yours": "Hai aperto un thread: <thread>{{thread}}</thread>",
+      "fromOther": "<author>{{name}}</author> ha aperto un thread: <thread>{{thread}}</thread>",
+      "someone": "Qualcuno",
+      "delete": "Elimina avviso"
+    },
+    "dialog": {
+      "titleFromMessage": "Crea thread",
+      "titleStandalone": "Nuovo thread",
+      "description": "Chiunque veda #{{channel}} può leggerlo e seguirlo.",
+      "name": "Nome del thread",
+      "namePlaceholder": "Di cosa parla?",
+      "firstMessage": "Primo messaggio",
+      "firstMessageHint": "Facoltativo. Puoi anche scriverlo nel thread.",
+      "create": "Crea thread",
+      "failed": "Non è stato possibile creare il thread. Riprova."
+    },
+    "list": {
+      "title": "Thread",
+      "active": "Attivi",
+      "inactive": "Inattivi",
+      "new": "Nuovo thread",
+      "loadError": "Non è stato possibile caricare i thread. Chiudi l’elenco e riprova.",
+      "emptyActive": "Nessun thread attivo qui. Aprine uno da un messaggio o con Nuovo thread.",
+      "emptyInactive": "I thread senza messaggi da 7 giorni aspettano qui finché qualcuno non scrive.",
+      "more": "Mostra altri",
+      "following": "Seguito"
+    },
+    "panel": {
+      "label": "Thread {{name}}",
+      "back": "Torna al canale",
+      "close": "Chiudi thread",
+      "more": "Opzioni del thread",
+      "follow": "Segui",
+      "unfollow": "Smetti di seguire",
+      "rename": "Rinomina thread",
+      "lock": "Blocca thread",
+      "unlock": "Sblocca thread",
+      "delete": "Elimina thread",
+      "copyId": "Copia ID thread",
+      "deleteTitle": "Eliminare «{{name}}»?",
+      "deleteText": "Le sue risposte vengono eliminate per tutti. Il messaggio da cui è nato resta nel canale.",
+      "beginning": "Qui inizia il thread.",
+      "originalDeleted": "Il messaggio originale è stato eliminato",
+      "placeholder": "Scrivi in {{name}}",
+      "renamed": "Thread rinominato",
+      "lockedDone": "Thread bloccato",
+      "unlocked": "Thread sbloccato",
+      "deleted": "Thread eliminato",
+      "failed": "Non ha funzionato. Riprova."
+    },
+    "sidebar": {
+      "label": "Thread {{name}}",
+      "unread": "Non letto",
+      "mentions_one": "{{count}} menzione",
+      "mentions_many": "{{count, number}} di menzioni",
+      "mentions_other": "{{count, number}} menzioni"
+    },
+    "search": {
+      "inThread": "thread {{thread}}"
+    }
+  },
+  "commands": {
+    "picker": {
+      "label": "Comandi",
+      "empty": "Qui non ci sono ancora comandi. Arrivano con i bot aggiunti al server.",
+      "nothing": "Nessun comando per «{{query}}».",
+      "failed": "Impossibile caricare i comandi. Controlla la connessione e digita di nuovo /.",
+      "needsFile": "Richiede un file, e i comandi non possono ancora inviarne.",
+      "keys": {
+        "choose": "scegliere",
+        "use": "usare",
+        "enterKey": "Invio"
+      }
+    },
+    "editor": {
+      "label": "Uso di /{{command}}",
+      "remove": "Rimuovi il comando",
+      "add": "Aggiungi {{name}}",
+      "removeOption": "Rimuovi {{name}}",
+      "required": "Obbligatoria",
+      "optional": "Facoltativa",
+      "fieldRequired": "{{name}} (obbligatoria)",
+      "fieldOptional": "{{name}} (facoltativa)",
+      "yes": "Sì",
+      "no": "No",
+      "searching": "Ricerca dei suggerimenti…",
+      "noSuggestions": "Nessun suggerimento. Puoi scrivere quello che vuoi.",
+      "nothing": "Niente per «{{query}}».",
+      "nothingHere": "Qui non c’è niente da scegliere.",
+      "suggestions": "Scelte per {{name}}",
+      "keys": {
+        "tab": "Tab",
+        "next": "opzione successiva",
+        "enterKey": "Invio",
+        "send": "inviare"
+      }
+    },
+    "hint": {
+      "text": "Testo",
+      "textMax_one": "Testo, al massimo {{count, number}} carattere",
+      "textMax_many": "Testo, al massimo {{count, number}} caratteri",
+      "textMax_other": "Testo, al massimo {{count, number}} caratteri",
+      "textMin_one": "Testo, almeno {{count, number}} carattere",
+      "textMin_many": "Testo, almeno {{count, number}} caratteri",
+      "textMin_other": "Testo, almeno {{count, number}} caratteri",
+      "textRange": "Testo, tra {{min}} e {{max}} caratteri",
+      "integer": "Un numero intero",
+      "integerRange": "Un numero intero da {{min}} a {{max}}",
+      "integerMin": "Un numero intero, {{min}} o più",
+      "integerMax": "Un numero intero, {{max}} o meno",
+      "number": "Un numero",
+      "numberRange": "Un numero da {{min}} a {{max}}",
+      "numberMin": "Un numero, {{min}} o più",
+      "numberMax": "Un numero, {{max}} o meno",
+      "boolean": "Sì o no",
+      "user": "Una persona",
+      "channel": "Un canale",
+      "role": "Un ruolo",
+      "mentionable": "Una persona o un ruolo",
+      "choice": "Una scelta dalla lista"
+    },
+    "problem": {
+      "missing": "Manca «{{name}}».",
+      "integer": "«{{name}}» deve essere un numero intero.",
+      "number": "«{{name}}» deve essere un numero.",
+      "range": "«{{name}}» deve essere tra {{min}} e {{max}}.",
+      "min": "«{{name}}» deve essere {{min}} o più.",
+      "max": "«{{name}}» deve essere {{max}} o meno.",
+      "tooShort_one": "«{{name}}» deve avere almeno {{count, number}} carattere.",
+      "tooShort_many": "«{{name}}» deve avere almeno {{count, number}} caratteri.",
+      "tooShort_other": "«{{name}}» deve avere almeno {{count, number}} caratteri.",
+      "tooLong_one": "«{{name}}» può avere al massimo {{count, number}} carattere.",
+      "tooLong_many": "«{{name}}» può avere al massimo {{count, number}} caratteri.",
+      "tooLong_other": "«{{name}}» può avere al massimo {{count, number}} caratteri.",
+      "pick": "Scegli «{{name}}» dalla lista.",
+      "unknownReference": "Quello che hai messo in «{{name}}» non è più disponibile qui. Sceglilo di nuovo.",
+      "other": "Controlla «{{name}}».",
+      "command": "Questo comando non si può usare così. Sceglilo di nuovo."
+    },
+    "row": {
+      "sending": "Invio di /{{command}}…",
+      "thinking": "{{name}} sta pensando…",
+      "failed": "L’applicazione non ha risposto.",
+      "dismiss": "Ignora",
+      "sendingContextMenu": "Invio di «{{command}}»…"
+    },
+    "ephemeral": {
+      "onlyYou": "Solo tu puoi vedere questo messaggio.",
+      "dismiss": "Ignora",
+      "dismissLabel": "Ignora questo messaggio"
+    },
+    "used": {
+      "slash": "<user>{{name}}</user> ha usato <command>/{{command}}</command>",
+      "contextMenu": "<user>{{name}}</user> ha usato <command>«{{command}}»</command>"
+    },
+    "apps": {
+      "failed": "Impossibile usare «{{name}}». Riprova."
+    }
+  },
+  "components": {
+    "preview": "Vedi il messaggio",
+    "viewImage": "Vedi l’immagine",
+    "spoiler": "Spoiler",
+    "failed": "Impossibile inviarlo all’applicazione. Riprova.",
+    "select": {
+      "placeholder": "Fai una scelta",
+      "search": "Cerca"
+    }
+  },
+  "modals": {
+    "submit": "Invia",
+    "cancel": "Annulla",
+    "sending": "Invio in corso…",
+    "optional": "Facoltativo",
+    "gone": "Questo modulo non è più aperto: è scaduto o è già stato inviato. Usa di nuovo il comando o il pulsante.",
+    "failed": "Non è stato possibile inviare il modulo. Riprova.",
+    "problem": {
+      "requiredText": "Compila questo campo.",
+      "requiredSelect": "Scegli un’opzione.",
+      "tooShort_one": "Scrivi almeno {{count}} carattere.",
+      "tooShort_many": "Scrivi almeno {{count}} caratteri.",
+      "tooShort_other": "Scrivi almeno {{count}} caratteri.",
+      "tooLong_one": "Al massimo {{count}} carattere.",
+      "tooLong_many": "Al massimo {{count}} caratteri.",
+      "tooLong_other": "Al massimo {{count}} caratteri.",
+      "tooFew_one": "Scegline almeno {{count}}.",
+      "tooFew_many": "Scegline almeno {{count}}.",
+      "tooFew_other": "Scegline almeno {{count}}.",
+      "tooMany_one": "Scegline al massimo {{count}}.",
+      "tooMany_many": "Scegline al massimo {{count}}.",
+      "tooMany_other": "Scegline al massimo {{count}}.",
+      "unavailable": "Qualcosa di ciò che hai scelto non è più disponibile qui. Scegli altro.",
+      "invalid": "L’app non accetta questo campo. Controllalo.",
+      "requiredFiles": "Carica un file.",
+      "fileType": "L’app non accetta questo tipo di file.",
+      "fileTooLarge": "Un file supera la dimensione che il tuo piano consente qui.",
+      "unknownFile": "Un file non è più disponibile. Rimuovilo e caricalo di nuovo.",
+      "tooFewFiles_one": "Carica almeno {{count}} file.",
+      "tooFewFiles_many": "Carica almeno {{count}} file.",
+      "tooFewFiles_other": "Carica almeno {{count}} file.",
+      "tooManyFiles_one": "Al massimo {{count}} file.",
+      "tooManyFiles_many": "Al massimo {{count}} file.",
+      "tooManyFiles_other": "Al massimo {{count}} file."
+    },
+    "files": {
+      "chooseOne": "Scegli un file",
+      "chooseMany": "Scegli dei file",
+      "dropOne": "o trascinalo qui",
+      "dropMany": "o trascinali qui",
+      "only": "solo {{types}}",
+      "group": {
+        "image": "immagini",
+        "video": "video",
+        "audio": "audio"
+      },
+      "uploading": "Caricamento…",
+      "waiting": "Caricamento dei file…",
+      "limit_one": "Fino a {{count}} file",
+      "limit_many": "Fino a {{count}} file",
+      "limit_other": "Fino a {{count}} file"
+    }
+  }
+}

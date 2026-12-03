@@ -1,0 +1,74 @@
+{
+  "actions": {
+    "accept": "Kabul et",
+    "add": "Ekle",
+    "delete": "Sil",
+    "cancel": "İptal",
+    "close": "Kapat",
+    "confirm": "Onayla",
+    "continue": "Devam et",
+    "copy": "Kopyala",
+    "copied": "Kopyalandı",
+    "undo": "Geri al",
+    "edit": "Düzenle",
+    "send": "Gönder",
+    "save": "Kaydet",
+    "saveChanges": "Değişiklikleri kaydet",
+    "saving": "Kaydediliyor…",
+    "remove": "Kaldır",
+    "retry": "Tekrar dene",
+    "logOut": "Çık",
+    "back": "Geri"
+  },
+  "presence": {
+    "online": "Çevrimiçi",
+    "idle": "Boşta",
+    "dnd": "Rahatsız etmeyin",
+    "invisible": "Çevrimdışı",
+    "offline": "Çevrimdışı"
+  },
+  "language": {
+    "sameAsDevice": "Cihazla aynı"
+  },
+  "characterCount_one": "{{written}}/{{count}} karakter",
+  "characterCount_other": "{{written}}/{{count, number}} karakter",
+  "startupFailed": {
+    "title": "Klang açılamadı",
+    "noNetwork": "Sunucuya ulaşamadık. Bağlantını kontrol edip tekrar dene.",
+    "limit": "Arka arkaya çok fazla istek gönderildi. Biraz bekleyip tekrar dene.",
+    "failed": "Sunucu hesabını döndürmedi. Bu genelde kısa sürede düzelir; tekrar dene.",
+    "status": "Sunucu yanıtı: {{status}}",
+    "retrying": "Tekrar deneniyor…"
+  },
+  "notices": {
+    "idCopied": "Kimlik kopyalandı",
+    "usernameCopied": "Kullanıcı adı kopyalandı",
+    "linkCopied": "Bağlantı kopyalandı",
+    "textCopied": "Metin kopyalandı",
+    "copyFailed": "Kopyalanamadı. Tekrar dene.",
+    "markReadFailed": "Okundu olarak işaretlenemedi. Tekrar dene.",
+    "requestSent": "{{name}} adlı kişiye arkadaşlık isteği gönderildi",
+    "nowFriends": "{{name}} ile artık arkadaşsınız",
+    "requestCanceled": "Arkadaşlık isteği iptal edildi",
+    "friendRemoved": "{{name}} arkadaşlarından çıkarıldı",
+    "locked": "{{name}} engellendi",
+    "unblocked": "{{name}} adlı kişinin engeli kaldırıldı",
+    "friendshipFailed": "Arkadaşlık değiştirilemedi. Tekrar dene.",
+    "roleFailed": "Rol değiştirilemedi. Tekrar dene.",
+    "groupFailed": "Gruptan çıkarılamadı. Tekrar dene.",
+    "inviteSent": "{{server}} daveti {{name}} kişisine gönderildi.",
+    "inviteFailed": "Davet gönderilemedi."
+  },
+  "streamer": {
+    "hidden": "Gizli",
+    "inviteHidden": "Davet gizlendi"
+  },
+  "renderFailed": {
+    "title": "Bu ekran gösterilemedi",
+    "text": "Bir kısmı gösterilemedi. Tekrar dene, yine olursa Klang’ı yeniden yükle.",
+    "message": "Bu mesaj gösterilemiyor."
+  },
+  "sidebar": {
+    "resize": "Kanal listesinin genişliğini değiştir"
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "tag": "BOT",
+  "developers": {
+    "title": "Geliştiriciler (beta)",
+    "description": "Bot betasındaki hesaplar. Ayarlar’da Geliştiriciler’i yalnızca onlar görür, uygulama oluşturur ve bot yükler. Birini çıkarmak uygulamalarını hemen askıya alır.",
+    "addTitle": "Hesap ekle",
+    "who": "Kullanıcı adı veya ID",
+    "whoPlaceholder": "@kullanıcıadı",
+    "note": "Not",
+    "noteHelp": "Yalnızca ekip görür.",
+    "notePlaceholder": "Neden katılıyor: hazırladığı bot, kim olduğu…",
+    "add": "Betaya ekle",
+    "adding": "Ekleniyor…",
+    "added": "{{name}} betada. Ayarlar’da Geliştiriciler’i görecek.",
+    "notFound": "Bu kullanıcı adına veya ID’ye sahip bir hesap yok.",
+    "list": "Betadaki hesaplar",
+    "empty": "Betada henüz kimse yok.",
+    "applications_one": "{{count, number}} uygulama",
+    "applications_other": "{{count, number}} uygulama",
+    "termsAccepted": "Koşulları kabul etti",
+    "termsPending": "Koşulları henüz kabul etmedi",
+    "noNote": "Not yok",
+    "addedBy": "{{date}} tarihinde {{name}} ekledi",
+    "addedOn": "{{date}} tarihinde eklendi",
+    "remove": "Çıkar",
+    "removeTitle": "{{name}} betadan çıkarılsın",
+    "removeText_one": "Uygulaması hemen askıya alınır: tokenı artık geçmez ve bot sunucularında sessizce kalır. Betaya geri eklenirse yeniden etkinleşir.",
+    "removeText_other": "{{count, number}} uygulaması hemen askıya alınır: tokenları artık geçmez ve botlar sunucularında sessizce kalır. Betaya geri eklenirse yeniden etkinleşir.",
+    "removeTextNone": "Ayarlar’da Geliştiriciler’i artık görmez. Hiç uygulaması yok.",
+    "removeAction": "Betadan çıkar"
+  },
+  "requests": {
+    "tabsLabel": "Bot betası",
+    "tabList": "Hesaplar",
+    "tab": "Başvurular",
+    "intro": "Uygulamada Geliştiriciler bölümünden gelen başvurular. Onaylamak hesabı betaya ekler; yapmak istediği şey not olarak kalır. Reddetmek, 30 gün sonra yeniden başvurmasına izin verir. İki durumda da kişi gelen kutusunda haber alır.",
+    "list": "Bekleyen başvurular",
+    "empty": "Bekleyen başvuru yok.",
+    "sentOn": "{{date}} tarihinde gönderildi",
+    "approve": "Onayla",
+    "approving": "Onaylanıyor…",
+    "approved": "{{name}} artık betada. Gelen kutusunda haber verdik.",
+    "reject": "Reddet",
+    "rejectTitle": "{{name}} başvurusunu reddet",
+    "rejectText": "30 gün sonra yeniden başvurabilir. Gelen kutusuna bir bildirim gider.",
+    "reason": "Neden (isteğe bağlı)",
+    "reasonHelp": "Kişi bunu yazdığın gibi okur.",
+    "reasonPlaceholder": "Botun ne yapacağını biraz daha anlat…",
+    "rejectAction": "Reddet",
+    "rejected": "{{name}} başvurusu reddedildi. Gelen kutusunda haber verdik."
+  },
+  "application": {
+    "subtitle": "Botu @{{username}}",
+    "states": {
+      "active": "Etkin",
+      "suspended": "Askıda",
+      "betaRemoved": "Askıda: sahibi betada değil",
+      "ownerBlocked": "Askıda: sahibinin hesabı durduruldu",
+      "deleted": "Silindi"
+    },
+    "suspend": "Askıya al",
+    "owner": "Sahibi",
+    "botAccount": "Bot hesabı",
+    "installs": "Sunucular",
+    "installsOf": "{{n}} / {{limit}}",
+    "created": "Oluşturuldu",
+    "tokenUsed": "Token son kullanım",
+    "tokenCreated": "Token oluşturuldu",
+    "never": "Hiç",
+    "noToken": "Token yok",
+    "intents": "Ayrıcalıklı intent’ler",
+    "intentNames": {
+      "guildMembers": "Sunucu üyeleri",
+      "messageContent": "Mesaj içeriği"
+    },
+    "noIntents": "Yok",
+    "compatId": "Uygulama ID’si",
+    "internalId": "Dahili ID",
+    "ownerOutOfBeta": "Sahibi artık betada değil.",
+    "deleted": "Sahibi {{date}} tarihinde sildi. Bot tüm sunuculardan ayrıldı.",
+    "betaRemoved": "{{date}} tarihinden beri askıda: sahibi betadan ayrıldı. Geri dönerse yeniden etkinleşir.",
+    "ownerBlocked": "{{date}} tarihinden beri askıda: sahibinin hesabı yasaklandı, askıya alındı ya da siliniyor. Bu bitince yeniden çalışır.",
+    "suspendedSince": "{{date}} tarihinden beri askıda",
+    "noReason": "Kayıtlı bir neden yok",
+    "suspendedEffect": "Tokenı geçmiyor ve bot sunucularında sessizce kalıyor. Sahibi bildirimi aldı.",
+    "openDecision": "Kararı gör",
+    "reactivate": "Yeniden etkinleştir",
+    "reactivateTitle": "{{name}} yeniden etkinleştirilsin",
+    "reactivateText": "Karar kaldırılır ve sahibine bildirilir. Aynı token yeniden geçer.",
+    "reactivatePlaceholder": "Neden: itiraz haklıydı, bir hataydı…",
+    "liftedFromPage": "Uygulamanın sayfasından kaldırıldı",
+    "servers": "Bulunduğu yerler",
+    "noServers": "Hiçbir sunucuda değil.",
+    "installedBy": "{{date}} tarihinde {{name}} yükledi",
+    "installedOn": "{{date}} tarihinde yüklendi"
+  },
+  "account": {
+    "inBeta": "Bot betası",
+    "openApplication": "Uygulamayı aç",
+    "botNotice": "Bu hesap bir uygulamanın botu",
+    "ownedBy": "Sahibi:",
+    "rowDetail": "{{servers}} sunucuda · {{date}} tarihinde oluşturuldu",
+    "tab": "Uygulamalar",
+    "empty": "Bu hesabın uygulaması yok."
+  },
+  "report": {
+    "openApplication": "Uygulamasını aç",
+    "suspend": "Uygulamayı askıya al",
+    "application": "Uygulama: {{name}}",
+    "noDescription": "Açıklama yok."
+  },
+  "audit": {
+    "actions": {
+      "bot_developer_add": "Bot betasına ekledi",
+      "bot_developer_remove": "Bot betasından çıkardı",
+      "application_view": "Bir uygulamayı görüntüledi",
+      "application_suspend": "Bir uygulamayı askıya aldı",
+      "application_unsuspend": "Bir uygulamayı yeniden etkinleştirdi",
+      "bot_beta_request_approve": "Bir bot betası başvurusunu onayladı",
+      "bot_beta_request_reject": "Bir bot betası başvurusunu reddetti",
+      "application_verification_approve": "Bir uygulamayı doğruladı",
+      "application_verification_reject": "Bir uygulamanın doğrulamasını reddetti"
+    }
+  },
+  "verification": {
+    "tab": "Doğrulamalar",
+    "intro": "Uygulamalarının Doğrulama sekmesinden 100 sunucuyu aşmak isteyen botlar. İki sayfanın açıldığını ve botu kapsadığını, her ayrıcalıklı intent’in gerçekten gerektiğini kontrol et. Onaylamak ona 2.500 sunucuya kadar yol açar ve Bot etiketine bir onay işareti ekler; reddetmek sahibinin düzeltip yeniden istemesine izin verir. İki durumda da gelen kutusunda haber veririz.",
+    "list": "Bekleyen doğrulamalar",
+    "empty": "Bekleyen doğrulama yok.",
+    "title": "Doğrulama",
+    "states": {
+      "pending": "Bekliyor",
+      "verified": "Doğrulandı",
+      "rejected": "Reddedildi",
+      "none": "İstenmedi"
+    },
+    "askedOn": "{{date}} tarihinde istendi",
+    "verifiedOn": "{{date}} tarihinde doğrulandı",
+    "rejectedBy": "{{reason}} · {{date}} · {{name}}",
+    "servers": "{{limit}} sunucudan {{n}} tanesinde",
+    "privacy": "Gizlilik politikası",
+    "terms": "Hizmet şartları",
+    "why": "{{intent}} ne için",
+    "noIntents": "Hiçbir ayrıcalıklı intent’i tutmak istemiyor.",
+    "approve": "Doğrula",
+    "approving": "Doğrulanıyor…",
+    "approved": "{{name}} doğrulandı. Sahibine gelen kutusunda haber verdik.",
+    "reject": "Reddet",
+    "rejectTitle": "{{name}} doğrulamasını reddet",
+    "rejectText": "Sahibi nedeni ve notunu okur, düzelttikten sonra yeniden isteyebilir. Bot sunucularında kalır.",
+    "rejected": "{{name}} doğrulaması reddedildi. Sahibine gelen kutusunda haber verdik.",
+    "reason": "Neden",
+    "note": "Sahibine not (isteğe bağlı)",
+    "notePlaceholder": "Gizlilik sayfası 404 veriyor…",
+    "noteHelp": "Sahibi tam yazdığın gibi okur.",
+    "adminsOnly": "Botları yalnızca yöneticiler doğrular.",
+    "verifiedTag": "Doğrulanmış",
+    "intentsOnly": "Intent incelemesi",
+    "intentsOnlyText": "Zaten doğrulanmış. Yeni olarak işaretlenen intent’lerin incelenmesini istiyor.",
+    "newIntent": "Yeni",
+    "approveIntents": "Intent’leri onayla",
+    "approvedIntents": "{{name}} botunun intent’leri incelendi. Sahibine gelen kutusundan haber verdik.",
+    "rejectedIntents": "{{name}} botunun intent incelemesi reddedildi. Sahibine gelen kutusundan haber verdik.",
+    "reasons": {
+      "privacy_policy": {
+        "name": "Gizlilik politikası",
+        "owner": "Yok, açılmıyor ya da botu kapsamıyor."
+      },
+      "terms_of_service": {
+        "name": "Hizmet şartları",
+        "owner": "Yok, açılmıyor ya da botu kapsamıyor."
+      },
+      "intents_not_justified": {
+        "name": "Intent’ler gerekçesiz",
+        "owner": "Nedenler, ayrıcalıklı intent’lere neden ihtiyaç duyduğunu açıklamıyor."
+      },
+      "unclear_purpose": {
+        "name": "Amaç belirsiz",
+        "owner": "Açıklama ve talep botun ne yaptığını söylemiyor."
+      },
+      "rules": {
+        "name": "Kurallara aykırı",
+        "owner": "Bot ya da kullanımı kuralları çiğniyor (gerekirse ayrıca askıya al)."
+      }
+    }
+  }
+}

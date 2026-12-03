@@ -1,0 +1,65 @@
+{
+  "report": {
+    "title": {
+      "message": "Nachricht melden",
+      "user": "Diese Person melden",
+      "guild": "Server melden",
+      "application": "Diesen Bot melden"
+    },
+    "thanks": "Danke. Das Team prüft es und sagt dir, wie entschieden wurde. Niemand sonst erfährt, dass du gemeldet hast.",
+    "youBlocked": "Du hast <strong>{{name}}</strong> blockiert: Diese Person kann dir nicht mehr schreiben.",
+    "done": "Fertig",
+    "whatsGoingOn": "Was ist los?",
+    "anythingElse": "Noch etwas (optional)",
+    "anythingElsePlaceholder": "Alles, was dem Team hilft, es zu verstehen.",
+    "alsoBlock": "<strong>{{name}}</strong> auch blockieren",
+    "blockExplanation": "Diese Person kann dir dann weder schreiben noch Anfragen schicken. Sie wird nicht benachrichtigt.",
+    "failed": "Die Meldung konnte nicht gesendet werden.",
+    "send": "Meldung senden"
+  },
+  "reasons": {
+    "child_safety": "Missbrauch oder Ausbeutung von Kindern",
+    "illegal": "Illegale Inhalte",
+    "self_harm": "Selbstverletzung oder Suizid",
+    "harassment": "Belästigung oder Drohungen",
+    "spam": "Spam oder Betrug",
+    "other": "Etwas anderes"
+  },
+  "sanctions": {
+    "warning": "Verwarnung",
+    "suspension": "Vorübergehende Sperre",
+    "ban": "Ausschluss von der Plattform",
+    "guild_suspension": "Sperre des Servers"
+  },
+  "sanction": {
+    "banned": "Dein Konto wurde von der Plattform ausgeschlossen",
+    "suspended": "Dein Konto ist gesperrt",
+    "when": "{{type}} · {{from}}",
+    "whenAndUntil": "{{type}} · {{from}} · bis {{until}}",
+    "reason": "Der Grund",
+    "canComeBack": "Du kannst zurückkommen",
+    "noLongerInEffect": "Die Sanktion gegen dein Konto gilt nicht mehr.",
+    "connect": "Anmelden",
+    "logOut": "Abmelden"
+  },
+  "appeal": {
+    "appealed": "Du hast gegen diese Entscheidung Einspruch eingelegt. Das Team prüft ihn und wir melden uns hier.",
+    "form": "Einspruch einlegen",
+    "question": "Hältst du das für einen Fehler? Du kannst einmal Einspruch einlegen.",
+    "placeholder": "Erzähl uns, warum.",
+    "failed": "Konnte nicht gesendet werden.",
+    "send": "Einspruch senden"
+  },
+  "notice": {
+    "official": "Offizielle Verwarnung vom Team",
+    "officialOneOf_one": "Offizielle Verwarnung vom Team · 1 von {{count}}",
+    "officialOneOf_other": "Offizielle Verwarnung vom Team · 1 von {{count}}",
+    "title": "Du hast eine Verwarnung erhalten",
+    "reason": "Grund",
+    "onRecord": "Sie wird in deinem Konto vermerkt.",
+    "ifItHappensAgain": "Wenn das wieder passiert, kann dein Konto <strong>gesperrt oder von der Plattform ausgeschlossen</strong> werden.",
+    "cannotAppeal": "Gegen Verwarnungen ist kein Einspruch möglich.",
+    "read": "Ich habe die Verwarnung gelesen und weiß, was passiert, wenn es wieder vorkommt.",
+    "failed": "Konnte nicht bestätigt werden. Versuch es noch mal."
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "inbox": {
+    "title": "Входящие",
+    "open": "Входящие ({{shortcut}})",
+    "new_one": "{{count, number}} новое уведомление",
+    "new_few": "{{count, number}} новых уведомления",
+    "new_many": "{{count, number}} новых уведомлений",
+    "new_other": "{{count, number}} нового уведомления",
+    "tabs": {
+      "notifications": "Уведомления",
+      "saved": "Сохранённые"
+    }
+  },
+  "panel": {
+    "markAllRead": "Отметить всё как прочитанное",
+    "settings": "Настройки уведомлений",
+    "emptyTitle": "Пока пусто",
+    "emptyText": "Здесь появятся упоминания, ответы на ваши сообщения и запросы в друзья.",
+    "showMore": "Показать ещё"
+  },
+  "row": {
+    "someone": "Кто-то",
+    "now": "сейчас",
+    "new": "Новое",
+    "mentionInServer": "Упоминание от <strong>{{name}}</strong> <place>в {{channel}} · {{server}}</place>",
+    "mentionInDm": "Упоминание от <strong>{{name}}</strong> <place>в личных сообщениях</place>",
+    "replyInServer": "Ответ от <strong>{{name}}</strong> на ваше сообщение <place>в {{channel}} · {{server}}</place>",
+    "replyInDm": "Ответ от <strong>{{name}}</strong> на ваше сообщение <place>в личных сообщениях</place>",
+    "request": "Запрос в друзья от <strong>{{name}}</strong>",
+    "requestAccepted": "Запрос в друзья принят: <strong>{{name}}</strong>",
+    "decline": "Отклонить",
+    "staffNotice": "Сообщение от команды",
+    "appealAccepted": "Мы рассмотрели вашу апелляцию и приняли её.",
+    "appealUpheld": "Мы рассмотрели вашу апелляцию: решение остаётся в силе.",
+    "reportActioned": "Мы рассмотрели вашу жалобу и приняли меры. Спасибо, что сообщили.",
+    "reportNoViolation": "Мы рассмотрели вашу жалобу: нарушения правил нет. Всё равно спасибо, что сообщили.",
+    "betaApproved": "Вы в бете ботов",
+    "betaApprovedText": "Теперь можно создать первое приложение.",
+    "betaRejected": "Вашу заявку в бету ботов не одобрили",
+    "tokenLeaked": "Токен «{{application}}» оказался в открытом доступе",
+    "tokenLeakedText": "Мы его отозвали, и ваш бот отключился. Сбросьте токен, чтобы получить новый.",
+    "verificationApproved": "{{name}} проверен",
+    "verificationApprovedText": "Теперь он может заходить на больше серверов, а рядом с меткой «Бот» стоит галочка.",
+    "verificationRejected": "Не удалось проверить {{name}}",
+    "intentsOff": "{{name}} находится больше чем на 100 серверах",
+    "intentsOffText_one": "{{intents}} выключен, пока его не проверит команда Klang. Запросите проверку во вкладке «Верификация».",
+    "intentsOffText_few": "{{intents}} выключены, пока их не проверит команда Klang. Запросите проверку во вкладке «Верификация».",
+    "intentsOffText_many": "{{intents}} выключены, пока их не проверит команда Klang. Запросите проверку во вкладке «Верификация».",
+    "intentsOffText_other": "{{intents}} выключены, пока их не проверит команда Klang. Запросите проверку во вкладке «Верификация».",
+    "intentsReviewApproved": "Интенты {{name}} проверены",
+    "intentsReviewApprovedText": "Они работают на всех его серверах.",
+    "intentsReviewRejected": "Не удалось одобрить интенты {{name}}"
+  },
+  "system": {
+    "titleInServer": "{{author}} в {{channel}} · {{server}}",
+    "someone": "Кто-то",
+    "request": "Хочет добавить вас в друзья.",
+    "file": "Отправлен файл.",
+    "someoneMention": "@пользователь",
+    "roleMention": "@роль",
+    "channel": "#канал",
+    "hiddenMessage": "Новое сообщение"
+  },
+  "invite": {
+    "text": "Вам написали, пока Klang был в фоне. Включите уведомления браузера, чтобы ничего не пропустить.",
+    "enable": "Включить уведомления",
+    "notNow": "Не сейчас"
+  }
+}

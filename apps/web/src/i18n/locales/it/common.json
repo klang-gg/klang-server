@@ -1,0 +1,75 @@
+{
+  "actions": {
+    "accept": "Accetta",
+    "add": "Aggiungi",
+    "delete": "Elimina",
+    "cancel": "Annulla",
+    "close": "Chiudi",
+    "confirm": "Conferma",
+    "continue": "Continua",
+    "copy": "Copia",
+    "copied": "Copiato",
+    "undo": "Ripristina",
+    "edit": "Modifica",
+    "send": "Invia",
+    "save": "Salva",
+    "saveChanges": "Salva le modifiche",
+    "saving": "Salvataggio…",
+    "remove": "Rimuovi",
+    "retry": "Riprova",
+    "logOut": "Esci",
+    "back": "Indietro"
+  },
+  "presence": {
+    "online": "Online",
+    "idle": "Inattivo",
+    "dnd": "Non disturbare",
+    "invisible": "Offline",
+    "offline": "Offline"
+  },
+  "language": {
+    "sameAsDevice": "Come il dispositivo"
+  },
+  "characterCount_one": "{{written}} di {{count}} carattere",
+  "characterCount_many": "{{written}} di {{count, number}} di caratteri",
+  "characterCount_other": "{{written}} di {{count, number}} caratteri",
+  "startupFailed": {
+    "title": "Impossibile aprire Klang",
+    "noNetwork": "Non riusciamo a contattare il server. Controlla la connessione e riprova.",
+    "limit": "Troppe richieste di fila. Aspetta un momento e riprova.",
+    "failed": "Il server non ha restituito il tuo account. Di solito si risolve in un attimo: riprova.",
+    "status": "Risposta del server: {{status}}",
+    "retrying": "Nuovo tentativo…"
+  },
+  "notices": {
+    "idCopied": "ID copiato",
+    "usernameCopied": "Nome utente copiato",
+    "linkCopied": "Link copiato",
+    "textCopied": "Testo copiato",
+    "copyFailed": "Impossibile copiare. Riprova.",
+    "markReadFailed": "Impossibile segnare come letto. Riprova.",
+    "requestSent": "Richiesta di amicizia inviata a {{name}}",
+    "nowFriends": "Ora tu e {{name}} siete amici",
+    "requestCanceled": "Richiesta di amicizia annullata",
+    "friendRemoved": "Hai rimosso {{name}} dagli amici",
+    "locked": "Hai bloccato {{name}}",
+    "unblocked": "Hai sbloccato {{name}}",
+    "friendshipFailed": "Impossibile modificare l’amicizia. Riprova.",
+    "roleFailed": "Impossibile modificare il ruolo. Riprova.",
+    "groupFailed": "Impossibile rimuovere dal gruppo. Riprova.",
+    "inviteSent": "Invito a {{server}} inviato a {{name}}.",
+    "inviteFailed": "Impossibile inviare l'invito."
+  },
+  "streamer": {
+    "hidden": "Nascosto",
+    "inviteHidden": "Invito nascosto"
+  },
+  "renderFailed": {
+    "title": "Impossibile mostrare questa schermata",
+    "text": "Una parte non è stata visualizzata. Riprova e, se succede di nuovo, ricarica Klang.",
+    "message": "Questo messaggio non può essere mostrato."
+  },
+  "sidebar": {
+    "resize": "Ridimensiona l’elenco dei canali"
+  }
+}

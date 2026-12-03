@@ -1,0 +1,64 @@
+{
+  "elapsed": {
+    "justNow": "Depuis un instant",
+    "minutes_one": "Depuis {{count}} min",
+    "minutes_many": "Depuis {{count, number}} min",
+    "minutes_other": "Depuis {{count, number}} min",
+    "hours_one": "Depuis {{count}} h",
+    "hours_many": "Depuis {{count, number}} h",
+    "hours_other": "Depuis {{count, number}} h",
+    "hoursAndMinutes": "Depuis {{hours, number}} h {{minutes}} min"
+  },
+  "activity": {
+    "playingGame": "<hidden>Joue à </hidden>{{name}}",
+    "playing": "En jeu",
+    "playingNow": "En jeu maintenant",
+    "shareInCall": "Partager {{name}} dans l’appel"
+  },
+  "settings": {
+    "saving": "Enregistrement",
+    "name": {
+      "nameLabel": "Nom",
+      "hint": "Les autres le voient pendant que vous jouez. Il est reconnu grâce à {{executable}}."
+    },
+    "add": {
+      "title": "Ajouter un jeu",
+      "description": "Choisissez le jeu parmi ce qui est ouvert. S’il n’apparaît pas, lancez-le et vérifiez à nouveau.",
+      "checkAgain": "Vérifier à nouveau",
+      "searchLabel": "Rechercher parmi ce qui est ouvert",
+      "searchPlaceholder": "Rechercher",
+      "nothingOpen": "Rien n’est ouvert avec une fenêtre. Lancez le jeu et vérifiez à nouveau.",
+      "nothingMatches": "Rien pour « {{query}} ».",
+      "openPrograms": "Programmes ouverts",
+      "alreadyAdded": "Déjà dans vos jeux",
+      "error": "Impossible de l’ajouter."
+    },
+    "now": {
+      "title": "En ce moment",
+      "download": "Télécharger l’application",
+      "browser": "Depuis le navigateur, impossible de savoir à quoi vous jouez. L’application de bureau le détecte toute seule et l’affiche aux autres.",
+      "goToPrivacy": "Aller à Confidentialité",
+      "off": "Vos jeux ne sont pas détectés : « Afficher à quoi vous jouez » est désactivé dans Confidentialité.",
+      "nothing": "Rien d’ouvert. Lancez un jeu et il apparaîtra ici ; s’il n’est pas reconnu, ajoutez-le à vos jeux."
+    },
+    "rename": "Renommer",
+    "renameGame": "Renommer {{name}}",
+    "couldNotSave": "Impossible d’enregistrer.",
+    "remove": {
+      "label": "Retirer {{name}}",
+      "error": "Impossible de le retirer. Réessayez.",
+      "own": "Il ne sera plus reconnu quand vous le lancerez. Vous pourrez le rajouter quand vous voudrez.",
+      "fromCatalog": "Il reprendra son nom du catalogue."
+    },
+    "yourGames": {
+      "title": "Vos jeux",
+      "description": "Ceux que vous avez ajoutés ou renommés. Ils sont enregistrés dans votre compte.",
+      "emptyDesktop": "Si un jeu n’est pas détecté tout seul, lancez-le et ajoutez-le d’ici.",
+      "emptyBrowser": "Vous n’en avez encore ajouté aucun. Ils s’ajoutent depuis l’application de bureau."
+    },
+    "attribution": "Données de jeux fournies par <anchor>IGDB.com</anchor>"
+  },
+  "recent": {
+    "title": "Joués récemment"
+  }
+}

@@ -1,0 +1,237 @@
+{
+  "room": {
+    "activeFor": "Active for {{duration}}",
+    "inChannel": "In {{channel}}"
+  },
+  "volume": {
+    "from": "{{name}}’s volume",
+    "percentage": "{{value}}%",
+    "resetTo100": "Double-click to reset to 100%"
+  },
+  "participant": {
+    "encrypting": "Encrypting…: their key hasn’t arrived yet",
+    "viewProfileAndOptions": "{{name}}: view profile (right-click for options)",
+    "mutedForYou": "Muted for you",
+    "deafenedByModerator": "Deafened by a moderator",
+    "deafened": "Deafened",
+    "mutedByModerator": "Muted by a moderator",
+    "muted": "Muted",
+    "viewProfile": "View profile",
+    "unmuteForMe": "Unmute for me",
+    "muteForMe": "Mute for me",
+    "watchScreenOf": "Watch {{name}}’s screen",
+    "live": "Live"
+  },
+  "moderation": {
+    "title": "Moderation",
+    "serverUnmute": "Server unmute",
+    "mute": "Server mute",
+    "serverUndeafen": "Server undeafen",
+    "deafen": "Server deafen",
+    "moveTo": "Move to",
+    "disconnect": "Disconnect from voice",
+    "dragHint": "You can also drag someone to another voice channel."
+  },
+  "sidebar": {
+    "reload": "Reload",
+    "connection": {
+      "connecting": "Connecting…",
+      "reconnecting": "Reconnecting…",
+      "connected": "Voice connected"
+    },
+    "dismiss": "Dismiss",
+    "audioPaused": "Your browser paused audio when the page reloaded.",
+    "enableAudio": "Turn on audio",
+    "voiceChannel": "Voice channel",
+    "callWith": "Call with {{name}}",
+    "logOut": "Leave voice"
+  },
+  "buttons": {
+    "mutedByModerator": "A moderator muted you",
+    "unmute": "Unmute",
+    "mute": "Mute",
+    "deafenedByModerator": "A moderator deafened you",
+    "unmuteForMe": "Undeafen",
+    "deafen": "Deafen",
+    "pushToTalkOn": "Push to talk is on",
+    "noiseSuppression": {
+      "enabled": "Noise suppression on",
+      "off": "Noise suppression off"
+    },
+    "cameraOff": "Turn off camera",
+    "cameraOn": "Turn on camera",
+    "stopSharing": "Stop sharing",
+    "screenShare": "Share your screen"
+  },
+  "quality": {
+    "title": "Screen share quality",
+    "inUse": "In use",
+    "needsUpgrade": "Needs an upgrade",
+    "name": "{{height}}p at {{fps}} fps"
+  },
+  "viewer": {
+    "enableAudio": "Unmute stream",
+    "mute": "Mute stream",
+    "volume": "Stream volume",
+    "screenOf": "{{name}}’s screen",
+    "live": "Live",
+    "expand": "Expand",
+    "minimize": "Minimize",
+    "openChat": "Open chat",
+    "closeChat": "Close chat",
+    "chatFullView": "Open chat in full view",
+    "chatOf": "{{name}} chat",
+    "chatWidth": "Resize chat",
+    "backToPage": "Back to the page",
+    "pictureInPicture": "Picture-in-picture",
+    "exitFullScreen": "Exit full screen",
+    "fullScreen": "Full screen",
+    "close": "Close stream",
+    "connecting": "Connecting to the stream…"
+  },
+  "call": {
+    "join": "Join call",
+    "call": "Call",
+    "joinWithVideo": "Join with video",
+    "videoCall": "Video call"
+  },
+  "chip": {
+    "encrypting": "Encrypting…",
+    "you": "{{name}} (you)",
+    "screenOf": "{{name}}’s screen",
+    "calling": "{{name}}, calling",
+    "nameCalling": "{{name}} · calling…",
+    "sharing": "{{name}} is sharing their screen",
+    "watchScreen": "Watch stream",
+    "loading": "Loading the stream…",
+    "expand": "Expand",
+    "expandLabel": "Expand: {{label}}"
+  },
+  "panel": {
+    "title": "Call",
+    "showEveryone": "Show everyone",
+    "exitFullScreen": "Exit full screen",
+    "fullScreen": "Full screen",
+    "callAgain": "Call again",
+    "hangUp": "Hang up",
+    "join": "Join",
+    "withVideo": "With video",
+    "resize": "Resize call"
+  },
+  "incoming": {
+    "someone": "Someone",
+    "callFrom": "Call from {{name}}",
+    "callingGroup": "{{name}} is calling the group",
+    "callingYou": "Calling you",
+    "decline": "Decline",
+    "acceptWithVideo": "Accept with video",
+    "accept": "Accept"
+  },
+  "row": {
+    "someone": "Someone",
+    "ongoing": "<who>{{name}}</who> started a call.",
+    "noAnswer": "You called, but nobody answered.",
+    "missed": "Missed call from <who>{{name}}</who>.",
+    "ended": "<who>{{name}}</who> started a call that lasted {{duration}}.",
+    "join": "Join"
+  },
+  "duration": {
+    "fewSeconds": "a few seconds",
+    "minutes_one": "{{count}} minute",
+    "minutes_other": "{{count, number}} minutes",
+    "hours_one": "{{count}} hour",
+    "hours_other": "{{count, number}} hours"
+  },
+  "notices": {
+    "browserWithoutEncryption": "Klang calls are end-to-end encrypted, and this browser can’t do that. Update it or use the desktop app to join.",
+    "micSwitchFailed": "Couldn’t switch microphones.",
+    "listenOnly": "No microphone access: you’re in, but only listening.",
+    "disconnected": "You were disconnected from voice.",
+    "connectFailed": "Couldn’t connect to voice. Try again.",
+    "connectionLost": "Voice connection lost.",
+    "fromAnotherWindow": "You joined voice from another window.",
+    "qualityUnchanged": "Couldn’t change the screen share quality. It’s staying at the previous one.",
+    "noSystemAudio": "Your browser couldn’t capture system audio ({{error}}). Your screen is being shared without sound.",
+    "noSystemAudioHandsFree": "Your browser couldn’t capture system audio ({{error}}). Your screen is being shared without sound. This happens because you’re using the mic on a pair of Bluetooth headphones, which Windows switches to hands-free mode. Pick another mic in Settings › Voice and you’ll be able to share audio (and you’ll hear better too).",
+    "captureFailed": "Couldn’t capture your screen ({{error}}).",
+    "shareFailed": "Couldn’t share your screen ({{error}}).",
+    "sharedWithoutAudio": "Your screen is being shared, but without sound ({{error}}).",
+    "cameraNoPermission": "Your browser isn’t allowing camera access. Check the site permissions.",
+    "cameraFailed": "Couldn’t turn on the camera.",
+    "screenLimit_one": "This channel already has {{count}} screen share, the most the server’s plan allows.",
+    "screenLimit_other": "This channel already has {{count, number}} screen shares, the most the server’s plan allows.",
+    "cannotJoinThatChannel": "That person can’t join that channel.",
+    "noPermissionFromInvite": "You’re in {{server}}, but you don’t have permission to join that voice channel.",
+    "screenAbovePlan": "Your screen is being shared above what your plan allows ({{quality}}). If it doesn’t drop, it’ll stop being shared in under a minute.",
+    "screenStopped": "Your screen share was stopped because it was above what your plan allows ({{quality}}). You can share again in a few minutes.",
+    "cameraAbovePlan": "Your camera is being sent above what your plan allows ({{quality}}). If it doesn’t drop, it’ll be turned off in under a minute.",
+    "cameraStopped": "Your camera was turned off because it was above what your plan allows ({{quality}}). You can turn it back on at {{time}}.",
+    "cameraSuspended": "You can’t turn on your camera yet: it was turned off for going above what your plan allows. You can turn it back on at {{time}}."
+  },
+  "network": {
+    "ms": "{{value, number}} ms",
+    "label": "Voice connection",
+    "labelWithPing": "Voice connection: {{value, number}} ms, {{quality}}",
+    "title": "Voice connection",
+    "server": "Server",
+    "serverInRegion": "{{server}} ({{region}})",
+    "media": "Average ping",
+    "last": "Last ping",
+    "missed": "Outbound packet loss",
+    "percentage": "{{value}}%",
+    "noData": "Measuring…",
+    "notice": "If your voice sounds robotic or choppy, you may be losing packets. Try a cable instead of Wi-Fi, or close whatever is using your network.",
+    "chart": "Ping over the last few minutes. Average: {{average}} ms.",
+    "minutesAgo_one": "{{count, number}} minute ago",
+    "minutesAgo_other": "{{count, number}} minutes ago",
+    "now": "Now",
+    "copy": "Copy debug info",
+    "copied": "Copied",
+    "quality": {
+      "good": "Good connection",
+      "fair": "Fair connection",
+      "poor": "Poor connection",
+      "unknown": "Checking connection"
+    },
+    "encryption": {
+      "e2eeText": "Only the people in the call have the keys: the voice server can’t listen in.",
+      "title": "Encrypted in transit.",
+      "text": "DTLS-SRTP between your device and the voice server.",
+      "e2ee": "End-to-end encrypted."
+    },
+    "route": "Route",
+    "routes": {
+      "udp": "Direct UDP",
+      "tcp": "TCP",
+      "relay": "TURN relay ({{protocol}})",
+      "relayWithoutProtocol": "TURN relay"
+    },
+    "yourMicrophone": "Your microphone",
+    "audio": "{{codec}} at {{kbps, number}} kbps",
+    "yourScreen": "Your screen",
+    "yourCamera": "Your camera",
+    "watching": "Screen you’re watching",
+    "receiving": "Video you’re receiving",
+    "codecHardware": "{{codec}}, hardware",
+    "codecSoftware": "{{codec}}, software",
+    "video": "{{width}} × {{height}} at {{fps, number}} fps, {{mbps}} Mbps",
+    "limited": {
+      "cpu": "Limited by CPU",
+      "bandwidth": "Limited by network",
+      "other": "Limited"
+    },
+    "frozen_one": "Froze {{count, number}} time ({{seconds}} s in total)",
+    "frozen_other": "Froze {{count, number}} times ({{seconds}} s in total)",
+    "lowLayer": "Low quality: small viewer or not enough bandwidth"
+  },
+  "channelStatus": {
+    "label": "Channel status",
+    "placeholder": "What’s happening in the call?",
+    "add": "Set a status",
+    "change": "Change the status",
+    "remove": "Remove the status",
+    "help": "Enter saves, Escape leaves",
+    "locked": "Not set: it has words this server doesn’t allow (rule “{{rule}}”).",
+    "description": "Status: {{status}}"
+  }
+}

@@ -1,0 +1,299 @@
+{
+  "reasons": {
+    "child_safety": "Çocuk istismarı",
+    "illegal": "Yasa dışı içerik",
+    "self_harm": "Kendine zarar verme ya da intihar",
+    "harassment": "Taciz ya da tehdit",
+    "spam": "Spam ya da dolandırıcılık",
+    "other": "Başka bir şey",
+    "appeal": "Yaptırıma itiraz"
+  },
+  "sanctions": {
+    "warning": "Uyarı",
+    "suspension": "Geçici askıya alma",
+    "ban": "Platformdan uzaklaştırma",
+    "guild_suspension": "Sunucunun askıya alınması",
+    "application_suspension": "Uygulama askıya alma",
+    "content_removal": "İçerik kaldırma",
+    "feature_limit": "Özellik kısıtlaması"
+  },
+  "status": {
+    "open": "Açık",
+    "resolved": "Çözüldü",
+    "dismissed": "Reddedildi"
+  },
+  "subject": {
+    "message": "{{name}} tarafından gönderilen mesaj",
+    "user": "{{name}} adlı kişinin profili",
+    "guild": "{{name}} sunucusu",
+    "appeal": "{{name}} tarafından yapılan itiraz",
+    "application": "{{name}} uygulaması",
+    "someone": "biri"
+  },
+  "until": "bitiş: {{date}}",
+  "issuedBy": "uygulayan: {{name}}",
+  "queue": {
+    "title": "Şikâyetler",
+    "label": "Şikâyet kuyruğu",
+    "statusLabel": "Durum",
+    "tabs": {
+      "open": "Açık",
+      "resolved": "Çözülen",
+      "dismissed": "Reddedilen"
+    },
+    "reportedBy": "Şikâyet eden: {{name}}",
+    "nothingPending": "Bekleyen bir şey yok.",
+    "nothingHere": "Burada bir şey yok.",
+    "capped": "Bunlar {{total}} şikâyetin en acil {{shown}} tanesi. Sen ilgilendikçe sıradakiler gelir.",
+    "allDone": "Hepsi tamam",
+    "nothingHereTitle": "Burada bir şey yok",
+    "allDoneText": "Biri bir şeyi şikâyet ettiğinde burada görünecek."
+  },
+  "report": {
+    "label": "Şikâyet",
+    "backToQueue": "Kuyruğa dön",
+    "position": "{{position}} / {{total}} · gezinmek için <j>J</j> <k>K</k>",
+    "reportedBy": "Şikâyet eden",
+    "reported": "Şikâyet edilen",
+    "deletedOrEmpty": "(silinmiş ya da boş)",
+    "components": "Botun düğmeleri, menüleri ve metni",
+    "snapshotNote": "Şikâyet edildiği andaki kopya: sonradan değiştirseler bile değişmez.",
+    "snapshotMessageNote": "Şikâyet edildiği andaki kopya: düzenlense ya da silinse bile değişmez.",
+    "bannerGone": "Banner artık yok.",
+    "bannerAlt": "Kişinin banner’ı",
+    "appealedSanction": "İtiraz edilen yaptırım",
+    "messageIn": "Mesaj, {{server}} › #{{channel}}",
+    "messageInThread": "Mesaj, {{server}} › #{{channel}} › “{{thread}}” alt başlığında",
+    "messageInPrivate": "Mesaj, özel bir sohbette",
+    "seeMore": "Sohbetin devamını gör",
+    "profileWhenReported": "Şikâyet edildiği andaki profil",
+    "noBio": "Hakkımda metni yok.",
+    "serverWhenReported": "Şikâyet edildiği andaki sunucu",
+    "inDiscovery": "Keşfet’te",
+    "openPage": "Sayfasını aç",
+    "whatTheySay": "Şikâyet edenin söyledikleri",
+    "whatAppealSays": "İtirazında söyledikleri",
+    "whoAppeals": "İtiraz eden",
+    "whoIsAffected": "Kimi etkiliyor",
+    "moreReports_one": "{{count, number}} şikâyet daha",
+    "moreReports_other": "{{count, number}} şikâyet daha",
+    "noSanctions": "Yaptırım yok",
+    "sanctionCount_one": "{{count, number}} yaptırım",
+    "sanctionCount_other": "{{count, number}} yaptırım",
+    "page": "Sayfa",
+    "howResolved": "Nasıl çözüldü",
+    "whyDismissed": "Neden reddedildi",
+    "resolveTitle": "Şikâyeti çöz",
+    "dismissTitle": "Şikâyeti reddet",
+    "closingNote": "kayıtta kalır ve şikâyet edene bildirilir",
+    "quick": {
+      "sanctioned": "Yaptırım uygulandı",
+      "messageRemoved": "Mesaj kaldırıldı",
+      "warned": "Uyarıldı",
+      "notABreach": "Kuralları ihlal etmiyor",
+      "duplicate": "Mükerrer",
+      "lacksContext": "Yeterli bağlam yok"
+    },
+    "resolutionPlaceholder": "Ne yapıldı ve neden.",
+    "resolutionLabel": "Çözüm",
+    "resolveAndNext": "Çöz ve sonrakine geç",
+    "dismissAndNext": "Reddet ve sonrakine geç",
+    "acceptAppeal": "İtirazı kabul et ve yaptırımı kaldır",
+    "sanction": "Yaptırım uygula: {{name}}",
+    "removeMessage": "Mesajı kaldır",
+    "messageRemoved": "Mesaj kaldırıldı",
+    "dismiss": "Reddet",
+    "resolve": "Çöz",
+    "removeMessageReason": "Şikâyet edilen içerik",
+    "messageRemovedResolution": "Mesaj kaldırıldı.",
+    "appealAccepted": "İtiraz kabul edildi",
+    "appealAcceptedResolution": "İtiraz kabul edildi: yaptırım kaldırıldı.",
+    "issued": "Bu şikâyetten uygulanan yaptırımlar",
+    "webhook": {
+      "tag": "Webhook",
+      "heading": "Bir webhook paylaştı",
+      "where": "{{server}} içinde #{{channel}}",
+      "gone": "Artık yok. Ad, mesajın paylaşıldığı addır.",
+      "createdBy": "Oluşturan",
+      "noticeToCreator": "Mesajlarını kaldırmak, onu oluşturan kişiye bildirilir.",
+      "noticeToOwner": "Onu oluşturan kişi artık yok: mesajlarını kaldırmak sunucunun sahibi {{name}} adlı kişiye bildirilir.",
+      "unknownCreator": "Hesap silindi",
+      "remove": "Webhook’u kaldır",
+      "removeTitle": "{{name}} webhook’u kaldırılsın mı?",
+      "removeText": "URL’si, onunla paylaşım yapan her hizmet için hemen çalışmayı bırakır. Daha önce paylaştıkları kalır: o mesajları ayrıca kaldırın.",
+      "reason": "İç not",
+      "reasonPlaceholder": "Neden kaldırılıyor: spam, dolandırıcılık, kimlik taklidi…",
+      "removeAction": "Webhook’u kaldır"
+    }
+  },
+  "sanctionDialog": {
+    "title": "Yaptırım uygula: {{name}}",
+    "description": "Yaptırım uygulanan kişi sebebi tam yazdığın gibi görecek ve bir kez itiraz edebilecek.",
+    "what": "Ne",
+    "howLong": "Ne kadar süre",
+    "actions": {
+      "warning": "Uyarıyı gönder",
+      "suspension": "Hesabı askıya al",
+      "ban": "Platformdan uzaklaştır",
+      "guild_suspension": "Sunucuyu askıya al"
+    },
+    "durations": {
+      "day": "1 gün",
+      "threeDays": "3 gün",
+      "week": "1 hafta",
+      "thirtyDays": "30 gün"
+    },
+    "signupBlockBan": "30 gün boyunca cihazlarından yeni hesap oluşturulamaz, IP’lerinden açılan yeni hesaplar incelenmek üzere işaretlenir. Mevcut hesaplara giriş yapılabilir.",
+    "signupBlockSuspension": "Sürdüğü boyunca, en fazla 30 gün, cihazlarından yeni hesap oluşturulamaz, IP’lerinden açılan yeni hesaplar incelenmek üzere işaretlenir. Mevcut hesaplara giriş yapılabilir.",
+    "reasonLabel": "Sebep (kişi görecek)",
+    "reasonPlaceholder": "Örneğin: “Birkaç kişiye taciz içeren mesajlar gönderdin.”"
+  },
+  "remove": {
+    "pieces": {
+      "avatar": {
+        "item": "Avatar",
+        "action": "Avatarı kaldır",
+        "title": "Avatarı kaldır: {{name}}",
+        "done": "Avatar kaldırıldı.",
+        "after": "Yerine adının baş harfi görünür."
+      },
+      "banner": {
+        "item": "Banner",
+        "action": "Banner’ı kaldır",
+        "title": "Banner’ı kaldır: {{name}}",
+        "done": "Banner kaldırıldı.",
+        "after": "Yerine kendi rengindeki şerit görünür."
+      },
+      "bio": {
+        "item": "Hakkımda",
+        "action": "Hakkımda metnini kaldır",
+        "title": "Hakkımda metnini kaldır: {{name}}",
+        "done": "Hakkımda metni kaldırıldı.",
+        "after": "Profilinde Hakkımda metni kalmaz."
+      },
+      "name": {
+        "item": "Görünen ad",
+        "action": "Adı sıfırla",
+        "title": "Adı sıfırla: {{name}}",
+        "done": "Ad sıfırlandı.",
+        "after": "Kullanıcı adıyla, {{username}} olarak görünecek."
+      },
+      "icon": {
+        "item": "Simge",
+        "action": "Simgeyi kaldır",
+        "title": "Simgeyi kaldır: {{name}}",
+        "done": "Simge kaldırıldı.",
+        "after": "Yerine sunucunun baş harfi görünür."
+      },
+      "serverBanner": {
+        "item": "Banner",
+        "action": "Banner’ı kaldır",
+        "title": "Banner’ı kaldır: {{name}}",
+        "done": "Banner kaldırıldı.",
+        "after": "Kanalların üstünde yeniden yalnızca ad görünür."
+      },
+      "pronouns": {
+        "item": "Zamirler",
+        "action": "Zamirleri kaldır",
+        "title": "Zamirleri kaldır: {{name}}",
+        "done": "Zamirler kaldırıldı.",
+        "after": "Profil zamirsiz kalır."
+      },
+      "links": {
+        "item": "Bağlantılar",
+        "action": "Bağlantıları kaldır",
+        "title": "Bağlantıları kaldır: {{name}}",
+        "done": "Bağlantılar kaldırıldı.",
+        "after": "Profil bağlantısız kalır."
+      },
+      "memberAvatar": {
+        "item": "Bu sunucudaki avatar",
+        "action": "Avatarı kaldır",
+        "title": "{{server}} sunucusundaki avatarı kaldır: {{name}}",
+        "done": "Sunucudaki avatar kaldırıldı."
+      },
+      "memberBanner": {
+        "item": "Bu sunucudaki banner",
+        "action": "Bannerı kaldır",
+        "title": "{{server}} sunucusundaki bannerı kaldır: {{name}}",
+        "done": "Sunucudaki banner kaldırıldı."
+      },
+      "memberBio": {
+        "item": "Bu sunucudaki Hakkımda metni",
+        "action": "Hakkımda metnini kaldır",
+        "title": "{{server}} sunucusundaki Hakkımda metnini kaldır: {{name}}",
+        "done": "Sunucudaki Hakkımda metni kaldırıldı."
+      },
+      "memberAfter": "{{server}} sunucusunda yerine genel profil görünür."
+    },
+    "reasons": {
+      "sexual": "Cinsel içerik",
+      "violence": "Şiddet ya da kan",
+      "hateSymbols": "Nefret sembolleri",
+      "impersonation": "Başkasını taklit ediyor",
+      "insults": "Hakaret ya da taciz",
+      "hateSpeech": "Nefret söylemi",
+      "spam": "Spam ya da dolandırıcılık"
+    },
+    "descriptionImage": "Herkes için hemen görünmez olur ve görsel silinir. Sebebiyle birlikte ekip denetim kaydında kalır; kişiye bildirilmez.",
+    "descriptionText": "Herkes için hemen görünmez olur. Sebebiyle birlikte ekip denetim kaydında kalır; kişiye bildirilmez.",
+    "bannerAlt": "Banner",
+    "reasonLegend": "Sebep (yalnızca ekip görür)",
+    "reasonLabel": "Sebep",
+    "reasonPlaceholder": "Ya da kendin yaz: ne içeriyor ve neden uygun değil.",
+    "menu": {
+      "button": "Kaldır",
+      "fromProfile": "Profilden kaldır…",
+      "fromServer": "Sunucudan kaldır…",
+      "fromServerProfile": "{{server}} sunucusundaki profilden kaldır…"
+    },
+    "guildProfiles": "Sunuculardaki profiller",
+    "onlyAvatar": "Kendi avatarı",
+    "onlyBanner": "Kendi bannerı"
+  },
+  "conversation": {
+    "types": {
+      "dm": "Doğrudan mesaj",
+      "group": "Grup",
+      "server": "Sunucu kanalı"
+    },
+    "channelFallback": "kanal",
+    "lastMessage": "Son mesaj: {{when}}",
+    "noMessages": "Mesaj yok",
+    "inServer": "Sunucuda",
+    "participants": "Katılımcılar",
+    "openAttachment": "{{name}} dosyasını aç",
+    "nobodyWrote": "Bu sohbette kimse bir şey yazmadı.",
+    "loadOlder": "Öncekileri yükle",
+    "start": "Sohbetin başı burası.",
+    "messages": "Mesajlar",
+    "deletedMessage": "Mesaj silindi",
+    "attachments": "Ekler",
+    "pollEnded": "“{{question}}” anketi sona erdi.",
+    "pollEndedWithoutVotes": "“{{question}}” anketi hiç oy almadan sona erdi.",
+    "pollWinner_one": "Kazanan: {{answers}} ({{count}} oy, {{percent}}).",
+    "pollWinner_other": "Kazanan: {{answers}} ({{count, number}} oy, {{percent}}).",
+    "pollTie_one": "Berabere: {{answers}} (her biri {{count}} oy, {{percent}}).",
+    "pollTie_other": "Berabere: {{answers}} (her biri {{count, number}} oy, {{percent}})."
+  },
+  "investigation": {
+    "neededTitle": "İnceleme gerekiyor",
+    "neededText_one": "Sohbetlerin içeriği sebep olmadan gösterilmez. İnceleme açmak sana {{count, number}} saatlik erişim verir; sebep ve her okuma ekip denetim kaydında kalır.",
+    "neededText_other": "Sohbetlerin içeriği sebep olmadan gösterilmez. İnceleme açmak sana {{count, number}} saatlik erişim verir; sebep ve her okuma ekip denetim kaydında kalır.",
+    "placeholder": "Neden okuman gerektiği (en az 10 karakter).",
+    "reasonLabel": "İncelemenin sebebi",
+    "open": "İncelemeyi aç",
+    "label": "İnceleme",
+    "active": "İnceleme açık",
+    "until": "Bitiş: {{date}}",
+    "close": "İncelemeyi kapat",
+    "closeTitle": "İncelemeyi kapat",
+    "closeText": "Bu sohbeti artık görmeyeceksin. Yeniden okumak için sebebiyle birlikte yeni bir inceleme açman gerekecek."
+  },
+  "messageText": {
+    "user": "Kullanıcı {{id}}",
+    "role": "Rol {{id}}",
+    "rolePill": "@rol {{id}}",
+    "spoiler": "Spoiler: uygulamada gizliydi"
+  }
+}

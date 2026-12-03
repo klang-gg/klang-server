@@ -1,0 +1,242 @@
+{
+  "room": {
+    "activeFor": "En cours depuis {{duration}}",
+    "inChannel": "Dans {{channel}}"
+  },
+  "volume": {
+    "from": "Volume de {{name}}",
+    "percentage": "{{value}} %",
+    "resetTo100": "Double-cliquez pour revenir à 100 %"
+  },
+  "participant": {
+    "encrypting": "Chiffrement…: sa clé n’est pas encore arrivée",
+    "viewProfileAndOptions": "{{name}} : voir le profil (clic droit pour les options)",
+    "mutedForYou": "Rendu muet pour vous",
+    "deafenedByModerator": "Son coupé par un modérateur",
+    "deafened": "Son coupé",
+    "mutedByModerator": "Micro coupé par un modérateur",
+    "muted": "Micro coupé",
+    "viewProfile": "Voir le profil",
+    "unmuteForMe": "Rétablir le son",
+    "muteForMe": "Rendre muet pour moi",
+    "watchScreenOf": "Voir l’écran de {{name}}",
+    "live": "En direct"
+  },
+  "moderation": {
+    "title": "Modération",
+    "serverUnmute": "Réactiver le micro sur le serveur",
+    "mute": "Couper le micro sur le serveur",
+    "serverUndeafen": "Réactiver le son sur le serveur",
+    "deafen": "Couper le son sur le serveur",
+    "moveTo": "Déplacer vers",
+    "disconnect": "Déconnecter du vocal",
+    "dragHint": "Vous pouvez aussi faire glisser quelqu’un vers un autre salon vocal."
+  },
+  "sidebar": {
+    "reload": "Recharger",
+    "connection": {
+      "connecting": "Connexion…",
+      "reconnecting": "Reconnexion…",
+      "connected": "Vocal connecté"
+    },
+    "dismiss": "Fermer l’alerte",
+    "audioPaused": "Le navigateur a mis le son en pause au rechargement.",
+    "enableAudio": "Activer le son",
+    "voiceChannel": "Salon vocal",
+    "callWith": "Appel avec {{name}}",
+    "logOut": "Quitter le vocal"
+  },
+  "buttons": {
+    "mutedByModerator": "Un modérateur a coupé votre micro",
+    "unmute": "Réactiver le micro",
+    "mute": "Couper le micro",
+    "deafenedByModerator": "Un modérateur a coupé votre son",
+    "unmuteForMe": "Réactiver le son",
+    "deafen": "Couper le son",
+    "pushToTalkOn": "Appuyer pour parler activé",
+    "noiseSuppression": {
+      "enabled": "Suppression du bruit activée",
+      "off": "Suppression du bruit désactivée"
+    },
+    "cameraOff": "Désactiver la caméra",
+    "cameraOn": "Activer la caméra",
+    "stopSharing": "Arrêter le partage d’écran",
+    "screenShare": "Partager l’écran"
+  },
+  "quality": {
+    "title": "Qualité de votre écran",
+    "inUse": "Actuelle",
+    "needsUpgrade": "Amélioration requise",
+    "name": "{{height}}p à {{fps}} fps"
+  },
+  "viewer": {
+    "enableAudio": "Activer le son de l’écran",
+    "mute": "Couper le son de l’écran",
+    "volume": "Volume de l’écran",
+    "screenOf": "Écran de {{name}}",
+    "live": "En direct",
+    "expand": "Agrandir",
+    "minimize": "Réduire",
+    "openChat": "Ouvrir le chat",
+    "closeChat": "Fermer le chat",
+    "chatFullView": "Ouvrir le chat en plein écran",
+    "chatOf": "Chat de {{name}}",
+    "chatWidth": "Changer la largeur du chat",
+    "backToPage": "Revenir à la page",
+    "pictureInPicture": "Fenêtre flottante",
+    "exitFullScreen": "Quitter le plein écran",
+    "fullScreen": "Plein écran",
+    "close": "Fermer l’écran",
+    "connecting": "Connexion à l’écran…"
+  },
+  "call": {
+    "join": "Rejoindre l’appel",
+    "call": "Appeler",
+    "joinWithVideo": "Rejoindre avec la vidéo",
+    "videoCall": "Appel vidéo"
+  },
+  "chip": {
+    "encrypting": "Chiffrement…",
+    "you": "{{name}} (vous)",
+    "screenOf": "Écran de {{name}}",
+    "calling": "{{name}}, appel en cours",
+    "nameCalling": "{{name}} · appel en cours…",
+    "sharing": "{{name}} partage son écran",
+    "watchScreen": "Voir l’écran",
+    "loading": "Chargement de l’écran…",
+    "expand": "Agrandir",
+    "expandLabel": "Agrandir : {{label}}"
+  },
+  "panel": {
+    "title": "Appel",
+    "showEveryone": "Voir tout le monde",
+    "exitFullScreen": "Quitter le plein écran",
+    "fullScreen": "Plein écran",
+    "callAgain": "Rappeler",
+    "hangUp": "Raccrocher",
+    "join": "Rejoindre",
+    "withVideo": "Avec la vidéo",
+    "resize": "Modifier la hauteur de l’appel"
+  },
+  "incoming": {
+    "someone": "Quelqu’un",
+    "callFrom": "Appel de {{name}}",
+    "callingGroup": "{{name}} appelle le groupe",
+    "callingYou": "Vous appelle",
+    "decline": "Refuser",
+    "acceptWithVideo": "Accepter avec la vidéo",
+    "accept": "Accepter"
+  },
+  "row": {
+    "someone": "Quelqu’un",
+    "ongoing": "<who>{{name}}</who> a lancé un appel.",
+    "noAnswer": "Vous avez appelé, mais personne n’a répondu.",
+    "missed": "Appel manqué de <who>{{name}}</who>.",
+    "ended": "<who>{{name}}</who> a lancé un appel qui a duré {{duration}}.",
+    "join": "Rejoindre"
+  },
+  "duration": {
+    "fewSeconds": "quelques secondes",
+    "minutes_one": "{{count}} minute",
+    "minutes_many": "{{count, number}} de minutes",
+    "minutes_other": "{{count, number}} minutes",
+    "hours_one": "{{count}} heure",
+    "hours_many": "{{count, number}} d’heures",
+    "hours_other": "{{count, number}} heures"
+  },
+  "notices": {
+    "browserWithoutEncryption": "Les appels Klang sont chiffrés de bout en bout, et ce navigateur ne le permet pas. Mettez-le à jour ou utilisez l’application de bureau pour rejoindre.",
+    "micSwitchFailed": "Impossible de changer de micro.",
+    "listenOnly": "Pas d’accès au micro : vous êtes dans le salon, mais vous pouvez seulement écouter.",
+    "disconnected": "Vous avez été déconnecté du vocal.",
+    "connectFailed": "Impossible de se connecter au vocal. Réessayez.",
+    "connectionLost": "La connexion vocale a été perdue.",
+    "fromAnotherWindow": "Vous avez rejoint le vocal depuis une autre fenêtre.",
+    "qualityUnchanged": "Impossible de changer la qualité de l’écran. La précédente est conservée.",
+    "noSystemAudio": "Votre navigateur n’a pas pu capturer le son du système ({{error}}). L’écran est partagé sans le son.",
+    "noSystemAudioHandsFree": "Votre navigateur n’a pas pu capturer le son du système ({{error}}). L’écran est partagé sans le son. C’est parce que vous utilisez le micro d’un casque Bluetooth : Windows le passe en mode mains libres. Choisissez un autre micro dans Paramètres › Voix et vous pourrez partager le son (et vous entendrez mieux).",
+    "captureFailed": "Impossible de capturer l’écran ({{error}}).",
+    "shareFailed": "Impossible de partager l’écran ({{error}}).",
+    "sharedWithoutAudio": "L’écran est partagé, mais sans le son ({{error}}).",
+    "cameraNoPermission": "Le navigateur n’autorise pas l’utilisation de la caméra. Vérifiez les autorisations du site.",
+    "cameraFailed": "Impossible d’activer la caméra.",
+    "screenLimit_one": "Ce salon compte déjà {{count}} partage d’écran, le maximum de l’offre du serveur.",
+    "screenLimit_many": "Ce salon compte déjà {{count, number}} de partages d’écran, le maximum de l’offre du serveur.",
+    "screenLimit_other": "Ce salon compte déjà {{count, number}} partages d’écran, le maximum de l’offre du serveur.",
+    "cannotJoinThatChannel": "Cette personne ne peut pas entrer dans ce salon.",
+    "noPermissionFromInvite": "Vous êtes sur {{server}}, mais vous n’avez pas la permission de rejoindre ce salon vocal.",
+    "screenAbovePlan": "Votre écran est partagé au-delà de ce que permet votre offre ({{quality}}). Si cela continue, le partage s’arrêtera dans moins d’une minute.",
+    "screenStopped": "Votre partage d’écran a été arrêté, car il dépassait ce que permet votre offre ({{quality}}). Vous pourrez de nouveau partager dans quelques minutes.",
+    "cameraAbovePlan": "Votre caméra est envoyée au-delà de ce que permet votre offre ({{quality}}). Si cela continue, elle sera coupée dans moins d’une minute.",
+    "cameraStopped": "Votre caméra a été coupée, car elle dépassait ce que permet votre offre ({{quality}}). Vous pourrez la réactiver à {{time}}.",
+    "cameraSuspended": "Vous ne pouvez pas encore activer votre caméra : elle a été coupée, car elle dépassait ce que permet votre offre. Vous pourrez la réactiver à {{time}}."
+  },
+  "network": {
+    "ms": "{{value, number}} ms",
+    "label": "Connexion vocale",
+    "labelWithPing": "Connexion vocale : {{value, number}} ms, {{quality}}",
+    "title": "Connexion vocale",
+    "server": "Serveur",
+    "serverInRegion": "{{server}} ({{region}})",
+    "media": "Latence moyenne",
+    "last": "Dernière latence",
+    "missed": "Perte de paquets sortants",
+    "percentage": "{{value}} %",
+    "noData": "Mesure en cours…",
+    "notice": "Si votre voix semble robotique ou hachée, vous perdez peut-être des paquets. Essayez un câble plutôt que le Wi-Fi, ou fermez ce qui utilise le réseau.",
+    "chart": "Latence des dernières minutes. Moyenne : {{average}} ms.",
+    "minutesAgo_one": "Il y a {{count, number}} minute",
+    "minutesAgo_many": "Il y a {{count, number}} de minutes",
+    "minutesAgo_other": "Il y a {{count, number}} minutes",
+    "now": "Maintenant",
+    "copy": "Copier les infos de débogage",
+    "copied": "Copié",
+    "quality": {
+      "good": "Bonne connexion",
+      "fair": "Connexion moyenne",
+      "poor": "Mauvaise connexion",
+      "unknown": "Vérification de la connexion"
+    },
+    "encryption": {
+      "e2eeText": "Seules les personnes dans l’appel ont les clés : le serveur vocal ne peut pas l’écouter.",
+      "title": "Chiffré en transit.",
+      "text": "DTLS-SRTP entre votre appareil et le serveur vocal.",
+      "e2ee": "Chiffré de bout en bout."
+    },
+    "route": "Chemin",
+    "routes": {
+      "udp": "UDP direct",
+      "tcp": "TCP",
+      "relay": "Relais TURN ({{protocol}})",
+      "relayWithoutProtocol": "Relais TURN"
+    },
+    "yourMicrophone": "Votre micro",
+    "audio": "{{codec}} à {{kbps, number}} kb/s",
+    "yourScreen": "Votre écran",
+    "yourCamera": "Votre caméra",
+    "watching": "Écran regardé",
+    "receiving": "Vidéo reçue",
+    "codecHardware": "{{codec}} matériel",
+    "codecSoftware": "{{codec}} logiciel",
+    "video": "{{width}} × {{height}} à {{fps, number}} i/s, {{mbps}} Mb/s",
+    "limited": {
+      "cpu": "Limité par le processeur",
+      "bandwidth": "Limité par le réseau",
+      "other": "Limité"
+    },
+    "frozen_one": "Figée {{count, number}} fois ({{seconds}} s au total)",
+    "frozen_many": "Figée {{count, number}} fois ({{seconds}} s au total)",
+    "frozen_other": "Figée {{count, number}} fois ({{seconds}} s au total)",
+    "lowLayer": "Qualité réduite : fenêtre petite ou débit insuffisant"
+  },
+  "channelStatus": {
+    "label": "Statut du salon",
+    "placeholder": "Que se passe-t-il dans l’appel ?",
+    "add": "Définir un statut",
+    "change": "Modifier le statut",
+    "remove": "Retirer le statut",
+    "help": "Entrée enregistre, Échap quitte",
+    "locked": "Non défini : il contient des mots que ce serveur n’autorise pas (règle « {{rule}} »).",
+    "description": "Statut : {{status}}"
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "unregistered": "未登録",
+  "signals": {
+    "klangcord_flag": "Klangcordのフラグ",
+    "klangcord_pill": "Klangcordのピル",
+    "klangcord_theme": "Klangcordのスタイル",
+    "json_parse_patched": "JSON.parseの改変",
+    "response_json_patched": "Response.jsonの改変",
+    "rtc_set_parameters_patched": "setParametersの改変",
+    "get_display_media_patched": "getDisplayMediaの改変"
+  },
+  "list": {
+    "title": "ユーザー",
+    "description": "プラットフォームのアカウントと、その現在の状況です。",
+    "filtersLabel": "表示するユーザー",
+    "filters": {
+      "all": {
+        "label": "すべて",
+        "empty": "該当する人はいません。"
+      },
+      "online": {
+        "label": "現在オンライン",
+        "empty": "現在オンラインの人はいません。"
+      },
+      "inVoice": {
+        "label": "ボイス中",
+        "empty": "現在ボイス中の人はいません。"
+      },
+      "sanctioned": {
+        "label": "処分中",
+        "empty": "有効な処分がある人はいません。"
+      },
+      "modified": {
+        "label": "改造クライアント",
+        "empty": "Klangの改造版でログインした人はいません。"
+      },
+      "flagged": {
+        "label": "フラグ付きの登録",
+        "empty": "確認が必要な新しいアカウントはありません。"
+      },
+      "refused": {
+        "label": "拒否された登録",
+        "empty": "過去30日間に、そのメールアドレスまたはIPで拒否された登録はありません。"
+      }
+    },
+    "search": "名前、ユーザー名、メールアドレス、IDで検索",
+    "sanctioned": "処分中",
+    "joined": "{{date}}に登録",
+    "modifiedLabel": "改造クライアント",
+    "lastSeen": "最終確認：{{when}}",
+    "since": "{{date}}から",
+    "flaggedLabel": "フラグ付きの新しいアカウント",
+    "reviewLabel": "表示",
+    "review": {
+      "pending": "未確認",
+      "cleared": "確認済み"
+    },
+    "clearedEmpty": "過去30日間に確認済みのフラグはありません。",
+    "fromIpOf": "{{ip}}から（{{name}}のIP）",
+    "signedUp": "{{when}}に登録",
+    "reviewedBy": "{{name}}が確認",
+    "refusedSearch": "メールアドレスまたはIP",
+    "refusedHint": "{{contact}}に連絡してきた人のメールアドレスかIPで検索します。拒否された登録は30日間保存されます。",
+    "refusedHintNoContact": "連絡してきた人のメールアドレスかIPで検索します。拒否された登録は30日間保存されます。",
+    "refusedInvalid": "メールアドレス全体かIPを入力してください。",
+    "refusedLabel": "拒否された登録",
+    "anonymousSignup": "登録なし",
+    "refusedBy": "{{name}}の処分でブロックされたデバイス",
+    "someoneSanctioned": "処分を受けた人"
+  },
+  "sanction": {
+    "lifted": "解除済み",
+    "inForce": "有効",
+    "expired": "期限切れ",
+    "read": "既読（{{when}}）",
+    "unread": "未読",
+    "liftedFromPage": "ページから解除"
+  },
+  "signupBlock": {
+    "heading": "登録ブロック：このデバイスからはアカウントを作成できず、このIPからの新しいアカウントにはフラグが付きます",
+    "kinds": {
+      "ip": "IP",
+      "device": "デバイス"
+    },
+    "period": "{{from}}～{{to}}",
+    "lifted": "解除済み",
+    "liftedBy": "{{name}}が解除",
+    "active": "有効",
+    "expired": "期限切れ",
+    "liftTitle": "登録ブロックを解除",
+    "liftText": {
+      "ip": "IP {{value}}からの新しいアカウントにフラグが付かなくなります。処分はそのまま残ります。",
+      "device": "デバイス {{value}}から再びアカウントを作成できるようになります。処分はそのまま残ります。"
+    },
+    "liftAction": "ブロックを解除",
+    "liftPlaceholder": "理由：共有IP、大学など…",
+    "flags": "新規登録にフラグ",
+    "shared": "共有",
+    "sharedTitle_other": "直前の30日間にほかの{{count}}台のデバイスが使っていました。フラグは付けません。"
+  },
+  "billing": {
+    "plan": "プラン：",
+    "givePlan": "プランを付与",
+    "subscriptions": "サブスクリプション",
+    "noSubscriptions": "何も支払っていません。",
+    "gifts": "スタッフからのギフト",
+    "noGifts": "スタッフからのギフトはありません。",
+    "payments": "支払い",
+    "noPayments": "Stripeでの支払いはありません。"
+  },
+  "conversations": {
+    "lastMessage": "最後のメッセージ：{{date}}",
+    "closed": "{{date}}に終了",
+    "note": "相手と時期だけが表示されます。内容を読むには、理由を書いて調査を開く必要があります。",
+    "empty": "非公開の会話はありません。"
+  },
+  "page": {
+    "sanction": "処分",
+    "email": "メールアドレス",
+    "joined": "登録日",
+    "twoFactor": "2段階認証",
+    "reportsMade": "この人が行った通報",
+    "modifiedClient": "改造クライアント：最終確認 {{when}}",
+    "firstSeen": "初回確認：{{date}}",
+    "sanctionUntil": "{{sanction}}（{{date}}まで）",
+    "tabsLabel": "表示する内容",
+    "tabs": {
+      "moderation": "モデレーション",
+      "conversations": "会話",
+      "servers": "サーバー",
+      "sessions": "セッション",
+      "billing": "決済"
+    },
+    "sanctions": "処分",
+    "noSanctions": "処分はありません。",
+    "reportsAbout": "この人に関する通報",
+    "noReports": "この人を通報した人はいません。",
+    "noServers": "どのサーバーにも参加していません。",
+    "owner": "オーナー",
+    "noSessions": "開いているセッションはありません。",
+    "unknownBrowser": "不明なブラウザ",
+    "sessionSince": "{{date}}から"
+  },
+  "staff": {
+    "title": "スタッフ",
+    "description": "モデレーターと管理者です。パネルに入るには2段階認証が必要です。",
+    "noTwoFactor": "2FAなし",
+    "since": "{{date}}から",
+    "you": "あなた",
+    "roleOf": "{{name}}のロール",
+    "addTitle": "メンバーを追加",
+    "addText": "IDを貼り付けてください（「ユーザー」のその人のページにあります）。モデレーターとして追加され、あとで変更できます。",
+    "accountId": "アカウントID"
+  },
+  "auditLog": {
+    "title": "スタッフ監査ログ",
+    "description": "スタッフが行ったこと、閲覧したことのすべてです。編集も削除もできません。",
+    "label": "監査ログ",
+    "actions": {
+      "login": "パネルにログインしました",
+      "staff_update": "スタッフを変更しました",
+      "report_view": "通報を開きました",
+      "report_resolve": "通報を解決しました",
+      "report_dismiss": "通報を却下しました",
+      "content_view": "会話を読みました",
+      "investigation_open": "調査を開きました",
+      "user_view": "ユーザーのページを開きました",
+      "guild_view": "サーバーのページを開きました",
+      "sanction_create": "処分を実施しました",
+      "sanction_revoke": "処分を解除しました",
+      "message_remove": "メッセージを削除しました",
+      "avatar_remove": "アバターを削除しました",
+      "banner_remove": "プロフィールのバナーを削除しました",
+      "bio_remove": "自己紹介を削除しました",
+      "display_name_reset": "表示名をリセットしました",
+      "guild_icon_remove": "サーバーのアイコンを削除しました",
+      "guild_banner_remove": "サーバーのバナーを削除しました",
+      "beta_invite_create": "ベータのコードを作成しました",
+      "beta_invite_revoke": "ベータのコードを取り消しました",
+      "billing_view": "決済データを閲覧しました",
+      "subscription_cancel": "サブスクリプションを期間終了時にキャンセルしました",
+      "subscription_revoke": "サブスクリプションを取り消しました",
+      "order_refund": "支払いを返金しました",
+      "plan_grant_create": "プランを付与しました",
+      "plan_grant_revoke": "ギフトプランを削除しました",
+      "game_create": "カタログにゲームを追加しました",
+      "game_update": "カタログのゲームを変更しました",
+      "game_task_start": "ゲームカタログのタスクを開始しました",
+      "discovery_hide": "サーバーを「見つける」から削除しました",
+      "discovery_unhide": "サーバーを「見つける」に戻しました",
+      "discovery_feature": "サーバーを「見つける」のおすすめにしました",
+      "discovery_unfeature": "サーバーを「見つける」のおすすめから外しました",
+      "overture_revoke": "Overture Passを取り消しました",
+      "channel_view": "会話の種類を確認しました",
+      "investigation_close": "調査を終了しました"
+    }
+  },
+  "signupFlag": {
+    "title": "処分を受けた人のIPから作成された新しいアカウント",
+    "text": "{{when}}に{{ip}}から作成されました。{{name}}が処分前に使っていたIPです。",
+    "open": "処分を見る",
+    "clear": "確認済みにする",
+    "clearTitle": "アカウントを確認済みにする",
+    "clearText": "フラグ付きの登録の一覧から外れます。アカウントも処分も変わりません。",
+    "clearPlaceholder": "理由：兄弟、共有ネットワーク、判断済みなど…",
+    "reviewed": "{{name}}が{{when}}に確認",
+    "reviewedNoName": "{{when}}に確認"
+  }
+}

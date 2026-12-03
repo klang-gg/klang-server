@@ -1,0 +1,114 @@
+{
+  "documentTitle": "Klang · Pannello del team",
+  "brand": {
+    "title": "Pannello del team",
+    "subtitle": "Moderazione della piattaforma"
+  },
+  "nav": {
+    "label": "Sezioni",
+    "overview": "Panoramica",
+    "reports": "Segnalazioni",
+    "users": "Utenti",
+    "servers": "Server",
+    "administration": "Amministrazione",
+    "business": "Attività",
+    "subscriptions": "Abbonamenti",
+    "overture": "Overture Pass",
+    "games": "Giochi",
+    "staff": "Team",
+    "auditLog": "Registro del team",
+    "beta": "Beta chiusa",
+    "developers": "Sviluppatori (beta)",
+    "conversation": "Conversazione",
+    "application": "Applicazione",
+    "openMenu": "Apri il menu",
+    "menu": "Menu del pannello",
+    "openReports": "Segnalazioni aperte: {{n}}",
+    "banners": "Banner globale"
+  },
+  "roles": {
+    "admin": "Admin",
+    "moderator": "Moderatore"
+  },
+  "plans": {
+    "free": "Gratis",
+    "plus": "Plus",
+    "pro": "Pro"
+  },
+  "tier": "Tier {{n}}",
+  "signOut": "Esci",
+  "language": "Lingua",
+  "notStaff": {
+    "title": "Questo è riservato al team",
+    "text": "Il tuo account non ha nessun ruolo nel team della piattaforma.",
+    "otherAccount": "Accedi con un altro account"
+  },
+  "reauth": {
+    "title": "Accedi di nuovo",
+    "text": "Questa sessione è stata aperta senza il tuo codice di verifica in due passaggi. Accedi di nuovo e inseriscilo per usare il pannello.",
+    "signIn": "Accedi di nuovo"
+  },
+  "overview": {
+    "description": "Com’è la piattaforma in questo momento.",
+    "refresh": "Aggiorna",
+    "openReports": "Segnalazioni aperte",
+    "onlineNow": "Online ora",
+    "onlineDetail": "Con l’app aperta",
+    "inVoiceNow": "In vocale ora",
+    "inVoiceDetail": "Nei canali e nelle chiamate",
+    "activeSanctions": "Sanzioni in vigore",
+    "usersDetail": "{{registered}} registrati · {{today}} nuovi oggi",
+    "messages": "Messaggi",
+    "messagesDetail": "Ultime 24 ore",
+    "toHandle": "Da gestire",
+    "openQueue": "Apri la coda",
+    "nothingPending": "Niente in sospeso.",
+    "seeAll": "Vedi tutto",
+    "nobodyOnline": "Non c’è nessuno online."
+  },
+  "presence": {
+    "online": "Online",
+    "idle": "Inattivo",
+    "dnd": "Non disturbare",
+    "invisible": "Online, invisibile",
+    "offline": "Offline",
+    "inVoice": "in vocale"
+  },
+  "time": {
+    "justNow": "proprio ora",
+    "hoursLeft_one": "manca {{count, number}} h",
+    "hoursLeft_many": "mancano {{count, number}} h",
+    "hoursLeft_other": "mancano {{count, number}} h",
+    "minutesLeft_one": "manca {{count, number}} min",
+    "minutesLeft_many": "mancano {{count, number}} min",
+    "minutesLeft_other": "mancano {{count, number}} min"
+  },
+  "members_one": "{{count, number}} membro",
+  "members_many": "{{count, number}} di membri",
+  "members_other": "{{count, number}} membri",
+  "quoted": "«{{text}}»",
+  "close": "Chiudi",
+  "characterCount_one": "{{written}} di {{count, number}} carattere",
+  "characterCount_many": "{{written}} di {{count, number}} di caratteri",
+  "characterCount_other": "{{written}} di {{count, number}} caratteri",
+  "loading": "Caricamento…",
+  "loadFailed": "Impossibile caricarlo.",
+  "loadMore": "Carica altro",
+  "deletedUser": "Utente eliminato",
+  "back": "Indietro",
+  "cancel": "Annulla",
+  "add": "Aggiungi",
+  "remove": "Rimuovi",
+  "lift": "Revoca",
+  "investigate": "Indaga",
+  "empty": "Vuoto.",
+  "nothing": "Niente.",
+  "yes": "Sì",
+  "no": "No",
+  "id": "ID",
+  "renderFailed": {
+    "title": "Impossibile mostrare questa schermata",
+    "text": "Una parte non è stata visualizzata. Riprova e, se succede di nuovo, ricarica il pannello.",
+    "retry": "Riprova"
+  }
+}

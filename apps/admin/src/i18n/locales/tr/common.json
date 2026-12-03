@@ -1,0 +1,110 @@
+{
+  "documentTitle": "Klang · Ekip paneli",
+  "brand": {
+    "title": "Ekip paneli",
+    "subtitle": "Platform moderasyonu"
+  },
+  "nav": {
+    "label": "Bölümler",
+    "overview": "Genel bakış",
+    "reports": "Şikâyetler",
+    "users": "Kullanıcılar",
+    "servers": "Sunucular",
+    "administration": "Yönetim",
+    "business": "İşletme",
+    "subscriptions": "Abonelikler",
+    "overture": "Overture Pass",
+    "games": "Oyunlar",
+    "staff": "Ekip",
+    "auditLog": "Ekip denetim kaydı",
+    "beta": "Kapalı beta",
+    "developers": "Geliştiriciler (beta)",
+    "conversation": "Sohbet",
+    "application": "Uygulama",
+    "openMenu": "Menüyü aç",
+    "menu": "Panel menüsü",
+    "openReports": "Açık şikâyetler: {{n}}",
+    "banners": "Genel duyuru"
+  },
+  "roles": {
+    "admin": "Yönetici",
+    "moderator": "Moderatör"
+  },
+  "plans": {
+    "free": "Ücretsiz",
+    "plus": "Plus",
+    "pro": "Pro"
+  },
+  "tier": "Tier {{n}}",
+  "signOut": "Çıkış yap",
+  "language": "Dil",
+  "notStaff": {
+    "title": "Bu yalnızca ekip için",
+    "text": "Hesabının platform ekibinde bir rolü yok.",
+    "otherAccount": "Başka bir hesapla giriş yap"
+  },
+  "reauth": {
+    "title": "Yeniden giriş yap",
+    "text": "Bu oturum iki adımlı doğrulama kodun olmadan açıldı. Paneli kullanmak için yeniden giriş yap ve kodu gir.",
+    "signIn": "Yeniden giriş yap"
+  },
+  "overview": {
+    "description": "Platformun şu anki durumu.",
+    "refresh": "Yenile",
+    "openReports": "Açık şikâyetler",
+    "onlineNow": "Şu an çevrimiçi",
+    "onlineDetail": "Uygulaması açık olanlar",
+    "inVoiceNow": "Şu an seste",
+    "inVoiceDetail": "Kanallarda ve aramalarda",
+    "activeSanctions": "Yürürlükteki yaptırımlar",
+    "usersDetail": "{{registered}} kayıtlı · bugün {{today}} yeni",
+    "messages": "Mesajlar",
+    "messagesDetail": "Son 24 saat",
+    "toHandle": "İlgilenilecekler",
+    "openQueue": "Kuyruğu aç",
+    "nothingPending": "Bekleyen bir şey yok.",
+    "seeAll": "Tümünü gör",
+    "nobodyOnline": "Kimse çevrimiçi değil."
+  },
+  "presence": {
+    "online": "Çevrimiçi",
+    "idle": "Boşta",
+    "dnd": "Rahatsız etmeyin",
+    "invisible": "Çevrimiçi, görünmez",
+    "offline": "Çevrimdışı",
+    "inVoice": "seste"
+  },
+  "time": {
+    "justNow": "az önce",
+    "hoursLeft_one": "{{count, number}} sa kaldı",
+    "hoursLeft_other": "{{count, number}} sa kaldı",
+    "minutesLeft_one": "{{count, number}} dk kaldı",
+    "minutesLeft_other": "{{count, number}} dk kaldı"
+  },
+  "members_one": "{{count, number}} üye",
+  "members_other": "{{count, number}} üye",
+  "quoted": "“{{text}}”",
+  "close": "Kapat",
+  "characterCount_one": "{{written}} / {{count, number}} karakter",
+  "characterCount_other": "{{written}} / {{count, number}} karakter",
+  "loading": "Yükleniyor…",
+  "loadFailed": "Yüklenemedi.",
+  "loadMore": "Daha fazla yükle",
+  "deletedUser": "Silinmiş kullanıcı",
+  "back": "Geri",
+  "cancel": "İptal",
+  "add": "Ekle",
+  "remove": "Kaldır",
+  "lift": "Kaldır",
+  "investigate": "İncele",
+  "empty": "Boş.",
+  "nothing": "Hiçbir şey.",
+  "yes": "Evet",
+  "no": "Hayır",
+  "id": "ID",
+  "renderFailed": {
+    "title": "Bu ekran gösterilemedi",
+    "text": "Bir kısmı gösterilemedi. Tekrar dene, yine olursa paneli yeniden yükle.",
+    "retry": "Tekrar dene"
+  }
+}

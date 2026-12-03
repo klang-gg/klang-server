@@ -1,0 +1,76 @@
+{
+  "actions": {
+    "accept": "Akceptuj",
+    "add": "Dodaj",
+    "delete": "Usuń",
+    "cancel": "Anuluj",
+    "close": "Zamknij",
+    "confirm": "Potwierdź",
+    "continue": "Dalej",
+    "copy": "Kopiuj",
+    "copied": "Skopiowano",
+    "undo": "Cofnij",
+    "edit": "Edytuj",
+    "send": "Wyślij",
+    "save": "Zapisz",
+    "saveChanges": "Zapisz zmiany",
+    "saving": "Zapisywanie…",
+    "remove": "Usuń",
+    "retry": "Spróbuj ponownie",
+    "logOut": "Wyjdź",
+    "back": "Wróć"
+  },
+  "presence": {
+    "online": "Online",
+    "idle": "Zaraz wracam",
+    "dnd": "Nie przeszkadzać",
+    "invisible": "Offline",
+    "offline": "Offline"
+  },
+  "language": {
+    "sameAsDevice": "Jak w urządzeniu"
+  },
+  "characterCount_one": "{{written}} z {{count}} znaku",
+  "characterCount_few": "{{written}} z {{count, number}} znaków",
+  "characterCount_many": "{{written}} z {{count, number}} znaków",
+  "characterCount_other": "{{written}} z {{count, number}} znaku",
+  "startupFailed": {
+    "title": "Nie udało się otworzyć Klanga",
+    "noNetwork": "Nie udało się połączyć z serwerem. Sprawdź połączenie i spróbuj ponownie.",
+    "limit": "Za dużo zapytań naraz. Odczekaj chwilę i spróbuj ponownie.",
+    "failed": "Serwer nie zwrócił danych konta. Zwykle mija to po chwili — spróbuj ponownie.",
+    "status": "Odpowiedź serwera: {{status}}",
+    "retrying": "Ponawianie…"
+  },
+  "notices": {
+    "idCopied": "Skopiowano ID",
+    "usernameCopied": "Skopiowano nazwę użytkownika",
+    "linkCopied": "Skopiowano link",
+    "textCopied": "Skopiowano tekst",
+    "copyFailed": "Nie udało się skopiować. Spróbuj ponownie.",
+    "markReadFailed": "Nie udało się oznaczyć jako przeczytane. Spróbuj ponownie.",
+    "requestSent": "Wysłano zaproszenie do znajomych: {{name}}",
+    "nowFriends": "Ty i {{name}} jesteście teraz znajomymi",
+    "requestCanceled": "Anulowano zaproszenie do znajomych",
+    "friendRemoved": "Usunięto {{name}} ze znajomych",
+    "locked": "Zablokowano {{name}}",
+    "unblocked": "Odblokowano {{name}}",
+    "friendshipFailed": "Nie udało się zmienić znajomości. Spróbuj ponownie.",
+    "roleFailed": "Nie udało się zmienić roli. Spróbuj ponownie.",
+    "groupFailed": "Nie udało się usunąć z grupy. Spróbuj ponownie.",
+    "inviteSent": "Zaproszenie na {{server}} wysłane do: {{name}}.",
+    "inviteFailed": "Nie udało się wysłać zaproszenia."
+  },
+  "streamer": {
+    "hidden": "Ukryte",
+    "inviteHidden": "Zaproszenie ukryte"
+  },
+  "renderFailed": {
+    "title": "Nie udało się wyświetlić tego ekranu",
+    "text": "Części nie udało się wyświetlić. Spróbuj ponownie, a jeśli to się powtórzy, przeładuj Klang.",
+    "message": "Nie można wyświetlić tej wiadomości."
+  },
+  "sidebar": {
+    "resize": "Zmień szerokość listy kanałów"
+  }
+}

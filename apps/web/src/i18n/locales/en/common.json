@@ -1,0 +1,74 @@
+{
+  "actions": {
+    "accept": "Accept",
+    "add": "Add",
+    "delete": "Delete",
+    "cancel": "Cancel",
+    "close": "Close",
+    "confirm": "Confirm",
+    "continue": "Continue",
+    "copy": "Copy",
+    "copied": "Copied",
+    "undo": "Undo",
+    "edit": "Edit",
+    "send": "Send",
+    "save": "Save",
+    "saveChanges": "Save changes",
+    "saving": "Saving…",
+    "remove": "Remove",
+    "retry": "Try again",
+    "logOut": "Leave",
+    "back": "Back"
+  },
+  "presence": {
+    "online": "Online",
+    "idle": "Idle",
+    "dnd": "Do not disturb",
+    "invisible": "Offline",
+    "offline": "Offline"
+  },
+  "language": {
+    "sameAsDevice": "Same as device"
+  },
+  "characterCount_one": "{{written}} of {{count}} character",
+  "characterCount_other": "{{written}} of {{count, number}} characters",
+  "startupFailed": {
+    "title": "Klang couldn’t open",
+    "noNetwork": "We couldn’t reach the server. Check your connection and try again.",
+    "limit": "Too many requests in a row. Wait a moment and try again.",
+    "failed": "The server didn’t return your account. This usually clears up in a moment, so try again.",
+    "status": "Server response: {{status}}",
+    "retrying": "Trying again…"
+  },
+  "notices": {
+    "idCopied": "ID copied",
+    "usernameCopied": "Username copied",
+    "linkCopied": "Link copied",
+    "textCopied": "Text copied",
+    "copyFailed": "Couldn’t copy. Try again.",
+    "markReadFailed": "Couldn’t mark as read. Try again.",
+    "requestSent": "Friend request sent to {{name}}",
+    "nowFriends": "You and {{name}} are now friends",
+    "requestCanceled": "Friend request canceled",
+    "friendRemoved": "Removed {{name}} from your friends",
+    "locked": "Blocked {{name}}",
+    "unblocked": "Unblocked {{name}}",
+    "friendshipFailed": "Couldn’t update the friendship. Try again.",
+    "roleFailed": "Couldn’t change the role. Try again.",
+    "groupFailed": "Couldn’t remove them from the group. Try again.",
+    "inviteSent": "Invite to {{server}} sent to {{name}}.",
+    "inviteFailed": "Couldn't send the invite."
+  },
+  "streamer": {
+    "hidden": "Hidden",
+    "inviteHidden": "Invite hidden"
+  },
+  "renderFailed": {
+    "title": "This screen couldn’t be shown",
+    "text": "Part of it failed to display. Try again, and if it keeps happening, reload Klang.",
+    "message": "This message can’t be shown."
+  },
+  "sidebar": {
+    "resize": "Resize the channel list"
+  }
+}

@@ -1,0 +1,303 @@
+{
+  "loading": "Loading insights",
+  "column": {
+    "title": "Insights",
+    "shared": "Shared",
+    "yours": "Yours",
+    "createShared": "Create a shared dashboard",
+    "createPersonal": "Create a dashboard of your own",
+    "noShared": "No shared dashboards yet.",
+    "noPersonal": "Build one your way: only you will see it."
+  },
+  "header": {
+    "shared": "Shared",
+    "onlyYou": "Only you",
+    "compare": "Compare with before",
+    "updated": "Updated {{when}}",
+    "refresh": "Update now",
+    "edit": "Edit",
+    "add": "Add a widget",
+    "save": "Save dashboard",
+    "saved": "Dashboard saved",
+    "saveFailed": "Couldn’t save the dashboard. Try again.",
+    "backfilling": "Calculating earlier activity…",
+    "backfillingText": "Counting the last 90 days of activity. The numbers fill in on their own as soon as it’s done."
+  },
+  "range": {
+    "label": "Period",
+    "7d": "Last 7 days",
+    "30d": "Last 30 days",
+    "90d": "Last 90 days",
+    "365d": "Last year",
+    "tooShort": {
+      "7d": "7 days",
+      "30d": "30 days",
+      "90d": "90 days",
+      "365d": "1 year"
+    },
+    "custom": "Custom",
+    "fromTo": "{{from}} to {{until}}",
+    "from": "From",
+    "until": "To",
+    "inUtc": "Days are in UTC; the heatmap is in your time zone.",
+    "apply": "Show this period"
+  },
+  "number": {
+    "vsPrevious": "vs. previous period",
+    "before": "Before: {{value}}",
+    "same": "Same as the previous period"
+  },
+  "tooltip": {
+    "previous": "Before: {{value}}",
+    "dayAndHour": "{{day}}, {{time}}"
+  },
+  "legend": {
+    "others": "Other",
+    "total": "Total",
+    "deleted": "Deleted account",
+    "deletedChannel": "Deleted channel"
+  },
+  "invites": {
+    "fromWhom": "From {{name}}, to #{{channel}}",
+    "channelOnly": "To #{{channel}}",
+    "custom": "The server’s custom invite link",
+    "uses_one": "{{uses}} use",
+    "uses_other": "{{uses}} uses",
+    "usesOf": "{{uses}} of {{max}}"
+  },
+  "widget": {
+    "options": "Options for “{{title}}”",
+    "ownPeriod": "{{from}} to {{until}}",
+    "edit": "Edit widget",
+    "duplicate": "Duplicate",
+    "export": "Download as CSV",
+    "remove": "Remove from dashboard"
+  },
+  "grid": {
+    "announcePosition": "Column {{column}}, row {{row}}",
+    "announceSize": "{{width}} columns by {{height}} rows",
+    "canceled": "Moved back to where it was"
+  },
+  "empty": {
+    "noData": "Nothing to count in this period.",
+    "newServer": "Insights start counting from the moment they’re turned on: give it a little while and some chatter, and numbers will show up here.",
+    "emptyDashboard": "This dashboard is empty",
+    "emptyDashboardText": "Add a widget from the catalog: messages, members, voice, invites and more.",
+    "emptyDashboardNoPermission": "People who manage the server can add widgets to it.",
+    "noDashboards": "No dashboards",
+    "noDashboardsText": "Create one of your own from the column on the left."
+  },
+  "error": {
+    "text": "Couldn’t load the insights.",
+    "retry": "Try again"
+  },
+  "noPermission": {
+    "title": "You can’t view this server’s insights",
+    "text": "You need the “View server insights” permission. Ask someone who manages the server.",
+    "back": "Back to the server"
+  },
+  "editor": {
+    "addTitle": "Add a widget",
+    "editTitle": "Edit widget",
+    "catalog": "Metrics",
+    "chart": "Chart",
+    "groupBy": "Group by",
+    "stackBy": "Stack by",
+    "period": "Period",
+    "dashboardPeriod": "Dashboard’s period",
+    "rows": "Rows",
+    "filters": "Filters",
+    "channels": "Only these channels",
+    "role": "Only people with the role",
+    "anyRole": "Any role",
+    "people": "Only these people",
+    "searchPerson": "Search for someone",
+    "removePerson": "Remove {{name}} from the filter",
+    "title": "Title",
+    "preview": "Preview",
+    "invalid": "That combination can’t be drawn. Try another chart.",
+    "cancel": "Cancel",
+    "add": "Add to dashboard",
+    "save": "Save widget",
+    "help": "Drag a widget by its header to move it and by its corner to resize it. With the keyboard: the arrow keys move it and Shift with the arrows resizes it. Escape puts it back."
+  },
+  "create": {
+    "title": "Create a dashboard",
+    "name": "Name",
+    "whoCanSee": "Who can see it",
+    "shared": "Shared",
+    "sharedText": "Everyone who can view the server’s insights sees it.",
+    "personal": "Only you",
+    "personalText": "Nobody else sees it, not even whoever runs the server.",
+    "template": "Start with",
+    "button": "Create dashboard",
+    "error": "Couldn’t create the dashboard. Try again."
+  },
+  "templates": {
+    "overview": {
+      "name": "Overview",
+      "text": "The essentials at a glance."
+    },
+    "growth": {
+      "name": "Growth",
+      "text": "Joins, leaves and invites."
+    },
+    "conversation": {
+      "name": "Conversation",
+      "text": "Messages, channels and who’s writing."
+    },
+    "voice": {
+      "name": "Voice",
+      "text": "Minutes, peaks and who talks."
+    },
+    "activity": {
+      "name": "Activity",
+      "text": "Active members, online and games."
+    },
+    "blank": {
+      "name": "Blank",
+      "text": "Nothing yet: you build it."
+    }
+  },
+  "rename": {
+    "title": "Rename dashboard",
+    "button": "Save name",
+    "error": "Couldn’t rename the dashboard. Try again."
+  },
+  "delete": {
+    "title": "Delete “{{name}}”?",
+    "text": "The dashboard goes away. The data doesn’t: it stays in the server’s insights.",
+    "sharedText": "It goes away for everyone who sees it. The data doesn’t: it stays in the server’s insights.",
+    "button": "Delete dashboard",
+    "error": "Couldn’t delete the dashboard. Try again."
+  },
+  "menu": {
+    "options": "Options for “{{name}}”",
+    "rename": "Rename",
+    "duplicate": "Duplicate to yours",
+    "duplicated": "Dashboard duplicated to yours",
+    "copyOf": "{{name}} (copy)",
+    "upload": "Move up",
+    "moveDown": "Move down",
+    "delete": "Delete dashboard"
+  },
+  "groups": {
+    "messages": "Messages",
+    "members": "Members",
+    "voice": "Voice",
+    "invites": "Invites",
+    "activity": "Activity",
+    "games": "Games"
+  },
+  "types": {
+    "number": "Number",
+    "line": "Line",
+    "area": "Area",
+    "bar": "Bars",
+    "stacked_bar": "Stacked",
+    "donut": "Donut",
+    "ranking": "Ranking",
+    "heatmap": "Heatmap",
+    "list": "List"
+  },
+  "groupings": {
+    "none": "Ungrouped",
+    "hour": "Hour",
+    "day": "Day",
+    "week": "Week",
+    "month": "Month",
+    "channel": "Channel",
+    "member": "Person",
+    "game": "Game",
+    "weekday_hour": "Day and hour"
+  },
+  "title": {
+    "none": "{{metric}}",
+    "hour": "{{metric}} by hour",
+    "day": "{{metric}} by day",
+    "week": "{{metric}} by week",
+    "month": "{{metric}} by month",
+    "channel": "{{metric}} by channel",
+    "member": "{{metric}} by person",
+    "game": "{{metric}} by game",
+    "weekday_hour": "{{metric}} by day and hour"
+  },
+  "metrics": {
+    "messages": {
+      "name": "Messages",
+      "description": "Messages sent, not counting conversation notices."
+    },
+    "attachments": {
+      "name": "Messages with attachments",
+      "description": "Messages that include an image, a video or a file."
+    },
+    "reactions": {
+      "name": "Reactions",
+      "description": "Reactions added to messages."
+    },
+    "active_writers": {
+      "name": "People writing",
+      "description": "How many different people wrote something."
+    },
+    "voice_minutes": {
+      "name": "Time in voice",
+      "description": "Time people spent in voice channels, added up."
+    },
+    "voice_users": {
+      "name": "People in voice",
+      "description": "How many different people joined voice."
+    },
+    "voice_peak": {
+      "name": "Voice peak",
+      "description": "The most people in voice channels at the same time."
+    },
+    "member_joins": {
+      "name": "Joins",
+      "description": "People who joined the server: with an invite, from Discover or by creating it."
+    },
+    "member_leaves": {
+      "name": "Leaves",
+      "description": "People who left on their own."
+    },
+    "member_kicks": {
+      "name": "Kicks",
+      "description": "Kicks, and by person, who did them."
+    },
+    "member_bans": {
+      "name": "Bans",
+      "description": "Bans, and by person, who did them."
+    },
+    "member_net": {
+      "name": "Net growth",
+      "description": "Joins minus leaves, kicks and bans."
+    },
+    "member_total": {
+      "name": "Members",
+      "description": "Members at the end of each day."
+    },
+    "recent_joins": {
+      "name": "Latest joins",
+      "description": "Who joined most recently, and when."
+    },
+    "invite_uses": {
+      "name": "Joins by invite",
+      "description": "People who joined with an invite, and by person, who invites the most."
+    },
+    "top_invites": {
+      "name": "Most used invites",
+      "description": "Invites that are still valid, from most used to least."
+    },
+    "active_members": {
+      "name": "Active members",
+      "description": "How many people wrote or were in voice. By day, daily actives; by week, weekly actives."
+    },
+    "online_peak": {
+      "name": "Online peak",
+      "description": "The most people online at the same time. Measured from when someone first opens the insights."
+    },
+    "game_hours": {
+      "name": "Hours played",
+      "description": "What people in the server play, in hours across everyone. Only from people who show what they’re playing."
+    }
+  }
+}
