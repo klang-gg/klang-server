@@ -5,8 +5,9 @@
  * The user agent is read in the API and doesn't travel: the list says "Chrome on Windows",
  * not the whole string, which is no use to anyone and is one more piece of data to show.
  * The parsing is deliberately small (no library): the browser and the system almost
- * everyone uses, and the desktop app, which is Electron. What isn't recognised comes out
- * as unknown.
+ * everyone uses, the desktop app, which is Electron, and the phone app, which says it is
+ * (`KlangMobile/<version> (<system> <version>)`, docs/19). What isn't recognised comes out as
+ * unknown.
  */
 import { z } from 'zod';
 
@@ -16,10 +17,10 @@ import { snowflakeSchema } from './user.js';
 export const OPEN_SESSIONS_MAX = 100;
 
 /**
- * What the device is: Klang's desktop app, a browser on a computer, one on a phone or a
- * tablet, or something that isn't recognised.
+ * What the device is: Klang's desktop app, Klang's phone app, a browser on a computer, one on
+ * a phone or a tablet, or something that isn't recognised.
  */
-export type DeviceType = 'desktop-app' | 'computer' | 'mobile' | 'unknown';
+export type DeviceType = 'desktop-app' | 'mobile-app' | 'computer' | 'mobile' | 'unknown';
 
 export interface SessionDevice {
   readonly device: DeviceType;
@@ -52,6 +53,8 @@ export const sessionParamsSchema = z.object({ sessionId: snowflakeSchema });
 const OPERATING_SYSTEMS: readonly (readonly [RegExp, string])[] = [
   [/Windows/, 'Windows'],
   [/iPhone|iPad|iPod/, 'iOS'],
+  // The phone app's own ("KlangMobile/0.0.32 (iOS 18.2)"); FxiOS and CriOS don't match it.
+  [/\biOS\b/, 'iOS'],
   [/Android/, 'Android'],
   [/CrOS/, 'ChromeOS'],
   [/Mac OS X|Macintosh/, 'macOS'],
@@ -84,6 +87,8 @@ export function parseUserAgent(userAgent: string | null | undefined): SessionDev
   const os = firstMatch(OPERATING_SYSTEMS, text);
   // The desktop app is Electron: its user agent carries "Electron/" (and "Klang/").
   if (/\bElectron\//.test(text)) return { device: 'desktop-app', browser: null, os };
+  // The phone app says it is: without that, okhttp's or CFNetwork's user agent said nothing.
+  if (/\bKlangMobile\//.test(text)) return { device: 'mobile-app', browser: null, os };
 
   const browser = firstMatch(BROWSERS, text);
   if (os === null && browser === null) return { device: 'unknown', browser: null, os: null };

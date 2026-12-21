@@ -5,7 +5,9 @@
  * channel's, virtualized, with the thread's id: messages, unreads, reactions and pins work as in
  * a channel. Following, and with permission renaming, locking and deleting, from its header.
  */
-import { Permission, canRenameThread, threadPermissions, type Message } from '@klang/shared';
+import { selectUser, useGatewayStore } from '@klang/client/gateway-store';
+import { threadMenuEntries } from '@klang/client/menu-entries';
+import { useFollowingThread, useStarterMessage } from '@klang/client/thread-actions';
 import {
   Button,
   Dialog,
@@ -20,7 +22,6 @@ import {
   showToast,
 } from '@klang/ui';
 import { ArrowLeft, X } from '@klang/ui/icons';
-import { useQuery } from '@tanstack/react-query';
 import {
   Hash,
   IdCard,
@@ -34,12 +35,7 @@ import {
 import { useId, useState, type SyntheticEvent } from 'react';
 import { useTranslation } from 'react-i18next';
 
-import { api } from '../lib/api.js';
-import { selectUser, useGatewayStore } from '../lib/gateway-store.js';
 import { copyWithNotice, copyableId } from '../lib/menu-actions.js';
-import { messagesKey, type MessagePages } from '../lib/messages.js';
-import { queryClient } from '../lib/query-client.js';
-import { can } from '../lib/servers.js';
 import { deleteThread, setFollowingThread, updateThread } from '../lib/thread-actions.js';
 
 import { useChannelContext } from './channel-context.js';
@@ -47,29 +43,7 @@ import { ConfirmDialog } from './confirm-dialog.js';
 import { Conversation } from './conversation.js';
 import { MessageListItem } from './message-list-item.js';
 import { ProfileDialog } from './profile-dialog.js';
-import { useFollowingThread, useThread } from './threads.js';
-
-/**
- * The message a thread was born from (same id), from its channel's history if it's loaded, or
- * asked for once (`around`, one message). `null`: there's none (a standalone thread).
- */
-function useStarterMessage(parentId: string, threadId: string) {
-  return useQuery({
-    queryKey: ['channels', parentId, 'starter', threadId],
-    queryFn: async (): Promise<Message | null> => {
-      const loaded = queryClient
-        .getQueryData<MessagePages>(messagesKey(parentId))
-        ?.pages.flat()
-        .find((message) => message.id === threadId);
-      if (loaded) return loaded;
-      const page = await api.get<Message[]>(
-        `/api/v1/channels/${parentId}/messages?around=${threadId}&limit=1`,
-      );
-      return page.find((message) => message.id === threadId) ?? null;
-    },
-    staleTime: Infinity,
-  });
-}
+import { useThread } from './threads.js';
 
 export function ThreadPanel({
   guildId,
@@ -98,10 +72,8 @@ export function ThreadPanel({
 
   if (!server || !channel || !thread) return null;
 
-  const parentPermissions = BigInt(channel.permissions);
-  const inThread = threadPermissions(parentPermissions, thread).toString();
-  const manages = can(channel.permissions, Permission.MANAGE_THREADS);
-  const renames = canRenameThread(BigInt(inThread), thread, me?.id ?? '');
+  // What can be done here: @klang/client's rule, shared with the phone (docs/19).
+  const entries = threadMenuEntries({ thread, channel, myId: me?.id });
 
   const run = (work: Promise<unknown>, done: string): void => {
     setBusy(true);
@@ -163,7 +135,7 @@ export function ThreadPanel({
           </IconButton>
         </MenuTrigger>
         <MenuContent align="end">
-          {renames ? (
+          {entries.rename ? (
             <MenuItem
               onSelect={() => {
                 setRenaming(true);
@@ -173,7 +145,7 @@ export function ThreadPanel({
               {t('threads.panel.rename')}
             </MenuItem>
           ) : null}
-          {manages ? (
+          {entries.lock ? (
             <MenuItem
               onSelect={() => {
                 run(
@@ -186,7 +158,7 @@ export function ThreadPanel({
               {thread.locked ? t('threads.panel.unlock') : t('threads.panel.lock')}
             </MenuItem>
           ) : null}
-          {manages ? (
+          {entries.delete ? (
             <>
               <MenuSeparator />
               <MenuItem
@@ -200,7 +172,7 @@ export function ThreadPanel({
               </MenuItem>
             </>
           ) : null}
-          {renames || manages ? <MenuSeparator /> : null}
+          {entries.rename || entries.lock || entries.delete ? <MenuSeparator /> : null}
           <MenuItem
             onSelect={() => {
               copyWithNotice(copyableId(thread.id), t('common:notices.idCopied'));

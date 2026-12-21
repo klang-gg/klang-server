@@ -42,6 +42,11 @@ export async function requireStaff(
   request: FastifyRequest,
   options: { readonly admin?: boolean; readonly allowWithout2fa?: boolean } = {},
 ): Promise<StaffSession> {
+  // The panel opens with its cookie only, never with a native app's token (docs/19 §5): the
+  // panel doesn't use one, and a token taken from a phone doesn't open it.
+  if (request.headers.authorization !== undefined) {
+    throw new ApiError(ErrorCode.UNAUTHENTICATED, 401);
+  }
   const session = await requireSession(request);
   const [row] = await db
     .select({ role: schema.staffMembers.role, twoFactorEnabled: schema.users.twoFactorEnabled })

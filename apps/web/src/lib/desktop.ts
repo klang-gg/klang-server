@@ -10,6 +10,12 @@
  * the screen picker, in components/desktop.tsx.
  */
 import {
+  isMuted,
+  notificationLevelOf,
+  pendingAttention,
+  useGatewayStore,
+} from '@klang/client/gateway-store';
+import {
   shouldNotify,
   shouldBringToFront,
   welcomePhrase,
@@ -32,12 +38,6 @@ import { translate } from '../i18n/index.js';
 
 import { onNotificationMissed, notificationsAllowed } from './browser-notifications.js';
 import { withReadableChannels } from './channel-mentions.js';
-import {
-  isMuted,
-  notificationLevelOf,
-  pendingAttention,
-  useGatewayStore,
-} from './gateway-store.js';
 import { alertForMessage } from './message-alerts.js';
 import { componentsText } from './message-components.js';
 import { jumpToMessage } from './notifications.js';

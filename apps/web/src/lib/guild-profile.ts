@@ -11,81 +11,16 @@
  *
  * The server decides (only yours, only in servers, animated with a plan); here we ask and paint.
  */
-import {
-  withGuildProfile,
-  type GuildMember,
-  type GuildProfileFields,
-  type PublicUser,
-  type Server,
-} from '@klang/shared';
+import { useGatewayStore } from '@klang/client/gateway-store';
+import type { GuildMember } from '@klang/shared';
 import { useMutation } from '@tanstack/react-query';
 import { create } from 'zustand';
 
 import { api } from './api.js';
 import { uploadServerProfileImage } from './avatar.js';
-import { useGatewayStore } from './gateway-store.js';
 
-/** What of the store the resolver reads: the loaded members, the servers' `me` and who I am. */
-interface Known {
-  readonly members: Readonly<Record<string, Readonly<Record<string, GuildMember>>>>;
-  readonly servers: readonly Pick<Server, 'id' | 'me'>[];
-  readonly user: Pick<PublicUser, 'id'> | null;
-}
-
-/**
- * Someone's own profile in a server, from what's loaded: their member, or, if it's you and the
- * list hasn't loaded you yet, the server's `me`. `null` outside a server or if nothing is known
- * (then the global one shows).
- */
-export function serverProfileOf(
-  state: Known,
-  guildId: string | null | undefined,
-  userId: string,
-): GuildProfileFields | null {
-  if (!guildId) return null;
-  const member = state.members[guildId]?.[userId];
-  if (member) return member;
-  if (userId !== state.user?.id) return null;
-  return state.servers.find((server) => server.id === guildId)?.me ?? null;
-}
-
-/** Someone's avatar in a server, or null if they show the global one there. */
-export function serverAvatarOf(
-  state: Known,
-  guildId: string | null | undefined,
-  userId: string,
-): string | null {
-  return serverProfileOf(state, guildId, userId)?.avatarUrl ?? null;
-}
-
-/**
- * The person as they show in this server: their own avatar, banner and bio there on top of their
- * profile, each piece on its own. Outside a server (`guildId` null), the same object. Subscribed
- * to the three strings, not to the member: a role change doesn't repaint whoever uses this.
- */
-export function useServerProfile<T extends PublicUser>(
-  guildId: string | null | undefined,
-  user: T,
-): T;
-export function useServerProfile<T extends PublicUser>(
-  guildId: string | null | undefined,
-  user: T | null | undefined,
-): T | null;
-export function useServerProfile<T extends PublicUser>(
-  guildId: string | null | undefined,
-  user: T | null | undefined,
-): T | null {
-  const userId = user?.id ?? '';
-  const avatarUrl = useGatewayStore(
-    (state) => serverProfileOf(state, guildId, userId)?.avatarUrl ?? null,
-  );
-  const bannerUrl = useGatewayStore(
-    (state) => serverProfileOf(state, guildId, userId)?.bannerUrl ?? null,
-  );
-  const bio = useGatewayStore((state) => serverProfileOf(state, guildId, userId)?.bio ?? null);
-  if (user === null || user === undefined) return null;
-  return withGuildProfile(user, { avatarUrl, bannerUrl, bio });
-}
+// Which avatar, banner and bio show where is @klang/client's, shared with the phone (docs/19).
+export { serverAvatarOf, serverProfileOf, useServerProfile } from '@klang/client/guild-profile';
 
 /** The answer of every change: my member, straight into the list and into the server's `me`. */
 function applyOwnMember(member: GuildMember): void {

@@ -29,11 +29,13 @@ before improvising.
 | `packages/ui`              | React components shared by the web and the panel                                   |
 | `packages/gateway-core`    | What both gateways share                                                           |
 | `packages/bot-api`         | The compatibility layer for bots                                                   |
+| `packages/client`          | The client's logic without a DOM: gateway, store, messages, API, call encryption   |
 | `selfhost/`                | The Docker Compose kit for an install: Caddy, Postgres, Valkey, Silo (S3), LiveKit |
 | `infra/docker-compose.yml` | Development only: Postgres, Valkey and MinIO (Bitnami's frozen legacy image)       |
 
-`packages/protocol` and `packages/shared` never import from `apps/`. The web and the panel never
-import `packages/db`.
+`packages/protocol`, `packages/shared` and `packages/client` never import from `apps/`; nor does
+`packages/client` import `packages/db` or the DOM (the browser comes in through its adapter,
+`platform.ts`). The web and the panel never import `packages/db`.
 
 ## Commands
 

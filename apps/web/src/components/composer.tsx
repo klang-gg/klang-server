@@ -1,10 +1,7 @@
-import {
-  ErrorCode,
-  gifMessageContent,
-  type CommandValueProblem,
-  type InteractionOptionInput,
-  type ServerSticker,
-} from '@klang/shared';
+import { useGatewayStore } from '@klang/client/gateway-store';
+import { NOT_COUNTING, mayReachCounter, messageLength } from '@klang/client/message-length';
+import { appendMention, type MentionCandidate } from '@klang/client/suggestions';
+import { gifMessageContent, type InteractionOptionInput, type ServerSticker } from '@klang/shared';
 import {
   Button,
   cn,
@@ -40,33 +37,21 @@ import {
 import { useTranslation } from 'react-i18next';
 
 import { SafeTrans } from '../i18n/safe-trans.js';
-import { ApiRequestError } from '../lib/api.js';
 import type { AttachmentError, PendingAttachment } from '../lib/attachments.js';
 import {
   commandEntries,
-  problemOf,
+  sendCommand,
   slashQuery,
   startEditor,
   type CommandEntry,
   type EditorState,
 } from '../lib/commands.js';
 import type { PickedEmoji } from '../lib/emojis.js';
-import { useGatewayStore } from '../lib/gateway-store.js';
-import {
-  addPending,
-  commandsKey,
-  createInteraction,
-  dropPending,
-  setPendingId,
-  useChannelCommands,
-  type CommandPlace,
-} from '../lib/interactions.js';
+import { useChannelCommands, type CommandPlace } from '../lib/interactions.js';
 import { onMentionRequest } from '../lib/menu-actions.js';
-import { NOT_COUNTING, mayReachCounter, messageLength } from '../lib/message-length.js';
 import { withPastedNames, filesFromClipboard } from '../lib/paste-files.js';
 import { SentDrafts } from '../lib/sent-drafts.js';
 import { openSettings } from '../lib/subscription.js';
-import type { MentionCandidate } from '../lib/suggestions.js';
 import { isTypingKey, nothingListensToKeyboard } from '../lib/type-without-focus.js';
 
 import { PendingAttachments } from './attachments.js';
@@ -165,6 +150,8 @@ export interface ComposerProps {
    * is text.
    */
   readonly commands?: CommandPlace | undefined;
+  /** A command went out: the conversation goes to the bottom, where its row is, as a message. */
+  readonly onCommandSent?: (() => void) | undefined;
 }
 
 /**
@@ -201,6 +188,7 @@ export const Composer = memo(
       notice,
       waitUntil = 0,
       commands,
+      onCommandSent,
     },
     ref,
   ) {
@@ -360,11 +348,7 @@ export const Composer = memo(
       return onMentionRequest(({ id, name }) => {
         const input = inputRef.current;
         if (!input || input.getClientRects().length === 0) return false;
-        const shown = `@${name}`;
-        mentionsRef.current.set(shown, `<@${id}>`);
-        setText(
-          (current) => `${current}${current === '' || /\s$/.test(current) ? '' : ' '}${shown} `,
-        );
+        setText((current) => appendMention(current, { id, name }, mentionsRef.current));
         requestAnimationFrame(() => {
           input.focus({ preventScroll: true });
           input.setSelectionRange(input.value.length, input.value.length);
@@ -378,7 +362,7 @@ export const Composer = memo(
     // (lib/slowmode.ts).
     const waiting = waitUntil > 0;
     const lengthId = useId();
-    // Near the limit, the count of what would go out (lib/message-length.ts); over it, it doesn't
+    // Near the limit, the count of what would go out (@klang/client/message-length); over it, it doesn't
     // send and it says why. Far from it, the text isn't converted on every key.
     const trimmed = text.trim();
     const length =
@@ -392,6 +376,8 @@ export const Composer = memo(
       if (commandError !== null && using === null) setCommandError(null);
       // Escape closed the picker over what was typed then; anything else typed opens it again.
       if (pickerClosedFor !== null && value !== pickerClosedFor) setPickerClosedFor(null);
+      // An Enter that waited for the picker only counts for the text it was pressed on.
+      if (earlyEnter !== null && value !== earlyEnter) setEarlyEnter(null);
       onTyping(value);
       suggestions.onInput(value, cursor);
     };
@@ -458,6 +444,8 @@ export const Composer = memo(
     const pickCommand = (entry: CommandEntry): void => {
       setUsing({ key: entry.key, initial: startEditor(entry), round: (using?.round ?? 0) + 1 });
       setCommandError(null);
+      // Used up: kept, the same text typed again later (pasted, say) would open the command alone.
+      setEarlyEnter(null);
       setText('');
       suggestions.close();
       onTyping('');
@@ -488,57 +476,31 @@ export const Composer = memo(
       options: InteractionOptionInput[],
     ): void => {
       if (commands === undefined) return;
-      const place = commands;
-      const nonce = crypto.randomUUID();
-      addPending({
-        nonce,
-        channelId: place.channelId,
-        application: entry.application ?? {
-          id: entry.command.applicationId,
-          name: '',
-          iconUrl: null,
-        },
-        command: entry.displayName,
-      });
-      setUsing(null);
-      setCommandError(null);
-      setText('');
-      requestAnimationFrame(() => inputRef.current?.focus({ preventScroll: true }));
-      createInteraction({
-        kind: 'command',
-        commandId: entry.command.id,
-        commandVersion: entry.command.version,
-        channelId: place.channelId,
+      // A stale list is asked for again (@klang/client/commands), and the editor finds its
+      // command in the new one (or it's gone, and the sentence says so).
+      sendCommand({
+        entry,
+        place: commands,
         options,
-        nonce,
-      }).then(
-        ({ id }) => {
-          setPendingId(nonce, id);
-        },
-        (error: unknown) => {
-          dropPending(nonce);
-          const code = error instanceof ApiRequestError ? error.code : null;
-          // The list is old (the command changed or left): asked for again, and the editor finds
-          // its command in the new one (or it's gone, and the sentence says so).
-          if (code === ErrorCode.COMMAND_OUTDATED || code === ErrorCode.UNKNOWN_COMMAND) {
-            void queryClient.invalidateQueries({ queryKey: commandsKey(place.guildId) });
-          }
-          const problem =
-            code === ErrorCode.INVALID_COMMAND_VALUES && error instanceof ApiRequestError
-              ? (error.details as { problem?: CommandValueProblem } | undefined)?.problem
-              : undefined;
+        nonce: crypto.randomUUID(),
+        queryClient,
+        onRefused: ({ problem, error }) => {
           // With nothing typed meanwhile, what was being used comes back: nothing is lost.
           if (inputRef.current === null || inputRef.current.value === '') {
             setUsing((previous) => ({
               key: entry.key,
-              initial:
-                problem === undefined ? state : { ...state, problem: problemOf(entry, problem) },
+              initial: problem === null ? state : { ...state, problem },
               round: (previous?.round ?? 0) + 1,
             }));
           }
-          setCommandError(problem === undefined && error instanceof Error ? error.message : null);
+          setCommandError(problem === null && error instanceof Error ? error.message : null);
         },
-      );
+      });
+      setUsing(null);
+      setCommandError(null);
+      setText('');
+      onCommandSent?.();
+      requestAnimationFrame(() => inputRef.current?.focus({ preventScroll: true }));
     };
 
     // The picker's list sits where the mentions' does; the editor's panel, in the same place.

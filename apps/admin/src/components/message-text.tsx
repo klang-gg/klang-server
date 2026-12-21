@@ -20,6 +20,7 @@ import { useMemo, type ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
 
 import { formatTimestamp, formatTimestampFull } from '../lib/format.js';
+import { shownId } from '../lib/ids.js';
 
 type NameOf = (userId: string) => string | undefined;
 
@@ -33,13 +34,15 @@ function Text({ text, nameOf }: { readonly text: string; readonly nameOf: NameOf
         return token.text;
       case 'user': {
         const name = nameOf(token.id);
+        // The compatible id, the one the app copies (0.0.32).
+        const id = shownId(token.id);
         return (
           <span
             key={index}
             className={cn(PILL, 'text-accent-text')}
-            title={t('messageText.user', { id: token.id })}
+            title={t('messageText.user', { id })}
           >
-            @{name ?? token.id}
+            @{name ?? id}
           </span>
         );
       }
@@ -48,9 +51,9 @@ function Text({ text, nameOf }: { readonly text: string; readonly nameOf: NameOf
           <span
             key={index}
             className={cn(PILL, 'text-accent-text')}
-            title={t('messageText.role', { id: token.id })}
+            title={t('messageText.role', { id: shownId(token.id) })}
           >
-            {t('messageText.rolePill', { id: token.id })}
+            {t('messageText.rolePill', { id: shownId(token.id) })}
           </span>
         );
       case 'everyone':

@@ -395,8 +395,8 @@ describe('the custom status', () => {
     ).sessionId;
     const lastSeq = Math.max(...anaClient.frames.map((frame) => (frame as { s?: number }).s ?? 0));
     // Valkey emptied in between (or the hash expired): the RESUME reads it from Postgres again.
-    anaClient.close();
-    await waitABit();
+    // The old connection stays open, as after a network drop: one closed before the RESUME
+    // tears the session down, and resuming it is INVALID_SESSION (resume.test.ts).
     await valkey.del(presenceKey(ana.id));
 
     const resumed = new Client();

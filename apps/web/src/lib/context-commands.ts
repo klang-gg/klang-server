@@ -5,28 +5,20 @@
  * `useChannelCommands`), and using one goes through the same machinery as a slash command: the
  * row "Sending…", "thinking…", the failure and the ephemeral answers (lib/interactions.ts).
  */
-import {
-  ErrorCode,
-  type ChannelCommand,
-  type CommandApplication,
-  type CommandTypeValue,
-} from '@klang/shared';
+import { conversationById, useGatewayStore } from '@klang/client/gateway-store';
+import type { CommandTypeValue } from '@klang/shared';
 import { useQueryClient } from '@tanstack/react-query';
 import { useParams } from '@tanstack/react-router';
 import { useCallback, useMemo } from 'react';
 import { useTranslation } from 'react-i18next';
 
-import { ApiRequestError } from './api.js';
-import { conversationById, useGatewayStore } from './gateway-store.js';
 import {
-  addPending,
-  commandsKey,
-  createInteraction,
-  dropPending,
-  setPendingId,
-  useChannelCommands,
-  type CommandPlace,
-} from './interactions.js';
+  contextCommandsOf,
+  mayHaveCommands,
+  runContextCommand,
+  type ContextCommand,
+} from './commands.js';
+import { useChannelCommands, type CommandPlace } from './interactions.js';
 import { notifyFailure } from './menu-actions.js';
 
 /**
@@ -68,19 +60,10 @@ export function useRouteCommandPlace(): CommandPlace | undefined {
  * so, without asking), or the DM with a bot. Only then the list is asked for when a menu opens.
  */
 function useMayHaveCommands(place: CommandPlace | undefined): boolean {
-  return useGatewayStore((state) => {
-    if (place === undefined) return false;
-    const server = state.servers.find((candidate) => candidate.id === place.guildId);
-    // Not a server: the DM with a bot (the only other place that gives a `CommandPlace`).
-    if (server === undefined) return true;
-    return server.roles.some((role) => role.applicationId !== undefined);
-  });
+  return useGatewayStore((state) => mayHaveCommands(state.servers, place));
 }
 
-export interface ContextCommand {
-  readonly command: ChannelCommand;
-  readonly application: CommandApplication | undefined;
-}
+export type { ContextCommand };
 
 const NONE: readonly ContextCommand[] = [];
 
@@ -97,12 +80,7 @@ export function useContextCommands(
   return useMemo(() => {
     const data = list.data;
     if (data === undefined) return NONE;
-    const found = data.commands
-      .filter((command) => command.type === type)
-      .map((command) => ({
-        command,
-        application: data.applications.find((app) => app.id === command.applicationId),
-      }));
+    const found = contextCommandsOf(data, type);
     return found.length === 0 ? NONE : found;
   }, [list.data, type]);
 }
@@ -121,36 +99,17 @@ export function useRunContextCommand(): (
   const queryClient = useQueryClient();
   const { t } = useTranslation('chat');
   return useCallback(
-    (place, { command, application }, targetId) => {
-      const nonce = crypto.randomUUID();
-      addPending({
-        nonce,
-        channelId: place.channelId,
-        application: application ?? { id: command.applicationId, name: '', iconUrl: null },
-        command: command.displayName,
-        contextMenu: true,
-      });
-      createInteraction({
-        kind: 'command',
-        commandId: command.id,
-        commandVersion: command.version,
-        channelId: place.channelId,
-        options: [],
+    (place, item, targetId) => {
+      runContextCommand({
+        place,
+        item,
         targetId,
-        nonce,
-      }).then(
-        ({ id }) => {
-          setPendingId(nonce, id);
+        nonce: crypto.randomUUID(),
+        queryClient,
+        onError: (error) => {
+          notifyFailure(error, t('commands.apps.failed', { name: item.command.displayName }));
         },
-        (error: unknown) => {
-          dropPending(nonce);
-          const code = error instanceof ApiRequestError ? error.code : null;
-          if (code === ErrorCode.COMMAND_OUTDATED || code === ErrorCode.UNKNOWN_COMMAND) {
-            void queryClient.invalidateQueries({ queryKey: commandsKey(place.guildId) });
-          }
-          notifyFailure(error, t('commands.apps.failed', { name: command.displayName }));
-        },
-      );
+      });
     },
     [queryClient, t],
   );

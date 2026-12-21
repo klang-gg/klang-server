@@ -14,6 +14,7 @@ import { warnIfNoEmail, mailer } from './mail.js';
 import { scheduleMessagePartitions } from './message-partitions.js';
 import { scheduleAttachmentCleanup } from './orphan-attachments.js';
 import { schedulePollClosing } from './polls.js';
+import { startPushConsumer } from './push/consumer.js';
 import { scheduleRecentGamesExpiry } from './recent-games.js';
 import { cleanExpiredStaffNotes } from './routes/admin-accounts.js';
 import { scheduleStaffHousekeeping } from './routes/admin-banners.js';
@@ -35,12 +36,16 @@ const generator = await leaseSnowflake('api');
 const app = buildServer();
 warnIfNoEmail();
 
+/** Stops the push consumer (set once it starts, below). */
+let stopPush: () => Promise<void> = () => Promise.resolve();
+
 const close = (signal: NodeJS.Signals): void => {
   logger.info({ signal }, 'closing api');
   // A half-done catalog job is considered cut right now, not when its lock expires. Emails
   // on their way have a few seconds to go out.
   void cutOffThisProcessTask()
     .then(() => app.close())
+    .then(() => stopPush())
     // Interactions on their way to a bot's URL: 3 s at most each (interaction-http.ts).
     .then(() => drainInteractionDeliveries(3_500))
     .then(() => mailer.drain(8_000))
@@ -102,3 +107,6 @@ scheduleVoiceStatusSweep();
 // Interactions that no bot answered in 3 s, or a "thinking…" never followed by its message in 15
 // minutes (0.0.26, docs/01): every 500 ms, in a single instance.
 scheduleInteractionTimeouts();
+// The phone's notifications (docs/19, M2; docs/01): this process reads its share of the queue,
+// only if APNs or FCM are configured. Stopped when closing (`stopPush`).
+stopPush = startPushConsumer();

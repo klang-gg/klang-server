@@ -1,3 +1,5 @@
+import type { PrivateChannel } from '@klang/client/gateway-store';
+import { imageFormatOf, uploadImage as uploadImageInSteps } from '@klang/client/profile-images';
 import {
   MAX_AVATAR_BYTES,
   MAX_BANNER_BYTES,
@@ -11,22 +13,7 @@ import { formatter } from '../i18n/format.js';
 import { translate } from '../i18n/index.js';
 
 import { api } from './api.js';
-import type { PrivateChannel } from './gateway-store.js';
 import type { CurrentUser } from './session.js';
-
-interface AvatarUpload {
-  readonly uploadUrl: string;
-  readonly key: string;
-  readonly maxBytes: number;
-}
-
-/** The API only accepts GIF with a plan that allows animated images (docs/06). */
-const FORMATS: Record<string, 'png' | 'jpeg' | 'webp' | 'gif'> = {
-  'image/png': 'png',
-  'image/jpeg': 'jpeg',
-  'image/webp': 'webp',
-  'image/gif': 'gif',
-};
 
 export class UnsupportedAvatarError extends Error {
   constructor() {
@@ -36,28 +23,32 @@ export class UnsupportedAvatarError extends Error {
 }
 
 /**
- * Uploads an image in three steps: ask for permission, upload straight to storage, and
- * confirm. The file never goes through the API.
+ * Uploads an image in three steps (@klang/client/profile-images): ask for permission, upload
+ * straight to storage, and confirm. The file never goes through the API. The API only accepts
+ * GIF with a plan that allows animated images (docs/06).
  *
  * In the last step the server checks it really is what it claims to be.
  */
 async function uploadImage<T>(route: string, file: File, confirmRoute = route): Promise<T> {
-  const format = FORMATS[file.type];
+  const format = imageFormatOf(file.type);
   if (!format) throw new UnsupportedAvatarError();
 
   // The size is asked for beforehand: it's signed in the URL (docs/09, uploads).
-  const upload = await api.post<AvatarUpload>(route, { format, size: file.size });
-
-  const response = await fetch(upload.uploadUrl, {
-    method: 'PUT',
-    headers: { 'content-type': file.type },
-    body: file,
-  });
-  if (!response.ok) {
-    throw new Error(translate('image.uploadFailed', { ns: 'people' }));
-  }
-
-  return api.put<T>(confirmRoute, { key: upload.key });
+  return uploadImageInSteps<T>(
+    route,
+    { format, size: file.size },
+    async (uploadUrl) => {
+      const response = await fetch(uploadUrl, {
+        method: 'PUT',
+        headers: { 'content-type': file.type },
+        body: file,
+      });
+      if (!response.ok) {
+        throw new Error(translate('image.uploadFailed', { ns: 'people' }));
+      }
+    },
+    confirmRoute,
+  );
 }
 
 export class ImageTooLargeError extends Error {

@@ -37,6 +37,7 @@ import { ApiRequestError } from '../lib/api.js';
 import { authClient } from '../lib/auth.js';
 import { formatNumber } from '../lib/format.js';
 import { useMe, useOverview } from '../lib/queries.js';
+import { hiddenSections } from '../lib/sections.js';
 
 import { LanguageSelect } from './language-select.js';
 
@@ -83,13 +84,6 @@ const STAFF_SECTIONS: readonly PanelSection[] = [
   { to: '/users', icon: Users, name: 'users' },
   { to: '/servers', icon: Server, name: 'servers' },
 ];
-
-/** The admin sections that only exist where plans are sold (Klang Cloud, docs/14). */
-const BILLING_ONLY: ReadonlySet<Destination> = new Set([
-  '/business',
-  '/subscriptions',
-  '/overture',
-]);
 
 const ADMIN_SECTIONS: readonly PanelSection[] = [
   { to: '/business', icon: ChartLine, name: 'business' },
@@ -160,7 +154,8 @@ function Navigation({
   const navigate = useNavigate();
   const queryClient = useQueryClient();
   const isAdmin = staffMe.role === 'admin';
-  const billing = staffMe.instance?.billing ?? true;
+  // What this instance doesn't have (docs/14): without billing or without bots.
+  const hidden: ReadonlySet<Destination> = hiddenSections(staffMe.instance);
   return (
     <>
       <div className="mb-4 flex shrink-0 items-center gap-2 px-2.5 pt-2">
@@ -185,7 +180,7 @@ function Navigation({
             <p className="mb-1 mt-4 px-2.5 text-xs font-medium text-muted">
               {t('nav.administration')}
             </p>
-            {ADMIN_SECTIONS.filter((s) => billing || !BILLING_ONLY.has(s.to)).map((s) => (
+            {ADMIN_SECTIONS.filter((s) => !hidden.has(s.to)).map((s) => (
               <NavLink key={s.to} section={s} onNavigate={onNavigate} />
             ))}
           </>
@@ -272,10 +267,10 @@ export function AdminFrame() {
   if (!me.data.twoFactorEnabled) return <Navigate to="/two-factor" />;
 
   const staffMe = me.data;
-  // A self-hosted install has no business, subscriptions or Overture Pass (docs/14): their
-  // addresses lead to the overview.
-  const sellsPlans = staffMe.instance?.billing ?? true;
-  if (!sellsPlans && [...BILLING_ONLY].some((to) => matchRoute({ to, fuzzy: true }) !== false)) {
+  // A self-hosted install may have no business, subscriptions or Overture Pass, nor bots
+  // (docs/14): their addresses lead to the overview.
+  const hidden = hiddenSections(staffMe.instance);
+  if ([...hidden].some((to) => matchRoute({ to, fuzzy: true }) !== false)) {
     return <Navigate to="/" />;
   }
   const inbox = Boolean(matchRoute({ to: '/reports', fuzzy: true }));

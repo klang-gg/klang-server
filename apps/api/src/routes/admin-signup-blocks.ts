@@ -18,7 +18,6 @@ import {
   signupAttemptSearch,
   signupAttemptsQuerySchema,
   signupFlagsQuerySchema,
-  snowflakeSchema,
   type AdminPage,
   type AdminSignupAttempt,
   type AdminSignupBlock,
@@ -34,6 +33,7 @@ import { db } from '../db.js';
 import { ApiError } from '../errors.js';
 import { BUCKETS, enforce } from '../rate-limit.js';
 import { liftSignupBlock } from '../signup-blocks.js';
+import { anyIdSchema, internalId } from '../staff-ids.js';
 import { adminUsers, recordStaffAction, requireStaff } from '../staff.js';
 
 import { toAdminUserRows } from './admin.js';
@@ -41,7 +41,8 @@ import { toAdminUserRows } from './admin.js';
 /** What's shown in the profile. A user has a few: their IPs and their devices. */
 const IN_PROFILE = 100;
 const PAGE_SIZE = 50;
-const idParams = z.object({ id: snowflakeSchema });
+/** Every id of the panel takes the internal one or the compatible one (0.0.32, staff-ids.ts). */
+const idParams = z.object({ id: anyIdSchema });
 
 /** A user's ones, for their profile: from newest to oldest. By `user_id`. */
 export async function signupBlocksOf(userId: bigint): Promise<AdminSignupBlock[]> {
@@ -133,7 +134,7 @@ export function registerAdminSignupBlockRoutes(app: FastifyInstance): void {
     const me = await requireStaff(request);
     const { id } = idParams.parse(request.params);
     const { reason } = liftSignupBlockSchema.parse(request.body);
-    const row = await liftSignupBlock(BigInt(id), me.userId);
+    const row = await liftSignupBlock(id, me.userId);
     if (row === null) throw new ApiError(ErrorCode.UNKNOWN_ERROR, 404);
     await recordStaffAction({
       staffId: me.userId,
@@ -166,7 +167,7 @@ export function registerAdminSignupBlockRoutes(app: FastifyInstance): void {
           status === 'pending'
             ? isNull(schema.signupFlags.clearedAt)
             : isNotNull(schema.signupFlags.clearedAt),
-          before === undefined ? undefined : lt(schema.signupFlags.id, BigInt(before)),
+          before === undefined ? undefined : lt(schema.signupFlags.id, internalId(before)),
         ),
       )
       .orderBy(desc(schema.signupFlags.id))
@@ -204,7 +205,7 @@ export function registerAdminSignupBlockRoutes(app: FastifyInstance): void {
     const [row] = await db
       .update(schema.signupFlags)
       .set({ clearedAt: new Date(), clearedBy: me.userId })
-      .where(and(eq(schema.signupFlags.id, BigInt(id)), isNull(schema.signupFlags.clearedAt)))
+      .where(and(eq(schema.signupFlags.id, id), isNull(schema.signupFlags.clearedAt)))
       .returning();
     if (row === undefined) throw new ApiError(ErrorCode.UNKNOWN_ERROR, 404);
     await recordStaffAction({
@@ -242,7 +243,7 @@ export function registerAdminSignupBlockRoutes(app: FastifyInstance): void {
             search.by === 'email'
               ? eq(schema.signupAttempts.email, search.value)
               : eq(schema.signupAttempts.ip, search.value),
-            before === undefined ? undefined : lt(schema.signupAttempts.id, BigInt(before)),
+            before === undefined ? undefined : lt(schema.signupAttempts.id, internalId(before)),
           ),
         )
         .orderBy(desc(schema.signupAttempts.id))

@@ -1,8 +1,13 @@
+import {
+  isMuted,
+  notificationLevelOf,
+  serverHasUnread,
+  useGatewayStore,
+} from '@klang/client/gateway-store';
 import type { ReadyPayload } from '@klang/protocol';
 import { levelForMessage, readNotificationPreferences, type Server } from '@klang/shared';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 
-import { isMuted, notificationLevelOf, serverHasUnread, useGatewayStore } from './gateway-store.js';
 import { alertForMessage, type NotificationContext } from './message-alerts.js';
 import { switcherItems } from './quick-switcher.js';
 
@@ -13,7 +18,8 @@ import { switcherItems } from './quick-switcher.js';
  * channels and their threads.
  */
 const put = vi.fn<(path: string, body: unknown) => Promise<unknown>>();
-vi.mock('./api.js', () => ({
+// The request is @klang/client's (shared with the phone), which imports its own api module.
+vi.mock('@klang/client/api', () => ({
   ApiRequestError: class extends Error {},
   api: {
     put: (path: string, body: unknown) => put(path, body),

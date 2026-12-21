@@ -4,8 +4,9 @@
  * @everyone and @role stay in the channel's counter.
  */
 import { sql } from 'drizzle-orm';
-import { index, jsonb, pgEnum, pgTable, timestamp } from 'drizzle-orm/pg-core';
+import { index, jsonb, pgEnum, pgTable, text, timestamp, uniqueIndex } from 'drizzle-orm/pg-core';
 
+import { sessions } from './auth.js';
 import { snowflake } from './columns.js';
 import { users } from './users.js';
 
@@ -47,5 +48,41 @@ export const notifications = pgTable(
     index('notifications_unread_idx')
       .on(table.userId)
       .where(sql`${table.readAt} IS NULL`),
+  ],
+);
+
+/** Where a phone's notifications go (docs/02, the phone's notifications; migration 0081). */
+export const pushPlatform = pgEnum('push_platform', ['ios', 'android']);
+
+/**
+ * A session's phone (docs/02, `push_devices`; docs/19, M2): one per session, registered by the
+ * app when it starts. It goes with its session (`ON DELETE CASCADE`): signing out, revoking it,
+ * a sanction or deleting the account take it with them. Also deleted when Apple or Google say
+ * the token is no longer valid, and when its session has expired (apps/api/src/push).
+ */
+export const pushDevices = pgTable(
+  'push_devices',
+  {
+    id: snowflake().primaryKey(),
+    userId: snowflake()
+      .notNull()
+      .references(() => users.id, { onDelete: 'cascade' }),
+    sessionId: snowflake()
+      .notNull()
+      .references(() => sessions.id, { onDelete: 'cascade' }),
+    platform: pushPlatform().notNull(),
+    /** The system's device token (APNs or FCM), as it gives it. */
+    token: text().notNull(),
+    /** The app's language on that phone: the notifications' if the account chose none. */
+    locale: text().notNull(),
+    /** The last time the app registered it (every start with a session). */
+    lastUsedAt: timestamp({ withTimezone: true }).notNull().defaultNow(),
+  },
+  (table) => [
+    uniqueIndex('push_devices_session_id_key').on(table.sessionId),
+    // A token reaches one phone: it belongs to whichever account is signed in there now.
+    uniqueIndex('push_devices_platform_token_key').on(table.platform, table.token),
+    // A message's recipients' devices.
+    index('push_devices_user_id_idx').on(table.userId),
   ],
 );

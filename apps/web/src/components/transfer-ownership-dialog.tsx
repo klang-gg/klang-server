@@ -5,6 +5,7 @@
  * API decides again who can receive it; here it's only offered to whom it would
  * work: someone inside, with a registered account, who isn't you.
  */
+import { selectUser, useGatewayStore, useMembers } from '@klang/client/gateway-store';
 import {
   ErrorCode,
   type OwnershipTransferRefusal,
@@ -19,7 +20,6 @@ import { useTranslation } from 'react-i18next';
 
 import { useFormatter } from '../i18n/format.js';
 import { ApiRequestError } from '../lib/api.js';
-import { selectUser, useGatewayStore, useMembers } from '../lib/gateway-store.js';
 import { gateway } from '../lib/gateway.js';
 import { entryChannel, useTransferOwnership } from '../lib/servers.js';
 

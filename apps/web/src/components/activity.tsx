@@ -12,6 +12,7 @@
  * Each piece subscribes to **one** person's game (`useActivity`): someone opening a game
  * repaints their line and nothing else.
  */
+import { useActivity, useCustomStatus, useGatewayStore } from '@klang/client/gateway-store';
 import { Permission, isSameGame, coverUrl, type Activity, type RecentGame } from '@klang/shared';
 import { IconButton, Skeleton, cn } from '@klang/ui';
 import { MonitorUp } from 'lucide-react';
@@ -21,7 +22,6 @@ import { useTranslation } from 'react-i18next';
 import { useFormatter } from '../i18n/format.js';
 import { SafeTrans } from '../i18n/safe-trans.js';
 import { useNow, usePlayingSince, useLocalGame, useRecentGames, useMyGame } from '../lib/games.js';
-import { useActivity, useCustomStatus, useGatewayStore } from '../lib/gateway-store.js';
 import { requestGameWindow } from '../lib/screen-source.js';
 import { can } from '../lib/servers.js';
 import { startScreenShare, useVoice } from '../lib/voice.js';

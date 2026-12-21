@@ -39,7 +39,7 @@ panel, files and voice) and a few ports open. The
 [requirements](https://docs.klang.gg/self-hosting/requirements/) list them.
 
 ```bash
-git clone --branch v0.0.31 --depth 1 https://github.com/klang-gg/klang-server.git
+git clone --branch v0.0.32 --depth 1 https://github.com/klang-gg/klang-server.git
 cd klang-server/selfhost
 cp .env.example .env
 sh init-env.sh               # fills every secret

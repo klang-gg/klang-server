@@ -263,9 +263,11 @@
     "confirmCategoryText": "The category goes away and its channels are left loose, keeping the permissions they inherited.",
     "confirmChannelText": "The channel and everything said in it will disappear for everyone.",
     "rolesAndMembers": "Roles and members",
-    "addRole": "Add a role",
+    "addRoleOrMember": "Add a role or member",
     "someone": "Someone",
     "removeRole": "Remove this role from the channel",
+    "removeMember": "Remove this member from the channel",
+    "noMembersFound": "No one by that name.",
     "saveError": "Couldn’t save. You might be changing a permission you don’t have yourself.",
     "triState": {
       "deny": "Deny",

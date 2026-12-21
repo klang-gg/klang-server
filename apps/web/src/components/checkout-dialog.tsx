@@ -13,6 +13,7 @@
  * Escape and the X close it; a click outside doesn't (a half-filled form isn't thrown away by a
  * stray click), and nothing does while a payment is being confirmed.
  */
+import { useGatewayStore } from '@klang/client/gateway-store';
 import { formatOvertureNumber } from '@klang/shared';
 import {
   Badge,
@@ -43,7 +44,6 @@ import {
   type CodeRefusal,
   type MountedCheckout,
 } from '../lib/checkout.js';
-import { useGatewayStore } from '../lib/gateway-store.js';
 import { usePassInProgress } from '../lib/overture.js';
 
 /** The key of each product's name (`subscription` namespace). */

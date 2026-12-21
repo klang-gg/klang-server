@@ -11,8 +11,8 @@ body:
     id: version
     attributes:
       label: Version
-      description: The release you run (the tag, like `v0.0.31`).
-      placeholder: v0.0.31
+      description: The release you run (the tag, like `v0.0.32`).
+      placeholder: v0.0.32
     validations:
       required: true
   - type: dropdown

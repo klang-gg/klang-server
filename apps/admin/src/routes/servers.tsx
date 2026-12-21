@@ -29,6 +29,7 @@ import { SafeTrans } from '../i18n/safe-trans.js';
 import { api } from '../lib/api.js';
 import { useTargetAuditLog } from '../lib/decisions.js';
 import { formatDate, formatList, formatNumber, timeAgo } from '../lib/format.js';
+import { shownId } from '../lib/ids.js';
 import {
   routes,
   useInstanceFeatures,
@@ -367,7 +368,9 @@ export function Server() {
       <div className="grid gap-4 lg:grid-cols-2">
         <Section title={t('page.server')}>
           <dl className="grid grid-cols-2 gap-3">
-            <Field label={t('common:id')}>{s.id}</Field>
+            <Field label={t('common:id')}>
+              <span className="font-mono text-xs">{shownId(s.id)}</span>
+            </Field>
             <Field label={t('page.owner')}>
               <PersonLink person={s.owner} />
             </Field>

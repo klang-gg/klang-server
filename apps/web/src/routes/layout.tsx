@@ -1,3 +1,9 @@
+import {
+  selectStatus,
+  useGatewayStore,
+  useServer,
+  type GatewayStatus,
+} from '@klang/client/gateway-store';
 import { ErrorCode } from '@klang/shared';
 import { TooltipProvider, cn } from '@klang/ui';
 import {
@@ -49,12 +55,6 @@ import {
   useDesktopLinks,
 } from '../lib/desktop.js';
 import { useGameDetection } from '../lib/games.js';
-import {
-  selectStatus,
-  useGatewayStore,
-  useServer,
-  type GatewayStatus,
-} from '../lib/gateway-store.js';
 import { usePlatformModeration } from '../lib/platform-moderation.js';
 import { isPublicRoute } from '../lib/redirect.js';
 import { useCurrentUser, useSettings } from '../lib/session.js';

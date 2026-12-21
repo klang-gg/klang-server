@@ -16,7 +16,6 @@ import {
   contentDecisionSchema,
   featureInDiscoverySchema,
   hideFromDiscoverySchema,
-  snowflakeSchema,
 } from '@klang/shared';
 import type { FastifyInstance } from 'fastify';
 import { z } from 'zod';
@@ -25,9 +24,11 @@ import { db } from '../db.js';
 import { assertDecisionValid, decide, revokeDecision } from '../decisions.js';
 import { invalidateDiscovery } from '../discovery.js';
 import { ApiError } from '../errors.js';
+import { anyIdSchema, optionalInternalId } from '../staff-ids.js';
 import { recordStaffAction, requireStaff } from '../staff.js';
 
-const idParams = z.object({ id: snowflakeSchema });
+/** Every id of the panel takes the internal one or the compatible one (0.0.32, staff-ids.ts). */
+const idParams = z.object({ id: anyIdSchema });
 
 type Change = 'hide' | 'unhide' | 'feature' | 'unfeature';
 
@@ -90,7 +91,7 @@ export function registerAdminDiscoveryRoutes(app: FastifyInstance): void {
     const me = await requireStaff(request);
     const { id } = idParams.parse(request.params);
     const body = contentDecisionSchema.parse(request.body);
-    const guildId = BigInt(id);
+    const guildId = id;
     // The catalog first: a code that doesn't allow removing is 400 even if already hidden.
     assertDecisionValid({
       staffId: me.userId,
@@ -121,7 +122,7 @@ export function registerAdminDiscoveryRoutes(app: FastifyInstance): void {
         statement: body.statement,
         internalNote: body.internalNote,
         automatedDetection: body.automatedDetection,
-        reportId: body.reportId === undefined ? undefined : BigInt(body.reportId),
+        reportId: optionalInternalId(body.reportId),
         facts: {
           kind: 'discovery_listing',
           server: guild.name ?? '',
@@ -161,7 +162,7 @@ export function registerAdminDiscoveryRoutes(app: FastifyInstance): void {
     const me = await requireStaff(request);
     const { id } = idParams.parse(request.params);
     const { reason } = hideFromDiscoverySchema.parse(request.body);
-    const guildId = BigInt(id);
+    const guildId = id;
     if (!(await apply(guildId, 'unhide'))) return reply.status(204).send();
     const decision = await liveDiscoveryDecision(guildId);
     if (decision !== null) await revokeDecision(decision, me.userId, me.role);
@@ -181,12 +182,12 @@ export function registerAdminDiscoveryRoutes(app: FastifyInstance): void {
       const me = await requireStaff(request, { admin: true });
       const { id } = idParams.parse(request.params);
       const { reason } = featureInDiscoverySchema.parse(request.body ?? {});
-      if (await apply(BigInt(id), change)) {
+      if (await apply(id, change)) {
         await recordStaffAction({
           staffId: me.userId,
           action: ACTIONS[change],
           targetType: 'guild',
-          targetId: BigInt(id),
+          targetId: id,
           reason,
         });
       }

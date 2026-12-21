@@ -13,16 +13,25 @@
  * chip puts it back into the field to correct it, Escape closes the dropdown and then leaves
  * the field (without erasing anything), and Ctrl+F (⌘F) focuses it from the conversation.
  */
+import { selectUser, useGatewayStore } from '@klang/client/gateway-store';
 import {
-  CONTENT_TYPES,
-  parseSearchQuery,
-  normalizeSearchText,
-  searchDateRange,
-  textWithoutFilters,
-  type FilterKeyAliases,
-  type FilterKey,
-  type TypedFilter,
-} from '@klang/shared';
+  channelsStartingWith,
+  contentTypesStartingWith,
+  dateChip,
+  dateSuggestions,
+  filterInProgress,
+  filtersStartedBy,
+  readableDateOptions,
+  resolveTypedSearch,
+  textWithoutFilter,
+  userChip,
+  wordInProgress,
+  type ResolveContext,
+  type SearchFilterError,
+  type SearchableChannel,
+  type SearchableUser,
+} from '@klang/client/search';
+import { normalizeSearchText, type FilterKey, type TypedFilter } from '@klang/shared';
 import { Avatar, IconButton, cn } from '@klang/ui';
 import { AtSign, Clock, FileText, Keyboard, UserRound, X } from '@klang/ui/icons';
 import { CalendarDays, ChevronDown, Hash, ListFilter, Pin, Search, Trash2 } from 'lucide-react';
@@ -39,11 +48,9 @@ import { useTranslation } from 'react-i18next';
 
 import { useFormatter, type Formatter } from '../i18n/format.js';
 import { SafeTrans } from '../i18n/safe-trans.js';
-import { selectUser, useGatewayStore } from '../lib/gateway-store.js';
 import {
   enterAction,
   tabAction,
-  startsFilterKey,
   hasSomethingToSearch,
   moveSelection,
   highlightedOption,
@@ -55,10 +62,7 @@ import {
   loadSearchHistory,
   queryAsText,
   isEmptyQuery,
-  contentTypeIn,
-  relativeDateIn,
   chipToEdit,
-  pinnedIn,
   languageForms,
   submitSearch,
   useSearch,
@@ -69,19 +73,8 @@ import {
   type SearchChip,
 } from '../lib/search.js';
 
-/** Someone who can be put in `de:` or in `menciona:`. */
-export interface SearchableUser {
-  readonly id: string;
-  readonly name: string;
-  readonly username: string;
-  readonly avatarUrl: string | null;
-  readonly accentColor: number | null;
-}
-
-export interface SearchableChannel {
-  readonly id: string;
-  readonly name: string;
-}
+// Who can be put in `de:` or `menciona:`, and the channels for `en:` (@klang/client).
+export type { SearchableChannel, SearchableUser } from '@klang/client/search';
 
 export interface MessageSearchProps {
   /** The guild being searched: a server, a DM or a group. */
@@ -118,35 +111,9 @@ interface SuggestionSection {
 
 const ICON = 'size-4 shrink-0 text-muted';
 
-/** The filter being typed where the cursor is, if there is one. */
-function filterInProgress(
-  text: string,
-  cursor: number,
-  alias: FilterKeyAliases,
-): TypedFilter | null {
-  return (
-    parseSearchQuery(text, alias).filters.find(
-      (filter) => filter.start < cursor && cursor <= filter.end,
-    ) ?? null
-  );
-}
-
-/** The loose word (without `:`) that ends at the cursor: to suggest keys. */
-function wordInProgress(text: string, cursor: number): { from: number; word: string } {
-  const before = text.slice(0, cursor);
-  const from = Math.max(before.lastIndexOf(' '), before.lastIndexOf('\n')) + 1;
-  return { from, word: before.slice(from) };
-}
-
 /** "October 1, 2026", or "October 2026" if it's a whole month. */
 function readableDate(from: Date, to: Date, f: Formatter): string {
-  const oneDay = to.getTime() - from.getTime() <= 25 * 60 * 60 * 1000;
-  return f.date(
-    from,
-    oneDay
-      ? { day: 'numeric', month: 'long', year: 'numeric' }
-      : { month: 'long', year: 'numeric' },
-  );
+  return f.date(from, readableDateOptions(from, to));
 }
 
 export function MessageSearch({
@@ -256,9 +223,7 @@ export function MessageSearch({
 
   const addChip = (chip: SearchChip, filter: TypedFilter): void => {
     setChips((current) => [...current, chip]);
-    const withoutFilter = `${text.slice(0, filter.start)}${text.slice(filter.end)}`
-      .replace(/\s{2,}/gu, ' ')
-      .replace(/^\s+/u, '');
+    const withoutFilter = textWithoutFilter(text, filter);
     setText(withoutFilter);
     setError(null);
     setChosen(null);
@@ -296,71 +261,19 @@ export function MessageSearch({
     inputRef.current?.focus();
   };
 
-  /** What was typed by hand and not picked (`tiene:fotos` and Enter), turned into a chip. */
-  const resolve = async (filter: TypedFilter): Promise<SearchChip | string> => {
-    const value = filter.value.trim();
-    switch (filter.key) {
-      case 'tiene': {
-        const content = contentTypeIn(forms, value);
-        return content ? { type: 'tiene', value: content } : t('errors.content', { value });
-      }
-      case 'antes':
-      case 'despues':
-      case 'durante': {
-        // `hoy` and `ayer` are stored in their canonical form and translated on render.
-        const relative = relativeDateIn(forms, value);
-        const range = searchDateRange(relative ?? value);
-        return range
-          ? {
-              type: filter.key,
-              text: relative ?? readableDate(range.from, range.to, f),
-              from: range.from.toISOString(),
-              to: range.to.toISOString(),
-            }
-          : t('errors.date', { value });
-      }
-      case 'fijado': {
-        const pinned = pinnedIn(forms, value);
-        return pinned === null
-          ? t('errors.pinned', {
-              value,
-              key: forms.key.fijado,
-              yes: forms.yes,
-              no: forms.no,
-            })
-          : { type: 'fijado', value: pinned };
-      }
-      case 'en': {
-        const channel = channels?.find(
-          (candidate) =>
-            normalizeSearchText(candidate.name) === normalizeSearchText(value.replace(/^#/u, '')),
-        );
-        return channel
-          ? { type: 'en', id: channel.id, name: channel.name }
-          : t('errors.channel', { value });
-      }
-      case 'de':
-      case 'menciona': {
-        const wanted = normalizeSearchText(value.replace(/^@/u, ''));
-        const found = await searchUsers(value.replace(/^@/u, ''));
-        const user =
-          found.find(
-            (candidate) =>
-              normalizeSearchText(candidate.username) === wanted ||
-              normalizeSearchText(candidate.name) === wanted,
-          ) ?? (found.length === 1 ? found[0] : undefined);
-        return user
-          ? {
-              type: filter.key,
-              id: user.id,
-              name: user.name,
-              avatarUrl: user.avatarUrl,
-              accentColor: user.accentColor,
-            }
-          : t('errors.person', { value });
-      }
-    }
+  /** What was typed by hand and not picked (`tiene:fotos` and Enter) is resolved with this. */
+  const context: ResolveContext = {
+    forms,
+    channels,
+    searchUsers,
+    readableDate: (from, to) => readableDate(from, to, f),
   };
+
+  /** The sentence for a typed filter that can't become a chip. */
+  const errorText = ({ error, value }: SearchFilterError): string =>
+    error === 'pinned'
+      ? t('errors.pinned', { value, key: forms.key.fijado, yes: forms.yes, no: forms.no })
+      : t(`errors.${error}`, { value });
 
   const launch = (query: SearchQuery): void => {
     if (isEmptyQuery(query)) return;
@@ -372,19 +285,13 @@ export function MessageSearch({
   };
 
   const runSearch = async (): Promise<void> => {
-    const { filters } = parseSearchQuery(text, forms.alias);
-    const added: SearchChip[] = [];
-    for (const filter of filters) {
-      if (filter.value.trim() === '') continue;
-      const result = await resolve(filter);
-      if (typeof result === 'string') {
-        setError(result);
-        setOpen(true);
-        return;
-      }
-      added.push(result);
+    const result = await resolveTypedSearch(text, chips, context);
+    if ('error' in result) {
+      setError(errorText(result));
+      setOpen(true);
+      return;
     }
-    launch({ text: textWithoutFilters(text, filters), chips: [...chips, ...added] });
+    launch(result.query);
   };
 
   // --- What the dropdown shows ---
@@ -416,20 +323,12 @@ export function MessageSearch({
             ),
             title: user.name,
             detail: user.username,
-            pick: pick({
-              type: inProgress.key as 'de' | 'menciona',
-              id: user.id,
-              name: user.name,
-              avatarUrl: user.avatarUrl,
-              accentColor: user.accentColor,
-            }),
+            pick: pick(userChip(inProgress.key as 'de' | 'menciona', user)),
           }));
           if (options.length === 0) note = t('notes.people');
           break;
         case 'tiene':
-          options = CONTENT_TYPES.filter((contentType) =>
-            startsWith(forms.content[contentType]),
-          ).map((contentType) => ({
+          options = contentTypesStartingWith(forms, inProgress.value).map((contentType) => ({
             key: contentType,
             icon: <FileText aria-hidden="true" className={ICON} />,
             title: forms.content[contentType],
@@ -440,64 +339,26 @@ export function MessageSearch({
         case 'despues':
         case 'durante': {
           const key = inProgress.key;
-          // `Hoy` and `ayer`, in this language (or in Spanish), and stored canonical.
-          const dates: {
-            written: string;
-            stored: string;
-            range: ReturnType<typeof searchDateRange>;
-          }[] = (
-            [
-              ['hoy', forms.today],
-              ['ayer', forms.yesterday],
-            ] as const
-          )
-            .filter(
-              ([canonical, name]) =>
-                normalizeSearchText(name).startsWith(value) || canonical.startsWith(value),
-            )
-            .map(([canonical, name]) => ({
-              written: name,
-              stored: canonical,
-              range: searchDateRange(canonical),
-            }));
-          const typed =
-            relativeDateIn(forms, inProgress.value) === null
-              ? searchDateRange(inProgress.value)
-              : null;
-          if (typed) {
-            const readable = readableDate(typed.from, typed.to, f);
-            dates.unshift({ written: readable, stored: readable, range: typed });
-          }
-          options = dates.flatMap(({ written, stored, range }) =>
-            range
-              ? [
-                  {
-                    key: stored,
-                    icon: <CalendarDays aria-hidden="true" className={ICON} />,
-                    title: written.charAt(0).toUpperCase() + written.slice(1),
-                    pick: pick({
-                      type: key,
-                      text: stored,
-                      from: range.from.toISOString(),
-                      to: range.to.toISOString(),
-                    }),
-                  },
-                ]
-              : [],
-          );
+          // `Hoy` and `ayer`, in this language (or in Spanish), and stored canonical; and the
+          // date being typed, if it already is one.
+          options = dateSuggestions(forms, inProgress.value, (from, to) =>
+            readableDate(from, to, f),
+          ).map((date) => ({
+            key: date.stored,
+            icon: <CalendarDays aria-hidden="true" className={ICON} />,
+            title: date.written.charAt(0).toUpperCase() + date.written.slice(1),
+            pick: pick(dateChip(key, date)),
+          }));
           note = t('notes.date');
           break;
         }
         case 'en':
-          options = (channels ?? [])
-            .filter((channel) => startsWith(channel.name))
-            .slice(0, 8)
-            .map((channel) => ({
-              key: channel.id,
-              icon: <Hash aria-hidden="true" className={ICON} />,
-              title: channel.name,
-              pick: pick({ type: 'en', id: channel.id, name: channel.name }),
-            }));
+          options = channelsStartingWith(channels ?? [], inProgress.value).map((channel) => ({
+            key: channel.id,
+            icon: <Hash aria-hidden="true" className={ICON} />,
+            title: channel.name,
+            pick: pick({ type: 'en', id: channel.id, name: channel.name }),
+          }));
           if (channels === null) note = t('notes.inSingle');
           else if (options.length === 0) note = t('notes.inNone');
           break;
@@ -607,19 +468,13 @@ export function MessageSearch({
     // language's key and the Spanish one both work. From three letters (`fro`, `tie`) it's
     // highlighted, and Enter or Tab complete it; with fewer, Enter searches the word.
     if (word.word !== '' && !word.word.includes(':')) {
-      const typed = normalizeSearchText(word.word);
-      const matching = [...main, ...more]
-        .filter((option) => {
-          const key = option.key as FilterKey;
-          return normalizeSearchText(forms.key[key]).startsWith(typed) || key.startsWith(typed);
-        })
-        .map((option) => {
-          const key = option.key as FilterKey;
-          return {
-            ...option,
-            completes: startsFilterKey(word.word, [forms.key[key], key]),
-          };
-        });
+      const byKey = new Map([...main, ...more].map((option) => [option.key, option]));
+      const matching = filtersStartedBy(word.word, forms, channels !== null).flatMap(
+        ({ key, completes }) => {
+          const option = byKey.get(key);
+          return option ? [{ ...option, completes }] : [];
+        },
+      );
       const searchNow: SuggestionOption = {
         key: 'search',
         icon: <Search aria-hidden="true" className={ICON} />,

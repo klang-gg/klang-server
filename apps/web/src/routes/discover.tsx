@@ -1,3 +1,4 @@
+import { useGatewayStore } from '@klang/client/gateway-store';
 import type { DiscoverySort } from '@klang/shared';
 import { Button, Input, cn } from '@klang/ui';
 import { X } from '@klang/ui/icons';
@@ -14,7 +15,6 @@ import {
   useDiscoveryJoinError,
   useJoinFromDiscovery,
 } from '../lib/discovery.js';
-import { useGatewayStore } from '../lib/gateway-store.js';
 import { useDiscoveryOn } from '../lib/instance.js';
 import { useCurrentUser } from '../lib/session.js';
 import { discoverRoute } from '../router.js';

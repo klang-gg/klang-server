@@ -11,6 +11,7 @@
  * Next to muting a server, its notification level (Klang 0.0.24): "Notifications ›" with
  * every message, only mentions or nothing.
  */
+import { useMuteUntil, useNotificationLevel } from '@klang/client/gateway-store';
 import {
   MUTE_DURATIONS,
   NOTIFICATION_LEVELS,
@@ -34,7 +35,6 @@ import type { ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
 
 import { useFormatter } from '../i18n/format.js';
-import { useMuteUntil, useNotificationLevel } from '../lib/gateway-store.js';
 import { unmute, mute } from '../lib/mutes.js';
 import { setNotificationLevel } from '../lib/notification-levels.js';
 

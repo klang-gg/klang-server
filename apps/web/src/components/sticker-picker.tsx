@@ -8,20 +8,15 @@
  * says which one is under the pointer or the focus, with its emoji and its server. There are
  * 30 per server at most, so the grid isn't virtualized.
  */
-import { searchStickers, type Server, type ServerSticker } from '@klang/shared';
+import type { ServerSticker } from '@klang/shared';
 import { Avatar, Tooltip, cn } from '@klang/ui';
 import { LayoutGrid, Sticker as StickerIcon } from 'lucide-react';
 import { useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 
-import { useMyServersStickers } from '../lib/stickers.js';
+import { stickerSections, useMyServersStickers, type StickerWithServer } from '../lib/stickers.js';
 
 import { StickerImage } from './sticker.js';
-
-/** A sticker with its server, for the footer and for searching it across all. */
-interface StickerWithServer extends ServerSticker {
-  readonly server: Server;
-}
 
 function StickerGrid({
   stickers,
@@ -72,16 +67,7 @@ export function StickerPicker({
   const [active, setActive] = useState<StickerWithServer | null>(null);
 
   const openTab = servers.find((s) => s.server.id === tab);
-  const sections = useMemo(() => {
-    const fromTab = openTab ? [openTab] : servers;
-    return fromTab.flatMap(({ server, stickers }) => {
-      const matches = searchStickers(
-        stickers.map((sticker) => ({ ...sticker, server })),
-        query,
-      );
-      return matches.length === 0 ? [] : [{ server, stickers: matches }];
-    });
-  }, [openTab, servers, query]);
+  const sections = useMemo(() => stickerSections(servers, tab, query), [servers, tab, query]);
 
   if (servers.length === 0) {
     return (

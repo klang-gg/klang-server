@@ -22,7 +22,7 @@ import { memo, useState, type ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
 
 import { useFormatter } from '../i18n/format.js';
-import { shownImage } from '../lib/external-images.js';
+import { richEmbedImages } from '../lib/rich-embeds.js';
 
 import { Bar, ExternalImage, Link } from './message-embeds.js';
 
@@ -126,13 +126,8 @@ function Card({
   const { t } = useTranslation('chat');
   const f = useFormatter();
   const { author, footer, title, url, timestamp } = embed;
-  // What the API stored before the 0.0.25 security review only had to be `https`: only what
-  // Klang shows (`isBrowserImageUrl`, docs/09), and through the image proxy when the API gives
-  // its address (always in production; without the proxy configured, from the service).
-  const image = shownImage(embed.image?.url, embed.image?.proxyUrl);
-  const thumbnail = shownImage(embed.thumbnail?.url, embed.thumbnail?.proxyUrl);
-  const authorIcon = shownImage(author?.iconUrl, author?.proxyIconUrl);
-  const footerIcon = shownImage(footer?.iconUrl, footer?.proxyIconUrl);
+  // Only what Klang shows, through the image proxy (docs/09; @klang/client/rich-embeds).
+  const { image, thumbnail, authorIcon, footerIcon } = richEmbedImages(embed);
   const when =
     timestamp === undefined ? null : f.date(timestamp, { dateStyle: 'medium', timeStyle: 'short' });
 

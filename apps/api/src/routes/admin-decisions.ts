@@ -19,7 +19,6 @@ import {
   reasonEntry,
   removeMessagesSchema,
   revokeSanctionSchema,
-  snowflakeSchema,
   storedProfileLinks,
   type AdminDecisionDetail,
   type AdminStaffNote,
@@ -65,6 +64,7 @@ import { tombstoneInTransaction } from '../messages.js';
 import { deleteRemovedImage } from '../platform.js';
 import { announceProfile } from '../profile.js';
 import { memberOf } from '../servers.js';
+import { anyIdSchema, internalId, optionalInternalId } from '../staff-ids.js';
 import {
   adminUsers,
   assertNotStaff,
@@ -76,8 +76,9 @@ import { imageKeyOf } from '../storage.js';
 
 import { serverMetaOf } from './servers.js';
 
-const idParams = z.object({ id: snowflakeSchema });
-const memberParams = z.object({ guildId: snowflakeSchema, userId: snowflakeSchema });
+/** Every id of the panel takes the internal one or the compatible one (0.0.32, staff-ids.ts). */
+const idParams = z.object({ id: anyIdSchema });
+const memberParams = z.object({ guildId: anyIdSchema, userId: anyIdSchema });
 
 /** The common part of every decision's body, for `decide`. */
 function common(
@@ -90,7 +91,7 @@ function common(
     statement: body.statement,
     internalNote: body.internalNote,
     automatedDetection: body.automatedDetection,
-    reportId: body.reportId === undefined ? undefined : BigInt(body.reportId),
+    reportId: optionalInternalId(body.reportId),
     evidenceConfirmed: body.evidenceConfirmed,
     authorityNotice: body.authorityNotice,
     authorityReference: body.authorityReference,
@@ -106,7 +107,7 @@ async function factsOfMessages(
   userId: bigint | null,
 ): Promise<DecisionFacts | null> {
   if (ids === undefined || ids.length === 0) return null;
-  const messages = await staffMessages(ids.map(BigInt));
+  const messages = await staffMessages(ids.map(internalId));
   if (messages.length !== ids.length) throw new ApiError(ErrorCode.UNKNOWN_MESSAGE, 404);
   // An incoming webhook's messages (0.0.23): all from that webhook; whom they're about is
   // decided by `webhookDecisionTarget`, not by an author.
@@ -313,8 +314,8 @@ export function registerAdminDecisionRoutes(app: FastifyInstance): void {
     }
     const target: DecisionTarget =
       body.type === 'guild_suspension'
-        ? { kind: 'server', guildId: BigInt(body.guildId ?? '0') }
-        : { kind: 'user', userId: BigInt(body.userId ?? '0') };
+        ? { kind: 'server', guildId: internalId(body.guildId ?? '') }
+        : { kind: 'user', userId: internalId(body.userId ?? '') };
     if (target.kind === 'server' ? body.guildId === undefined : body.userId === undefined) {
       throw new ApiError(ErrorCode.INVALID_BODY, 400, {
         target: 'A server can only be suspended; the other decisions are about people.',
@@ -375,17 +376,17 @@ export function registerAdminDecisionRoutes(app: FastifyInstance): void {
     const fromWebhook =
       body.messageIds === undefined || body.messageIds.length === 0
         ? null
-        : await webhookDecisionTarget(await staffMessages(body.messageIds.map(BigInt)));
+        : await webhookDecisionTarget(await staffMessages(body.messageIds.map(internalId)));
     let target: DecisionTarget =
       fromWebhook ??
       (body.applicationId !== undefined
         ? {
             kind: 'application',
-            applicationId: (await applicationRowForStaff(BigInt(body.applicationId))).id,
+            applicationId: (await applicationRowForStaff(internalId(body.applicationId))).id,
           }
         : body.guildId !== undefined && body.userId === undefined
-          ? { kind: 'server', guildId: BigInt(body.guildId) }
-          : { kind: 'user', userId: BigInt(body.userId ?? '0') });
+          ? { kind: 'server', guildId: internalId(body.guildId) }
+          : { kind: 'user', userId: internalId(body.userId ?? '') });
     if (fromWebhook === null && target.kind === 'user' && body.userId === undefined) {
       throw new ApiError(ErrorCode.INVALID_BODY, 400, { target: 'Who it is about.' });
     }
@@ -396,10 +397,7 @@ export function registerAdminDecisionRoutes(app: FastifyInstance): void {
         ? await applicationOfBot(target.userId)
         : null;
     if (bot !== null) target = { kind: 'application', applicationId: bot.id };
-    const context = await decisionContext(
-      target,
-      body.reportId === undefined ? undefined : BigInt(body.reportId),
-    );
+    const context = await decisionContext(target, optionalInternalId(body.reportId));
     let facts: DecisionFacts | null = await factsOfMessages(
       body.messageIds,
       target.kind === 'user' ? target.userId : bot === null ? null : bot.id,
@@ -424,7 +422,7 @@ export function registerAdminDecisionRoutes(app: FastifyInstance): void {
         if (body.guildId === undefined || target.kind !== 'user') {
           throw new ApiError(ErrorCode.INVALID_BODY, 400, { guildId: 'Which server.' });
         }
-        const member = await memberProfileIn(BigInt(body.guildId), target.userId);
+        const member = await memberProfileIn(internalId(body.guildId), target.userId);
         facts = { kind: MEMBER_PIECES[piece], server: member.guildName, at };
       } else {
         facts = { kind: piece, at, ...(bot === null ? {} : { application: bot.name }) };
@@ -446,7 +444,7 @@ export function registerAdminDecisionRoutes(app: FastifyInstance): void {
   app.get('/api/admin/v1/sanctions/:id', async (request): Promise<AdminDecisionDetail> => {
     await requireStaff(request);
     const { id } = idParams.parse(request.params);
-    const decisionId = BigInt(id);
+    const decisionId = id;
     const [row] = await db
       .select()
       .from(schema.platformSanctions)
@@ -493,7 +491,7 @@ export function registerAdminDecisionRoutes(app: FastifyInstance): void {
     const me = await requireStaff(request);
     const { id } = idParams.parse(request.params);
     const { reason } = revokeSanctionSchema.parse(request.body);
-    const { row, liftedBlocks } = await revokeDecision(BigInt(id), me.userId, me.role);
+    const { row, liftedBlocks } = await revokeDecision(id, me.userId, me.role);
     // From 0.0.22 it points at the account or the server, so it shows in their tab, with the
     // decision in `details` (as `sanction_create` does; docs/02, the staff audit log).
     await recordStaffAction({
@@ -517,11 +515,11 @@ export function registerAdminDecisionRoutes(app: FastifyInstance): void {
 
   const removeMessages = async (
     staffId: bigint,
-    ids: readonly string[],
+    ids: readonly bigint[],
     body: ContentDecision,
   ): Promise<{ readonly decision: string | null } | null> => {
     assertRemovalValid(body, { kind: 'user', userId: 0n });
-    const all = await staffMessages(ids.map(BigInt));
+    const all = await staffMessages(ids);
     if (all.length !== ids.length) throw new ApiError(ErrorCode.UNKNOWN_MESSAGE, 404);
     // The author, or the webhook (0.0.23): a webhook's messages are all of one webhook.
     const authors = new Set(
@@ -647,7 +645,7 @@ export function registerAdminDecisionRoutes(app: FastifyInstance): void {
   app.post('/api/admin/v1/messages/remove', async (request, reply) => {
     const me = await requireStaff(request);
     const body = removeMessagesSchema.parse(request.body);
-    const done = await removeMessages(me.userId, body.messageIds, body);
+    const done = await removeMessages(me.userId, body.messageIds.map(internalId), body);
     return reply.status(done === null ? 204 : 201).send(done ?? undefined);
   });
 
@@ -663,7 +661,7 @@ export function registerAdminDecisionRoutes(app: FastifyInstance): void {
       const me = await requireStaff(request);
       const { id } = idParams.parse(request.params);
       const body = contentDecisionSchema.parse(request.body);
-      const userId = BigInt(id);
+      const userId = id;
       assertRemovalValid(body, { kind: 'user', userId });
       // A decision about them, with its notice: never about the staff (see `removeMessages`).
       await assertNotStaff(userId);
@@ -730,7 +728,10 @@ export function registerAdminDecisionRoutes(app: FastifyInstance): void {
       );
       const deleted = prefix === null ? null : await deleteRemovedImage(previous, prefix(userId));
       if (deleted === false) {
-        request.log.warn({ userId: id, route }, 'Could not delete the removed image from storage.');
+        request.log.warn(
+          { userId: id.toString(), route },
+          'Could not delete the removed image from storage.',
+        );
       }
       await recordStaffAction({
         staffId: me.userId,
@@ -770,8 +771,7 @@ export function registerAdminDecisionRoutes(app: FastifyInstance): void {
         const me = await requireStaff(request);
         const params = memberParams.parse(request.params);
         const body = contentDecisionSchema.parse(request.body);
-        const guildId = BigInt(params.guildId);
-        const userId = BigInt(params.userId);
+        const { guildId, userId } = params;
         assertRemovalValid(body, { kind: 'user', userId });
         await assertNotStaff(userId);
         const current = await memberProfileIn(guildId, userId);
@@ -844,7 +844,7 @@ export function registerAdminDecisionRoutes(app: FastifyInstance): void {
       const me = await requireStaff(request);
       const { id } = idParams.parse(request.params);
       const body = contentDecisionSchema.parse(request.body);
-      const guildId = BigInt(id);
+      const guildId = id;
       assertRemovalValid(body, { kind: 'server', guildId });
       const [current] = await db
         .select()
@@ -881,7 +881,10 @@ export function registerAdminDecisionRoutes(app: FastifyInstance): void {
       );
       const deleted = await deleteRemovedImage(previous, prefix);
       if (!deleted) {
-        request.log.warn({ guildId: id, what }, 'Could not delete the removed image from storage.');
+        request.log.warn(
+          { guildId: id.toString(), what },
+          'Could not delete the removed image from storage.',
+        );
       }
       await recordStaffAction({
         staffId: me.userId,

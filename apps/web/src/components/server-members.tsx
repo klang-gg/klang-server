@@ -1,4 +1,11 @@
-import { whoSeesChannel, type GuildMember, type Server } from '@klang/shared';
+import {
+  useMembersCursor,
+  useGatewayStore,
+  useMembers,
+  usePresence,
+} from '@klang/client/gateway-store';
+import { memberListRows } from '@klang/client/member-list';
+import { whoSeesChannel, type Server } from '@klang/shared';
 import { IconButton, onRightClick, cn } from '@klang/ui';
 import { useVirtualizer } from '@tanstack/react-virtual';
 import { Crown, MoreHorizontal } from 'lucide-react';
@@ -7,12 +14,6 @@ import { useTranslation } from 'react-i18next';
 
 import { formatterFor, useFormatter } from '../i18n/format.js';
 import { shownPresence } from '../lib/bots.js';
-import {
-  useMembersCursor,
-  useGatewayStore,
-  useMembers,
-  usePresence,
-} from '../lib/gateway-store.js';
 import { gateway } from '../lib/gateway.js';
 import type { OpenProfile } from '../lib/profile-card.js';
 import { roleColor, hex } from '../lib/servers.js';
@@ -24,7 +25,8 @@ import { TimedOutBadge } from './moderation-notices.js';
 import { useUserMenu } from './user-menu.js';
 
 /**
- * Requests the first page of a server's members, once.
+ * Requests the first page of a server's members and who is online in it, once (`loadMembers`:
+ * the panel and the channel view both call this, and it goes out once per server and connection).
  *
  * Used by the panel and also by the channel view: without members loaded, mentions have no
  * name and authors don't have their role's color.
@@ -34,23 +36,9 @@ export function useLoadMembers(guildId: string): void {
   const status = useGatewayStore((state) => state.status);
 
   useEffect(() => {
-    if (cursor === undefined && status === 'ready') gateway.requestMembers({ guildId });
+    if (cursor === undefined && status === 'ready') gateway.loadMembers(guildId);
   }, [guildId, cursor, status]);
 }
-
-type Row =
-  | {
-      readonly kind: 'group';
-      readonly key: string;
-      readonly title: string;
-      readonly count: number;
-    }
-  | {
-      readonly kind: 'member';
-      readonly key: string;
-      readonly member: GuildMember;
-      readonly dimmed: boolean;
-    };
 
 const GROUP_HEIGHT = 36;
 const MEMBER_HEIGHT = 44;
@@ -119,46 +107,19 @@ export function ServerMembers({
     [members, seesChannel],
   );
 
-  const rows = useMemo<Row[]>(() => {
-    const hoisted = server.roles
-      .filter((role) => role.hoist && !role.isEveryone)
-      .sort((a, b) => b.position - a.position);
-
-    const groups = new Map<string, GuildMember[]>();
-    const online: GuildMember[] = [];
-    const offline: GuildMember[] = [];
-
-    for (const member of visible) {
-      // A bot has no presence of its own yet (docs/08, "The BOT tag"): it goes with the
-      // connected ones, never dimmed among the offline.
-      const status = member.user.bot === true ? 'online' : presenceOf(member.user);
-      if (status === 'offline' || status === 'invisible') {
-        offline.push(member);
-        continue;
-      }
-      const role = hoisted.find((r) => member.roleIds.includes(r.id));
-      if (role) groups.set(role.id, [...(groups.get(role.id) ?? []), member]);
-      else online.push(member);
-    }
-
-    const name = (m: GuildMember) => m.nickname ?? m.user.displayName;
-    const { compare } = formatterFor(language);
-    const byName = (a: GuildMember, b: GuildMember) => compare(name(a), name(b));
-
-    const result: Row[] = [];
-    const block = (key: string, title: string, list: GuildMember[], dimmed: boolean) => {
-      if (list.length === 0) return;
-      result.push({ kind: 'group', key: `g:${key}`, title, count: list.length });
-      for (const member of list.sort(byName)) {
-        result.push({ kind: 'member', key: `m:${member.user.id}`, member, dimmed });
-      }
-    };
-
-    for (const role of hoisted) block(role.id, role.name, groups.get(role.id) ?? [], false);
-    block('online', t('members.online'), online, false);
-    block('offline', t('members.offline'), offline, true);
-    return result;
-  }, [visible, server.roles, presenceOf, language, t]);
+  const rows = useMemo(
+    () =>
+      memberListRows({
+        members: visible,
+        roles: server.roles,
+        // `visible` is already who sees the channel.
+        sees: () => true,
+        presenceOf,
+        compare: formatterFor(language).compare,
+        titles: { online: t('members.online'), offline: t('members.offline') },
+      }),
+    [visible, server.roles, presenceOf, language, t],
+  );
 
   const virtualizer = useVirtualizer({
     count: rows.length,

@@ -5,8 +5,12 @@
  *
  * ```
  * <compatible id in base64url>.<created, 4 bytes in base64url>.klang_<32 base62><6 base62 CRC32>
- * MTMyMzgwMjg3MzAzNjgwMDEyMw.Z0tC8w.klang_4Fh2kQ9xT0bLm7Vw3Zc8Rr1Ys6Pn5Ue2A1b2C3
+ * <id>.<6>.klang_<38>
+ * MTMyMzgw….Z0tC8w.klang_4Fh2kQ9x…
  * ```
+ *
+ * The example is cut on purpose: a whole one has the shape of a Discord token, and secret
+ * scanners (GitHub's, the public export's check) stop on it.
  *
  * - **Part 1**: the bot's **compatible** id in decimal, in base64url without padding: what Discord
  *   does, and what tools that read the id from the token expect.

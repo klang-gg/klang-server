@@ -260,9 +260,11 @@
     "confirmCategoryText": "カテゴリーは削除され、中のチャンネルはカテゴリーなしで残ります。引き継いでいた権限はそのまま保たれます。",
     "confirmChannelText": "チャンネルと、そこでのすべての会話が、全員に対して削除されます。",
     "rolesAndMembers": "ロールとメンバー",
-    "addRole": "ロールを追加",
+    "addRoleOrMember": "ロールまたはメンバーを追加",
     "someone": "誰か",
     "removeRole": "このロールをチャンネルから外す",
+    "removeMember": "このメンバーをチャンネルから外す",
+    "noMembersFound": "その名前のメンバーはいません。",
     "saveError": "保存できませんでした。自分が持っていない権限を変更しようとしている可能性があります。",
     "triState": {
       "deny": "拒否",

@@ -1,6 +1,3 @@
-import type { Server } from '@klang/shared';
-import { beforeEach, describe, expect, it } from 'vitest';
-
 import {
   callsOutsideRequests,
   inRequests,
@@ -10,7 +7,9 @@ import {
   useGatewayStore,
   visibleMentions,
   type PrivateChannel,
-} from './gateway-store.js';
+} from '@klang/client/gateway-store';
+import type { Server } from '@klang/shared';
+import { beforeEach, describe, expect, it } from 'vitest';
 
 /**
  * Message requests in the client (Klang 0.0.28, R2; docs/03, "Solicitudes de mensaje"): a DM in

@@ -776,3 +776,61 @@ describe('the self-hosting pass (Klang 0.0.30, docs/09)', () => {
     );
   });
 });
+
+describe('the phone app’s notifications (Klang 0.0.32, docs/19 M2)', () => {
+  const API = {
+    WEB_ORIGIN: 'http://localhost:5173',
+    DATABASE_URL: 'postgres://x@y/z',
+    VALKEY_URL: 'redis://localhost:6379',
+    BETTER_AUTH_SECRET: 'a-real-secret-of-at-least-32-characters-long',
+    BETTER_AUTH_URL: 'http://localhost:3001',
+    GATEWAY_PUBLIC_URL: 'ws://localhost:3002',
+    LIVEKIT_URL: 'ws://localhost:7880',
+    LIVEKIT_API_KEY: 'devkey',
+    LIVEKIT_API_SECRET: 'secret',
+    R2_ENDPOINT: 'http://localhost:9000',
+    R2_ACCOUNT_ID: 'account',
+    R2_ACCESS_KEY_ID: 'key',
+    R2_SECRET_ACCESS_KEY: 'secret',
+    R2_BUCKET: 'bucket',
+    R2_PUBLIC_BASE_URL: 'http://localhost:9000/bucket',
+    WEBHOOK_TOKEN_KEY: 'q83vEjRWeJCrze8SNFZ4kKvN7xI0VniQq83vEjRWeJA=',
+  };
+  // A stand-in with a key's shape and no key in it, built when the test runs: written whole, the
+  // public export's secret checks (gitleaks) would take it for one (docs/14).
+  const KIND = ['PRIVATE', 'KEY'].join(' ');
+  const P8 = `-----BEGIN ${KIND}-----\nMIGT\n-----END ${KIND}-----`;
+
+  it('off without them; APNs’ three go together, and the key keeps its line breaks', () => {
+    expect(apiEnvSchema.parse(API).APNS_KEY_ID).toBeUndefined();
+    const apns = { APNS_KEY_ID: 'ABC123DEFG', APNS_TEAM_ID: 'TEAM123456', APNS_PRIVATE_KEY: P8 };
+    const parsed = apiEnvSchema.parse({ ...API, ...apns });
+    expect(parsed.APNS_PRIVATE_KEY).toBe(P8);
+    expect(parsed.APNS_ENVIRONMENT).toBe('production');
+    expect(apiEnvSchema.safeParse({ ...API, APNS_KEY_ID: 'ABC123DEFG' }).success).toBe(false);
+    expect(apiEnvSchema.safeParse({ ...API, ...apns, APNS_PRIVATE_KEY: 'not a key' }).success).toBe(
+      false,
+    );
+  });
+
+  it('FCM’s service account, read from its JSON', () => {
+    const account = JSON.stringify({
+      type: 'service_account',
+      project_id: 'klang-test',
+      client_email: 'push@klang-test.iam.gserviceaccount.com',
+      private_key: P8,
+      token_uri: 'https://oauth2.googleapis.com/token',
+    });
+    expect(
+      apiEnvSchema.parse({ ...API, FCM_SERVICE_ACCOUNT: account }).FCM_SERVICE_ACCOUNT,
+    ).toEqual({
+      projectId: 'klang-test',
+      clientEmail: 'push@klang-test.iam.gserviceaccount.com',
+      privateKey: P8,
+      tokenUri: 'https://oauth2.googleapis.com/token',
+    });
+    expect(apiEnvSchema.safeParse({ ...API, FCM_SERVICE_ACCOUNT: '{"nope":1}' }).success).toBe(
+      false,
+    );
+  });
+});

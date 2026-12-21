@@ -134,7 +134,23 @@ describe('receive', () => {
         .actions,
     ).toEqual([{ type: 'requestMembers', request: { guildId: '1', query: 'an', limit: 20 } }]);
 
-    for (const payload of [{}, { guildId: 'one' }, { guildId: '1', limit: 5000 }]) {
+    // Who is online and some people by id (0.0.32) go alone.
+    expect(
+      receive(ready, frame(Opcode.REQUEST_MEMBERS, { guildId: '1', online: true })).actions,
+    ).toEqual([{ type: 'requestMembers', request: { guildId: '1', online: true } }]);
+    expect(
+      receive(ready, frame(Opcode.REQUEST_MEMBERS, { guildId: '1', userIds: ['2'] })).actions,
+    ).toEqual([{ type: 'requestMembers', request: { guildId: '1', userIds: ['2'] } }]);
+
+    for (const payload of [
+      {},
+      { guildId: 'one' },
+      { guildId: '1', limit: 5000 },
+      { guildId: '1', online: true, userIds: ['2'] },
+      { guildId: '1', online: true, after: '2' },
+      { guildId: '1', userIds: ['2'], query: 'an' },
+      { guildId: '1', userIds: [] },
+    ]) {
       expect(
         closeCodeOf(receive(ready, frame(Opcode.REQUEST_MEMBERS, payload)).actions),
         JSON.stringify(payload),

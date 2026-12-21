@@ -10,28 +10,13 @@
  *
  * Pure, so it can be tested.
  */
-import { fromAnyId, toCompatId } from '@klang/shared';
+import { fromAnyId } from '@klang/shared';
 
 /**
- * The id that "Copy ID" copies: always the **compatible** one (N8; docs/12, 11.1). It's what a
- * bot, a webhook or the staff panel take, and the app's routes take both, so pasting it
- * anywhere works. The internal one stays in the address bar.
+ * The id that "Copy ID" copies: always the **compatible** one (N8; docs/12, 11.1), and a role's
+ * (`@everyone`'s is the server's). @klang/client's, shared with the phone (docs/19).
  */
-export function copyableId(id: string): string {
-  return toCompatId(BigInt(id)).toString();
-}
-
-/**
- * A role's "Copy ID" (Klang 0.0.26): its compatible id, as bots read it. `@everyone` is the
- * exception: bots know it by the server's id, as in Discord (packages/bot-api, `ids.ts`), so
- * that's what it copies.
- */
-export function copyableRoleId(
-  role: { readonly id: string; readonly isEveryone: boolean },
-  guildId: string,
-): string {
-  return copyableId(role.isEveryone ? guildId : role.id);
-}
+export { copyableId, copyableRoleId } from '@klang/client/copyable-ids';
 
 /** A decimal id, as the URL brings it. Up to 20 digits: a `bigint` doesn't hold more. */
 const ID = /^\d{1,20}$/;

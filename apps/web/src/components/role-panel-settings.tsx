@@ -8,6 +8,7 @@
  * can write. Even so the API decides, which also checks each channel's overwrites: whatever it
  * says is shown below.
  */
+import { selectUser, useGatewayStore } from '@klang/client/gateway-store';
 import {
   ErrorCode,
   ROLE_PANEL_MAX_OPTIONS,
@@ -45,7 +46,6 @@ import { useTranslation } from 'react-i18next';
 
 import { useFormatter } from '../i18n/format.js';
 import { ApiRequestError } from '../lib/api.js';
-import { selectUser, useGatewayStore } from '../lib/gateway-store.js';
 import {
   rolesForPanel,
   serverModerationCeiling,

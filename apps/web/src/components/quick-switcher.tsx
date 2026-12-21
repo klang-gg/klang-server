@@ -6,6 +6,7 @@
  * Everything comes from memory (lib/quick-switcher.ts): it opens and answers within the
  * frame. The list is virtualized: with many servers it can hold hundreds of rows.
  */
+import { useGatewayStore } from '@klang/client/gateway-store';
 import { Avatar, CountBadge, Dialog, DialogContent, DialogTitle, IconButton, cn } from '@klang/ui';
 import { useNavigate, useRouter, useRouterState } from '@tanstack/react-router';
 import { useVirtualizer } from '@tanstack/react-virtual';
@@ -15,7 +16,6 @@ import { useTranslation } from 'react-i18next';
 import { create } from 'zustand';
 
 import { useOpenDirectMessage } from '../lib/conversations.js';
-import { useGatewayStore } from '../lib/gateway-store.js';
 import { notifyFailure } from '../lib/menu-actions.js';
 import {
   getRecents,

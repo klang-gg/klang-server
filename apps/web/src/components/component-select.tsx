@@ -14,6 +14,8 @@
  * move, Enter or Space choose, Home and End jump and Escape closes. The search box (or the list)
  * keeps the focus and points at the lit option (`aria-activedescendant`).
  */
+import { useGatewayStore } from '@klang/client/gateway-store';
+import type { MentionCandidate } from '@klang/client/suggestions';
 import {
   ComponentType,
   type ChannelSelectComponent,
@@ -37,15 +39,14 @@ import { useTranslation } from 'react-i18next';
 
 import { channelById } from '../lib/channel-mentions.js';
 import { channelFits } from '../lib/commands.js';
-import { useGatewayStore } from '../lib/gateway-store.js';
 import {
   canSubmitSelect,
   selectDefaults,
   selectLimits,
+  selectSendsOnChoose,
   toggleValue,
 } from '../lib/message-components.js';
 import { hex } from '../lib/servers.js';
-import type { MentionCandidate } from '../lib/suggestions.js';
 
 import { BotTag } from './bot-tag.js';
 import { CustomEmoji } from './custom-emoji.js';
@@ -324,7 +325,7 @@ export function ComponentSelect({
   const { max } = selectLimits(select);
   // One value to choose, and it can't be none: choosing is sending (Discord's way). In a modal,
   // one value to choose closes the list.
-  const immediate = field === undefined ? max === 1 && (select.minValues ?? 1) >= 1 : max === 1;
+  const immediate = field === undefined ? selectSendsOnChoose(select) : max === 1;
   const searchable = select.type !== ComponentType.STRING_SELECT;
 
   // What was sent, for this version of the select: when the bot changes the message, the select

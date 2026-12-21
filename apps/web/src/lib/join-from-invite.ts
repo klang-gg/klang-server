@@ -1,8 +1,8 @@
+import { useGatewayStore } from '@klang/client/gateway-store';
 import type { Server } from '@klang/shared';
 
 import { translate } from '../i18n/index.js';
 
-import { useGatewayStore } from './gateway-store.js';
 import { voiceInviteStep, type VoiceInviteStep } from './voice-invite.js';
 import { joinVoice, useVoice } from './voice.js';
 

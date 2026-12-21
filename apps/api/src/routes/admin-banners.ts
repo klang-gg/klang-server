@@ -16,7 +16,6 @@ import {
   LANGUAGES,
   createBannerSchema,
   generate,
-  snowflakeSchema,
   type AdminPage,
   type PlatformBanner,
 } from '@klang/shared';
@@ -29,10 +28,12 @@ import { ApiError } from '../errors.js';
 import { publishToEveryone } from '../gateway.js';
 import { logger } from '../logger.js';
 import { BUCKETS, enforce } from '../rate-limit.js';
+import { anyIdSchema } from '../staff-ids.js';
 import { adminUsers, recordStaffAction, requireStaff } from '../staff.js';
 import { valkey } from '../valkey.js';
 
-const idParams = z.object({ id: snowflakeSchema });
+/** Every id of the panel takes the internal one or the compatible one (0.0.32, staff-ids.ts). */
+const idParams = z.object({ id: anyIdSchema });
 /** A start a little in the past is accepted: the time it takes to fill in the form. */
 const START_SLACK_MS = 5 * 60_000;
 /** Kept 90 days after they end (docs/02): they carry nobody's data. */
@@ -104,11 +105,11 @@ export function scheduleStaffHousekeeping(cleanNotes: () => Promise<number>): ()
 export function registerAdminBannerRoutes(app: FastifyInstance): void {
   app.get('/api/admin/v1/banners', async (request) => {
     await requireStaff(request, { admin: true });
-    const { before } = z.object({ before: snowflakeSchema.optional() }).parse(request.query);
+    const { before } = z.object({ before: anyIdSchema.optional() }).parse(request.query);
     const rows = await db
       .select()
       .from(schema.platformBanners)
-      .where(before === undefined ? undefined : lt(schema.platformBanners.id, BigInt(before)))
+      .where(before === undefined ? undefined : lt(schema.platformBanners.id, before))
       .orderBy(desc(schema.platformBanners.id))
       .limit(PAGE_SIZE);
     const who = await adminUsers(rows.map((row) => row.createdBy));
@@ -197,9 +198,7 @@ export function registerAdminBannerRoutes(app: FastifyInstance): void {
     const [row] = await db
       .update(schema.platformBanners)
       .set({ cancelledAt: new Date(), cancelledBy: me.userId })
-      .where(
-        and(eq(schema.platformBanners.id, BigInt(id)), isNull(schema.platformBanners.cancelledAt)),
-      )
+      .where(and(eq(schema.platformBanners.id, id), isNull(schema.platformBanners.cancelledAt)))
       .returning();
     if (!row) throw new ApiError(ErrorCode.UNKNOWN_BANNER, 404);
     await recordStaffAction({

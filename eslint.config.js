@@ -18,8 +18,10 @@ const NO_BOT_API_IMPORTS =
   'packages/bot-api is pure: no apps/, no packages/db and nothing server-only (docs/12, 12.1).';
 const NO_APPS_FROM_GATEWAY_CORE =
   'packages/gateway-core cannot import anything from apps/: both gateways use it (docs/01).';
+const NO_CLIENT_IMPORTS =
+  'packages/client is shared by the web and the phone: no apps/, no packages/db, nothing server-only (docs/19).';
 const NO_DB_FROM_CLIENTS =
-  'apps/web, apps/desktop, apps/admin, apps/landing and apps/docs cannot import packages/db.';
+  'apps/web, apps/desktop, apps/mobile, apps/admin, apps/landing and apps/docs cannot import packages/db.';
 
 const NO_DB_PATTERNS = [
   { group: ['@klang/db', '@klang/db/*'], message: NO_DB_FROM_CLIENTS },
@@ -44,6 +46,7 @@ const appPackages = [
   '@klang/bot-gateway',
   '@klang/web',
   '@klang/desktop',
+  '@klang/mobile',
   '@klang/admin',
   '@klang/landing',
   '@klang/docs',
@@ -64,6 +67,10 @@ export default tseslint.config(
       '**/.astro/**',
       // What wrangler leaves behind (dev and deploy --dry-run): generated bundles.
       '**/.wrangler/**',
+      // The mobile app's generated native projects (CNG) and Expo's local state.
+      'apps/mobile/ios/**',
+      'apps/mobile/android/**',
+      'apps/mobile/.expo/**',
       '**/coverage/**',
       'docs/**',
       // Standalone Node scripts (checking the version, generating the desktop icons):
@@ -188,6 +195,32 @@ export default tseslint.config(
     },
   },
 
+  // `packages/client` (0.0.32, docs/19) is the client's logic shared by the web and the phone:
+  // no `apps/`, no database and nothing server-only. No DOM either, but that's its tsconfig's
+  // job (no `DOM` lib): what the browser gives comes through its adapter (platform.ts).
+  {
+    files: ['packages/client/src/**/*.ts'],
+    rules: {
+      '@typescript-eslint/no-restricted-imports': [
+        'error',
+        {
+          patterns: [
+            ...appPackages.map((name) => ({
+              group: [name, `${name}/*`],
+              message: NO_CLIENT_IMPORTS,
+            })),
+            { group: ['**/apps/**'], message: NO_CLIENT_IMPORTS },
+            ...NO_DB_PATTERNS.map((pattern) => ({ ...pattern, message: NO_CLIENT_IMPORTS })),
+            {
+              group: ['@klang/shared/env', '@klang/shared/server-only'],
+              message: NO_CLIENT_IMPORTS,
+            },
+          ],
+        },
+      ],
+    },
+  },
+
   // User content (docs/09): no HTML is rendered as is. Today there isn't a
   // single `dangerouslySetInnerHTML` (messages are split into React nodes), and the rule
   // makes the first one ever needed go through the common sanitizer, with its
@@ -209,6 +242,7 @@ export default tseslint.config(
     files: [
       'apps/web/**/*.{ts,tsx}',
       'apps/desktop/**/*.ts',
+      'apps/mobile/**/*.{ts,tsx}',
       'apps/admin/**/*.{ts,tsx}',
       'apps/landing/**/*.ts',
       'apps/docs/**/*.ts',
@@ -243,6 +277,16 @@ export default tseslint.config(
   {
     files: ['**/*.config.{js,ts,mjs}', 'eslint.config.js'],
     extends: [tseslint.configs.disableTypeChecked],
+  },
+
+  // Metro's config in the mobile app: CommonJS run by Node, as Expo expects it.
+  {
+    files: ['apps/mobile/metro.config.js'],
+    languageOptions: {
+      sourceType: 'commonjs',
+      globals: { require: 'readonly', module: 'writable', __dirname: 'readonly' },
+    },
+    rules: { '@typescript-eslint/no-require-imports': 'off' },
   },
 
   // The scripts the web serves as they are, uncompiled (`public/apariencia.js`, which runs

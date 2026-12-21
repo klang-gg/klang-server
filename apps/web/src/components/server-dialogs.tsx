@@ -1,3 +1,4 @@
+import { useGatewayStore } from '@klang/client/gateway-store';
 import type { Server } from '@klang/shared';
 import { Button, Dialog, DialogContent, TextField, cn } from '@klang/ui';
 import type { Icon } from '@klang/ui/icons';
@@ -6,7 +7,6 @@ import { Hash, Volume2 } from 'lucide-react';
 import { useState, type ReactNode, type SyntheticEvent } from 'react';
 import { useTranslation } from 'react-i18next';
 
-import { useGatewayStore } from '../lib/gateway-store.js';
 import { useCreateChannel } from '../lib/servers.js';
 
 /** A native dropdown that looks like the fields: the keyboard already knows how to use it. */

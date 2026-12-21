@@ -11,10 +11,10 @@
  *
  * Below, the open sessions, to log out the ones you don't recognise (open-sessions.tsx).
  */
+import { changePassword, passwordProblem } from '@klang/client/credentials';
 import {
   PASSWORD_MAX_LENGTH,
   PASSWORD_MIN_LENGTH,
-  passwordSchema,
   type BackupCodes,
   type ChangePassword,
   type TwoFactorConfirmation,
@@ -206,17 +206,18 @@ function ChangePasswordDialog({
   // Yes by default: if you change it because someone knows it, this is what you want.
   const [logOutOthers, setLogOutOthers] = useState(true);
 
-  const validation = passwordSchema.safeParse(newPassword);
-  // `passwordSchema`'s messages are in English: the text comes from `issue.code`.
+  // `passwordSchema`'s messages are in English: which rule failed comes from @klang/client.
+  const problem = passwordProblem(newPassword);
+  const valid = newPassword !== '' && problem === null;
   const localError =
-    newPassword === '' || validation.success
-      ? undefined
-      : validation.error.issues[0]?.code === 'too_big'
-        ? t('security.password.errors.long', { count: PASSWORD_MAX_LENGTH })
-        : t('security.password.errors.short', { count: PASSWORD_MIN_LENGTH });
+    problem === 'long'
+      ? t('security.password.errors.long', { count: PASSWORD_MAX_LENGTH })
+      : problem === 'short'
+        ? t('security.password.errors.short', { count: PASSWORD_MIN_LENGTH })
+        : undefined;
 
   const change = useMutation({
-    mutationFn: (input: ChangePassword) => api.post('/api/v1/users/@me/password', input),
+    mutationFn: (input: ChangePassword) => changePassword(input),
     onSuccess: (_response, input) => {
       onDone(
         input.revokeOtherSessions === true
@@ -254,7 +255,7 @@ function ChangePasswordDialog({
       passwordFirst
       code={confirmation.code}
       onCode={confirmation.onCode}
-      ready={confirmation.ready && validation.success}
+      ready={confirmation.ready && valid}
       onSubmit={() => {
         change.mutate({
           newPassword,

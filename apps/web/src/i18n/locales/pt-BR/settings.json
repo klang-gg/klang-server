@@ -520,6 +520,8 @@
       "browserOn": "{{browser}} no {{os}}",
       "appOn": "App para desktop no {{os}}",
       "app": "App para desktop",
+      "mobileAppOn": "App para celular no {{os}}",
+      "mobileApp": "App para celular",
       "unknownBrowserOn": "Navegador no {{os}}",
       "unknown": "Dispositivo desconhecido",
       "activeToday": "Ativa hoje",

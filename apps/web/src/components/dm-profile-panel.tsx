@@ -4,6 +4,7 @@
  * pieces are the usual profile's (the card with its banner, the badge), and at the bottom,
  * "View full profile" opens the dialog.
  */
+import { useProfile, usePresence } from '@klang/client/gateway-store';
 import type { PublicUser } from '@klang/shared';
 import { Avatar, Button, PresenceName, Presence, Skeleton, cn } from '@klang/ui';
 import { ChevronDown } from '@klang/ui/icons';
@@ -12,7 +13,6 @@ import { useState, type ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
 
 import { shownPresence } from '../lib/bots.js';
-import { useProfile, usePresence } from '../lib/gateway-store.js';
 import { useMutuals } from '../lib/mutuals.js';
 
 import { ProfileGame } from './activity.js';

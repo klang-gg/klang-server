@@ -128,20 +128,7 @@ export function managesSomeWebhooks(server: Server): boolean {
 
 // --- Painting what they publish ---
 
-/**
- * Who a message says it's from: a webhook's published name, or the person's (with their
- * nickname there, if `nicknameOf` knows it), or `fallback` for an account that no longer
- * exists. One place, so no list says "Deleted user" for a webhook.
- */
-export function senderName(
-  message: Pick<Message, 'author' | 'webhook'>,
-  fallback: string,
-  nicknameOf?: (userId: string) => string | null | undefined,
-): string {
-  if (message.webhook) return message.webhook.name;
-  if (message.author) return nicknameOf?.(message.author.id) ?? message.author.displayName;
-  return fallback;
-}
+export { sameSender, senderName } from '@klang/client/conversation';
 
 /** The face a message is painted with: the webhook's avatar, or the person's. */
 export function senderAvatar(message: Pick<Message, 'author' | 'webhook'>): {
@@ -157,23 +144,6 @@ export function senderAvatar(message: Pick<Message, 'author' | 'webhook'>): {
     src: message.author?.avatarUrl ?? null,
     accentColor: message.author?.accentColor ?? null,
   };
-}
-
-/**
- * Whether two messages are from the same sender, for grouping them: the same person, or the
- * same webhook published with the same name and avatar. A webhook's never groups with a
- * person's, nor with a message whose author was deleted.
- */
-export function sameSender(
-  a: Pick<Message, 'author' | 'webhook'>,
-  b: Pick<Message, 'author' | 'webhook'>,
-): boolean {
-  if (a.webhook || b.webhook) {
-    const [one, other] = [a.webhook, b.webhook];
-    if (!one || !other) return false;
-    return one.id === other.id && one.name === other.name && one.avatarUrl === other.avatarUrl;
-  }
-  return a.author?.id === b.author?.id;
 }
 
 /**

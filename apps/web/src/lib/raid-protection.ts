@@ -3,11 +3,10 @@
  * here it's explained with the same rules (`@klang/shared`): why someone can't write and
  * when they'll be able to, and whether a server's joins are paused.
  */
+import { pendingServerVerification } from '@klang/client/conversation';
 import type { GuildRaidAlertPayload } from '@klang/protocol';
 import {
-  isVerificationExempt,
   isJoinsPauseActive,
-  pendingVerification,
   type PublicUser,
   type Server,
   type PendingVerification,
@@ -22,34 +21,7 @@ import { translate } from '../i18n/index.js';
 /** The longest a `setTimeout` waits (about 24.8 days). */
 const MAX_MS = 2 ** 31 - 1;
 
-/**
- * What someone is missing to write in a server because of its verification level, or
- * `null` if nothing (no level, exempt or already meets it). Exempt: the owner, whoever has
- * `ADMINISTRATOR` and whoever has any role, as in the API.
- */
-export function pendingServerVerification(
-  server: Server | null | undefined,
-  user: PublicUser | null | undefined,
-  now: number = Date.now(),
-): PendingVerification | null {
-  if (!server || !user || server.verificationLevel === 'none') return null;
-  const exempt = isVerificationExempt({
-    isOwner: server.ownerId === user.id,
-    roles: server.me.roleIds.length,
-    permissions: BigInt(server.permissions),
-  });
-  if (exempt) return null;
-  return pendingVerification(
-    {
-      level: server.verificationLevel,
-      anonymous: user.isAnonymous,
-      emailVerified: user.emailVerified,
-      accountCreatedAt: Date.parse(user.createdAt),
-      memberSince: Date.parse(server.me.joinedAt),
-    },
-    now,
-  );
-}
+export { pendingServerVerification };
 
 /**
  * `pendingServerVerification`, repainting at its time: when the wait ends (the 10 minutes)

@@ -510,6 +510,8 @@
       "browserOn": "{{os}}の{{browser}}",
       "appOn": "{{os}}のデスクトップアプリ",
       "app": "デスクトップアプリ",
+      "mobileAppOn": "{{os}}のモバイルアプリ",
+      "mobileApp": "モバイルアプリ",
       "unknownBrowserOn": "{{os}}のブラウザ",
       "unknown": "不明なデバイス",
       "activeToday": "今日アクティブ",

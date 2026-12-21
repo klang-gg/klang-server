@@ -6,6 +6,7 @@
  *
  * Everything comes from what's already in memory: it opens instantly and requests nothing.
  */
+import { useProfile, usePresence, useServer } from '@klang/client/gateway-store';
 import type { PublicUser } from '@klang/shared';
 import { Button, Popover, PopoverAnchor, PopoverContent } from '@klang/ui';
 import { MessageCircle } from '@klang/ui/icons';
@@ -17,7 +18,6 @@ import { useTranslation } from 'react-i18next';
 import { shownPresence } from '../lib/bots.js';
 import { useOpenDirectMessage } from '../lib/conversations.js';
 import { dmClosedReason, useFriendshipState } from '../lib/friendship.js';
-import { useProfile, usePresence, useServer } from '../lib/gateway-store.js';
 import { openServerProfileEditor, useServerProfile } from '../lib/guild-profile.js';
 import { useNickname } from '../lib/nicknames.js';
 import { closeProfileCard, useProfileCard, type OpenProfileCard } from '../lib/profile-card.js';

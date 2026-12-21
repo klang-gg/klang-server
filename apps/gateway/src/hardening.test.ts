@@ -9,7 +9,7 @@ import {
   MAX_SESSIONS_PER_USER,
   Opcode,
 } from '@klang/protocol';
-import { Permission, generate, presenceKey, presenceSessionsKey } from '@klang/shared';
+import { Permission, VOICE_KEYS, generate, presenceKey, presenceSessionsKey } from '@klang/shared';
 import { Valkey } from 'iovalkey';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 
@@ -672,5 +672,38 @@ describe('VOICE_STATE_UPDATE (op 4)', () => {
     expect(luisClient.voiceOf(ana.id)).toEqual([]);
     anaClient.close();
     luisClient.close();
+  });
+
+  it('in a DM with a bot, joining the call is refused: a bot never answers', async () => {
+    const ana = await anonymous();
+    const botId = generate();
+    const guildId = generate();
+    const channelId = generate();
+    await db.insert(schema.users).values({
+      id: botId,
+      username: `bot${botId.toString(36)}`,
+      displayName: 'Call bot',
+      email: `${botId.toString()}@bots.invalid`,
+      bot: true,
+    });
+    cleanup.push(() => db.delete(schema.users).where(eq(schema.users.id, botId)));
+    // The DM as the API leaves it (`findOrCreateDirectMessage`).
+    await db.insert(schema.guilds).values({ id: guildId, type: 'dm' });
+    cleanup.push(() => db.delete(schema.guilds).where(eq(schema.guilds.id, guildId)));
+    await db.insert(schema.guildMembers).values([
+      { guildId, userId: BigInt(ana.id) },
+      { guildId, userId: botId },
+    ]);
+    await db.insert(schema.channels).values({ id: channelId, guildId, type: 'text', name: 'dm' });
+
+    const anaClient = await connect(ana);
+    anaClient.send(join(guildId.toString(), channelId.toString()));
+    const answer = await anaClient.waitFor(
+      (frame) => anaClient.voiceOf(ana.id).includes(frame),
+      'her real state',
+    );
+    expect((answer.d as { channelId: unknown }).channelId).toBeNull();
+    expect(await valkey.hget(VOICE_KEYS.guild(guildId.toString()), ana.id)).toBeNull();
+    anaClient.close();
   });
 });

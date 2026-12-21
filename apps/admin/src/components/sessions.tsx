@@ -30,7 +30,8 @@ export function describeAgent(agent: string | null): {
   const ua = agent ?? '';
   const os = ua.includes('Windows')
     ? 'Windows'
-    : /iPhone|iPad/.test(ua)
+    : // The phone app says "KlangMobile/0.0.1 (iOS 18.2)" (docs/19), with no iPhone in it.
+      /iPhone|iPad|\biOS\b/.test(ua)
       ? 'iOS'
       : ua.includes('Mac OS X')
         ? 'macOS'

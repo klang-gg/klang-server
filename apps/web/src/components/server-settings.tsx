@@ -1,4 +1,10 @@
 import {
+  selectUser,
+  useMembersCursor,
+  useGatewayStore,
+  useMembers,
+} from '@klang/client/gateway-store';
+import {
   MAX_BANNER_BYTES,
   Permission,
   getEntitlements,
@@ -62,7 +68,6 @@ import { useTranslation } from 'react-i18next';
 import { useFormatter } from '../i18n/format.js';
 import { SafeTrans } from '../i18n/safe-trans.js';
 import { removeServerBanner, uploadServerBanner, uploadServerIcon } from '../lib/avatar.js';
-import { selectUser, useMembersCursor, useGatewayStore, useMembers } from '../lib/gateway-store.js';
 import { gateway } from '../lib/gateway.js';
 import { useBotsOn, useDiscoveryOn } from '../lib/instance.js';
 import { copyWithNotice, copyableRoleId } from '../lib/menu-actions.js';

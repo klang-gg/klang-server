@@ -1,4 +1,49 @@
 import {
+  isEphemeral,
+  isInteractionRow,
+  layoutOf,
+  mentionsViewer,
+  messageActions,
+  readAckFor,
+  senderName,
+  showsCommandUse,
+  timeOf,
+  unreadDividerIndex,
+  type ConversationPermissions,
+} from '@klang/client/conversation';
+import {
+  channelHasUnread,
+  conversationById,
+  useGatewayStore,
+  useProfile,
+  useWhoIsTyping,
+} from '@klang/client/gateway-store';
+import {
+  NOT_COUNTING,
+  isMessageTooLong,
+  mayReachCounter,
+  messageLength,
+} from '@klang/client/message-length';
+import {
+  loadAround,
+  isPending,
+  isAwayFromPresent,
+  messagesKey,
+  useChannelMessages,
+  useDeleteMessage,
+  useEditMessage,
+  useMarkRead,
+  useMarkUnread,
+  useRemoveReactions,
+  useSendMessage,
+  useToggleReaction,
+  useTypingIndicator,
+} from '@klang/client/messages';
+import { toReadableForm } from '@klang/client/readable-edit';
+import { withReadableMentions } from '@klang/client/readable-mentions';
+import { onSendFailed, startSlowmodeWait, useChannelSlowmodeWait } from '@klang/client/slowmode';
+import type { MentionCandidate } from '@klang/client/suggestions';
+import {
   MESSAGE_MAX_LENGTH,
   isOnlyThemeLink,
   isOnlyAnInvite,
@@ -8,7 +53,6 @@ import {
   markdown,
   isOnlyEmojis,
   themeLinksIn,
-  timestampOf,
   tokenizeChannelMentions,
   tokenizeCustomEmojis,
   tokenizeLinks,
@@ -22,8 +66,6 @@ import {
   type Message,
   type PublicUser,
   type ServerSticker,
-  type PendingVerification,
-  type FeatureLimit,
 } from '@klang/shared';
 import {
   Avatar,
@@ -109,55 +151,17 @@ import {
 import { channelById, withReadableChannels } from '../lib/channel-mentions.js';
 import { expectedEmbedLinks, useSuppressEmbeds } from '../lib/embeds.js';
 import { reactionFor } from '../lib/emojis.js';
-import {
-  channelHasUnread,
-  conversationById,
-  useGatewayStore,
-  useProfile,
-  useWhoIsTyping,
-} from '../lib/gateway-store.js';
 import { useBotsOn } from '../lib/instance.js';
-import {
-  isEphemeral,
-  showsCommandUse,
-  isInteractionRow,
-  localRowKey,
-  rowNonce,
-  useLocalRows,
-  withLocalRows,
-} from '../lib/interactions.js';
+import { localRowKey, rowNonce, useLocalRows, withLocalRows } from '../lib/interactions.js';
 import { extractMaskedLinks, splitMaskedLinks, type MaskedLink } from '../lib/masked-links.js';
 import { notifyFailure, copyWithNotice, copyableId } from '../lib/menu-actions.js';
 import { componentsText, isV2Message, onlyComponents } from '../lib/message-components.js';
-import {
-  NOT_COUNTING,
-  isMessageTooLong,
-  mayReachCounter,
-  messageLength,
-} from '../lib/message-length.js';
-import {
-  loadAround,
-  isPending,
-  isAwayFromPresent,
-  messagesKey,
-  useChannelMessages,
-  useDeleteMessage,
-  useEditMessage,
-  useMarkRead,
-  useMarkUnread,
-  useRemoveReactions,
-  useSendMessage,
-  useToggleReaction,
-  useTypingIndicator,
-} from '../lib/messages.js';
 import { jumpDone, useNotificationBell } from '../lib/notifications.js';
 import { filesFromClipboard } from '../lib/paste-files.js';
 import { startReport } from '../lib/platform-moderation.js';
 import { pollResultFormat, pollResultText } from '../lib/poll-result.js';
 import { useEndPoll } from '../lib/polls.js';
 import type { OpenProfile } from '../lib/profile-card.js';
-import { toReadableForm } from '../lib/readable-edit.js';
-import { withReadableMentions } from '../lib/readable-mentions.js';
 import {
   useToggleSavedMessage,
   useIsMessageSaved,
@@ -165,11 +169,10 @@ import {
 } from '../lib/saved-messages.js';
 import { hex } from '../lib/servers.js';
 import { useCurrentUser, useSettings } from '../lib/session.js';
-import { onSendFailed, startSlowmodeWait, useChannelSlowmodeWait } from '../lib/slowmode.js';
-import type { MentionCandidate } from '../lib/suggestions.js';
+import { stickerToSend } from '../lib/stickers.js';
 import { useWindowFocused } from '../lib/tab-leader.js';
 import { plainMessageText } from '../lib/timestamps.js';
-import { richEmbedSummary, sameSender, senderName } from '../lib/webhooks.js';
+import { richEmbedSummary } from '../lib/webhooks.js';
 
 import { AppsSubmenu } from './apps-menu.js';
 import { AttachmentList, MessageGif } from './attachments.js';
@@ -241,9 +244,6 @@ const FLASH_MS = 1800;
  * marked again.
  */
 const PAGE_STARTED_AT = Date.now();
-
-/** Below this, two consecutive messages from the same author are grouped. */
-const GROUPING_WINDOW_MS = 5 * 60 * 1000;
 
 /** Someone else's message that arrived less than this ago comes in with an animation. */
 const JUST_ARRIVED_MS = 4_000;
@@ -811,55 +811,6 @@ function Mention({
 // --- Dates ---
 
 /**
- * A message's day and instant, once per message: the list looks at them on every render for
- * each visible row (and when estimating, for all loaded ones), and creating two `Date`s per row
- * and frame was noticeable.
- */
-const timesCache = new WeakMap<Message, { readonly day: string; readonly ms: number }>();
-
-function timeOf(message: Message): { readonly day: string; readonly ms: number } {
-  let time = timesCache.get(message);
-  if (!time) {
-    const date = new Date(message.createdAt);
-    time = { day: date.toDateString(), ms: date.getTime() };
-    timesCache.set(message, time);
-  }
-  return time;
-}
-
-/** How a row goes relative to the previous one: after a day separator, or grouped with it. */
-function layoutOf(
-  messages: readonly Message[],
-  index: number,
-): { readonly newDay: boolean; readonly grouped: boolean } {
-  const message = messages[index];
-  const previous = messages[index - 1];
-  if (!message) return { newDay: false, grouped: false };
-
-  const newDay = previous === undefined || timeOf(previous).day !== timeOf(message).day;
-  const grouped =
-    !newDay &&
-    message.replyToId === null &&
-    // A command's answer (and the row that waits for it) says whose it is, as a reply does.
-    !showsCommandUse(message) &&
-    !isInteractionRow(message) &&
-    !isInteractionRow(previous) &&
-    // After a call's or a pin's row, the next message has its header.
-    previous.type !== 'call_started' &&
-    previous.type !== 'pin' &&
-    previous.type !== 'member_join' &&
-    previous.type !== 'automod_alert' &&
-    previous.type !== 'ticket_event' &&
-    previous.type !== 'thread_created' &&
-    previous.type !== 'poll_result' &&
-    // The same person, or the same webhook with the same name and face: never one with the
-    // other (docs/02, incoming webhooks).
-    sameSender(previous, message) &&
-    timeOf(message).ms - timeOf(previous).ms < GROUPING_WINDOW_MS;
-  return { newDay, grouped };
-}
-
-/**
  * A row's shape, which is what decides its height when the text fits on one line: with header
  * or grouped, with a day separator or without, with a quote or without.
  */
@@ -961,12 +912,14 @@ function MessageMenuItems({
   // Your saved messages (docs/02, `saved_messages`): only this message's state repaints the menu.
   const saved = useIsMessageSaved(message.id);
   const toggleSaved = useToggleSavedMessage();
-  const deletable = isMine || canManage;
+  // What's offered, the same as on the phone (@klang/client/conversation). Reacting is decided
+  // by whoever opens the menu (`onQuickReact`), so it isn't asked here.
+  const can = messageActions(message, { isMine, canManage, canPin, canReact: false });
+  const deletable = can.delete;
   // A webhook's message is reported like any other (docs/02): there's just nobody to block.
-  const reportable = !isMine && (message.author !== null || message.webhook !== undefined);
+  const reportable = can.report;
   // Removing everyone's is for whoever manages messages (docs/04), and only if there's any.
-  const reactionsRemovable =
-    canManage && message.deletedAt === null && message.reactions.length > 0;
+  const reactionsRemovable = can.removeReactions;
 
   return (
     <>
@@ -1017,7 +970,7 @@ function MessageMenuItems({
         </MenuSub>
       ) : null}
       {/* Who has reacted, with a tab per emoji: only if there's any. */}
-      {showReactions && message.reactions.length > 0 && message.deletedAt === null ? (
+      {showReactions && can.viewReactions ? (
         <MenuItem
           onSelect={() => {
             showReactions(message, selectedReaction);
@@ -1029,10 +982,7 @@ function MessageMenuItems({
       ) : null}
       {/* A poll isn't edited (docs/02); whoever created it can close it early. A role panel,
           not here either: it's edited in Server settings. */}
-      {isMine &&
-      !message.poll &&
-      message.type !== 'role_panel' &&
-      message.type !== 'ticket_panel' ? (
+      {can.edit ? (
         <MenuItem
           onSelect={() => {
             onEdit(message.id);
@@ -1053,7 +1003,7 @@ function MessageMenuItems({
         </MenuItem>
       ) : null}
       {/* Removing the link previews: the author or whoever manages messages, if there are any. */}
-      {deletable && (message.embeds?.length ?? 0) > 0 ? (
+      {can.removeEmbeds ? (
         <MenuItem
           onSelect={() => {
             onRemoveEmbeds(message.id);
@@ -1064,7 +1014,7 @@ function MessageMenuItems({
         </MenuItem>
       ) : null}
       {/* Only what someone has written gets pinned (docs/02, pins): a panel, no. */}
-      {canPin && message.type !== 'role_panel' && message.type !== 'ticket_panel' ? (
+      {can.pin ? (
         <MenuItem
           onSelect={() => {
             onPin(message);
@@ -1075,7 +1025,7 @@ function MessageMenuItems({
         </MenuItem>
       ) : null}
       {/* Saving it for yourself, in any conversation (also in DMs and groups). */}
-      {message.deletedAt === null ? (
+      {can.save ? (
         <MenuItem
           onSelect={() => {
             toggleSaved.mutate({ message, save: !saved });
@@ -1085,7 +1035,7 @@ function MessageMenuItems({
           {saved ? t('menus:message.removeFromSaved') : t('menus:message.save')}
         </MenuItem>
       ) : null}
-      {message.content === '' ? null : (
+      {can.copyText ? (
         <MenuItem
           onSelect={() => {
             onCopy(message);
@@ -1094,13 +1044,13 @@ function MessageMenuItems({
           <Copy aria-hidden="true" />
           {t('message.actions.copyText')}
         </MenuItem>
-      )}
+      ) : null}
       {/* The bots' message commands (right click › Apps, U8). */}
       {commandPlace !== undefined && message.deletedAt === null && !isPending(message) ? (
         <AppsSubmenu place={commandPlace} type={3} targetId={message.id} separator="none" />
       ) : null}
       {/* Unread from here, in all your sessions, as in Discord (docs/02, `read_states`). */}
-      {markUnread && !isPending(message) ? (
+      {markUnread && can.markUnread ? (
         <MenuItem
           onSelect={() => {
             markUnread(message);
@@ -1401,7 +1351,7 @@ function InlineEditor({
   });
   const position = useSuggestionsPosition(inputRef, suggestions.open);
 
-  // The same count as the composer's (lib/message-length.ts): over the limit it isn't saved.
+  // The same count as the composer's (@klang/client/message-length): over the limit it isn't saved.
   const lengthId = useId();
   const trimmed = value.trim();
   const length = mayReachCounter(trimmed)
@@ -2379,32 +2329,7 @@ function RowFailed() {
 
 // --- The conversation ---
 
-export interface ConversationPermissions {
-  readonly canSend: boolean;
-  readonly canAttach: boolean;
-  readonly canReact: boolean;
-  /** Delete other people's messages. */
-  readonly canManage: boolean;
-  /** Pin and unpin (PIN_MESSAGES; in DMs and groups, always). */
-  readonly canPin: boolean;
-  /**
-   * The slowmode you have to wait in this channel, in seconds (docs/02). 0 or absent: there
-   * isn't one, or you don't wait for it (you manage messages or the channel).
-   */
-  readonly slowmode?: number;
-  /** If you're timed out in the server (docs/04), until when (ISO). */
-  readonly timedOutUntil?: string | null;
-  /**
-   * What's missing to be able to write because of the server's verification level (docs/04),
-   * if they could write without it: instead of the composer it says what and when.
-   */
-  readonly verification?: PendingVerification | null;
-  /**
-   * A feature limit of yours that takes this conversation away (docs/02, limiting features):
-   * instead of the composer it says what and until when, with the way to the decision.
-   */
-  readonly featureLimit?: FeatureLimit | null;
-}
+export type { ConversationPermissions };
 
 export interface ConversationProps {
   readonly channelId: string;
@@ -3085,39 +3010,23 @@ export function Conversation({
       const firstPass = enteredRef.current !== channelId;
       enteredRef.current = channelId;
       lastReadRef.current = last.id;
-      // At the present it's read up to the channel's latest, even if it isn't in the list: a
-      // removed tombstone is still the channel's last message, and marking only what's visible
-      // would leave the channel unread forever.
+      // At the present it's read up to the channel's latest, even if it isn't in the list; your
+      // own latest, written here, isn't marked again (@klang/client/conversation, `readAckFor`).
       const state = useGatewayStore.getState();
-      const channelLast =
-        conversationById(state.privateChannels, channelId)?.lastMessageId ??
-        state.lastMessages[channelId] ??
-        null;
-      const upTo =
-        channelLast !== null && BigInt(channelLast) > BigInt(last.id) ? channelLast : last.id;
-      // The latest is yours and written from the text box: the API takes it as read when saving
-      // it (send-message.ts), and your sessions with its `MESSAGE_CREATE`. Marking it again
-      // would be a request (and a `MESSAGE_ACK` to each session) for every message you write.
-      // The send's response can arrive before its `MESSAGE_CREATE`: that's why it also holds for
-      // what was written since the page started, even if here it isn't yet recorded as read. One
-      // of yours from before that the database doesn't take as read is marked.
-      const readHere = state.readStates[channelId]?.lastReadMessageId ?? null;
-      const mineAlreadyRead =
-        upTo === last.id &&
-        state.user !== null &&
-        last.author?.id === state.user.id &&
-        (last.type === 'default' || last.type === 'reply') &&
-        ((readHere !== null && BigInt(readHere) >= BigInt(upTo)) ||
-          timestampOf(BigInt(last.id)) >= PAGE_STARTED_AT);
+      const { upTo, mineAlreadyRead, unreadFrom } = readAckFor({
+        last,
+        channelLast:
+          conversationById(state.privateChannels, channelId)?.lastMessageId ??
+          state.lastMessages[channelId] ??
+          null,
+        readHere: state.readStates[channelId]?.lastReadMessageId ?? null,
+        meId: state.user?.id ?? null,
+        startedAt: PAGE_STARTED_AT,
+      });
       // "New" where what you hadn't read starts: on coming in, or back to the window, with
       // something unread. Not for what arrives while you're looking.
-      if (
-        (firstPass || backInFront) &&
-        readHere !== null &&
-        BigInt(readHere) < BigInt(upTo) &&
-        !mineAlreadyRead
-      ) {
-        setEntryUnread({ channel: channelId, pointer: readHere });
+      if ((firstPass || backInFront) && unreadFrom !== null) {
+        setEntryUnread({ channel: channelId, pointer: unreadFrom });
       }
       if (!mineAlreadyRead) markReadMutate(upTo);
     }
@@ -3167,20 +3076,10 @@ export function Conversation({
   /** Where "New" goes: what you marked unread or, if not, what you came in with. */
   const dividerPointer =
     unreadMark ?? (entryUnread?.channel === channelId ? entryUnread.pointer : null);
-  const dividerIndex = useMemo(() => {
-    if (dividerPointer === null) return -1;
-    const pointer = BigInt(dividerPointer);
-    const index = messages.findIndex(
-      (message) =>
-        !isPending(message) &&
-        !isInteractionRow(message) &&
-        !isEphemeral(message) &&
-        BigInt(message.id) > pointer,
-    );
-    // Only if it really is the first unread: the one before it is loaded, or there's nothing older.
-    if (index === -1 || (index === 0 && query.hasNextPage)) return -1;
-    return index;
-  }, [messages, dividerPointer, query.hasNextPage]);
+  const dividerIndex = useMemo(
+    () => unreadDividerIndex(messages, dividerPointer, query.hasNextPage),
+    [messages, dividerPointer, query.hasNextPage],
+  );
 
   /**
    * Scrolling to the bottom by hand lets go of what was marked unread, as in Discord: it's read
@@ -3338,12 +3237,7 @@ export function Conversation({
     const data = {
       content: '',
       nonce: crypto.randomUUID(),
-      sticker: {
-        id: sticker.id,
-        name: sticker.name,
-        description: null,
-        animated: sticker.animated,
-      },
+      sticker: stickerToSend(sticker),
       ...(replyingTo === null ? {} : { replyToId: replyingTo.id }),
     };
     setReplyingTo(null);
@@ -3390,6 +3284,15 @@ export function Conversation({
    */
   const onSend = useStableCallback(sendContent);
   const onSendSticker = useStableCallback(sendSticker);
+  // A command, as a message: to the bottom (or back to the present), where its row appears.
+  const onCommandSent = useStableCallback(() => {
+    if (query.hasPreviousPage) {
+      void backToPresent();
+      return;
+    }
+    stickToBottomRef.current = true;
+    scrollToBottom();
+  });
   const onTypingStable = useStableCallback(onTyping);
   const onPickFiles = useStableCallback((files: ArrayLike<File>) => {
     void uploadFiles(files);
@@ -3602,12 +3505,7 @@ export function Conversation({
                         const isNew =
                           isPending(message) ||
                           (!isMine && now - timeOf(message).ms < JUST_ARRIVED_MS);
-                        const mentioned =
-                          !isMine &&
-                          message.deletedAt === null &&
-                          (message.mentionsEveryone ||
-                            (meId !== null && message.mentionUserIds.includes(meId)) ||
-                            message.mentionRoleIds.some((id) => mentions.myRoles.includes(id)));
+                        const mentioned = mentionsViewer(message, meId, mentions.myRoles);
 
                         return (
                           <div
@@ -3913,6 +3811,7 @@ export function Conversation({
                   notice={sendErrorNotice}
                   waitUntil={slowmode > 0 ? waitUntil : 0}
                   commands={commandPlace}
+                  onCommandSent={onCommandSent}
                 />
               ) : permissions.featureLimit ? (
                 // A limit on DMs: what you can't do, until when, and its decision (docs/18).

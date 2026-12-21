@@ -7,8 +7,10 @@
  * duplicate anything: the client says where it was and gets everything from there on.
  *
  * What it does **not** cover: if a session is left without any live instance, the events
- * published during that gap aren't stored anywhere. The client recovers them with the READY
- * of the reconnection, which is what docs/01-arquitectura.md says.
+ * published during that gap aren't stored anywhere. So when a session is torn down (its
+ * connection closed and nobody took it over), its buffer is marked closed (`markClosed`): a
+ * RESUME of it gets INVALID_SESSION, and the READY of the new session brings the state as it is
+ * (docs/03, "Buffer de RESUME"). An instance that dies without closing (a crash) marks nothing.
  *
  * One per process (`createResumeBuffer`), with its key prefix: the people's gateway uses
  * `session:` and the bots' one (docs/12, 12.3) its own, so neither can resume the other's.
@@ -40,6 +42,13 @@ const GAP_PREFIX = '{"gap":true,';
 function gapFrame(seq: number): string {
   return `${GAP_PREFIX}"s":${String(seq)}}`;
 }
+
+/**
+ * The mark of a session that was torn down (`markClosed`): a gap past any `s` the session can
+ * reach, so a RESUME from anywhere gets INVALID_SESSION. Its subscriptions are gone and nothing
+ * published since is in the buffer: answering `RESUMED` would lose all of it without a word.
+ */
+const CLOSED_FRAME = gapFrame(Number.MAX_SAFE_INTEGER);
 
 /** The frame as it goes into the buffer: itself, or its gap if it's too big (or `replayable: false`). */
 export function mirrorOf(
@@ -112,6 +121,12 @@ export interface ResumeBuffer {
    */
   readonly touchBuffer: (sessionId: string) => Promise<void>;
   readonly dropBuffer: (sessionId: string) => Promise<void>;
+  /**
+   * The session was torn down: from now on a RESUME of it gets INVALID_SESSION (`CLOSED_FRAME`).
+   * The mark goes into the buffer instead of deleting it so that a frame still on its way (a
+   * fanout's mirror goes at the end, in one pipeline) can't recreate the buffer without it.
+   */
+  readonly markClosed: (sessionId: string) => Promise<void>;
   /**
    * Reads what the client is missing. Returns `null` if the buffer no longer exists (the TTL
    * passed, or the session never belonged to anyone), or if what's missing includes a frame
@@ -235,6 +250,10 @@ export function createResumeBuffer(options: ResumeBufferOptions): ResumeBuffer {
     else await valkey.del(bufferKey(sessionId));
   }
 
+  async function markClosed(sessionId: string): Promise<void> {
+    await bufferFrame(sessionId, CLOSED_FRAME);
+  }
+
   async function readResumeBuffer(
     sessionId: string,
     fromSeq: number,
@@ -281,6 +300,7 @@ export function createResumeBuffer(options: ResumeBufferOptions): ResumeBuffer {
     bufferFrames,
     touchBuffer,
     dropBuffer,
+    markClosed,
     readResumeBuffer,
     rememberOwner,
     ownerOf,

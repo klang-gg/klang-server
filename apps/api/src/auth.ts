@@ -32,7 +32,7 @@ import {
 import { betterAuth } from 'better-auth';
 import { drizzleAdapter } from 'better-auth/adapters/drizzle';
 import { APIError } from 'better-auth/api';
-import { anonymous, twoFactor, username } from 'better-auth/plugins';
+import { anonymous, bearer, twoFactor, username } from 'better-auth/plugins';
 
 import { withWebCallback } from './back-to-web.js';
 import { requireBetaCode } from './beta.js';
@@ -43,6 +43,7 @@ import { invalidateAccess, publishToUser, revokeGatewayTickets } from './gateway
 import { REAL_IP_HEADER } from './http.js';
 import { acceptLanguageOf, currentAcceptLanguage, localeOf } from './locale.js';
 import { mailer } from './mail.js';
+import { nativeTwoFactor } from './native-session.js';
 import { betterAuthRateLimitStorage } from './rate-limit.js';
 import { toOwnUser } from './serializers.js';
 import {
@@ -345,5 +346,16 @@ export const auth = betterAuth({
       generateRandomEmail: () =>
         `${generateAnonymousUsername(randomBytes(ANONYMOUS_USERNAME_BYTES))}@${ANONYMOUS_EMAIL_DOMAIN}`,
     }),
+    // The mobile app's session (docs/19 §5, native-session.ts): `Authorization: Bearer <token>`
+    // instead of the cookie; the web doesn't send it and carries on with its cookie.
+    // `requireSignature`: only the token **with its signature** (`<token>.<signature>`, the
+    // cookie's value, which the app gets in `set-auth-token`) is taken. Without it, the plugin
+    // also took the bare token and signed it itself, and the bare token isn't a secret kept
+    // from the web: it comes in the JSON of signing in and of `get-session`, readable by any
+    // script on the page, so an XSS could have walked off with a session that outlives the tab.
+    // After `twoFactor`: its after hook deletes the session a 2FA sign-in opened, and this
+    // one must see that, so no token of a session that no longer exists goes out.
+    bearer({ requireSignature: true }),
+    nativeTwoFactor(),
   ],
 });

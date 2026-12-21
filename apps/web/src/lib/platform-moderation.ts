@@ -7,6 +7,7 @@
  * It's a store separate from the gateway's: none of this changes with every message, and
  * that way opening the report dialog touches nobody else.
  */
+import type { ReportTarget } from '@klang/client/reports';
 import type {
   DecisionNotice,
   FeatureLimit,
@@ -18,21 +19,8 @@ import { create } from 'zustand';
 
 import { readItem } from './stored-item.js';
 
-/** What's being reported, with the name of who or what for the dialog's texts. */
-export type ReportTarget =
-  | {
-      readonly targetType: 'message';
-      readonly messageId: string;
-      readonly author: { readonly id: string; readonly displayName: string } | null;
-    }
-  | { readonly targetType: 'user'; readonly userId: string; readonly displayName: string }
-  | { readonly targetType: 'guild'; readonly guildId: string; readonly name: string }
-  /** A bot's application (Klang 0.0.28): its id is its bot's user id. */
-  | {
-      readonly targetType: 'application';
-      readonly applicationId: string;
-      readonly displayName: string;
-    };
+// What's being reported, and what's sent: shared with the phone's report sheet (docs/19).
+export type { ReportTarget } from '@klang/client/reports';
 
 /** A warning as it arrives: from 0.0.22 with its composed notice (docs/03, `DecisionNotice`). */
 export type PendingWarning = SanctionNotice & Partial<DecisionNotice>;

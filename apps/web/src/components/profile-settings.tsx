@@ -8,6 +8,8 @@
  * lot of people go into Settings looking for it. "Edit profile" on your card opens
  * Settings here.
  */
+import { useCustomStatus, usePresence } from '@klang/client/gateway-store';
+import { profileForm, type LinkDraft, type ProfileDraft } from '@klang/client/profile-edit';
 import {
   BIO_MAX_LENGTH,
   DISPLAY_NAME_MAX_LENGTH,
@@ -18,7 +20,6 @@ import {
   PROFILE_LINK_URL_MAX_LENGTH,
   PRONOUNS_MAX_LENGTH,
   getEntitlements,
-  profileLinkInputSchema,
   type ProfileColors,
 } from '@klang/shared';
 import { Button, IconButton, Input, TextAreaField, TextField, cn } from '@klang/ui';
@@ -31,7 +32,6 @@ import { useTranslation } from 'react-i18next';
 
 import { useFormatter } from '../i18n/format.js';
 import { removeBanner, uploadAvatar, uploadBanner } from '../lib/avatar.js';
-import { useCustomStatus, usePresence } from '../lib/gateway-store.js';
 import { hexOf, profileThemeOf } from '../lib/profile-theme.js';
 import { currentUserKey, useCurrentUser, useUpdateProfile } from '../lib/session.js';
 import { isPlanLimit, openSettings, usePlan } from '../lib/subscription.js';
@@ -44,7 +44,6 @@ import {
   ProfileThemed,
   SubscriberBadge,
   ProfileHeader,
-  toHex,
 } from './profile-dialog.js';
 
 /** The ones offered at one click. Any other one is still available by hand with the picker. */
@@ -63,44 +62,8 @@ const COLORS = [
 const UPLOAD_BUTTON =
   'relative inline-flex h-9 cursor-pointer items-center gap-2 self-start rounded-ui bg-surface-raised px-3.5 text-base font-medium shadow-raised transition-[background-color,transform] duration-150 ease-out hover:bg-surface-hover active:scale-[0.97] has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-accent-hover has-[:disabled]:pointer-events-none has-[:disabled]:opacity-50';
 
-/**
- * What you've touched and haven't saved. What isn't here comes from the user as it arrives,
- * so a change made from elsewhere (another tab, the server) shows right away in the fields
- * you're not editing, and uploading an avatar doesn't erase what you've typed.
- */
-interface ProfileDraft {
-  readonly displayName?: string;
-  readonly bio?: string;
-  /** null is "not chosen": the strip and the avatar get the colour of their name. */
-  readonly accentColor?: string | null;
-  /** Klang 0.0.28: pronouns (P2), the two-colour theme (P4; null, none) and the links (P5). */
-  readonly pronouns?: string;
-  readonly profileColors?: ProfileColors | null;
-  readonly profileLinks?: readonly LinkDraft[];
-}
-
-/** A link as it's being written: both fields free until it's saved. */
-interface LinkDraft {
-  readonly url: string;
-  readonly label: string;
-}
-
 /** The pair a new theme starts with: the accent, darkened towards the bottom. */
 const DEFAULT_THEME: ProfileColors = [0x6d4aff, 0x1b1035];
-
-function sameColors(a: ProfileColors | null, b: ProfileColors | null): boolean {
-  return a === b || (a !== null && b !== null && a[0] === b[0] && a[1] === b[1]);
-}
-
-/** What's sent for the links: the written ones, trimmed; an empty label is none. */
-function linksToSave(links: readonly LinkDraft[]) {
-  return links
-    .filter((link) => link.url.trim() !== '' || link.label.trim() !== '')
-    .map((link) => ({
-      url: link.url.trim(),
-      label: link.label.trim() === '' ? null : link.label.trim(),
-    }));
-}
 
 export function ProfileSettings({ onGoToRegister }: { readonly onGoToRegister: () => void }) {
   const { t } = useTranslation(['settings', 'common']);
@@ -133,40 +96,22 @@ export function ProfileSettings({ onGoToRegister }: { readonly onGoToRegister: (
 
   if (!user) return null;
 
-  const savedColor = user.accentColor === null ? null : toHex(user.accentColor);
-  const displayName = draft.displayName ?? user.displayName;
-  const bio = draft.bio ?? user.bio ?? '';
-  const accentColor = draft.accentColor === undefined ? savedColor : draft.accentColor;
-  const bioToSave = bio.trim() === '' ? null : bio;
-  const pronouns = draft.pronouns ?? user.pronouns ?? '';
-  const pronounsToSave = pronouns.trim() === '' ? null : pronouns.trim();
-  const savedColors = user.profileColors ?? null;
-  const profileColors = draft.profileColors === undefined ? savedColors : draft.profileColors;
-  const savedLinks: readonly LinkDraft[] = (user.profileLinks ?? []).map((link) => ({
-    url: link.url,
-    label: link.label ?? '',
-  }));
-  const links = draft.profileLinks ?? savedLinks;
-  const savingLinks = linksToSave(links);
-  // Each link checked here with the API's rule, so the save button says it before the server.
-  const badLinks = links.map((link) =>
-    link.url.trim() === '' && link.label.trim() === ''
-      ? false
-      : !profileLinkInputSchema.safeParse({ url: link.url.trim(), label: link.label }).success,
-  );
-  const linksValid = !badLinks.some(Boolean);
-  // The preview, only with the ones that would be saved: what everyone else will see.
-  const previewLinks = linksToSave(links.filter((_, index) => badLinks[index] !== true));
-  const linksChanged = JSON.stringify(savingLinks) !== JSON.stringify(linksToSave(savedLinks));
-  const pronounsChanged = pronounsToSave !== (user.pronouns ?? null);
-  const colorsChanged = !sameColors(profileColors, savedColors);
-  const hasChanges =
-    displayName !== user.displayName ||
-    bioToSave !== (user.bio ?? null) ||
-    accentColor?.toLowerCase() !== savedColor?.toLowerCase() ||
-    pronounsChanged ||
-    colorsChanged ||
-    linksChanged;
+  const {
+    displayName,
+    bio,
+    bioToSave,
+    accentColor,
+    savedColors,
+    profileColors,
+    pronounsToSave,
+    pronouns,
+    links,
+    badLinks,
+    linksValid,
+    previewLinks,
+    hasChanges,
+    patch,
+  } = profileForm(user, draft);
   const shownName = displayName.trim() === '' ? user.displayName : displayName;
   const theme = profileThemeOf(profileColors);
   // Without Plus or Pro, a theme already there stays (docs/07, Q2) and can be removed, not changed.
@@ -184,27 +129,16 @@ export function ProfileSettings({ onGoToRegister }: { readonly onGoToRegister: (
 
   const submit = (event: SyntheticEvent): void => {
     event.preventDefault();
-    updateProfile.mutate(
-      {
-        displayName,
-        bio: bioToSave,
-        accentColor: accentColor === null ? null : Number.parseInt(accentColor.slice(1), 16),
-        // Only what changed: the colours, above all, are checked against the plan.
-        ...(pronounsChanged ? { pronouns: pronounsToSave } : {}),
-        ...(colorsChanged ? { profileColors } : {}),
-        ...(linksChanged ? { profileLinks: savingLinks } : {}),
+    updateProfile.mutate(patch, {
+      onSuccess: () => {
+        setDraft({});
+        setSaved(true);
+        // The notice goes away by itself: there's nothing left to save.
+        setTimeout(() => {
+          setSaved(false);
+        }, 2500);
       },
-      {
-        onSuccess: () => {
-          setDraft({});
-          setSaved(true);
-          // The notice goes away by itself: there's nothing left to save.
-          setTimeout(() => {
-            setSaved(false);
-          }, 2500);
-        },
-      },
-    );
+    });
   };
 
   const pickAvatar = (event: ChangeEvent<HTMLInputElement>): void => {

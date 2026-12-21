@@ -11,6 +11,8 @@
  * others too): the response brings your roles, and if it fails it goes back to how it was
  * with a toast.
  */
+import { useGatewayStore } from '@klang/client/gateway-store';
+import { isPending } from '@klang/client/messages';
 import {
   ErrorCode,
   grantsDangerousPermissions,
@@ -26,8 +28,6 @@ import { useId, useState, type ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
 
 import { ApiRequestError } from '../lib/api.js';
-import { useGatewayStore } from '../lib/gateway-store.js';
-import { isPending } from '../lib/messages.js';
 import { serverModerationCeiling, usePressRolePanel } from '../lib/role-panels.js';
 import { hex } from '../lib/servers.js';
 

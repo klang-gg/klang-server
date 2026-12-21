@@ -1,13 +1,6 @@
-import type { Call, VoiceState } from '@klang/shared';
 import { describe, expect, it } from 'vitest';
 
-import {
-  soundForPeer,
-  soundForScreenShare,
-  soundForPushToTalk,
-  pickTone,
-  type CallsState,
-} from './voice-sounds.js';
+import { soundForPeer, soundForScreenShare, soundForPushToTalk } from './voice-sounds.js';
 
 type ScreenChange = Parameters<typeof soundForScreenShare>[0];
 
@@ -59,102 +52,7 @@ describe('screen sharing', () => {
   });
 });
 
-const NOW = Date.parse('2026-10-10T12:00:00.000Z');
-const at = (seconds: number): string => new Date(NOW + seconds * 1000).toISOString();
-const ME = '1';
-const ANA = '2';
-
-function call(channelId: string, ringing: Call['ringing']): Call {
-  return {
-    guildId: `g${channelId}`,
-    channelId,
-    messageId: '9',
-    startedBy: ANA,
-    startedAt: at(-5),
-    ringing,
-  };
-}
-
-function inside(channelId: string, ...userIds: string[]): Record<string, VoiceState> {
-  return Object.fromEntries(
-    userIds.map((userId) => [userId, { channelId, userId } as unknown as VoiceState]),
-  );
-}
-
-function state(changes: Partial<CallsState>): CallsState {
-  return {
-    calls: {},
-    serverVoiceStates: undefined,
-    me: ME,
-    voiceChannelId: null,
-    doNotDisturb: false,
-    now: NOW,
-    ...changes,
-  };
-}
-
-/** The expected answer, typed so that renaming its fields reaches these literals too. */
-const tone = (expected: ReturnType<typeof pickTone>) => expected;
-
-describe('the call tone', () => {
-  const ringingMe = { c1: call('c1', [{ userId: ME, until: at(45) }]) };
-
-  it('incoming: I am being called and I am not inside; valid until it expires', () => {
-    expect(pickTone(state({ calls: ringingMe }))).toEqual(
-      tone({ tone: 'incoming', until: NOW + 45_000 }),
-    );
-  });
-
-  it('stops on accepting: I am already in that call', () => {
-    expect(
-      pickTone(
-        state({ calls: ringingMe, voiceChannelId: 'c1', serverVoiceStates: inside('c1', ANA, ME) }),
-      ).tone,
-    ).toBeNull();
-  });
-
-  it('stops on declining: it no longer rings for me', () => {
-    expect(pickTone(state({ calls: { c1: call('c1', []) } })).tone).toBeNull();
-  });
-
-  it('stops on expiring, after 45 seconds, without anything arriving', () => {
-    expect(pickTone(state({ calls: ringingMe, now: NOW + 45_001 })).tone).toBeNull();
-  });
-
-  it('with "Do not disturb" it is seen, but does not sound', () => {
-    expect(pickTone(state({ calls: ringingMe, doNotDisturb: true })).tone).toBeNull();
-  });
-
-  it('outgoing: I am alone in the call and it is still ringing for Ana', () => {
-    const calling = { c1: call('c1', [{ userId: ANA, until: at(45) }]) };
-    const waiting = state({
-      calls: calling,
-      voiceChannelId: 'c1',
-      serverVoiceStates: inside('c1', ME),
-    });
-    expect(pickTone(waiting)).toEqual(tone({ tone: 'outgoing', until: NOW + 45_000 }));
-
-    // Ana joins: the wait is over.
-    expect(pickTone({ ...waiting, serverVoiceStates: inside('c1', ME, ANA) }).tone).toBeNull();
-    // Ana declines, or the 45 seconds pass.
-    expect(pickTone({ ...waiting, calls: { c1: call('c1', []) } }).tone).toBeNull();
-    expect(pickTone({ ...waiting, now: NOW + 46_000 }).tone).toBeNull();
-  });
-
-  it('if I am called while waiting, incoming wins', () => {
-    const calls = {
-      c1: call('c1', [{ userId: ANA, until: at(45) }]),
-      c2: call('c2', [{ userId: ME, until: at(30) }]),
-    };
-    expect(
-      pickTone(state({ calls, voiceChannelId: 'c1', serverVoiceStates: inside('c1', ME) })),
-    ).toEqual(tone({ tone: 'incoming', until: NOW + 30_000 }));
-  });
-
-  it('without a session, nothing', () => {
-    expect(pickTone(state({ calls: ringingMe, me: null })).tone).toBeNull();
-  });
-});
+// The call tone's rules (`pickTone`) are tested in @klang/client (calls.test.ts).
 
 describe('push to talk', () => {
   it('on press it only sounds if you start being heard', () => {

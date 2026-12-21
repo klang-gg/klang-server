@@ -12,7 +12,8 @@
  *
  * The order (docs/01, a message's path): it's written to Postgres, published to
  * Valkey for the gateway, responded to, and **afterwards** the accessory bits (unreads and
- * mentions, notifications, stats and link previews), in the background and with retries.
+ * mentions, notifications, the phone's notifications' queue, stats and link previews), in the
+ * background and with retries.
  * None of the accessory bits makes the writer or the readers wait.
  */
 import type { schema } from '@klang/db';
@@ -37,6 +38,7 @@ import { countUnread, narrowMentions, resolveMentions, type Mentions } from './m
 import { createMessage, markRead, type MessageInteraction } from './messages.js';
 import { notifyMessage } from './notifications.js';
 import { preparePollAnswers } from './polls.js';
+import { queueMessagePush } from './push/queue.js';
 import { countMessage } from './stats/count.js';
 import { sendableSticker } from './stickers.js';
 import { announceRevival, followOnMessage, wasInactive } from './threads.js';
@@ -232,8 +234,28 @@ export async function sendMessage(
       authorId: authorId ?? 0n,
       hasAttachments: message.attachments.length > 0,
     });
+    // The phone's notifications (docs/19, M2): queued once the counters are added (or their
+    // first attempt failed), so the icon's number the consumer reads already counts this
+    // message. One Valkey trip, only with push configured; nothing in Postgres.
+    let pushQueued = false;
+    const queuePush = (): void => {
+      if (pushQueued) return;
+      pushQueued = true;
+      inBackground(
+        log,
+        'queue the phone notifications',
+        () => queueMessagePush(message, thread?.parent.id ?? null),
+        [],
+      );
+    };
     inBackground(log, 'add the unreads and the mentions', () =>
-      countUnread({ guildId, channelId, authorId: senderId, mentions, inThread: thread !== null }),
+      countUnread({
+        guildId,
+        channelId,
+        authorId: senderId,
+        mentions,
+        inThread: thread !== null,
+      }).finally(queuePush),
     );
     // Your own is read for the database too, and not only in your sessions (which consider
     // it read when their `MESSAGE_CREATE` arrives, without another event): without this,

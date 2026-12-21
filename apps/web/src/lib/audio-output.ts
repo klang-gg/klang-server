@@ -6,7 +6,7 @@
  * first time it's needed and isn't suspended: the voice one (RNNoise) goes in its own, which
  * does stop on leaving.
  */
-import { useGatewayStore } from './gateway-store.js';
+import { useGatewayStore } from '@klang/client/gateway-store';
 
 type ContextWithOutput = AudioContext & { setSinkId?: (id: string) => Promise<void> };
 
@@ -61,7 +61,7 @@ export function onOutputChange(notify: () => void): () => void {
 }
 
 // Changing the output in Settings (here or in another tab: it's this machine's,
-// voice-devices.ts) applies at once, also to what's already sounding through here.
+// @klang/client/voice-devices) applies at once, also to what's already sounding through here.
 useGatewayStore.subscribe((state, previous) => {
   if (context && state.settings?.outputDeviceId !== previous.settings?.outputDeviceId) {
     applyOutput(context);

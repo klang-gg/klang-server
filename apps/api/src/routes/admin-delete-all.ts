@@ -19,7 +19,6 @@ import {
   deleteAllMessagesSchema,
   generate,
   reasonEntry,
-  snowflakeSchema,
   timestampOf,
   type AdminMessagesSummary,
   type DecisionFacts,
@@ -37,10 +36,12 @@ import { publishToGuild } from '../gateway.js';
 import { logger } from '../logger.js';
 import { tombstoneInTransaction } from '../messages.js';
 import { BUCKETS, enforce } from '../rate-limit.js';
+import { anyIdSchema, optionalInternalId } from '../staff-ids.js';
 import { recordStaffAction, requireStaff } from '../staff.js';
 import { valkey } from '../valkey.js';
 
-const idParams = z.object({ id: snowflakeSchema });
+/** Every id of the panel takes the internal one or the compatible one (0.0.32, staff-ids.ts). */
+const idParams = z.object({ id: anyIdSchema });
 
 /** The summary's caps: beyond them it says "more than". */
 const MESSAGES_CAP = 50_000;
@@ -222,7 +223,7 @@ export function registerAdminDeleteAllRoutes(app: FastifyInstance): void {
     async (request): Promise<AdminMessagesSummary> => {
       await requireStaff(request, { admin: true });
       const { id } = idParams.parse(request.params);
-      return messagesSummary(BigInt(id));
+      return messagesSummary(id);
     },
   );
 
@@ -231,7 +232,7 @@ export function registerAdminDeleteAllRoutes(app: FastifyInstance): void {
     const { id } = idParams.parse(request.params);
     const body = deleteAllMessagesSchema.parse(request.body);
     await enforce(BUCKETS.deleteAllMessages, me.userId.toString(), reply);
-    const userId = BigInt(id);
+    const userId = id;
     if (reasonEntry(body.reasonCode).treatment === 'restricted') {
       throw new ApiError(ErrorCode.INVALID_BODY, 400, {
         reasonCode: 'Not with a restricted code: its evidence is kept one message at a time.',
@@ -267,7 +268,7 @@ export function registerAdminDeleteAllRoutes(app: FastifyInstance): void {
           statement: body.statement,
           internalNote: body.internalNote,
           automatedDetection: body.automatedDetection,
-          reportId: body.reportId === undefined ? undefined : BigInt(body.reportId),
+          reportId: optionalInternalId(body.reportId),
           facts: null,
         },
         { id: generate(), deferNotice: true },

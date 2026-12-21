@@ -8,10 +8,10 @@
  * list contains (`switcherItems`), how a query is read (`parseQuery`) and how it's ranked
  * (`rankSwitcher`), so it can all be tested alone.
  */
-import { isMutedNow, type Relationship, type Server } from '@klang/shared';
 
-import type { PrivateChannel, ReadState } from './gateway-store.js';
-import { newestFirst, lastActivityOf } from './sidebar-order.js';
+import type { PrivateChannel, ReadState } from '@klang/client/gateway-store';
+import { newestFirst, lastActivityOf } from '@klang/client/sidebar-order';
+import { isMutedNow, type Relationship, type Server } from '@klang/shared';
 
 export type SwitcherKind = 'server' | 'channel' | 'dm' | 'group' | 'friend';
 

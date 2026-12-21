@@ -10,6 +10,11 @@
  * Then it starts it with `infra/livekit.yaml`.
  *
  *   pnpm livekit
+ *
+ * Anything after it goes to the server as is. To reach it from a phone on the same Wi-Fi (the
+ * mobile app's call spike, docs/19), announce the PC's LAN address instead of 127.0.0.1:
+ *
+ *   pnpm livekit --node-ip 192.168.1.179
  */
 import { spawn, spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
@@ -85,10 +90,31 @@ async function install() {
 
 if (!existsSync(binary)) await install();
 
-// Only to check that the configuration exists before starting.
-await readFile(join(root, 'infra', 'livekit.yaml'));
+const configPath = join(root, 'infra', 'livekit.yaml');
+const config = await readFile(configPath, 'utf8');
 
-const child = spawn(binary, ['--config', join(root, 'infra', 'livekit.yaml')], {
+// `--node-ip` on the command line loses to the file's `rtc.node_ip`, so the address is
+// swapped in a copy of the configuration (next to the binary, out of git).
+const args = process.argv.slice(2);
+const nodeIpAt = args.indexOf('--node-ip');
+let configToUse = configPath;
+if (nodeIpAt !== -1) {
+  const nodeIp = args[nodeIpAt + 1];
+  if (!nodeIp || !/^[\d.]+$/.test(nodeIp)) {
+    console.error('--node-ip needs an IPv4 address, e.g. --node-ip 192.168.1.179');
+    process.exit(1);
+  }
+  args.splice(nodeIpAt, 2);
+  if (!/^ {2}node_ip: .*$/m.test(config)) {
+    console.error(`infra/livekit.yaml has no rtc.node_ip to replace.`);
+    process.exit(1);
+  }
+  configToUse = join(target, 'livekit.node-ip.yaml');
+  writeFileSync(configToUse, config.replace(/^ {2}node_ip: .*$/m, `  node_ip: ${nodeIp}`));
+  console.log(`Announcing ${nodeIp} instead of 127.0.0.1.`);
+}
+
+const child = spawn(binary, ['--config', configToUse, ...args], {
   stdio: 'inherit',
 });
 for (const signal of ['SIGINT', 'SIGTERM']) {

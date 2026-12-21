@@ -51,6 +51,7 @@ import { registerNotificationLevelRoutes } from './routes/notification-levels.js
 import { registerNotificationRoutes } from './routes/notifications.js';
 import { registerOvertureRoutes } from './routes/overture.js';
 import { registerConversationPinRoutes } from './routes/pinned-conversations.js';
+import { registerPushDeviceRoutes } from './routes/push-devices.js';
 import { registerRelationshipRoutes } from './routes/relationships.js';
 import { registerReportRoutes } from './routes/reports.js';
 import { registerRolePanelRoutes } from './routes/role-panels.js';
@@ -457,6 +458,7 @@ export function buildServer(options: ServerOptions = {}): FastifyInstance {
   registerChannelRoutes(app);
   registerMuteRoutes(app);
   registerNotificationLevelRoutes(app);
+  registerPushDeviceRoutes(app);
   registerDmPrivacyRoutes(app);
   registerConversationPinRoutes(app);
   registerSearchRoutes(app);

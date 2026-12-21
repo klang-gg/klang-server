@@ -22,10 +22,10 @@ interface AccountState {
 export const useAccountDeletion = create<AccountState>(() => ({ deletionScheduledFor: null }));
 
 /**
- * Settings › Security › "Active sessions" (`GET /users/@me/sessions`). Fetched again when the
- * gateway says the list changed (`SESSIONS_UPDATE`) or after a gap (a new `READY`).
+ * Settings › Security › "Active sessions" (`GET /users/@me/sessions`, @klang/client). Fetched
+ * again when the gateway says the list changed (`SESSIONS_UPDATE`) or after a gap (a new `READY`).
  */
-export const OPEN_SESSIONS_KEY = ['open-sessions'] as const;
+export { OPEN_SESSIONS_KEY } from '@klang/client/open-sessions';
 
 export const markDeletionPending = (when: string | null): void => {
   if (useAccountDeletion.getState().deletionScheduledFor === null) {

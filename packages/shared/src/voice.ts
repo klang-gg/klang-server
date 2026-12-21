@@ -204,6 +204,16 @@ export function presenceKey(userId: string): string {
 }
 
 /**
+ * A Better Auth session with a live gateway connection right now (docs/02, the phone's
+ * notifications): the connection's id, with the presence's expiry. The gateway writes it on
+ * entering and with every heartbeat and deletes it when that connection closes; the API reads it
+ * to know a phone has the app open (no notification goes to it then).
+ */
+export function liveSessionKey(authSessionId: string): string {
+  return `gw:live:${authSessionId}`;
+}
+
+/**
  * Where it's stored in Valkey (docs/01). Per server and not per channel: the READY needs
  * those of all of someone's servers, and this way it's one read per server.
  */

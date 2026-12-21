@@ -57,6 +57,16 @@ export const DEFAULT_NOTIFICATION_PREFERENCES = {
    * front. It isn't a notification, it's the window: it's separate from the master switch.
    */
   desktopCallsBringToFront: true,
+
+  // --- The phone (docs/19, M2; Klang 0.0.32) ---
+  /**
+   * A phone's notification carries the message's text ("Ana in #general" and what she wrote).
+   * Off, only who and where ("Ana mentioned you in #general"): with it on, the text goes through
+   * Apple or Google to reach the phone. What notifies on the phone is decided by the same keys
+   * as above (`wantsToKnow`), not by `desktopEnabled` nor `desktopSound`: the phone's switch
+   * and sound are the system's.
+   */
+  pushMessageText: true,
 } as const;
 
 export const dmNotificationsFromSchema = z.enum(['everyone', 'friends']);
@@ -84,6 +94,7 @@ export const notificationPreferencesSchema = z.object({
   desktopFriendRequests: z.boolean().catch(P.desktopFriendRequests),
   desktopCalls: z.boolean().catch(P.desktopCalls),
   desktopCallsBringToFront: z.boolean().catch(P.desktopCallsBringToFront),
+  pushMessageText: z.boolean().catch(P.pushMessageText),
 });
 export type NotificationPreferences = z.infer<typeof notificationPreferencesSchema>;
 
@@ -104,6 +115,7 @@ export const notificationPreferencesPatchSchema = z
     desktopFriendRequests: z.boolean(),
     desktopCalls: z.boolean(),
     desktopCallsBringToFront: z.boolean(),
+    pushMessageText: z.boolean(),
   })
   .partial();
 export type NotificationPreferencesPatch = z.infer<typeof notificationPreferencesPatchSchema>;

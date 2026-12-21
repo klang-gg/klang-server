@@ -1,7 +1,7 @@
+import { useGatewayStore } from '@klang/client/gateway-store';
 import { useQueryClient } from '@tanstack/react-query';
 import { useEffect } from 'react';
 
-import { useGatewayStore } from './gateway-store.js';
 import { gateway } from './gateway.js';
 import { currentUserKey, settingsKey } from './session.js';
 

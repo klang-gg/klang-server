@@ -54,6 +54,7 @@ import { db } from './db.js';
 import { ApiError } from './errors.js';
 import { logger } from './logger.js';
 import { refundPayment, refundableOf } from './refunds.js';
+import { internalId, optionalInternalId, searchedId } from './staff-ids.js';
 import { adminUsers, recordStaffAction } from './staff.js';
 import { stripeApi, type StripeChargeInfo, type StripeInvoiceInfo } from './stripe-api.js';
 import { cancelAtPeriodEnd, readManaged, stripeManagement } from './stripe-manage.js';
@@ -157,7 +158,8 @@ export async function listSubscriptions(
   const q = filters.q;
   if (q) {
     const pattern = `%${q.replace(/[%_\\]/g, '\\$&')}%`;
-    const isId = /^\d{1,20}$/.test(q);
+    // A number finds by either id, the internal one or the compatible one (0.0.32, staff-ids.ts).
+    const wantedId = searchedId(q);
     const isCustomer = /^cus_[A-Za-z0-9]{1,64}$/.test(q);
     let customers: bigint[];
     [users, matchedGuilds, customers] = await Promise.all([
@@ -169,7 +171,7 @@ export async function listSubscriptions(
             ilike(schema.users.username, pattern),
             ilike(schema.users.displayName, pattern),
             ilike(schema.users.email, pattern),
-            isId ? eq(schema.users.id, BigInt(q)) : undefined,
+            wantedId === null ? undefined : eq(schema.users.id, wantedId),
           ),
         )
         .limit(200)
@@ -182,7 +184,7 @@ export async function listSubscriptions(
             eq(schema.guilds.type, 'server'),
             or(
               ilike(schema.guilds.name, pattern),
-              isId ? eq(schema.guilds.id, BigInt(q)) : undefined,
+              wantedId === null ? undefined : eq(schema.guilds.id, wantedId),
             ),
           ),
         )
@@ -199,7 +201,7 @@ export async function listSubscriptions(
     ]);
     users = [...users, ...customers];
   }
-  const before = filters.before === undefined ? undefined : BigInt(filters.before);
+  const before = optionalInternalId(filters.before);
 
   const s = schema.subscriptions;
   const g = schema.guildSubscriptions;
@@ -827,8 +829,8 @@ export async function createGrant(input: CreateGrant, staffId: bigint): Promise<
       until: 'The end date must be in the future and no more than ten years from now.',
     });
   }
-  const userId = input.userId === undefined ? null : BigInt(input.userId);
-  const guildId = input.guildId === undefined ? null : BigInt(input.guildId);
+  const userId = input.userId === undefined ? null : internalId(input.userId);
+  const guildId = input.guildId === undefined ? null : internalId(input.guildId);
 
   if (userId !== null) {
     // Nobody gifts themselves a plan: it looks bad in the audit log and isn't needed.

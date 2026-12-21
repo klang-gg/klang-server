@@ -4,7 +4,8 @@
  *
  * To paint one its id is enough: the image is at `stickers/<id>` on the CDN. To send them
  * (the picker) we need those of **your** servers, which arrive with each server in the
- * `READY` and are kept up to date with `GUILD_STICKERS_UPDATE`.
+ * `READY` and are kept up to date with `GUILD_STICKERS_UPDATE`: that part is
+ * @klang/client/stickers, shared with the phone (docs/19, M1-S).
  */
 import {
   ANIMATION_PROBE_LENGTH,
@@ -19,45 +20,29 @@ import {
   stickerFitSize,
   stickerUrl,
   type StickerFormat,
-  type Server,
   type StickerWithAuthor,
-  type ServerSticker,
 } from '@klang/shared';
-import { useMemo } from 'react';
 
 import { formatter } from '../i18n/format.js';
 import { translate } from '../i18n/index.js';
 
 import { api } from './api.js';
 import { CDN_URL } from './env.js';
-import { useGatewayStore } from './gateway-store.js';
 
 /** The URL of a sticker's image. */
 export function stickerImageUrl(id: string): string {
   return stickerUrl(CDN_URL, id);
 }
 
-/** A server with its stickers, for the picker. */
-export interface ServerStickers {
-  readonly server: Server;
-  readonly stickers: readonly ServerSticker[];
-}
-
-/** The servers that have stickers, in the rail's order. */
-export function serversWithStickers(servers: readonly Server[]): ServerStickers[] {
-  return servers.flatMap((server) =>
-    server.stickers.length > 0 ? [{ server, stickers: server.stickers }] : [],
-  );
-}
-
-/**
- * The stickers of all your servers. It subscribes to the whole server list, which only
- * changes when a server changes (not with every message): use it in what opens on demand.
- */
-export function useMyServersStickers(): readonly ServerStickers[] {
-  const servers = useGatewayStore((state) => state.servers);
-  return useMemo(() => serversWithStickers(servers), [servers]);
-}
+export {
+  serversWithStickers,
+  stickerSections,
+  stickerToSend,
+  useMyServersStickers,
+  type ServerStickers,
+  type StickerSection,
+  type StickerWithServer,
+} from '@klang/client/stickers';
 
 // --- Server settings › Stickers ---
 

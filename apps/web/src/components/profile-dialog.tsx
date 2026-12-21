@@ -3,6 +3,7 @@
  * a DM's right column: the card with its strip or banner, the subscriber badge and the
  * dates.
  */
+import { useMembers, useProfile, usePresence } from '@klang/client/gateway-store';
 import {
   UserFlag,
   hasUserFlag,
@@ -41,7 +42,6 @@ import { useFormatter } from '../i18n/format.js';
 import { shownPresence } from '../lib/bots.js';
 import { useOpenDirectMessage } from '../lib/conversations.js';
 import { dmClosedReason, useFriendsSince, useFriendshipState } from '../lib/friendship.js';
-import { useMembers, useProfile, usePresence } from '../lib/gateway-store.js';
 import { gateway } from '../lib/gateway.js';
 import { useServerProfile } from '../lib/guild-profile.js';
 import { useSellsPlans } from '../lib/instance.js';

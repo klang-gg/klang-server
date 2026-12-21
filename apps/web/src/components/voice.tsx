@@ -6,6 +6,14 @@
  * from LiveKit, and it's only known while inside the same channel.
  */
 import {
+  liveProfile,
+  selectUser,
+  useLiveConversation,
+  useGatewayStore,
+  useMembers,
+  useProfile,
+} from '@klang/client/gateway-store';
+import {
   SCREEN_SHARE_QUALITIES,
   Permission,
   qualityFits,
@@ -70,14 +78,6 @@ import {
 import { useTranslation } from 'react-i18next';
 
 import { formatterFor, useFormatter } from '../i18n/format.js';
-import {
-  liveProfile,
-  selectUser,
-  useLiveConversation,
-  useGatewayStore,
-  useMembers,
-  useProfile,
-} from '../lib/gateway-store.js';
 import { useSellsPlans } from '../lib/instance.js';
 import { useOpenProfile, type OpenProfile } from '../lib/profile-card.js';
 import { can } from '../lib/servers.js';

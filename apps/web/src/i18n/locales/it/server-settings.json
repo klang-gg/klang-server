@@ -266,9 +266,11 @@
     "confirmCategoryText": "La categoria sparisce e i suoi canali restano sciolti, con i permessi che ereditavano.",
     "confirmChannelText": "Il canale e tutto quello che è stato scritto spariscono per tutti.",
     "rolesAndMembers": "Ruoli e persone",
-    "addRole": "Aggiungi un ruolo",
+    "addRoleOrMember": "Aggiungi un ruolo o un membro",
     "someone": "Qualcuno",
     "removeRole": "Rimuovi questo ruolo dal canale",
+    "removeMember": "Rimuovi questo membro dal canale",
+    "noMembersFound": "Nessuno con questo nome.",
     "saveError": "Impossibile salvare. Forse stai modificando un permesso che tu non hai.",
     "triState": {
       "deny": "Nega",

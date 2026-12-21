@@ -12,7 +12,6 @@ import {
   removeGrantSchema,
   paymentsQuerySchema,
   refundSchema,
-  snowflakeSchema,
   type AdminUserBilling,
   type AdminServerBilling,
   type AdminGrant,
@@ -38,9 +37,11 @@ import {
   refundCharge,
   revokeNow,
 } from '../admin-billing.js';
+import { anyIdSchema, optionalInternalId } from '../staff-ids.js';
 import { recordStaffAction, requireStaff } from '../staff.js';
 
-const idParams = z.object({ id: snowflakeSchema });
+/** Every id of the panel takes the internal one or the compatible one (0.0.32, staff-ids.ts). */
+const idParams = z.object({ id: anyIdSchema });
 /** A Stripe charge: `ch_…`, or `py_…` for some payment methods. */
 const paymentParams = z.object({ paymentId: z.string().regex(/^(ch|py)_[A-Za-z0-9]{1,64}$/) });
 
@@ -58,12 +59,12 @@ export function registerAdminBillingRoutes(app: FastifyInstance): void {
   app.get('/api/admin/v1/subscriptions/:id', async (request): Promise<AdminSubscription> => {
     const me = await requireStaff(request, { admin: true });
     const { id } = idParams.parse(request.params);
-    const profile = await subscriptionDetails(BigInt(id));
+    const profile = await subscriptionDetails(id);
     await recordStaffAction({
       staffId: me.userId,
       action: 'billing_view',
       targetType: 'subscription',
-      targetId: BigInt(id),
+      targetId: id,
     });
     return profile;
   });
@@ -74,12 +75,12 @@ export function registerAdminBillingRoutes(app: FastifyInstance): void {
       const me = await requireStaff(request, { admin: true });
       const { id } = idParams.parse(request.params);
       const { after } = paymentsQuerySchema.parse(request.query);
-      const payments = await subscriptionPayments(BigInt(id), after);
+      const payments = await subscriptionPayments(id, after);
       await recordStaffAction({
         staffId: me.userId,
         action: 'billing_view',
         targetType: 'subscription',
-        targetId: BigInt(id),
+        targetId: id,
         details: { what: 'payments', after: after ?? null },
       });
       return payments;
@@ -90,7 +91,7 @@ export function registerAdminBillingRoutes(app: FastifyInstance): void {
     const me = await requireStaff(request, { admin: true });
     const { id } = idParams.parse(request.params);
     const { reason: reason } = subscriptionActionSchema.parse(request.body);
-    await cancelSubscriptionAtPeriodEnd(BigInt(id), me.userId, reason);
+    await cancelSubscriptionAtPeriodEnd(id, me.userId, reason);
     return reply.status(204).send();
   });
 
@@ -98,7 +99,7 @@ export function registerAdminBillingRoutes(app: FastifyInstance): void {
     const me = await requireStaff(request, { admin: true });
     const { id } = idParams.parse(request.params);
     const { reason: reason } = subscriptionActionSchema.parse(request.body);
-    await revokeNow(BigInt(id), me.userId, reason);
+    await revokeNow(id, me.userId, reason);
     return reply.status(204).send();
   });
 
@@ -108,12 +109,12 @@ export function registerAdminBillingRoutes(app: FastifyInstance): void {
     const me = await requireStaff(request, { admin: true });
     const { id } = idParams.parse(request.params);
     const { after } = paymentsQuerySchema.parse(request.query);
-    const payments = await userPayments(BigInt(id), after);
+    const payments = await userPayments(id, after);
     await recordStaffAction({
       staffId: me.userId,
       action: 'billing_view',
       targetType: 'user',
-      targetId: BigInt(id),
+      targetId: id,
       details: { what: 'payments', after: after ?? null },
     });
     return payments;
@@ -132,12 +133,12 @@ export function registerAdminBillingRoutes(app: FastifyInstance): void {
   app.get('/api/admin/v1/users/:id/billing', async (request): Promise<AdminUserBilling> => {
     const me = await requireStaff(request, { admin: true });
     const { id } = idParams.parse(request.params);
-    const billing = await userBilling(BigInt(id));
+    const billing = await userBilling(id);
     await recordStaffAction({
       staffId: me.userId,
       action: 'billing_view',
       targetType: 'user',
-      targetId: BigInt(id),
+      targetId: id,
     });
     return billing;
   });
@@ -145,12 +146,12 @@ export function registerAdminBillingRoutes(app: FastifyInstance): void {
   app.get('/api/admin/v1/guilds/:id/billing', async (request): Promise<AdminServerBilling> => {
     const me = await requireStaff(request, { admin: true });
     const { id } = idParams.parse(request.params);
-    const billing = await guildBilling(BigInt(id));
+    const billing = await guildBilling(id);
     await recordStaffAction({
       staffId: me.userId,
       action: 'billing_view',
       targetType: 'guild',
-      targetId: BigInt(id),
+      targetId: id,
     });
     return billing;
   });
@@ -162,7 +163,7 @@ export function registerAdminBillingRoutes(app: FastifyInstance): void {
     const { active: activeOnly, before } = grantListQuerySchema.parse(request.query);
     return listGrants({
       active: activeOnly === '1',
-      before: before === undefined ? undefined : BigInt(before),
+      before: optionalInternalId(before),
     });
   });
 
@@ -176,7 +177,7 @@ export function registerAdminBillingRoutes(app: FastifyInstance): void {
     const me = await requireStaff(request, { admin: true });
     const { id } = idParams.parse(request.params);
     const { reason: reason } = removeGrantSchema.parse(request.body);
-    await removeGrant(BigInt(id), me.userId, reason);
+    await removeGrant(id, me.userId, reason);
     return reply.status(204).send();
   });
 }

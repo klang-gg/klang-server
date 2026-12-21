@@ -27,6 +27,7 @@ import {
   type KeyboardCoordinateGetter,
   type UniqueIdentifier,
 } from '@dnd-kit/core';
+import { moveToGap } from '@klang/client/sidebar-order';
 import type { Server } from '@klang/shared';
 import { cn } from '@klang/ui';
 import {
@@ -38,8 +39,6 @@ import {
   type SyntheticEvent,
 } from 'react';
 import { useTranslation } from 'react-i18next';
-
-import { moveToGap } from '../lib/sidebar-order.js';
 
 /** What a server's icon needs to be picked up. */
 export interface IconDragHandle {

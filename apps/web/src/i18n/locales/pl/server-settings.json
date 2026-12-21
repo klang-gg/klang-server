@@ -269,9 +269,11 @@
     "confirmCategoryText": "Kategoria znika, a jej kanały zostają bez kategorii, z uprawnieniami, które dziedziczyły.",
     "confirmChannelText": "Kanał i wszystko, co na nim napisano, zniknie dla wszystkich.",
     "rolesAndMembers": "Role i osoby",
-    "addRole": "Dodaj rolę",
+    "addRoleOrMember": "Dodaj rolę lub członka",
     "someone": "Ktoś",
     "removeRole": "Usuń tę rolę z kanału",
+    "removeMember": "Usuń tego członka z kanału",
+    "noMembersFound": "Nikogo o takiej nazwie.",
     "saveError": "Nie udało się zapisać. Możliwe, że zmieniasz uprawnienie, którego nie masz.",
     "triState": {
       "deny": "Odbierz",

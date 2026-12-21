@@ -1,3 +1,4 @@
+import { withChannelTickets, useGatewayStore } from '@klang/client/gateway-store';
 import {
   DEFAULT_EVERYONE_PERMISSIONS,
   Permission,
@@ -8,7 +9,6 @@ import {
 } from '@klang/shared';
 import { beforeEach, describe, expect, it } from 'vitest';
 
-import { withChannelTickets, useGatewayStore } from './gateway-store.js';
 import { transferCandidates } from './tickets.js';
 
 /**

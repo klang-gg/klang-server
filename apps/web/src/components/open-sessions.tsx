@@ -13,41 +13,49 @@
  * is fetched when the section opens and again when the gateway says it changed
  * (`SESSIONS_UPDATE`: a session closed or a sign-in elsewhere), without polling.
  */
+import {
+  activeToday,
+  sessionName,
+  useCloseOtherSessions,
+  useCloseSession,
+  useOpenSessions,
+} from '@klang/client/open-sessions';
 import type { OpenSession } from '@klang/shared';
 import { Button, IconButton, Logo, showToast } from '@klang/ui';
 import { LogOut } from '@klang/ui/icons';
-import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { Monitor, MonitorSmartphone, Smartphone } from 'lucide-react';
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 
 import { useFormatter } from '../i18n/format.js';
-import { OPEN_SESSIONS_KEY, longDate, exitToSignIn } from '../lib/account.js';
-import { ApiRequestError, api } from '../lib/api.js';
+import { longDate, exitToSignIn } from '../lib/account.js';
+import { ApiRequestError } from '../lib/api.js';
 
 import { ConfirmDialog } from './confirm-dialog.js';
-
-const sessionsKey = OPEN_SESSIONS_KEY;
-const DAY_MS = 86_400_000;
 
 /** "Chrome on Windows", "Desktop app on macOS"… with whatever is known. */
 function useNameOf(): (session: OpenSession) => string {
   const { t } = useTranslation('settings');
   return (session) => {
-    if (session.device === 'desktop-app') {
-      return session.os === null
-        ? t('security.sessions.app')
-        : t('security.sessions.appOn', { os: session.os });
+    const name = sessionName(session);
+    switch (name.key) {
+      case 'app':
+        return t('security.sessions.app');
+      case 'appOn':
+        return t('security.sessions.appOn', { os: name.os });
+      case 'mobileApp':
+        return t('security.sessions.mobileApp');
+      case 'mobileAppOn':
+        return t('security.sessions.mobileAppOn', { os: name.os });
+      case 'browserOn':
+        return t('security.sessions.browserOn', { browser: name.browser, os: name.os });
+      case 'browser':
+        return name.browser;
+      case 'unknownBrowserOn':
+        return t('security.sessions.unknownBrowserOn', { os: name.os });
+      case 'unknown':
+        return t('security.sessions.unknown');
     }
-    if (session.browser !== null && session.os !== null) {
-      return t('security.sessions.browserOn', {
-        browser: session.browser,
-        os: session.os,
-      });
-    }
-    if (session.browser !== null) return session.browser;
-    if (session.os !== null) return t('security.sessions.unknownBrowserOn', { os: session.os });
-    return t('security.sessions.unknown');
   };
 }
 
@@ -61,7 +69,7 @@ function DeviceChip({ device }: { readonly device: OpenSession['device'] }) {
     >
       {device === 'desktop-app' ? (
         <Logo className="size-5" />
-      ) : device === 'mobile' ? (
+      ) : device === 'mobile' || device === 'mobile-app' ? (
         <Smartphone className="size-5" />
       ) : device === 'computer' ? (
         <Monitor className="size-5" />
@@ -85,7 +93,7 @@ function SessionRow({
   const { t } = useTranslation('settings');
   const f = useFormatter();
   const name = useNameOf()(session);
-  const today = now - Date.parse(session.lastActiveAt) < DAY_MS;
+  const today = activeToday(session, now);
 
   return (
     <li
@@ -130,7 +138,6 @@ function SessionRow({
 
 export function OpenSessions() {
   const { t } = useTranslation(['settings', 'common']);
-  const queryClient = useQueryClient();
   // With one-day precision: it doesn't need to advance while it is being looked at.
   const [now] = useState(() => Date.now());
   const nameOf = useNameOf();
@@ -140,55 +147,16 @@ export function OpenSessions() {
   const [confirming, setConfirming] = useState(false);
   const [closingOthers, setClosingOthers] = useState(false);
 
-  const sessions = useQuery({
-    queryKey: sessionsKey,
-    queryFn: () => api.get<OpenSession[]>('/api/v1/users/@me/sessions'),
-    // When the section opens, always the current list.
-    staleTime: 0,
-  });
-
-  /** Removes what is closed from the list, at once; if the API says no, it comes back. */
-  const removeFromList = async (keep: (session: OpenSession) => boolean) => {
-    await queryClient.cancelQueries({ queryKey: sessionsKey });
-    const before = queryClient.getQueryData<OpenSession[]>(sessionsKey);
-    queryClient.setQueryData<OpenSession[]>(sessionsKey, before?.filter(keep));
-    return { before };
-  };
-  const onFailure = (
-    error: unknown,
-    context: { before?: OpenSession[] | undefined } | undefined,
-  ) => {
-    queryClient.setQueryData(sessionsKey, context?.before);
+  const sessions = useOpenSessions();
+  // The list has already come back when this is called.
+  const onFailure = (error: unknown) => {
     showToast(error instanceof ApiRequestError ? error.message : t('security.sessions.error'), {
       kind: 'error',
     });
   };
-
-  const closeOne = useMutation({
-    mutationFn: (session: OpenSession) => api.delete(`/api/v1/users/@me/sessions/${session.id}`),
-    onMutate: (session) => removeFromList((other) => other.id !== session.id),
-    onError: (error, _variables, context) => {
-      onFailure(error, context);
-    },
-    onSuccess: (_response, session) => {
-      // This one: it is signing out. The API has already deleted the cookie; the gateway also cuts it off.
-      if (session.current) exitToSignIn();
-    },
-    onSettled: (_response, _error, session) => {
-      if (!session.current) void queryClient.invalidateQueries({ queryKey: sessionsKey });
-    },
-  });
-
-  const closeOthers = useMutation({
-    mutationFn: () => api.delete('/api/v1/users/@me/sessions'),
-    onMutate: () => removeFromList((session) => session.current),
-    onError: (error, _variables, context) => {
-      onFailure(error, context);
-    },
-    onSettled: () => {
-      void queryClient.invalidateQueries({ queryKey: sessionsKey });
-    },
-  });
+  // This one is signing out. The API has already deleted the cookie; the gateway also cuts it off.
+  const closeOne = useCloseSession({ onFailure, onClosedHere: exitToSignIn });
+  const closeOthers = useCloseOtherSessions({ onFailure });
 
   const list = sessions.data ?? [];
   const hasOthers = list.some((session) => !session.current);

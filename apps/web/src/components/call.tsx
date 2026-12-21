@@ -2,7 +2,17 @@
  * Calls in DMs and groups (docs/05): the call buttons, the call panel with its tiles (video or
  * avatar), the incoming call notice and the row that records it in the conversation.
  */
-import { callSummary, type Message, type PublicUser } from '@klang/shared';
+import { callDuration, callRow } from '@klang/client/call-row';
+import { callTiles, type CallTile } from '@klang/client/call-tiles';
+import {
+  liveProfile,
+  selectUser,
+  useCallsOutsideRequests,
+  useGatewayStore,
+  useProfile,
+} from '@klang/client/gateway-store';
+import { layoutGrid } from '@klang/client/video-grid';
+import type { Message, PublicUser } from '@klang/shared';
 import {
   Avatar,
   Button,
@@ -30,8 +40,8 @@ import { useTranslation } from 'react-i18next';
 
 import { useFormatter, type Formatter } from '../i18n/format.js';
 import { SafeTrans } from '../i18n/safe-trans.js';
-import { callTiles, type CallTile } from '../lib/call-tiles.js';
 import {
+  canRingAgain,
   startCall,
   declineCall,
   useCallParticipants,
@@ -40,20 +50,12 @@ import {
   ringAgain,
 } from '../lib/calls.js';
 import { useCallNotification } from '../lib/desktop.js';
-import {
-  liveProfile,
-  selectUser,
-  useCallsOutsideRequests,
-  useGatewayStore,
-  useProfile,
-} from '../lib/gateway-store.js';
 import { serverAvatarOf } from '../lib/guild-profile.js';
 import { useNickname } from '../lib/nicknames.js';
 import type { OpenProfile } from '../lib/profile-card.js';
 import { startTone, stopTone } from '../lib/sounds.js';
 import { readItem } from '../lib/stored-item.js';
 import { selectStreamerActive, useStreamerMode } from '../lib/streamer-mode.js';
-import { layoutGrid } from '../lib/video-grid.js';
 import { pickTone } from '../lib/voice-sounds.js';
 import {
   cameraTrack,
@@ -445,7 +447,12 @@ export function CallPanel({
 
   const inCallIds = new Set(inCall.map((voiceState) => voiceState.userId));
   const ringing = people.filter((p) => ringingIds.includes(p.id) && !inCallIds.has(p.id));
-  const missing = people.filter((p) => p.id !== me?.id && !inCallIds.has(p.id));
+  const offerRingAgain = canRingAgain({
+    people: people.map((p) => p.id),
+    me: me?.id,
+    inCall: inCallIds,
+    ringing: ringingIds,
+  });
 
   // Me first, then the others in the order they joined: nobody moves when muting (call-tiles.ts).
   const tiles = callTiles({ inCall, ringing, myId: me?.id });
@@ -632,7 +639,7 @@ export function CallPanel({
               <CameraButton />
               <ScreenShareButton />
             </div>
-            {missing.length > 0 && ringing.length === 0 ? (
+            {offerRingAgain ? (
               <Button
                 variant="secondary"
                 size="sm"
@@ -900,14 +907,13 @@ export function IncomingCall() {
 
 /** How long it lasted, said the way it's said: "12 minutes", "1 hour and 5 minutes", "a few seconds". */
 function readableDuration(ms: number, t: TFunction<'voice'>, f: Formatter): string {
-  const minutes = Math.round(ms / 60_000);
-  if (minutes < 1) return t('duration.fewSeconds');
-  if (minutes < 60) return t('duration.minutes', { count: minutes });
-  const hours = Math.floor(minutes / 60);
-  const rest = minutes % 60;
+  const duration = callDuration(ms);
+  if (duration === null) return t('duration.fewSeconds');
+  const { hours, minutes } = duration;
+  if (hours === 0) return t('duration.minutes', { count: minutes });
   const h = t('duration.hours', { count: hours });
   // "1 hour and 5 minutes": each language puts its own "and" (Intl.ListFormat).
-  return rest === 0 ? h : f.list([h, t('duration.minutes', { count: rest })]);
+  return minutes === 0 ? h : f.list([h, t('duration.minutes', { count: minutes })]);
 }
 
 /** A call's row in the conversation: ongoing, missed or with how long it lasted. */
@@ -925,12 +931,8 @@ export function CallRow({
   const { t } = useTranslation('voice');
   const f = useFormatter();
   const amInside = useAmInside(message.channelId);
-  const summary = callSummary(
-    message.call ?? { endedAt: null, participantIds: [] },
-    message.author?.id ?? null,
-    message.createdAt,
-  );
-  const missed = summary.kind === 'missed';
+  // Which sentence, and whether "Join" goes with it: the phone's row says the same (docs/19).
+  const { sentence, missed, canJoin } = callRow(message, { isMine, amInside });
   // With their current name, like in a normal message, and it leads to their profile. The name
   // goes in each language's sentence (`<quien>{{nombre}}</quien>`), not in here.
   const author = useProfile(message.author);
@@ -959,19 +961,17 @@ export function CallRow({
         {missed ? <PhoneMissed className="size-4" /> : <Phone className="size-4" />}
       </span>
       <p className="min-w-0 text-base text-secondary">
-        {summary.kind === 'ongoing' ? (
+        {sentence.kind === 'ongoing' ? (
           <SafeTrans t={t} i18nKey="row.ongoing" values={{ name }} components={{ who }} />
-        ) : missed ? (
-          isMine ? (
-            t('row.noAnswer')
-          ) : (
-            <SafeTrans t={t} i18nKey="row.missed" values={{ name }} components={{ who }} />
-          )
+        ) : sentence.kind === 'noAnswer' ? (
+          t('row.noAnswer')
+        ) : sentence.kind === 'missed' ? (
+          <SafeTrans t={t} i18nKey="row.missed" values={{ name }} components={{ who }} />
         ) : (
           <SafeTrans
             t={t}
             i18nKey="row.ended"
-            values={{ name, duration: readableDuration(summary.durationMs, t, f) }}
+            values={{ name, duration: readableDuration(sentence.durationMs, t, f) }}
             components={{ who }}
           />
         )}{' '}
@@ -979,7 +979,7 @@ export function CallRow({
           {time}
         </time>
       </p>
-      {summary.kind === 'ongoing' && !amInside ? (
+      {canJoin ? (
         <Button
           size="sm"
           className="ml-1 h-7 shrink-0 rounded-full bg-success px-3 text-white hover:bg-success hover:brightness-110"

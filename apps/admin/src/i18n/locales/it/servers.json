@@ -22,7 +22,7 @@
         "empty": "Il team non ne ha rimosso nessuno."
       }
     },
-    "search": "Cerca per nome",
+    "search": "Cerca per nome o ID",
     "ownedBy": "di proprietà di {{name}}",
     "noOwner": "Senza proprietario",
     "hidden": "Rimosso da Esplora",

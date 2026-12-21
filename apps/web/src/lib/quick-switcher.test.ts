@@ -1,7 +1,7 @@
+import type { PrivateChannel } from '@klang/client/gateway-store';
 import type { PublicUser, Relationship, Server } from '@klang/shared';
 import { describe, expect, it } from 'vitest';
 
-import type { PrivateChannel } from './gateway-store.js';
 import {
   fold,
   isSwitcherShortcut,

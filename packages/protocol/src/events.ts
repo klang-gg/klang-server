@@ -1119,13 +1119,28 @@ export const guildMemberRemovePayloadSchema = z.object({
   userId: snowflakeSchema,
 });
 
-/** A `REQUEST_MEMBERS` page. `nextCursor` is null when there's nothing left. */
+/**
+ * The answer to a `REQUEST_MEMBERS`: a page, a search, who is online or some people. Only a page
+ * (`query` null, without `online` or `userIds`) moves the client's cursor; `nextCursor` is null
+ * when there's nothing left, and always in the other three.
+ */
 export const guildMembersChunkPayloadSchema = z.object({
   guildId: snowflakeSchema,
   members: z.array(guildMemberSchema),
   nextCursor: snowflakeSchema.nullable(),
   query: z.string().nullable(),
   nonce: z.string().nullable(),
+  /**
+   * Klang 0.0.32: it answers `online: true`, the server's members whom its path shows online (up
+   * to `ONLINE_MEMBERS_LIMIT`). Missing in the other kinds, and in everything a gateway from
+   * before 0.0.32 sends.
+   */
+  online: z.literal(true).optional(),
+  /**
+   * Klang 0.0.32: it answers `userIds`, which come back as they were asked (up to 100; `members`
+   * has those of them who are members). Missing in the other kinds.
+   */
+  userIds: z.array(snowflakeSchema).optional(),
   /** What the ones on this page are playing (only those who play and share it). */
   activities: z.array(userActivitySchema),
   /**

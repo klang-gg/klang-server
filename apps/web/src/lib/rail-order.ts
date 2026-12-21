@@ -8,9 +8,10 @@
  * back for an instant to how it was. That's why what arrives while something of yours is in
  * flight is ignored and, afterwards, any notice of an order of yours that isn't the last one.
  */
+import { useGatewayStore } from '@klang/client/gateway-store';
+import { sameOrder } from '@klang/client/sidebar-order';
+
 import { api } from './api.js';
-import { useGatewayStore } from './gateway-store.js';
-import { sameOrder } from './sidebar-order.js';
 
 let inFlight = 0;
 /** The orders this tab has sent, as text, and the last one. */

@@ -22,7 +22,7 @@
         "empty": "Das Team hat keinen entfernt."
       }
     },
-    "search": "Nach Name suchen",
+    "search": "Nach Name oder ID suchen",
     "ownedBy": "gehört {{name}}",
     "noOwner": "Ohne Eigentümer",
     "hidden": "Aus Entdecken entfernt",

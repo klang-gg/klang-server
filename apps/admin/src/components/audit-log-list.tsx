@@ -19,6 +19,7 @@ import { useTranslation } from 'react-i18next';
 import { activeLanguage } from '../i18n/index.js';
 import type { AuditFilters } from '../lib/decisions.js';
 import { formatDay } from '../lib/format.js';
+import { shownTargetId } from '../lib/ids.js';
 import { removalDetail } from '../lib/removals.js';
 
 import { SearchBox } from './common.js';
@@ -206,43 +207,45 @@ function Target({ row }: { readonly row: AdminLogRow }) {
   const { t } = useTranslation('decisions');
   if (!row.targetType || !row.targetId) return null;
   const id = row.targetId;
+  // What's painted is the compatible id, the one the app copies (0.0.32); the link, the internal.
+  const shown = shownTargetId(row.targetType, id);
   const label = t(`audit.targets.${row.targetType as 'user'}`, { defaultValue: row.targetType });
   const text = (
     <>
-      {label} <span className="font-mono">{id.slice(-6)}</span>
+      {label} <span className="font-mono">{shown.slice(-6)}</span>
     </>
   );
   const cls = 'text-xs text-accent-text hover:underline';
   if (row.targetType === 'user') {
     return (
-      <Link to="/users/$id" params={{ id }} className={cls} title={id}>
+      <Link to="/users/$id" params={{ id }} className={cls} title={shown}>
         {text}
       </Link>
     );
   }
   if (row.targetType === 'guild') {
     return (
-      <Link to="/servers/$id" params={{ id }} className={cls} title={id}>
+      <Link to="/servers/$id" params={{ id }} className={cls} title={shown}>
         {text}
       </Link>
     );
   }
   if (row.targetType === 'application') {
     return (
-      <Link to="/applications/$id" params={{ id }} className={cls} title={id}>
+      <Link to="/applications/$id" params={{ id }} className={cls} title={shown}>
         {text}
       </Link>
     );
   }
   if (row.targetType === 'report') {
     return (
-      <Link to="/reports/$id" params={{ id }} search={{}} className={cls} title={id}>
+      <Link to="/reports/$id" params={{ id }} search={{}} className={cls} title={shown}>
         {text}
       </Link>
     );
   }
   return (
-    <span className="text-xs text-muted" title={id}>
+    <span className="text-xs text-muted" title={shown}>
       {text}
     </span>
   );

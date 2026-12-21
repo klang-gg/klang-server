@@ -22,7 +22,7 @@
         "empty": "A equipe não retirou nenhum."
       }
     },
-    "search": "Buscar por nome",
+    "search": "Buscar por nome ou ID",
     "ownedBy": "de {{name}}",
     "noOwner": "Sem dono",
     "hidden": "Retirado do Explorar",

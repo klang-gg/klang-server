@@ -41,7 +41,6 @@ import {
   relationshipsQuerySchema,
   removeRelationshipsSchema,
   sharedAccountsSchema,
-  snowflakeSchema,
   staffNotesQuerySchema,
   staffReasonSchema,
   type AdminLogRow,
@@ -63,6 +62,7 @@ import { publishToUser, revokeGatewayTickets } from '../gateway.js';
 import { readStaffDetails } from '../legacy-stored.js';
 import { pauseJoins, resumeJoins } from '../raid-protection.js';
 import { BUCKETS, enforce } from '../rate-limit.js';
+import { anyIdSchema, internalId } from '../staff-ids.js';
 import {
   adminUsers,
   assertNotStaff,
@@ -72,7 +72,8 @@ import {
   type StaffAction,
 } from '../staff.js';
 
-const idParams = z.object({ id: snowflakeSchema });
+/** Every id of the panel takes the internal one or the compatible one (0.0.32, staff-ids.ts). */
+const idParams = z.object({ id: anyIdSchema });
 
 // --- Internal notes ---
 
@@ -297,12 +298,12 @@ export async function sharedCounts(
 const TEXT_SEARCH_DAYS = 90;
 
 const auditQuery = z.object({
-  staffId: snowflakeSchema.optional(),
+  staffId: anyIdSchema.optional(),
   targetType: z.string().trim().min(1).max(40).optional(),
-  targetId: snowflakeSchema.optional(),
+  targetId: anyIdSchema.optional(),
   action: z.enum(schema.staffAction.enumValues).optional(),
   q: z.string().trim().min(1).max(100).optional(),
-  before: snowflakeSchema.optional(),
+  before: anyIdSchema.optional(),
 });
 
 async function auditRows(where: ReturnType<typeof and>): Promise<AdminPage<AdminLogRow>> {
@@ -332,15 +333,16 @@ export function registerAdminAccountRoutes(app: FastifyInstance): void {
   app.get('/api/admin/v1/notes', async (request): Promise<{ items: AdminStaffNote[] }> => {
     await requireStaff(request);
     const { targetType, targetId } = staffNotesQuerySchema.parse(request.query);
-    await assertNoteTarget(targetType, BigInt(targetId));
-    return { items: await notesOf(targetType, BigInt(targetId)) };
+    const target = internalId(targetId);
+    await assertNoteTarget(targetType, target);
+    return { items: await notesOf(targetType, target) };
   });
 
   app.post('/api/admin/v1/notes', async (request, reply) => {
     const me = await requireStaff(request);
     const { targetType, targetId, body } = createStaffNoteSchema.parse(request.body);
     await enforce(BUCKETS.staffNotes, me.userId.toString(), reply);
-    const target = BigInt(targetId);
+    const target = internalId(targetId);
     await assertNoteTarget(targetType, target);
     const now = new Date();
     const [row] = await db
@@ -391,18 +393,18 @@ export function registerAdminAccountRoutes(app: FastifyInstance): void {
     const [before] = await db
       .select({ until: schema.reports.legalHoldUntil })
       .from(schema.reports)
-      .where(eq(schema.reports.id, BigInt(id)))
+      .where(eq(schema.reports.id, id))
       .limit(1);
     if (!before) throw new ApiError(ErrorCode.UNKNOWN_REPORT, 404);
     await db
       .update(schema.reports)
       .set({ legalHoldUntil: date, legalHoldReason: reason, legalHoldBy: me.userId })
-      .where(eq(schema.reports.id, BigInt(id)));
+      .where(eq(schema.reports.id, id));
     await recordStaffAction({
       staffId: me.userId,
       action: 'report_legal_hold',
       targetType: 'report',
-      targetId: BigInt(id),
+      targetId: id,
       reason,
       details: { until: date.toISOString(), before: before.until?.toISOString() ?? null },
     });
@@ -416,13 +418,13 @@ export function registerAdminAccountRoutes(app: FastifyInstance): void {
     const [lifted] = await db
       .update(schema.reports)
       .set({ legalHoldUntil: null, legalHoldReason: null, legalHoldBy: null })
-      .where(and(eq(schema.reports.id, BigInt(id)), isNotNull(schema.reports.legalHoldUntil)))
+      .where(and(eq(schema.reports.id, id), isNotNull(schema.reports.legalHoldUntil)))
       .returning({ id: schema.reports.id });
     if (!lifted) {
       const [exists] = await db
         .select({ id: schema.reports.id })
         .from(schema.reports)
-        .where(eq(schema.reports.id, BigInt(id)))
+        .where(eq(schema.reports.id, id))
         .limit(1);
       if (!exists) throw new ApiError(ErrorCode.UNKNOWN_REPORT, 404);
       return reply.status(204).send();
@@ -431,7 +433,7 @@ export function registerAdminAccountRoutes(app: FastifyInstance): void {
       staffId: me.userId,
       action: 'report_legal_hold_lift',
       targetType: 'report',
-      targetId: BigInt(id),
+      targetId: id,
       reason,
     });
     return reply.status(204).send();
@@ -445,7 +447,7 @@ export function registerAdminAccountRoutes(app: FastifyInstance): void {
       const me = await requireStaff(request);
       const { id } = idParams.parse(request.params);
       const { type, before } = relationshipsQuerySchema.parse(request.query);
-      const userId = BigInt(id);
+      const userId = id;
       // The staff's graph isn't looked into from the panel (as no decision is taken about them).
       await assertNotStaff(userId);
       const basis = await relationshipsBasis(me.userId, userId);
@@ -509,7 +511,7 @@ export function registerAdminAccountRoutes(app: FastifyInstance): void {
     const me = await requireStaff(request);
     const { id } = idParams.parse(request.params);
     const body = removeRelationshipsSchema.parse(request.body);
-    const userId = BigInt(id);
+    const userId = id;
     await assertNotStaff(userId);
     if (body.type === 'blocked') {
       throw new ApiError(ErrorCode.INVALID_BODY, 400, {
@@ -523,7 +525,7 @@ export function registerAdminAccountRoutes(app: FastifyInstance): void {
     const mirror = MIRROR[type];
 
     let removed = 0;
-    const targets = body.targetIds?.map(BigInt);
+    const targets = body.targetIds?.map(internalId);
     while (removed < RELATIONSHIPS_REMOVE_MAX) {
       const batch = await db
         .select({ targetId: schema.relationships.targetId })
@@ -582,11 +584,11 @@ export function registerAdminAccountRoutes(app: FastifyInstance): void {
     const { id } = idParams.parse(request.params);
     const { sessionId, kind, reason } = sharedAccountsSchema.parse(request.body);
     await enforce(BUCKETS.sharedAccounts, me.userId.toString(), reply);
-    const userId = BigInt(id);
+    const userId = id;
     const [session] = await db
       .select({ ipAddress: schema.sessions.ipAddress, deviceId: schema.sessions.deviceId })
       .from(schema.sessions)
-      .where(and(eq(schema.sessions.id, BigInt(sessionId)), eq(schema.sessions.userId, userId)))
+      .where(and(eq(schema.sessions.id, internalId(sessionId)), eq(schema.sessions.userId, userId)))
       .limit(1);
     if (!session) throw new ApiError(ErrorCode.UNKNOWN_SESSION, 404);
     const value = kind === 'ip' ? countableIp(session.ipAddress) : session.deviceId;
@@ -624,7 +626,7 @@ export function registerAdminAccountRoutes(app: FastifyInstance): void {
     const me = await requireStaff(request);
     const { id } = idParams.parse(request.params);
     const { reason } = staffReasonSchema.parse(request.body);
-    const userId = BigInt(id);
+    const userId = id;
     const [onStaff] = await db
       .select({ userId: schema.staffMembers.userId })
       .from(schema.staffMembers)
@@ -665,7 +667,7 @@ export function registerAdminAccountRoutes(app: FastifyInstance): void {
     app[method]('/api/admin/v1/guilds/:id/join-pause', async (request, reply) => {
       const me = await requireStaff(request);
       const { id } = idParams.parse(request.params);
-      const guildId = BigInt(id);
+      const guildId = id;
       const [guild] = await db
         .select({ id: schema.guilds.id })
         .from(schema.guilds)
@@ -703,13 +705,20 @@ export function registerAdminAccountRoutes(app: FastifyInstance): void {
   /** The whole log, with filters (admins): each one by its index (docs/02). */
   app.get('/api/admin/v1/audit-logs', async (request) => {
     await requireStaff(request, { admin: true });
-    const { staffId, targetType, targetId, action, q, before } = auditQuery.parse(request.query);
+    const {
+      staffId: byStaff,
+      targetType,
+      targetId,
+      action,
+      q,
+      before,
+    } = auditQuery.parse(request.query);
     const pattern = q === undefined ? null : `%${q.replace(/[%_\\]/g, '\\$&')}%`;
     return auditRows(
       and(
-        staffId === undefined ? undefined : eq(schema.staffAuditLogs.staffId, BigInt(staffId)),
+        byStaff === undefined ? undefined : eq(schema.staffAuditLogs.staffId, byStaff),
         targetType === undefined ? undefined : eq(schema.staffAuditLogs.targetType, targetType),
-        targetId === undefined ? undefined : eq(schema.staffAuditLogs.targetId, BigInt(targetId)),
+        targetId === undefined ? undefined : eq(schema.staffAuditLogs.targetId, targetId),
         action === undefined ? undefined : eq(schema.staffAuditLogs.action, action),
         pattern === null
           ? undefined
@@ -720,7 +729,7 @@ export function registerAdminAccountRoutes(app: FastifyInstance): void {
                 fromTimestamp(Date.now() - TEXT_SEARCH_DAYS * 86_400_000),
               ),
             ),
-        before === undefined ? undefined : lt(schema.staffAuditLogs.id, BigInt(before)),
+        before === undefined ? undefined : lt(schema.staffAuditLogs.id, before),
       ),
     );
   });
@@ -733,12 +742,12 @@ export function registerAdminAccountRoutes(app: FastifyInstance): void {
     app.get(`/api/admin/v1/${route}/:id/audit-log`, async (request) => {
       await requireStaff(request);
       const { id } = idParams.parse(request.params);
-      const { before } = z.object({ before: snowflakeSchema.optional() }).parse(request.query);
+      const { before } = z.object({ before: anyIdSchema.optional() }).parse(request.query);
       return auditRows(
         and(
           eq(schema.staffAuditLogs.targetType, targetType),
-          eq(schema.staffAuditLogs.targetId, BigInt(id)),
-          before === undefined ? undefined : lt(schema.staffAuditLogs.id, BigInt(before)),
+          eq(schema.staffAuditLogs.targetId, id),
+          before === undefined ? undefined : lt(schema.staffAuditLogs.id, before),
         ),
       );
     });

@@ -179,11 +179,20 @@ export function emojisAsText(text: string): string {
 /** What makes a grapheme an emoji: a pictograph, a flag or a keycap (1️⃣). */
 const PICTOGRAPH = /\p{Extended_Pictographic}|\p{Regional_Indicator}|[#*0-9]️?⃣/u;
 
-const segmenter = new Intl.Segmenter('es', { granularity: 'grapheme' });
+/**
+ * Made on first use, not when the module loads: React Native's engine (Hermes) has no
+ * `Intl.Segmenter`, and the mobile app installs a polyfill at startup (docs/19). Created at import
+ * time, it would break every module that imports this one before the polyfill runs.
+ */
+let segmenter: Intl.Segmenter | undefined;
+function graphemeSegmenter(): Intl.Segmenter {
+  segmenter ??= new Intl.Segmenter('es', { granularity: 'grapheme' });
+  return segmenter;
+}
 
 /** A text's graphemes, as the reader counts them. */
 export function graphemesOf(text: string): string[] {
-  return [...segmenter.segment(text)].map((s) => s.segment);
+  return [...graphemeSegmenter().segment(text)].map((s) => s.segment);
 }
 
 /** Whether a grapheme is a Unicode emoji. */
@@ -221,7 +230,7 @@ export function isOnlyEmojis(text: string): boolean {
       continue;
     }
     // Grapheme by grapheme, stopping at the first one that isn't valid: without splitting the whole text.
-    for (const { segment } of segmenter.segment(token.text)) {
+    for (const { segment } of graphemeSegmenter().segment(token.text)) {
       if (/^\s+$/u.test(segment)) continue;
       if (!isUnicodeEmoji(segment)) return false;
       count += 1;

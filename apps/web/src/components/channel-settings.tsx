@@ -1,15 +1,17 @@
+import { useMembers } from '@klang/client/gateway-store';
 import { SLOWMODE_OPTIONS, Permission, type Server, type ServerChannel } from '@klang/shared';
 import {
+  Avatar,
   Button,
   Dialog,
   DialogClose,
   DialogContent,
   DialogTitle,
   IconButton,
-  Menu,
-  MenuContent,
-  MenuItem,
-  MenuTrigger,
+  Input,
+  Popover,
+  PopoverContent,
+  PopoverTrigger,
   Tabs,
   TabsContent,
   TabsList,
@@ -20,11 +22,17 @@ import {
 } from '@klang/ui';
 import { Check, Plus, ShieldCheck, SlidersHorizontal, X, type Icon } from '@klang/ui/icons';
 import { Minus, Trash2, Webhook } from 'lucide-react';
-import { useState, type SyntheticEvent } from 'react';
+import { useRef, useState, type RefObject, type SyntheticEvent } from 'react';
 import { useTranslation } from 'react-i18next';
 
 import { useFormatter } from '../i18n/format.js';
-import { useMembers } from '../lib/gateway-store.js';
+import {
+  blankOverwrite,
+  memberCandidates,
+  memberName,
+  revertOverwrite,
+} from '../lib/channel-overwrites.js';
+import { gateway } from '../lib/gateway.js';
 import { channelPermissionCatalog } from '../lib/permission-catalog.js';
 import {
   hex,
@@ -39,6 +47,7 @@ import {
 
 import { ConfirmDialog } from './confirm-dialog.js';
 import { NativeSelect } from './server-dialogs.js';
+import { useLoadMembers } from './server-members.js';
 import { WebhookSettings } from './webhook-settings.js';
 
 type OverwriteState = 'deny' | 'neutral' | 'allow';
@@ -118,12 +127,137 @@ function TriState({
   );
 }
 
+const PICKER_ROW = cn(
+  'flex h-8 w-full items-center gap-2.5 rounded-ui px-2.5 text-left text-base text-primary outline-none',
+  'transition-[background-color] duration-150 ease-out',
+  'hover:bg-surface-hover focus-visible:bg-surface-hover',
+);
+
+/**
+ * What the "+" offers (docs/08, the Permissions list): the roles without an overwrite here and,
+ * below, the members, the loaded ones filtering as one types and the gateway asked for the rest
+ * (whoever already has one isn't offered). Mounted only while it's open: that's when the first
+ * page of members is asked for, if nobody had.
+ */
+function AddTargetPicker({
+  server,
+  roles,
+  taken,
+  searchRef,
+  onPick,
+}: {
+  readonly server: Server;
+  readonly roles: readonly Server['roles'][number][];
+  readonly taken: ReadonlySet<string>;
+  /** The search, which takes the focus on opening. */
+  readonly searchRef: RefObject<HTMLInputElement | null>;
+  readonly onPick: (targetId: string, targetType: Overwrite['targetType']) => void;
+}) {
+  const { t } = useTranslation('serverSettings');
+  const f = useFormatter();
+  useLoadMembers(server.id);
+  const members = useMembers(server.id);
+  const [search, setSearch] = useState('');
+  const results = memberCandidates(Object.values(members), search, taken, f.compare);
+
+  return (
+    <>
+      {roles.length > 0 ? (
+        <section className="flex flex-col">
+          <h4 className="px-2.5 pb-1 pt-1.5 text-xs font-medium text-muted">
+            {t('sections.roles')}
+          </h4>
+          <ul className="flex max-h-44 flex-col overflow-y-auto">
+            {roles.map((role) => (
+              <li key={role.id}>
+                <button
+                  type="button"
+                  className={PICKER_ROW}
+                  onClick={() => {
+                    onPick(role.id, 'role');
+                  }}
+                >
+                  <span
+                    aria-hidden="true"
+                    className="size-3 shrink-0 rounded-full"
+                    style={{
+                      backgroundColor: role.color ? hex(role.color) : 'var(--text-muted)',
+                    }}
+                  />
+                  <span className="truncate">{role.name}</span>
+                </button>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ) : null}
+
+      <section
+        className={cn('flex flex-col', roles.length > 0 && 'mt-1 border-t border-line pt-1')}
+      >
+        <h4 className="px-2.5 pb-1 pt-1.5 text-xs font-medium text-muted">
+          {t('sections.members')}
+        </h4>
+        <div className="px-1 pb-1">
+          <Input
+            type="search"
+            value={search}
+            placeholder={t('members.searchMembers')}
+            aria-label={t('members.searchMembers')}
+            ref={searchRef}
+            onChange={(event) => {
+              const text = event.target.value;
+              setSearch(text);
+              // What isn't loaded is asked for (it lands with the loaded ones): that way anyone
+              // can be found. The gateway takes 32 characters at most.
+              const query = text.trim().slice(0, 32);
+              if (query !== '') void gateway.searchMembers(server.id, query);
+            }}
+          />
+        </div>
+        {search.trim() !== '' && results.length === 0 ? (
+          <p className="px-2.5 py-1.5 text-sm text-muted">{t('channel.noMembersFound')}</p>
+        ) : (
+          <ul className="flex flex-col">
+            {results.map((member) => {
+              const name = memberName(member);
+              return (
+                <li key={member.user.id}>
+                  <button
+                    type="button"
+                    className={PICKER_ROW}
+                    onClick={() => {
+                      onPick(member.user.id, 'member');
+                    }}
+                  >
+                    <Avatar
+                      size="xs"
+                      name={name}
+                      src={member.avatarUrl ?? member.user.avatarUrl}
+                      accentColor={member.user.accentColor}
+                    />
+                    <span className="min-w-0 truncate">{name}</span>
+                    <span className="min-w-0 flex-1 truncate text-sm text-muted">
+                      {member.user.username}
+                    </span>
+                  </button>
+                </li>
+              );
+            })}
+          </ul>
+        )}
+      </section>
+    </>
+  );
+}
+
 /**
  * A channel's permissions: for each role (or person), what's granted or taken away here on
  * top of what their role says.
  *
  * Each click is saved right away: it's a setting, not a form, and what you see is always
- * what there is.
+ * what there is. If the API refuses it (a permission one doesn't have, someone above in the
+ * hierarchy), the row goes back to what it had and the usual error shows.
  */
 function ChannelPermissions({
   server,
@@ -142,6 +276,8 @@ function ChannelPermissions({
   // What was just touched wins over what arrived, until the new one arrives.
   const [local, setLocal] = useState<Record<string, Overwrite>>({});
   const [selected, setSelected] = useState<string | null>(everyone?.id ?? null);
+  const [adding, setAdding] = useState(false);
+  const searchRef = useRef<HTMLInputElement>(null);
 
   const list = overwrites.data ?? [];
   const byId = new Map(list.map((o) => [o.targetId, local[o.targetId] ?? o]));
@@ -153,20 +289,19 @@ function ChannelPermissions({
     ...[...byId.keys()].filter((id) => id !== everyone?.id),
   ];
 
-  const nameOf = (id: string): { name: string; color: number | null } => {
-    const role = server.roles.find((r) => r.id === id);
-    if (role) return { name: role.isEveryone ? '@everyone' : role.name, color: role.color || null };
-    const member = members[id];
-    return {
-      name: member?.nickname ?? member?.user.displayName ?? t('channel.someone'),
-      color: null,
-    };
-  };
+  const isRole = (id: string): boolean => server.roles.some((r) => r.id === id);
 
   const withoutOverwrite = server.roles.filter((r) => !r.isEveryone && !byId.has(r.id));
   const current = selected === null ? undefined : byId.get(selected);
   const myPermissions = BigInt(server.permissions);
   const isAdmin = (myPermissions & Permission.ADMINISTRATOR) !== 0n;
+
+  const add = (targetId: string, targetType: Overwrite['targetType']): void => {
+    // Blank until a permission changes: nothing is saved for adding it.
+    setLocal((before) => ({ ...before, [targetId]: blankOverwrite(targetId, targetType) }));
+    setSelected(targetId);
+    setAdding(false);
+  };
 
   const change = (bit: bigint, state: OverwriteState): void => {
     if (selected === null) return;
@@ -176,15 +311,18 @@ function ChannelPermissions({
     if (state === 'allow') allow |= bit;
     if (state === 'deny') deny |= bit;
 
-    const isRole = server.roles.some((r) => r.id === selected);
     const next: Overwrite = {
       targetId: selected,
-      targetType: isRole ? 'role' : 'member',
+      targetType: previous?.targetType ?? (isRole(selected) ? 'role' : 'member'),
       allow: allow.toString(),
       deny: deny.toString(),
     };
     setLocal((before) => ({ ...before, [selected]: next }));
-    set.mutate(next);
+    set.mutate(next, {
+      onError: () => {
+        setLocal((before) => revertOverwrite(before, next, previous));
+      },
+    });
   };
 
   return (
@@ -192,41 +330,49 @@ function ChannelPermissions({
       <div className="flex flex-col gap-1">
         <div className="flex items-center justify-between pb-1">
           <p className="text-xs font-medium text-muted">{t('channel.rolesAndMembers')}</p>
-          {withoutOverwrite.length > 0 ? (
-            <Menu>
-              <MenuTrigger asChild>
-                <IconButton label={t('channel.addRole')} size="xs">
-                  <Plus aria-hidden="true" />
-                </IconButton>
-              </MenuTrigger>
-              <MenuContent align="start">
-                {withoutOverwrite.map((role) => (
-                  <MenuItem
-                    key={role.id}
-                    onSelect={() => {
-                      setLocal((before) => ({
-                        ...before,
-                        [role.id]: { targetId: role.id, targetType: 'role', allow: '0', deny: '0' },
-                      }));
-                      setSelected(role.id);
-                    }}
-                  >
-                    <span
-                      aria-hidden="true"
-                      className="size-3 rounded-full"
-                      style={{
-                        backgroundColor: role.color ? hex(role.color) : 'var(--text-muted)',
-                      }}
-                    />
-                    {role.name}
-                  </MenuItem>
-                ))}
-              </MenuContent>
-            </Menu>
-          ) : null}
+          <Popover
+            // Modal: opened from a dialog, whose scroll lock would take the wheel away from it.
+            modal
+            open={adding}
+            onOpenChange={setAdding}
+          >
+            <PopoverTrigger asChild>
+              <IconButton label={t('channel.addRoleOrMember')} size="xs">
+                <Plus aria-hidden="true" />
+              </IconButton>
+            </PopoverTrigger>
+            <PopoverContent
+              side="bottom"
+              align="start"
+              label={t('channel.addRoleOrMember')}
+              className="flex w-64 flex-col p-1"
+              // The search takes the focus, not the first role. Here and not with `autoFocus`:
+              // before the popover's focus trap starts, the dialog's would take it back.
+              onOpenAutoFocus={(event) => {
+                event.preventDefault();
+                searchRef.current?.focus();
+              }}
+            >
+              <AddTargetPicker
+                server={server}
+                roles={withoutOverwrite}
+                taken={new Set(byId.keys())}
+                searchRef={searchRef}
+                onPick={add}
+              />
+            </PopoverContent>
+          </Popover>
         </div>
         {targets.map((id) => {
-          const { name, color } = nameOf(id);
+          const role = server.roles.find((r) => r.id === id);
+          const member = role ? undefined : members[id];
+          const name = role
+            ? role.isEveryone
+              ? '@everyone'
+              : role.name
+            : member
+              ? memberName(member)
+              : t('channel.someone');
           return (
             <button
               key={id}
@@ -240,11 +386,20 @@ function ChannelPermissions({
                 selected === id ? 'bg-surface-selected' : 'hover:bg-surface-raised',
               )}
             >
-              <span
-                aria-hidden="true"
-                className="size-2.5 shrink-0 rounded-full"
-                style={{ backgroundColor: color ? hex(color) : 'var(--text-muted)' }}
-              />
+              {role ? (
+                <span
+                  aria-hidden="true"
+                  className="size-2.5 shrink-0 rounded-full"
+                  style={{ backgroundColor: role.color ? hex(role.color) : 'var(--text-muted)' }}
+                />
+              ) : (
+                <Avatar
+                  size="xs"
+                  name={name}
+                  src={member ? (member.avatarUrl ?? member.user.avatarUrl) : null}
+                  accentColor={member?.user.accentColor ?? null}
+                />
+              )}
               <span className="truncate">{name}</span>
             </button>
           );
@@ -299,11 +454,11 @@ function ChannelPermissions({
             }}
           >
             <Trash2 aria-hidden="true" />
-            {t('channel.removeRole')}
+            {isRole(selected) ? t('channel.removeRole') : t('channel.removeMember')}
           </Button>
         ) : null}
 
-        {set.isError ? (
+        {set.isError || remove.isError ? (
           <p role="alert" className="text-sm text-danger-text">
             {t('channel.saveError')}
           </p>

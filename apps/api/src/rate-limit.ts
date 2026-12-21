@@ -327,6 +327,11 @@ export const BUCKETS = {
    */
   mute: { name: 'mute', capacity: 30, windowSeconds: 60 },
   /**
+   * Registering or forgetting this session's phone (docs/19, M2): the app does it when it starts
+   * and when the system renews its token, a few times a day.
+   */
+  pushDevice: { name: 'push-device', capacity: 20, windowSeconds: 10 * 60 },
+  /**
    * Pinning or unpinning a DM or a group (docs/03, pinned conversations): like muting,
    * each change notifies all your sessions. With ten pinned at most, thirty a minute is
    * enough to reorder them all twice.

@@ -254,7 +254,7 @@ services:
 
   # The migrations, before the API starts (and before every update).
   migrate:
-    image: ${KLANG_IMAGES:-ghcr.io/klang-gg/klang-}api:${KLANG_VERSION:-0.0.31}
+    image: ${KLANG_IMAGES:-ghcr.io/klang-gg/klang-}api:${KLANG_VERSION:-0.0.32}
     build: { context: .., dockerfile: apps/api/Dockerfile }
     restart: 'no'
     depends_on:
@@ -264,7 +264,7 @@ services:
     command: ['node', '/app/packages/db/dist/migrate.js']
 
   api:
-    image: ${KLANG_IMAGES:-ghcr.io/klang-gg/klang-}api:${KLANG_VERSION:-0.0.31}
+    image: ${KLANG_IMAGES:-ghcr.io/klang-gg/klang-}api:${KLANG_VERSION:-0.0.32}
     build: { context: .., dockerfile: apps/api/Dockerfile }
     restart: unless-stopped
     depends_on:
@@ -282,7 +282,7 @@ services:
       <<: *node-health
 
   gateway:
-    image: ${KLANG_IMAGES:-ghcr.io/klang-gg/klang-}gateway:${KLANG_VERSION:-0.0.31}
+    image: ${KLANG_IMAGES:-ghcr.io/klang-gg/klang-}gateway:${KLANG_VERSION:-0.0.32}
     build: { context: .., dockerfile: apps/gateway/Dockerfile }
     restart: unless-stopped
     depends_on:
@@ -299,7 +299,7 @@ services:
       <<: *node-health
 
   bot-gateway:
-    image: ${KLANG_IMAGES:-ghcr.io/klang-gg/klang-}bot-gateway:${KLANG_VERSION:-0.0.31}
+    image: ${KLANG_IMAGES:-ghcr.io/klang-gg/klang-}bot-gateway:${KLANG_VERSION:-0.0.32}
     build: { context: .., dockerfile: apps/bot-gateway/Dockerfile }
     restart: unless-stopped
     depends_on:
@@ -316,7 +316,7 @@ services:
       <<: *node-health
 
   web:
-    image: ${KLANG_IMAGES:-ghcr.io/klang-gg/klang-}web:${KLANG_VERSION:-0.0.31}
+    image: ${KLANG_IMAGES:-ghcr.io/klang-gg/klang-}web:${KLANG_VERSION:-0.0.32}
     build: { context: .., dockerfile: apps/web/Dockerfile }
     restart: unless-stopped
     environment:
@@ -329,7 +329,7 @@ services:
       start_period: 5s
 
   admin:
-    image: ${KLANG_IMAGES:-ghcr.io/klang-gg/klang-}admin:${KLANG_VERSION:-0.0.31}
+    image: ${KLANG_IMAGES:-ghcr.io/klang-gg/klang-}admin:${KLANG_VERSION:-0.0.32}
     build: { context: .., dockerfile: apps/admin/Dockerfile }
     restart: unless-stopped
     environment:

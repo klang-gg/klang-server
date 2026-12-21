@@ -15,8 +15,9 @@
  * since the 0.0.25, through Klang's image proxy (`proxyUrl`, docs/09): the website never sees
  * the reader's IP.
  */
+import { embedBarColor } from '@klang/client/embeds';
 import { playerUrl, videoFromUrl, type Embed, type Message } from '@klang/shared';
-import { IconButton, Skeleton, cn, relativeLuminance } from '@klang/ui';
+import { IconButton, Skeleton, cn } from '@klang/ui';
 import { X } from '@klang/ui/icons';
 import { Play } from 'lucide-react';
 import { memo, useEffect, useState, type CSSProperties } from 'react';
@@ -24,7 +25,6 @@ import { useTranslation } from 'react-i18next';
 
 import { remainingEmbedWait, useEmbedPlayer } from '../lib/embeds.js';
 import { shownImage } from '../lib/external-images.js';
-import { hex } from '../lib/servers.js';
 
 import { MEDIA_FRAME, reservedBox } from './attachments.js';
 
@@ -39,13 +39,8 @@ const WIDTH = 'w-full max-w-[432px]';
  * the two themes can't be seen and in the other looks like a border. Then, the neutral one.
  */
 function barStyle(color: number | null): CSSProperties | undefined {
-  if (color === null) return undefined;
-  const light = relativeLuminance({
-    r: (color >> 16) & 0xff,
-    g: (color >> 8) & 0xff,
-    b: color & 0xff,
-  });
-  return light > 0.75 || light < 0.03 ? undefined : { backgroundColor: hex(color) };
+  const shown = embedBarColor(color);
+  return shown === null ? undefined : { backgroundColor: shown };
 }
 
 export function Bar({ color }: { readonly color: number | null }) {
@@ -337,19 +332,8 @@ function Placeholder({ url }: { readonly url: string }) {
   );
 }
 
-/**
- * If the message is just the URL of an image, the text is redundant: the image is shown (like
- * in Discord). With a video or a page, the link stays.
- */
-export function isImageOnly(message: Message): boolean {
-  const [only, ...rest] = message.embeds ?? [];
-  return (
-    only?.type === 'image' &&
-    only.image !== null &&
-    rest.length === 0 &&
-    message.content.trim() === only.url
-  );
-}
+/** If the message is just the URL of an image, the image is shown without the text (@klang/client). */
+export { isImageOnly } from '@klang/client/embeds';
 
 export interface MessageEmbedsProps {
   readonly message: Message;

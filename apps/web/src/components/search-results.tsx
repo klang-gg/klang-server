@@ -7,6 +7,16 @@
  * Virtualised, like every message list, and paged: the next page is
  * requested when getting close to the end.
  */
+import { selectUser, useGatewayStore } from '@klang/client/gateway-store';
+import {
+  QUICK_FILTERS,
+  hasQuickFilter,
+  searchFailure,
+  searchResultCount,
+  searchResultRows,
+  toggleQuickFilter,
+  type SearchResultRow,
+} from '@klang/client/search';
 import type { Message, SearchSort } from '@klang/shared';
 import {
   Button,
@@ -39,8 +49,6 @@ import {
 import { useEffect, useMemo, useRef, type KeyboardEvent } from 'react';
 import { useTranslation } from 'react-i18next';
 
-import { ApiRequestError } from '../lib/api.js';
-import { selectUser, useGatewayStore } from '../lib/gateway-store.js';
 import {
   clearSearchHistory,
   submitSearch,
@@ -57,9 +65,7 @@ import { senderName } from '../lib/webhooks.js';
 import type { MentionContext } from './conversation.js';
 import { MessageListItem } from './message-list-item.js';
 
-type Row =
-  | { readonly kind: 'channel'; readonly key: string; readonly channelId: string }
-  | { readonly kind: 'message'; readonly key: string; readonly message: Message };
+type Row = SearchResultRow;
 
 /** The sort orders; their name and detail, in `search:results.orders.<value>`. */
 const SORT_ORDERS: readonly { value: SearchSort; Icon: LucideIcon }[] = [
@@ -68,41 +74,22 @@ const SORT_ORDERS: readonly { value: SearchSort; Icon: LucideIcon }[] = [
   { value: 'relevance', Icon: TextSearch },
 ];
 
-/**
- * The filters that are added and removed with one click, without typing them. Their
- * name, in `search:results.quick.<key>`.
- */
-const QUICK_FILTERS: readonly {
-  // i18n key suffixes.
-  key: 'pinned' | 'link' | 'image' | 'video' | 'file' | 'embed';
-  token: SearchChip;
-}[] = [
-  { key: 'pinned', token: { type: 'fijado', value: true } },
-  { key: 'link', token: { type: 'tiene', value: 'link' } },
-  { key: 'image', token: { type: 'tiene', value: 'image' } },
-  { key: 'video', token: { type: 'tiene', value: 'video' } },
-  { key: 'file', token: { type: 'tiene', value: 'file' } },
-  { key: 'embed', token: { type: 'tiene', value: 'embed' } },
-];
-
-function sameToken(a: SearchChip, b: SearchChip): boolean {
-  return (
-    a.type === b.type &&
-    (a.type === 'fijado' || a.type === 'tiene') &&
-    'value' in b &&
-    a.value === b.value
-  );
-}
-
 function howMany(
   total: number | null | undefined,
   capped: boolean,
   t: TFunction<'search'>,
 ): string {
-  if (total === null || total === undefined) return t('results.searching');
-  if (capped) return t('results.moreThan', { count: total });
-  if (total === 0) return t('results.none');
-  return t('results.total', { count: total });
+  const count = searchResultCount(total, capped);
+  switch (count.kind) {
+    case 'searching':
+      return t('results.searching');
+    case 'moreThan':
+      return t('results.moreThan', { count: count.count });
+    case 'none':
+      return t('results.none');
+    case 'total':
+      return t('results.total', { count: count.count });
+  }
 }
 
 export function SearchResults({
@@ -135,22 +122,10 @@ export function SearchResults({
   const first = results.data?.pages[0];
 
   /** The messages, with a header every time the channel changes (only in servers). */
-  const rows = useMemo((): Row[] => {
-    const list: Row[] = [];
-    let previous: string | null = null;
-    for (const message of (results.data?.pages ?? []).flatMap((page) => page.messages)) {
-      if (type === 'server' && message.channelId !== previous) {
-        list.push({
-          kind: 'channel',
-          key: `channel-${message.channelId}-${message.id}`,
-          channelId: message.channelId,
-        });
-      }
-      previous = message.channelId;
-      list.push({ kind: 'message', key: message.id, message });
-    }
-    return list;
-  }, [results.data, type]);
+  const rows = useMemo(
+    (): Row[] => searchResultRows(results.data?.pages ?? [], type),
+    [results.data, type],
+  );
 
   const virtualizer = useVirtualizer({
     count: rows.length,
@@ -174,23 +149,7 @@ export function SearchResults({
 
   const toggle = (quick: SearchChip): void => {
     if (!launched) return;
-    const applied = launched.chips.some((token) => sameToken(token, quick));
-    submitSearch(
-      guildId,
-      {
-        text: launched.text,
-        chips: applied
-          ? launched.chips.filter((token) => !sameToken(token, quick))
-          : // "Pinned" is a single one: the new one replaces whatever was there.
-            [
-              ...launched.chips.filter(
-                (token) => !(quick.type === 'fijado' && token.type === 'fijado'),
-              ),
-              quick,
-            ],
-      },
-      me?.id ?? null,
-    );
+    submitSearch(guildId, toggleQuickFilter(launched, quick), me?.id ?? null);
   };
 
   /** The arrows go from one result to the next, even if it isn't rendered yet. */
@@ -208,12 +167,12 @@ export function SearchResults({
     });
   };
 
-  const error = results.error;
+  const failure = searchFailure(results.error);
   const errorText =
-    error instanceof ApiRequestError && error.status === 429
+    failure.kind === 'tooMany'
       ? t('results.errors.tooMany')
-      : error instanceof ApiRequestError
-        ? error.message
+      : failure.kind === 'api'
+        ? failure.message
         : t('results.errors.offline');
 
   return (
@@ -247,8 +206,7 @@ export function SearchResults({
           <MenuContent>
             <MenuLabel>{t('results.onlyWith')}</MenuLabel>
             {QUICK_FILTERS.map((quick) => {
-              const applied =
-                launched?.chips.some((token) => sameToken(token, quick.token)) ?? false;
+              const applied = hasQuickFilter(launched, quick.token);
               return (
                 <MenuItem
                   key={quick.key}

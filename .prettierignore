@@ -6,4 +6,8 @@ out/
 coverage/
 release/
 pnpm-lock.yaml
+# The mobile app's generated native projects (CNG) and Expo's local state, as in eslint.config.js.
+apps/mobile/ios/
+apps/mobile/android/
+apps/mobile/.expo/
 packages/db/drizzle/

@@ -5,16 +5,23 @@
  *
  * Each piece subscribes to **one** person's status (`useCustomStatus`), like the game: someone
  * changing theirs repaints their line and nothing else. One that expires disappears by itself,
- * even if the gateway's notice is late (lib/custom-status.ts).
+ * even if the gateway's notice is late (@klang/client/custom-status).
  */
+import { useCustomStatus } from '@klang/client/gateway-store';
+import {
+  customStatusInput,
+  initialExpiry,
+  localTimeZone,
+  statusEmojiOf,
+  statusLine,
+  useSetCustomStatus as useSetOwnCustomStatus,
+} from '@klang/client/own-status';
 import {
   CUSTOM_STATUS_EXPIRY_CHOICES,
   CUSTOM_STATUS_TEXT_MAX_LENGTH,
   type CustomStatus,
   type CustomStatusEmoji,
   type CustomStatusExpiry,
-  type PublicUser,
-  type UpdateMyUserInput,
 } from '@klang/shared';
 import {
   Button,
@@ -28,13 +35,11 @@ import {
   cn,
 } from '@klang/ui';
 import { X } from '@klang/ui/icons';
-import { useMutation, useQueryClient } from '@tanstack/react-query';
+import { useQueryClient } from '@tanstack/react-query';
 import { SmilePlus } from 'lucide-react';
 import { useId, useState, type SyntheticEvent } from 'react';
 import { useTranslation } from 'react-i18next';
 
-import { api } from '../lib/api.js';
-import { useCustomStatus, useGatewayStore } from '../lib/gateway-store.js';
 import { currentUserKey } from '../lib/session.js';
 
 import { CustomEmoji } from './custom-emoji.js';
@@ -131,26 +136,14 @@ const EXPIRY_KEY = {
   never: 'customStatus.expiry.never',
 } as const satisfies Record<CustomStatusExpiry, string>;
 
-/** The person's time zone, for "today" (it ends at their midnight, not the server's). */
-function timeZone(): string | undefined {
-  try {
-    return Intl.DateTimeFormat().resolvedOptions().timeZone;
-  } catch {
-    return undefined;
-  }
-}
-
-/** Sets or removes your custom status (`PATCH /users/@me`), and paints it at once. */
+/**
+ * Sets or removes your custom status (`PATCH /users/@me`), and paints it at once
+ * (@klang/client's, shared with the phone): here, also in this tab's copy of you.
+ */
 export function useSetCustomStatus() {
   const queryClient = useQueryClient();
-  return useMutation({
-    mutationFn: (customStatus: UpdateMyUserInput['customStatus']) =>
-      api.patch<PublicUser>('/api/v1/users/@me', { customStatus }),
-    onSuccess: (user) => {
-      queryClient.setQueryData(currentUserKey, user);
-      // The USER_UPDATE arrives in a moment through the gateway; this tab doesn't wait for it.
-      useGatewayStore.getState().onUserUpdate(user);
-    },
+  return useSetOwnCustomStatus((user) => {
+    queryClient.setQueryData(currentUserKey, user);
   });
 }
 
@@ -195,26 +188,17 @@ function CustomStatusForm({
   const id = useId();
   const [text, setText] = useState(current?.text ?? '');
   const [emoji, setEmoji] = useState<CustomStatusEmoji | null>(current?.emoji ?? null);
-  const [expiry, setExpiry] = useState<CustomStatusExpiry>(
-    current?.expiresAt === null ? 'never' : 'today',
-  );
+  const [expiry, setExpiry] = useState<CustomStatusExpiry>(() => initialExpiry(current));
   const [picking, setPicking] = useState(false);
   const save = useSetCustomStatus();
-  const valid = text.trim() !== '' || emoji !== null;
+  const input = customStatusInput({ text, emoji, expiry, timeZone: localTimeZone() });
+  const valid = input !== null;
   const left = CUSTOM_STATUS_TEXT_MAX_LENGTH - text.length;
 
   const submit = (event: SyntheticEvent): void => {
     event.preventDefault();
-    if (!valid || save.isPending) return;
-    save.mutate(
-      {
-        text: text.trim() === '' ? null : text.trim(),
-        emoji,
-        expiresIn: expiry,
-        ...(expiry === 'today' ? { timeZone: timeZone() } : {}),
-      },
-      { onSuccess: onDone },
-    );
+    if (input === null || save.isPending) return;
+    save.mutate(input, { onSuccess: onDone });
   };
 
   return (
@@ -276,15 +260,7 @@ function CustomStatusForm({
               <PopoverContent>
                 <EmojiPicker
                   onSelect={(picked) => {
-                    setEmoji(
-                      picked.kind === 'unicode'
-                        ? { name: picked.emoji }
-                        : {
-                            id: picked.id,
-                            name: picked.name,
-                            ...(picked.animated ? { animated: true } : {}),
-                          },
-                    );
+                    setEmoji(statusEmojiOf(picked));
                     setPicking(false);
                   }}
                 />
@@ -299,7 +275,7 @@ function CustomStatusForm({
                 autoComplete="off"
                 autoFocus
                 onChange={(event) => {
-                  setText(event.target.value.replace(/[\r\n]+/g, ' '));
+                  setText(statusLine(event.target.value));
                 }}
                 className={cn('w-full', (text !== '' || emoji !== null) && 'pr-9')}
               />

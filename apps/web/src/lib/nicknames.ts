@@ -5,11 +5,14 @@
  * The member it returns goes straight into the list (without waiting for the
  * `GUILD_MEMBER_UPDATE`, which arrives right after with the same thing and repaints nothing new).
  */
+import { useGatewayStore } from '@klang/client/gateway-store';
 import type { GuildMember } from '@klang/shared';
 import { useMutation } from '@tanstack/react-query';
 
 import { api } from './api.js';
-import { useGatewayStore } from './gateway-store.js';
+
+// Someone's nickname in a server is @klang/client's, shared with the phone (docs/19).
+export { useNickname } from '@klang/client/guild-profile';
 
 /** Change someone's nickname in a server (yours, with your id), or remove it with `null`. */
 export function useChangeNickname(guildId: string) {
@@ -24,19 +27,5 @@ export function useChangeNickname(guildId: string) {
       store.onMemberUpsert(member, false);
       if (member.user.id === store.user?.id) store.onOwnNickname(member.guildId, member.nickname);
     },
-  });
-}
-
-/**
- * Someone's nickname in a server, if known: from their loaded member and, if it's yours,
- * from the view of the server (which carries it even if the list hasn't loaded you yet).
- */
-export function useNickname(guildId: string | null | undefined, userId: string): string | null {
-  return useGatewayStore((state) => {
-    if (!guildId) return null;
-    const member = state.members[guildId]?.[userId];
-    if (member) return member.nickname;
-    if (userId !== state.user?.id) return null;
-    return state.servers.find((server) => server.id === guildId)?.me.nickname ?? null;
   });
 }

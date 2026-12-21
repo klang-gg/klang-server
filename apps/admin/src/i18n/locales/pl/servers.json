@@ -22,7 +22,7 @@
         "empty": "Zespół nie usunął żadnego."
       }
     },
-    "search": "Szukaj po nazwie",
+    "search": "Szukaj po nazwie lub ID",
     "ownedBy": "właściciel: {{name}}",
     "noOwner": "Bez właściciela",
     "hidden": "Usunięty z Odkrywaj",

@@ -37,7 +37,6 @@ import {
   outcomeFromStatus,
   preventsAccess,
   resolveReportSchema,
-  snowflakeSchema,
   statusFromOutcome,
   activeJoinsPause,
   effectiveTier,
@@ -88,6 +87,7 @@ import { listMessages } from '../messages.js';
 import { computeMetrics } from '../metrics.js';
 import { notifyReporter } from '../platform.js';
 import { toOwnUser } from '../serializers.js';
+import { NO_ID, anyIdSchema, internalId, searchedId } from '../staff-ids.js';
 import { toAdminUser, adminUsers, recordStaffAction, requireStaff } from '../staff.js';
 import { isGuildSuspended } from '../validity.js';
 import { valkey } from '../valkey.js';
@@ -96,12 +96,14 @@ import { deleteWebhook, webhookAvatarUrl } from '../webhooks.js';
 import { openReportAbout, relationshipCounts, sharedCounts } from './admin-accounts.js';
 import { modifiedClientOf } from './admin-modified-clients.js';
 import { signupBlocksOf, signupFlagOf } from './admin-signup-blocks.js';
-const idParams = z.object({ id: snowflakeSchema });
+
+/** Every id of the panel takes the internal one or the compatible one (0.0.32, staff-ids.ts). */
+const idParams = z.object({ id: anyIdSchema });
 
 /** Removing an incoming webhook from the panel (0.0.23): why, and the report it comes from. */
 const removeWebhookSchema = z.object({
   reason: z.string().trim().min(1).max(1000),
-  reportId: snowflakeSchema.optional(),
+  reportId: anyIdSchema.optional(),
 });
 
 /**
@@ -154,7 +156,7 @@ async function reportWebhook(
 }
 const listQuery = z.object({
   q: z.string().trim().max(100).optional(),
-  before: snowflakeSchema.optional(),
+  before: anyIdSchema.optional(),
 });
 /** How many open reports the queue brings at once. */
 const QUEUE_SIZE = 200;
@@ -181,7 +183,7 @@ const usersQuery = listQuery.extend({
 });
 const reportsQuery = z.object({
   status: z.enum(['open', 'resolved', 'dismissed']).default('open'),
-  before: snowflakeSchema.optional(),
+  before: anyIdSchema.optional(),
 });
 
 type UserRow = typeof schema.users.$inferSelect;
@@ -414,7 +416,7 @@ export function registerAdminRoutes(app: FastifyInstance): void {
           eq(schema.reports.status, status),
           // A duplicate of an open report waits for it out of the queue (docs/02, duplicates).
           status === 'open' ? isNull(schema.reports.duplicateOf) : undefined,
-          before === undefined ? undefined : lt(schema.reports.id, BigInt(before)),
+          before === undefined ? undefined : lt(schema.reports.id, before),
         ),
       )
       // Open: the most serious first, and within, the oldest. Closed: the latest.
@@ -446,11 +448,7 @@ export function registerAdminRoutes(app: FastifyInstance): void {
   app.get('/api/admin/v1/reports/:id', async (request): Promise<AdminReport> => {
     const me = await requireStaff(request);
     const { id } = idParams.parse(request.params);
-    const [row] = await db
-      .select()
-      .from(schema.reports)
-      .where(eq(schema.reports.id, BigInt(id)))
-      .limit(1);
+    const [row] = await db.select().from(schema.reports).where(eq(schema.reports.id, id)).limit(1);
     if (!row) throw new ApiError(ErrorCode.UNKNOWN_REPORT, 404);
 
     // Opening a report is seeing content: it's recorded.
@@ -592,7 +590,7 @@ export function registerAdminRoutes(app: FastifyInstance): void {
     const [row] = await db
       .select()
       .from(schema.webhooks)
-      .where(eq(schema.webhooks.id, BigInt(id)))
+      .where(eq(schema.webhooks.id, id))
       .limit(1);
     if (!row) throw new ApiError(ErrorCode.UNKNOWN_WEBHOOK, 404);
     await deleteWebhook(row, null);
@@ -607,7 +605,7 @@ export function registerAdminRoutes(app: FastifyInstance): void {
         guild: row.guildId.toString(),
         channel: row.channelId.toString(),
         creator: row.creatorId?.toString() ?? null,
-        report: body.reportId ?? null,
+        report: body.reportId?.toString() ?? null,
       },
     });
     return reply.status(204).send();
@@ -616,10 +614,7 @@ export function registerAdminRoutes(app: FastifyInstance): void {
   app.post('/api/admin/v1/reports/:id/assign', async (request, reply) => {
     const me = await requireStaff(request);
     const { id } = idParams.parse(request.params);
-    await db
-      .update(schema.reports)
-      .set({ assignedTo: me.userId })
-      .where(eq(schema.reports.id, BigInt(id)));
+    await db.update(schema.reports).set({ assignedTo: me.userId }).where(eq(schema.reports.id, id));
     return reply.status(204).send();
   });
 
@@ -633,7 +628,7 @@ export function registerAdminRoutes(app: FastifyInstance): void {
     const me = await requireStaff(request);
     const { id } = idParams.parse(request.params);
     const body = resolveReportSchema.parse(request.body);
-    const reportId = BigInt(id);
+    const reportId = id;
     const [current] = await db
       .select()
       .from(schema.reports)
@@ -654,7 +649,7 @@ export function registerAdminRoutes(app: FastifyInstance): void {
     // A duplicate points always at the original: the chain is followed.
     let original: ReportRow | null = null;
     if (outcome === 'duplicate') {
-      let next = BigInt(body.duplicateOf ?? '0');
+      let next = body.duplicateOf === undefined ? NO_ID : internalId(body.duplicateOf);
       for (let hop = 0; hop < DUPLICATE_HOPS; hop++) {
         if (next === reportId) break;
         const [found] = await db
@@ -763,6 +758,8 @@ export function registerAdminRoutes(app: FastifyInstance): void {
     await requireStaff(request);
     const { q, before, filter } = usersQuery.parse(request.query);
     const pattern = q ? `%${q.replace(/[%_\\]/g, '\\$&')}%` : null;
+    // A number finds by either id: the internal one or the compatible one the app copies.
+    const wantedId = searchedId(q);
     // Online, in voice or sanctioned: first who, and then the search and the page over those ids.
     let onlyIds: bigint[] | null = null;
     if (filter === 'online') {
@@ -798,9 +795,9 @@ export function registerAdminRoutes(app: FastifyInstance): void {
                 ilike(schema.users.username, pattern),
                 ilike(schema.users.displayName, pattern),
                 ilike(schema.users.email, pattern),
-                q !== undefined && /^\d+$/.test(q) ? eq(schema.users.id, BigInt(q)) : undefined,
+                wantedId === null ? undefined : eq(schema.users.id, wantedId),
               ),
-          before === undefined ? undefined : lt(schema.users.id, BigInt(before)),
+          before === undefined ? undefined : lt(schema.users.id, before),
           onlyIds === null ? undefined : inArray(schema.users.id, onlyIds),
         ),
       )
@@ -812,7 +809,7 @@ export function registerAdminRoutes(app: FastifyInstance): void {
   app.get('/api/admin/v1/users/:id', async (request): Promise<AdminUserDetail> => {
     const me = await requireStaff(request);
     const { id } = idParams.parse(request.params);
-    const userId = BigInt(id);
+    const userId = id;
     const [user] = await db.select().from(schema.users).where(eq(schema.users.id, userId)).limit(1);
     if (!user) throw new ApiError(ErrorCode.UNKNOWN_USER, 404);
     await recordStaffAction({
@@ -871,7 +868,7 @@ export function registerAdminRoutes(app: FastifyInstance): void {
         .orderBy(desc(schema.reports.id))
         .limit(20),
       db.select({ n: count() }).from(schema.reports).where(eq(schema.reports.reporterId, userId)),
-      valkey.get(`voice:user:${id}`),
+      valkey.get(`voice:user:${userId.toString()}`),
       planOf(db, userId),
       modifiedClientOf(userId),
       signupBlocksOf(userId),
@@ -937,7 +934,7 @@ export function registerAdminRoutes(app: FastifyInstance): void {
 
     let inVoice: AdminUserDetail['inVoice'] = null;
     if (voiceGuild !== null) {
-      const raw = await valkey.hget(`voice:guild:${voiceGuild}`, id);
+      const raw = await valkey.hget(`voice:guild:${voiceGuild}`, userId.toString());
       if (raw !== null)
         inVoice = {
           guildId: voiceGuild,
@@ -1028,15 +1025,22 @@ export function registerAdminRoutes(app: FastifyInstance): void {
     await requireStaff(request);
     const { q, before, discovery: descubrir } = guildsQuery.parse(request.query);
     const pattern = q ? `%${q.replace(/[%_\\]/g, '\\$&')}%` : null;
+    // By name or, with a number, by either id (0.0.32): what someone pastes to support.
+    const wantedId = searchedId(q);
     const rows = await db
       .select()
       .from(schema.guilds)
       .where(
         and(
           eq(schema.guilds.type, 'server'),
-          pattern === null ? undefined : ilike(schema.guilds.name, pattern),
+          pattern === null
+            ? undefined
+            : or(
+                ilike(schema.guilds.name, pattern),
+                wantedId === null ? undefined : eq(schema.guilds.id, wantedId),
+              ),
           descubrir === undefined ? undefined : discoveryFilter(descubrir),
-          before === undefined ? undefined : lt(schema.guilds.id, BigInt(before)),
+          before === undefined ? undefined : lt(schema.guilds.id, before),
         ),
       )
       .orderBy(desc(schema.guilds.id))
@@ -1047,7 +1051,7 @@ export function registerAdminRoutes(app: FastifyInstance): void {
   app.get('/api/admin/v1/guilds/:id', async (request): Promise<AdminServerDetail> => {
     const me = await requireStaff(request);
     const { id } = idParams.parse(request.params);
-    const guildId = BigInt(id);
+    const guildId = id;
     const [guild] = await db
       .select()
       .from(schema.guilds)
@@ -1145,7 +1149,7 @@ export function registerAdminRoutes(app: FastifyInstance): void {
   app.get('/api/admin/v1/channels/:id', async (request): Promise<AdminChannel> => {
     const me = await requireStaff(request);
     const { id } = idParams.parse(request.params);
-    const channelId = BigInt(id);
+    const channelId = id;
     const [row] = await db
       .select({ channel: schema.channels, guild: schema.guilds })
       .from(schema.channels)
@@ -1173,7 +1177,7 @@ export function registerAdminRoutes(app: FastifyInstance): void {
           .limit(100);
     const who = await adminUsers(participants.map((m) => m.userId));
     return {
-      id,
+      id: channel.id.toString(),
       guildId: guild.id.toString(),
       type: isServer ? 'server' : guild.type === 'dm' ? 'dm' : 'group',
       name: isServer ? channel.name : guild.type === 'dm' ? null : guild.name,
@@ -1219,12 +1223,12 @@ export function registerAdminRoutes(app: FastifyInstance): void {
         ? await db
             .select({ id: schema.channels.id })
             .from(schema.channels)
-            .where(eq(schema.channels.id, BigInt(channelId)))
+            .where(eq(schema.channels.id, internalId(channelId)))
             .limit(1)
         : await db
             .select({ id: schema.users.id })
             .from(schema.users)
-            .where(eq(schema.users.id, BigInt(userId ?? '0')))
+            .where(eq(schema.users.id, internalId(userId ?? '')))
             .limit(1);
     const [found] = target;
     if (!found) {
@@ -1270,7 +1274,7 @@ export function registerAdminRoutes(app: FastifyInstance): void {
   app.post('/api/admin/v1/channels/:id/investigation/close', async (request, reply) => {
     const me = await requireStaff(request);
     const { id } = idParams.parse(request.params);
-    const channelId = BigInt(id);
+    const channelId = id;
     const [channel] = await db
       .select({ id: schema.channels.id })
       .from(schema.channels)
@@ -1308,7 +1312,7 @@ export function registerAdminRoutes(app: FastifyInstance): void {
       const me = await requireStaff(request);
       const { id } = idParams.parse(request.params);
       const { before } = listQuery.parse(request.query);
-      const investigation = await openInvestigation(me.userId, BigInt(id));
+      const investigation = await openInvestigation(me.userId, id);
       if (!investigation) throw new ApiError(ErrorCode.NEEDS_INVESTIGATION, 403);
 
       // Each page read is a content access: it's recorded, with its investigation.
@@ -1316,14 +1320,14 @@ export function registerAdminRoutes(app: FastifyInstance): void {
         staffId: me.userId,
         action: 'content_view',
         targetType: 'channel',
-        targetId: BigInt(id),
-        details: { investigation: investigation.id.toString(), cursor: before ?? null },
+        targetId: id,
+        details: { investigation: investigation.id.toString(), cursor: before?.toString() ?? null },
       });
 
       const messages = await listMessages({
-        channelId: BigInt(id),
+        channelId: id,
         viewerId: me.userId,
-        before: before === undefined ? undefined : BigInt(before),
+        before,
         limit: PAGE_SIZE,
       });
       return page(
@@ -1373,7 +1377,7 @@ export function registerAdminRoutes(app: FastifyInstance): void {
     const me = await requireStaff(request, { admin: true });
     const { id } = idParams.parse(request.params);
     const { role } = updateStaffSchema.parse(request.body);
-    const userId = BigInt(id);
+    const userId = id;
     // Nobody removes (or changes) their own role: the panel could be left without admins.
     if (userId === me.userId) throw new ApiError(ErrorCode.MISSING_PERMISSIONS, 403);
     // Only an account that exists and is registered joins the team: a guest one lives in a

@@ -6,6 +6,7 @@
  * The member list and the composer find out by themselves: through `GUILD_MEMBER_UPDATE` and
  * through the rebuilt server view.
  */
+import { timeoutMember } from '@klang/client/moderation';
 import { isTimedOutNow, type GuildMember, type Server } from '@klang/shared';
 import { showToast } from '@klang/ui';
 import { useMutation } from '@tanstack/react-query';
@@ -13,26 +14,15 @@ import { useMutation } from '@tanstack/react-query';
 import { formatter } from '../i18n/format.js';
 import { translate } from '../i18n/index.js';
 
-import { api } from './api.js';
+// Whether a member is timed out now is @klang/client's, shared with the phone (docs/19).
+export { isMemberTimedOutNow } from '@klang/client/moderation';
 
-/** Time someone out for `segundos` from now, or remove it with `null`. */
+/** Time someone out for `seconds` from now, or remove it with `null` (@klang/client's call). */
 export function useTimeout(guildId: string) {
   return useMutation({
     mutationFn: ({ userId, seconds }: { userId: string; seconds: number | null }) =>
-      seconds === null
-        ? api.delete(`/api/v1/guilds/${guildId}/members/${userId}/timeout`)
-        : api.put<GuildMember>(`/api/v1/guilds/${guildId}/members/${userId}/timeout`, {
-            seconds,
-          }),
+      timeoutMember(guildId, userId, seconds),
   });
-}
-
-/** Whether someone is timed out now, according to their member. */
-export function isMemberTimedOutNow(
-  member: Pick<GuildMember, 'communicationDisabledUntil'> | undefined,
-  now = Date.now(),
-): boolean {
-  return isTimedOutNow(member?.communicationDisabledUntil, now);
 }
 
 /** In which servers you know you're timed out, and until when: to notify only once of each thing. */

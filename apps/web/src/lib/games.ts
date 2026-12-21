@@ -6,6 +6,7 @@
  * it sees is sent through the gateway. In the browser there's nothing to look at: only other
  * people's is seen.
  */
+import { useActivity, useGatewayStore } from '@klang/client/gateway-store';
 import {
   platform,
   recentGamesSchema,
@@ -23,7 +24,6 @@ import { create } from 'zustand';
 
 import { api } from './api.js';
 import { API_URL } from './env.js';
-import { useActivity, useGatewayStore } from './gateway-store.js';
 import { MY_GAMES_KEY, recentGamesKey, gateway } from './gateway.js';
 
 const detection = platform.desktop()?.games ?? null;

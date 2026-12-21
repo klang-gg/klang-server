@@ -7,12 +7,12 @@
  * Like the notification level: painted at once and saved in the account, and the API spreads it
  * to all your sessions (`USER_GUILD_PRIVACY_UPDATE`). If it fails, it goes back.
  */
+import { useGatewayStore } from '@klang/client/gateway-store';
 import type { UserGuildPrivacyUpdatePayload } from '@klang/protocol';
 
 import { translate } from '../i18n/index.js';
 
 import { api } from './api.js';
-import { useGatewayStore } from './gateway-store.js';
 import { notifyFailure } from './menu-actions.js';
 
 /** Whether you allow DMs from this server's members: a missing one is "yes". */

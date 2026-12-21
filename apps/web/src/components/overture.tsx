@@ -7,6 +7,7 @@
  * at, and each pass's number is given when the payment completes, never before (docs/06,
  * pass number and counter).
  */
+import { selectUser, useGatewayStore } from '@klang/client/gateway-store';
 import {
   ErrorCode,
   OVERTURE_PRICE,
@@ -28,7 +29,6 @@ import { useTranslation } from 'react-i18next';
 import { useFormatter, type Formatter } from '../i18n/format.js';
 import { ApiRequestError } from '../lib/api.js';
 import { landingPageUrl } from '../lib/download-app.js';
-import { selectUser, useGatewayStore } from '../lib/gateway-store.js';
 import { useSellsPlans } from '../lib/instance.js';
 import { toClipboard } from '../lib/menu-actions.js';
 import {

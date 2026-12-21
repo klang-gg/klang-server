@@ -4,6 +4,7 @@
  * list (the selected one, lit). Each dashboard has its menu in the "⋯" and on right-click:
  * rename, duplicate, move it and delete it, only when allowed.
  */
+import { selectUser, useGatewayStore } from '@klang/client/gateway-store';
 import {
   MAX_SHARED_DASHBOARDS,
   MAX_PERSONAL_DASHBOARDS,
@@ -45,7 +46,6 @@ import {
 import { useState, type SyntheticEvent } from 'react';
 import { useTranslation } from 'react-i18next';
 
-import { selectUser, useGatewayStore } from '../../lib/gateway-store.js';
 import {
   errorMessage,
   useDeleteDashboard,

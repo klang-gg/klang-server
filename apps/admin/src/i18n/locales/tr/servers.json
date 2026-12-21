@@ -22,7 +22,7 @@
         "empty": "Ekip hiçbirini kaldırmadı."
       }
     },
-    "search": "Ada göre ara",
+    "search": "Ad ya da ID ile ara",
     "ownedBy": "sahibi: {{name}}",
     "noOwner": "Sahibi yok",
     "hidden": "Keşfet’ten kaldırıldı",

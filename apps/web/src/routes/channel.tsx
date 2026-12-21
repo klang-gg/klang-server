@@ -1,9 +1,16 @@
+import { PRIVATE_PERMISSIONS, privateMentionCandidates } from '@klang/client/conversation';
+import type { PrivateChannel } from '@klang/client/gateway-store';
 import {
-  GROUP_MAX_MEMBERS,
-  normalizeSearchText,
-  type Message,
-  type PublicUser,
-} from '@klang/shared';
+  inRequests,
+  selectRelationships,
+  selectStatus,
+  selectUser,
+  useGatewayStore,
+  usePresence,
+} from '@klang/client/gateway-store';
+import { searchablePeople } from '@klang/client/search';
+import type { MentionCandidate } from '@klang/client/suggestions';
+import { GROUP_MAX_MEMBERS, type Message, type PublicUser } from '@klang/shared';
 import {
   Avatar,
   Button,
@@ -54,20 +61,10 @@ import {
 } from '../lib/conversations.js';
 import { dmClosedReason } from '../lib/friendship.js';
 import { useNow } from '../lib/games.js';
-import type { PrivateChannel } from '../lib/gateway-store.js';
-import {
-  inRequests,
-  selectRelationships,
-  selectStatus,
-  selectUser,
-  useGatewayStore,
-  usePresence,
-} from '../lib/gateway-store.js';
 import { jumpToMessage } from '../lib/notifications.js';
 import { useFeatureLimit } from '../lib/platform-moderation.js';
 import { useOpenProfile, type OpenProfile } from '../lib/profile-card.js';
 import { closeSearch, hideSearchResults, usePlaceSearch } from '../lib/search.js';
-import type { MentionCandidate } from '../lib/suggestions.js';
 import { channelRoute } from '../router.js';
 
 /**
@@ -397,15 +394,6 @@ function hasRoomForPanel(): boolean {
   return typeof window === 'undefined' || window.matchMedia('(min-width: 1024px)').matches;
 }
 
-/** In DMs and groups everything is allowed, pinning included: no roles limit it (docs/04). */
-const PRIVATE_PERMISSIONS: ConversationPermissions = {
-  canSend: true,
-  canAttach: true,
-  canReact: true,
-  canManage: false,
-  canPin: true,
-};
-
 /**
  * With a limit on direct messages (docs/02, limiting features), the same conversation read-only:
  * no writing, reacting nor pinning, and the composer says why. The API decides anyway.
@@ -509,47 +497,15 @@ export function Channel() {
 
   /** In a DM or a group you can only mention who's inside. */
   const findCandidates = useCallback(
-    (query: string): Promise<MentionCandidate[]> => {
-      const q = query.toLowerCase();
-      return Promise.resolve(
-        (conversation?.recipients ?? [])
-          .filter(
-            (p) =>
-              p.displayName.toLowerCase().startsWith(q) || p.username.toLowerCase().startsWith(q),
-          )
-          .map((p): MentionCandidate => ({
-            kind: 'user' as const,
-            id: p.id,
-            name: p.displayName,
-            detail: p.username,
-            avatarUrl: p.avatarUrl,
-            accentColor: p.accentColor,
-            ...(p.bot === true ? { bot: true } : {}),
-          })),
-      );
-    },
+    (query: string): Promise<MentionCandidate[]> =>
+      Promise.resolve(privateMentionCandidates(conversation?.recipients ?? [], query)),
     [conversation],
   );
 
   /** In the search's `de:` and `menciona:`, who's inside (you too). */
   const findPeople = useCallback(
     (query: string): Promise<readonly SearchableUser[]> => {
-      const q = normalizeSearchText(query.replace(/^@/u, ''));
-      return Promise.resolve(
-        people
-          .filter(
-            (p) =>
-              normalizeSearchText(p.displayName).startsWith(q) ||
-              normalizeSearchText(p.username).startsWith(q),
-          )
-          .map((p): SearchableUser => ({
-            id: p.id,
-            name: p.displayName,
-            username: p.username,
-            avatarUrl: p.avatarUrl,
-            accentColor: p.accentColor,
-          })),
-      );
+      return Promise.resolve(searchablePeople(people, query));
     },
     [people],
   );

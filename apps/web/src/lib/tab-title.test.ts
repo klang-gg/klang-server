@@ -1,7 +1,7 @@
+import { pendingAttention, type PrivateChannel, type ReadState } from '@klang/client/gateway-store';
 import type { Server } from '@klang/shared';
 import { describe, expect, it } from 'vitest';
 
-import { pendingAttention, type PrivateChannel, type ReadState } from './gateway-store.js';
 import { titleWithPending } from './tab-title.js';
 
 function withLast(channelId: string, lastMessageId: string | null): PrivateChannel {
@@ -73,7 +73,7 @@ describe('followTabTitle', () => {
       },
     };
     Object.defineProperty(globalThis, 'document', { value: fakeDocument, configurable: true });
-    const { useGatewayStore } = await import('./gateway-store.js');
+    const { useGatewayStore } = await import('@klang/client/gateway-store');
     const { followTabTitle: seguirElTitulo } = await import('./tab-title.js');
     useGatewayStore.setState({
       servers: [],

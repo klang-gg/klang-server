@@ -90,7 +90,7 @@ test('the web of a self install has no billing, Overture, Discovery or Cloud leg
   }
 });
 
-test('the panel of a self install has no business, subscriptions or Overture', async ({
+test('the panel of a self install has no business, subscriptions, Overture or, without bots, Developers', async ({
   browser,
 }) => {
   const admin = await createStaffMember(await apiRequest.newContext(), 'admin', true);
@@ -102,9 +102,18 @@ test('the panel of a self install has no business, subscriptions or Overture', a
     for (const name of ['Negocio', 'Suscripciones', 'Overture Pass']) {
       await expect(page.getByRole('link', { name })).toHaveCount(0);
     }
+    // Developers (beta), only with bots on (0.0.32): off, nor in the menu nor by its address.
+    const developers = page.getByRole('link', { name: 'Desarrolladores (beta)' });
+    const botsOn = process.env['E2E_SELF_BOTS'] === 'true';
+    if (botsOn) await expect(developers).toBeVisible();
+    else await expect(developers).toHaveCount(0);
     await capture(page, `panel-${scheme}`);
-    await page.goto(`${new URL(page.url()).origin}/business`);
+    const origin = new URL(page.url()).origin;
+    await page.goto(`${origin}/business`);
     await expect(page).not.toHaveURL(/\/business/);
+    await page.goto(`${origin}/developers`);
+    if (botsOn) await expect(page).toHaveURL(/\/developers/);
+    else await expect(page).not.toHaveURL(/\/developers/);
   }
 });
 

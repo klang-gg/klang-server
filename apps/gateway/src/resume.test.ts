@@ -190,6 +190,63 @@ async function publish(channel: string, event: GatewayEvent, data: unknown): Pro
   await publisher.publish(channel, JSON.stringify({ event, data }));
 }
 
+/** The mark a torn-down session leaves in its buffer (gateway-core's `markClosed`). */
+const CLOSED_MARK = `{"gap":true,"s":${String(Number.MAX_SAFE_INTEGER)}}`;
+
+async function isMarkedClosed(sessionId: string): Promise<boolean> {
+  return (await publisher.lrange(`session:${sessionId}`, 0, -1)).includes(CLOSED_MARK);
+}
+
+/** Waits until the gateway has handled the close: its buffer carries the mark. */
+async function waitForClosedMark(sessionId: string): Promise<void> {
+  for (let attempt = 0; attempt < 100; attempt++) {
+    if (await isMarkedClosed(sessionId)) return;
+    await new Promise((resolve) => setTimeout(resolve, 50));
+  }
+  throw new Error(`The buffer of ${sessionId} was not marked closed.`);
+}
+
+/** Identifies on an instance and returns the client and its session. */
+async function identifyOn(
+  port: number,
+  cookie: string,
+): Promise<{ client: TestClient; sessionId: string }> {
+  const client = new TestClient(port);
+  const helloFrame = await client.waitFor((frame) => frame.op === Opcode.HELLO, 'HELLO');
+  const sessionId = (helloFrame.d as { sessionId: string }).sessionId;
+  client.send({ op: Opcode.IDENTIFY, d: { token: await ticketFor(cookie) } });
+  await client.waitFor((frame) => frame.t === GatewayEvent.READY, 'READY');
+  return { client, sessionId };
+}
+
+/**
+ * A RESUME of a session whose connection already closed: what was published after the close
+ * reached nobody, so it has to be INVALID_SESSION (and then a new READY), never a `RESUMED`
+ * that silently lacks it.
+ */
+async function expectResumeRefused(
+  port: number,
+  cookie: string,
+  sessionId: string,
+  seq: number,
+): Promise<void> {
+  const client = new TestClient(port);
+  await client.waitFor((frame) => frame.op === Opcode.HELLO, 'HELLO of the new one');
+  client.send({ op: Opcode.RESUME, d: { token: await ticketFor(cookie), sessionId, seq } });
+
+  const rejected = await client.waitFor(
+    (frame) => frame.op === Opcode.INVALID_SESSION,
+    'INVALID_SESSION',
+  );
+  expect(rejected.d).toBe(false);
+  for (let attempt = 0; attempt < 40 && client.closeCode === null; attempt++) {
+    await new Promise((resolve) => setTimeout(resolve, 50));
+  }
+  expect(client.closeCode).toBe(CloseCode.SESSION_EXPIRED);
+  expect(client.frames.some((frame) => frame.t === GatewayEvent.RESUMED)).toBe(false);
+  expect(client.dispatched(GatewayEvent.USER_UPDATE)).toEqual([]);
+}
+
 let gatewayA: ChildProcess | null = null;
 let gatewayB: ChildProcess | null = null;
 const publisher = new Valkey(process.env['VALKEY_URL'] ?? 'redis://localhost:6379');
@@ -346,6 +403,89 @@ describe('gateway with two instances', () => {
     expect((left.d as { status: string }).status).toBe('offline');
 
     ana.close();
+  }, 30_000);
+
+  /**
+   * A laptop that slept a couple of minutes: the sweep closed its connection, which took the
+   * session's subscriptions with it, and the client comes back before the buffer's 180 s.
+   * Before, the RESUME answered `RESUMED` without anything published in between.
+   */
+  it('resuming after the connection closed gets INVALID_SESSION, not a RESUMED missing events', async () => {
+    const cookie = await signInAnonymously();
+    const { client: old, sessionId } = await identifyOn(PORT_A, cookie);
+    const seq = Math.max(...old.sequences());
+
+    old.close();
+    await waitForClosedMark(sessionId);
+    // Published with the session torn down: no instance buffers it for that session.
+    await renameTo(cookie, 'MientrasDormia');
+
+    await expectResumeRefused(PORT_A, cookie, sessionId, seq);
+  }, 30_000);
+
+  it('the close on one instance also refuses the RESUME on the other one', async () => {
+    const cookie = await signInAnonymously();
+    const { client: old, sessionId } = await identifyOn(PORT_A, cookie);
+    const seq = Math.max(...old.sequences());
+
+    old.close();
+    await waitForClosedMark(sessionId);
+    await renameTo(cookie, 'EntreInstancias');
+
+    await expectResumeRefused(PORT_B, cookie, sessionId, seq);
+  }, 30_000);
+
+  /**
+   * The other side of the same rule: while the old connection is still open, the session is
+   * still subscribed and buffering, so the RESUME replays what the client missed. And taking it
+   * over doesn't mark it closed: the close of the old connection is no longer the session's.
+   */
+  it('resuming with the old connection still open replays what was missed and keeps the session resumable', async () => {
+    const cookie = await signInAnonymously();
+    const { client: old, sessionId } = await identifyOn(PORT_A, cookie);
+    // The client processed up to the READY; what comes after was lost on the way.
+    const seq = Math.max(...old.sequences());
+    await renameTo(cookie, 'PerdidoEnElCamino');
+    await old.waitFor(
+      (frame) =>
+        (frame.d as { displayName?: string } | undefined)?.displayName === 'PerdidoEnElCamino',
+      'USER_UPDATE on the old one',
+    );
+
+    const fresh = new TestClient(PORT_A);
+    await fresh.waitFor((frame) => frame.op === Opcode.HELLO, 'HELLO of the new one');
+    fresh.send({ op: Opcode.RESUME, d: { token: await ticketFor(cookie), sessionId, seq } });
+    await fresh.waitFor((frame) => frame.t === GatewayEvent.RESUMED, 'RESUMED');
+    expect(
+      fresh
+        .dispatched(GatewayEvent.USER_UPDATE)
+        .map((frame) => (frame.d as { displayName: string }).displayName),
+    ).toEqual(['PerdidoEnElCamino']);
+
+    // The gateway closes the old one, and that close leaves no mark.
+    for (let attempt = 0; attempt < 40 && old.closeCode === null; attempt++) {
+      await new Promise((resolve) => setTimeout(resolve, 50));
+    }
+    expect(old.closeCode).not.toBeNull();
+    await new Promise((resolve) => setTimeout(resolve, 200));
+    expect(await isMarkedClosed(sessionId)).toBe(false);
+
+    // So the session can be resumed again, with the old connection open, as many times as it takes.
+    await renameTo(cookie, 'OtraVez');
+    await fresh.waitFor(
+      (frame) => (frame.d as { displayName?: string } | undefined)?.displayName === 'OtraVez',
+      'USER_UPDATE on the new one',
+    );
+    const again = new TestClient(PORT_A);
+    await again.waitFor((frame) => frame.op === Opcode.HELLO, 'HELLO of the third one');
+    again.send({
+      op: Opcode.RESUME,
+      d: { token: await ticketFor(cookie), sessionId, seq: Math.max(...fresh.sequences()) },
+    });
+    await again.waitFor((frame) => frame.t === GatewayEvent.RESUMED, 'RESUMED again');
+
+    again.close();
+    fresh.close();
   }, 30_000);
 
   it('when an instance dies, the client resumes on the other one without losing or duplicating', async () => {

@@ -6,6 +6,7 @@
  * Each row subscribes to who is typing in **its** channel (`useWhoIsTyping`) and nothing else:
  * a notice in another channel doesn't repaint it, nor does the whole list repaint for any.
  */
+import { useGatewayStore, useWhoIsTyping } from '@klang/client/gateway-store';
 import type { GuildMember, PublicProfile } from '@klang/shared';
 import { Avatar, Tooltip, cn } from '@klang/ui';
 import { UserRound } from 'lucide-react';
@@ -15,7 +16,6 @@ import { useShallow } from 'zustand/react/shallow';
 
 import { useFormatter } from '../i18n/format.js';
 import { SafeTrans } from '../i18n/safe-trans.js';
-import { useGatewayStore, useWhoIsTyping } from '../lib/gateway-store.js';
 
 /** How many faces at most in a row: with more, the dots and the tooltip already say it. */
 const MAX_FACES = 2;

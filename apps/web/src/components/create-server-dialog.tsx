@@ -1,3 +1,5 @@
+import { inviteCodeOf } from '@klang/client/add-server';
+import { selectUser, useGatewayStore } from '@klang/client/gateway-store';
 import {
   ErrorCode,
   GUILD_NAME_MAX_LENGTH,
@@ -15,7 +17,6 @@ import { useTranslation } from 'react-i18next';
 
 import { ApiRequestError } from '../lib/api.js';
 import { uploadServerIcon } from '../lib/avatar.js';
-import { selectUser, useGatewayStore } from '../lib/gateway-store.js';
 import {
   useCreateServer,
   useDiscordImport,
@@ -26,12 +27,6 @@ import {
 
 import { DiscordImportEntry, TemplateLinkForm, DiscordImportPreview } from './discord-import.js';
 import { ImageCropper } from './image-cropper.js';
-
-/** An invite's code, whether it's pasted as a code or as a whole link. */
-export function inviteCodeOf(text: string): string {
-  const trimmed = text.trim().replace(/\/+$/, '');
-  return trimmed.split('/').at(-1) ?? trimmed;
-}
 
 /**
  * Each one's title and text, in `createServer.templates.<key>` (`servers`). The value is what

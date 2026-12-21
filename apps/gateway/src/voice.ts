@@ -213,7 +213,7 @@ export async function changeVoiceState(
   // A server suspended by the staff doesn't exist for anyone, its voice included.
   if (!channel || suspended === 1) return { accepted: false, state: current };
   const isPrivate = channel.guildType !== 'server';
-  const blocked = channel.guildType === 'dm' && (await blockedInDm(userId, guildId));
+  const noCall = channel.guildType === 'dm' && (await dmClosedToCalls(userId, guildId));
 
   const alreadyInside = sameChannel
     ? []
@@ -228,9 +228,10 @@ export async function changeVoiceState(
   const reason = voiceJoinDenial({
     type: channel.type,
     isPrivate,
-    // In a DM with a block (either way) there's no `CONNECT`, as for the API's token
-    // (docs/04): without this, whoever was blocked showed up in the call of who blocked them.
-    permissions: blocked ? 0n : await permissions.permissionsIn(userId, guildId, channelId),
+    // In a DM with a block (either way) or with a bot there's no `CONNECT`, as for the API's
+    // token (docs/04, docs/05): without this, whoever was blocked showed up in the call of who
+    // blocked them, and whoever called a bot showed up in a call nobody would ever answer.
+    permissions: noCall ? 0n : await permissions.permissionsIn(userId, guildId, channelId),
     userLimit: channel.userLimit,
     occupants: inChannel,
     alreadyInside: sameChannel,
@@ -302,6 +303,34 @@ export async function onSessionClosed(userId: bigint, sessionId: string): Promis
       captureError(error, 'voice');
     });
   }, RECONNECT_GRACE_MS).unref();
+}
+
+/**
+ * Whether a DM can't have a call: there's a block between the two, or the other one is a bot
+ * (a bot never answers; the API refuses its token and its ringing the same way). Both reads at
+ * once, so a DM's join waits for one round trip, as before.
+ */
+async function dmClosedToCalls(userId: bigint, guildId: bigint): Promise<boolean> {
+  const [blocked, withBot] = await Promise.all([
+    blockedInDm(userId, guildId),
+    botInDm(userId, guildId),
+  ]);
+  return blocked || withBot;
+}
+
+/**
+ * Whether the other member of a DM is a bot. By the primary key of `guild_members` (its
+ * `guild_id`, two rows) and the users' one.
+ */
+async function botInDm(userId: bigint, guildId: bigint): Promise<boolean> {
+  const gm = schema.guildMembers;
+  const [row] = await db
+    .select({ bot: schema.users.bot })
+    .from(gm)
+    .innerJoin(schema.users, eq(schema.users.id, gm.userId))
+    .where(and(eq(gm.guildId, guildId), ne(gm.userId, userId)))
+    .limit(1);
+  return row?.bot === true;
 }
 
 /**

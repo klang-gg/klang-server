@@ -15,6 +15,16 @@
  * It's all CSS over `transform` and `opacity` (theme.css), and each chip is a `memo` that
  * only repaints when its reaction changes: a new reaction repaints nothing but its chip.
  */
+import { liveProfile } from '@klang/client/gateway-store';
+import {
+  isNewReaction,
+  rollCount,
+  reactionName,
+  prefetchReactors,
+  reactionBump,
+  initialRollingCount,
+  useReactors,
+} from '@klang/client/reactions';
 import { parseReactionEmoji, type Reactor, type ReactionSummary } from '@klang/shared';
 import { Tooltip, cn } from '@klang/ui';
 import { useQueryClient } from '@tanstack/react-query';
@@ -22,17 +32,7 @@ import { createContext, memo, useContext, useState, type CSSProperties } from 'r
 import { useTranslation } from 'react-i18next';
 
 import { useFormatter } from '../i18n/format.js';
-import { liveProfile } from '../lib/gateway-store.js';
-import {
-  isNewReaction,
-  reactionSentence,
-  rollCount,
-  reactionName,
-  prefetchReactors,
-  reactionBump,
-  initialRollingCount,
-  useReactors,
-} from '../lib/reactions.js';
+import { reactionSentence } from '../lib/reactions.js';
 
 import { CustomEmoji } from './custom-emoji.js';
 

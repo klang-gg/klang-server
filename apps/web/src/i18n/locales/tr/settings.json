@@ -515,6 +515,8 @@
       "browserOn": "{{os}} üzerinde {{browser}}",
       "appOn": "{{os}} üzerinde masaüstü uygulaması",
       "app": "Masaüstü uygulaması",
+      "mobileAppOn": "{{os}} üzerinde mobil uygulama",
+      "mobileApp": "Mobil uygulama",
       "unknownBrowserOn": "{{os}} üzerinde tarayıcı",
       "unknown": "Bilinmeyen cihaz",
       "activeToday": "Son etkinlik: bugün",

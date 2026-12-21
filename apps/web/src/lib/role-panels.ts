@@ -9,6 +9,7 @@
  *   with what each change returns, like the AutoMod rules. The channel's message finds out by
  *   itself (`MESSAGE_CREATE`, `MESSAGE_UPDATE`, `MESSAGE_DELETE`).
  */
+import { useGatewayStore } from '@klang/client/gateway-store';
 import {
   grantsDangerousPermissions,
   moderationCeiling,
@@ -22,7 +23,6 @@ import {
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 
 import { api } from './api.js';
-import { useGatewayStore } from './gateway-store.js';
 
 function panelsKey(guildId: string): readonly unknown[] {
   return ['guilds', guildId, 'role-panels'];

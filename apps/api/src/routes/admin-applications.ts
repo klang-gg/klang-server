@@ -24,7 +24,6 @@ import {
   BOT_DEVELOPER_NOTE_MAX_LENGTH,
   rejectBotBetaRequestSchema,
   rejectVerificationSchema,
-  snowflakeSchema,
   suspendApplicationSchema,
   unsuspendApplicationSchema,
   type AdminApplication,
@@ -60,14 +59,15 @@ import {
   tellRequester,
 } from '../bot-beta-requests.js';
 import { ApiError } from '../errors.js';
+import { anyIdSchema, internalId, optionalInternalId } from '../staff-ids.js';
 import { recordStaffAction, requireStaff } from '../staff.js';
 
-const listQuery = z.object({ before: snowflakeSchema.optional() });
+// Every id of the panel takes the internal one or the compatible one (0.0.32, staff-ids.ts).
+const listQuery = z.object({ before: anyIdSchema.optional() });
 const verificationQuery = z.object({ after: z.iso.datetime().optional() });
-const userParams = z.object({ userId: snowflakeSchema });
-const requestParams = z.object({ requestId: snowflakeSchema });
-/** The internal id or the compatible one (`fromAnyId`, docs/12 11.1): both fit in a bigint. */
-const applicationParams = z.object({ applicationId: snowflakeSchema });
+const userParams = z.object({ userId: anyIdSchema });
+const requestParams = z.object({ requestId: anyIdSchema });
+const applicationParams = z.object({ applicationId: anyIdSchema });
 
 export function registerAdminApplicationRoutes(app: FastifyInstance): void {
   // --- The beta's list ---
@@ -75,14 +75,16 @@ export function registerAdminApplicationRoutes(app: FastifyInstance): void {
   app.get('/api/admin/v1/bot-developers', async (request): Promise<AdminBotDeveloperPage> => {
     await requireStaff(request, { admin: true });
     const { before } = listQuery.parse(request.query);
-    return listBotDevelopers(before === undefined ? undefined : BigInt(before));
+    return listBotDevelopers(before);
   });
 
   app.post('/api/admin/v1/bot-developers', async (request, reply) => {
     const me = await requireStaff(request, { admin: true });
     const body = addBotDeveloperSchema.parse(request.body);
     const userId =
-      body.userId === undefined ? await userIdByUsername(body.username ?? '') : BigInt(body.userId);
+      body.userId === undefined
+        ? await userIdByUsername(body.username ?? '')
+        : internalId(body.userId);
     const { note } = body;
     const { developer } = await addBotDeveloper(userId, note, me.userId);
     await recordStaffAction({
@@ -100,14 +102,14 @@ export function registerAdminApplicationRoutes(app: FastifyInstance): void {
   app.delete('/api/admin/v1/bot-developers/:userId', async (request, reply) => {
     const me = await requireStaff(request, { admin: true });
     const { userId } = userParams.parse(request.params);
-    if (!(await removeBotDeveloper(BigInt(userId)))) {
+    if (!(await removeBotDeveloper(userId))) {
       throw new ApiError(ErrorCode.UNKNOWN_USER, 404);
     }
     await recordStaffAction({
       staffId: me.userId,
       action: 'bot_developer_remove',
       targetType: 'user',
-      targetId: BigInt(userId),
+      targetId: userId,
     });
     return reply.status(204).send();
   });
@@ -118,7 +120,7 @@ export function registerAdminApplicationRoutes(app: FastifyInstance): void {
   app.get('/api/admin/v1/bot-beta-requests', async (request): Promise<AdminBotBetaRequestPage> => {
     await requireStaff(request, { admin: true });
     const { before } = listQuery.parse(request.query);
-    return listPendingBetaRequests(before === undefined ? undefined : BigInt(before));
+    return listPendingBetaRequests(before);
   });
 
   /**
@@ -128,7 +130,7 @@ export function registerAdminApplicationRoutes(app: FastifyInstance): void {
   app.post('/api/admin/v1/bot-beta-requests/:requestId/approve', async (request) => {
     const me = await requireStaff(request, { admin: true });
     const { requestId } = requestParams.parse(request.params);
-    const row = await pendingBetaRequest(BigInt(requestId));
+    const row = await pendingBetaRequest(requestId);
     const note = row.text.slice(0, BOT_DEVELOPER_NOTE_MAX_LENGTH);
     // The request first (409 if a rejection or another approval got there first), then the list.
     await claimBetaRequestForApproval(row, me.userId);
@@ -155,7 +157,7 @@ export function registerAdminApplicationRoutes(app: FastifyInstance): void {
     const me = await requireStaff(request, { admin: true });
     const { requestId } = requestParams.parse(request.params);
     const { reason } = rejectBotBetaRequestSchema.parse(request.body ?? {});
-    const row = await pendingBetaRequest(BigInt(requestId));
+    const row = await pendingBetaRequest(requestId);
     await rejectBetaRequest(row, me.userId, reason);
     await recordStaffAction({
       staffId: me.userId,
@@ -189,7 +191,7 @@ export function registerAdminApplicationRoutes(app: FastifyInstance): void {
   app.post('/api/admin/v1/applications/:applicationId/verification/approve', async (request) => {
     const me = await requireStaff(request, { admin: true });
     const { applicationId } = applicationParams.parse(request.params);
-    const row = await applicationRowForStaff(BigInt(applicationId));
+    const row = await applicationRowForStaff(applicationId);
     const updated = await approveVerification(row);
     await recordStaffAction({
       staffId: me.userId,
@@ -215,7 +217,7 @@ export function registerAdminApplicationRoutes(app: FastifyInstance): void {
     const me = await requireStaff(request, { admin: true });
     const { applicationId } = applicationParams.parse(request.params);
     const body = rejectVerificationSchema.parse(request.body);
-    const row = await applicationRowForStaff(BigInt(applicationId));
+    const row = await applicationRowForStaff(applicationId);
     await rejectVerification(row, body);
     await recordStaffAction({
       staffId: me.userId,
@@ -241,7 +243,7 @@ export function registerAdminApplicationRoutes(app: FastifyInstance): void {
   app.get('/api/admin/v1/users/:userId/applications', async (request) => {
     await requireStaff(request);
     const { userId } = userParams.parse(request.params);
-    return adminApplicationsOf(BigInt(userId));
+    return adminApplicationsOf(userId);
   });
 
   /** One application, by either id: its owner and its servers. Also from a bot account's page. */
@@ -250,7 +252,7 @@ export function registerAdminApplicationRoutes(app: FastifyInstance): void {
     async (request): Promise<AdminApplication> => {
       const me = await requireStaff(request);
       const { applicationId } = applicationParams.parse(request.params);
-      const application = await adminApplication(BigInt(applicationId));
+      const application = await adminApplication(applicationId);
       await recordStaffAction({
         staffId: me.userId,
         action: 'application_view',
@@ -269,14 +271,14 @@ export function registerAdminApplicationRoutes(app: FastifyInstance): void {
     const me = await requireStaff(request);
     const { applicationId } = applicationParams.parse(request.params);
     const body = suspendApplicationSchema.parse(request.body);
-    const row = await applicationRowForStaff(BigInt(applicationId));
+    const row = await applicationRowForStaff(applicationId);
     const decision = await suspendApplication(row, {
       staffId: me.userId,
       reasonCode: body.reasonCode,
       statement: body.statement,
       internalNote: body.internalNote,
       automatedDetection: body.automatedDetection,
-      reportId: body.reportId === undefined ? undefined : BigInt(body.reportId),
+      reportId: optionalInternalId(body.reportId),
       evidenceConfirmed: body.evidenceConfirmed,
       authorityNotice: body.authorityNotice,
       authorityReference: body.authorityReference,
@@ -292,7 +294,7 @@ export function registerAdminApplicationRoutes(app: FastifyInstance): void {
         reasonCode: decision.reasonCode,
         treatment: decision.treatment,
         owner: row.ownerId.toString(),
-        report: body.reportId ?? null,
+        report: optionalInternalId(body.reportId)?.toString() ?? null,
       },
     });
     return adminApplication(row.id);
@@ -303,7 +305,7 @@ export function registerAdminApplicationRoutes(app: FastifyInstance): void {
     const me = await requireStaff(request);
     const { applicationId } = applicationParams.parse(request.params);
     const { reason } = unsuspendApplicationSchema.parse(request.body);
-    const row = await applicationRowForStaff(BigInt(applicationId));
+    const row = await applicationRowForStaff(applicationId);
     const decisionId = await unsuspendApplication(row, me.userId, me.role);
     await recordStaffAction({
       staffId: me.userId,

@@ -7,6 +7,8 @@
  * the rows and the menu with its confirmations to render it once. The confirmations live
  * outside the menu because the menu closes on selecting.
  */
+import { selectUser, useGatewayStore } from '@klang/client/gateway-store';
+import { personReportTarget } from '@klang/client/reports';
 import { TIMEOUT_DURATIONS, type PublicUser, type Server } from '@klang/shared';
 import {
   Avatar,
@@ -42,8 +44,7 @@ import { useFormatter } from '../i18n/format.js';
 import { api } from '../lib/api.js';
 import { useRouteCommandPlace } from '../lib/context-commands.js';
 import { useOpenDirectMessage, useRemoveRecipient } from '../lib/conversations.js';
-import { useFriendshipState } from '../lib/friendship.js';
-import { selectUser, useGatewayStore } from '../lib/gateway-store.js';
+import { changeRelationship, useFriendshipState } from '../lib/friendship.js';
 import type { CommandPlace } from '../lib/interactions.js';
 import {
   notifyFailure,
@@ -454,11 +455,7 @@ function UserOptions({
         danger
         onSelect={() => {
           // A bot is reported as its application (Klang 0.0.28): the staff sees it with its owner.
-          startReport(
-            user.bot === true
-              ? { targetType: 'application', applicationId: user.id, displayName: user.displayName }
-              : { targetType: 'user', userId: user.id, displayName: user.displayName },
-          );
+          startReport(personReportTarget(user));
         }}
       >
         <Flag aria-hidden="true" />
@@ -577,13 +574,7 @@ export function useUserMenu({
   // changes on another screen.
   const relationship = useMutation({
     mutationFn: ({ user, action }: { user: PublicUser; action: RelationshipAction }) =>
-      action === 'add'
-        ? api.post('/api/v1/users/@me/relationships', { username: user.username })
-        : action === 'accept'
-          ? api.put(`/api/v1/users/@me/relationships/${user.id}`, { type: 'friend' })
-          : action === 'block'
-            ? api.put(`/api/v1/users/@me/relationships/${user.id}`, { type: 'blocked' })
-            : api.delete(`/api/v1/users/@me/relationships/${user.id}`),
+      changeRelationship(user, action),
     onSuccess: (_, { user, action }) => {
       const name = user.displayName;
       showToast(

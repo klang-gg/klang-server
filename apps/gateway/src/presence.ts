@@ -18,6 +18,7 @@ import {
   activitySchema,
   customStatusSchema,
   liveCustomStatus,
+  liveSessionKey,
   presenceKey,
   presenceSessionsKey,
   type Activity,
@@ -38,6 +39,21 @@ const PRESENCE_TTL_SECONDS = 120;
 
 /** The hash field with the custom status (Klang 0.0.28; the API's presence.ts reads it too). */
 const CUSTOM_STATUS_FIELD = 'customStatus';
+
+/**
+ * A connection's Better Auth session, for `gw:live:{sessionId}` (docs/02, the phone's
+ * notifications): while it's there, that session's app is open and no notification goes to its
+ * phone. `connectionId` is this gateway session's id: closing it only deletes the key if it's
+ * still its own (a second connection of the same session, a web tab, may have written it since).
+ */
+export interface LiveSession {
+  readonly authSessionId: string;
+  readonly connectionId: string;
+}
+
+/** Deletes a key only if it still holds this value (one round trip, atomic). */
+const DELETE_IF_MINE =
+  "if redis.call('get', KEYS[1]) == ARGV[1] then return redis.call('del', KEYS[1]) else return 0 end";
 
 function key(userId: bigint): string {
   return presenceKey(userId.toString());
@@ -78,6 +94,7 @@ export async function addSession(
   sessionId: string,
   status: PresenceStatus,
   customStatus: CustomStatus | null = null,
+  live: LiveSession | null = null,
 ): Promise<void> {
   // The session and the status in one round trip (Klang 0.0.27): they were two in a row.
   const write = valkey
@@ -85,6 +102,10 @@ export async function addSession(
     .sadd(sessionsKey(userId), sessionId)
     .expire(sessionsKey(userId), PRESENCE_TTL_SECONDS)
     .hset(key(userId), 'status', status, 'since', Date.now().toString());
+  // Its Better Auth session is open now (the phone's notifications), in the same trip.
+  if (live) {
+    write.set(liveSessionKey(live.authSessionId), live.connectionId, 'EX', PRESENCE_TTL_SECONDS);
+  }
   if (customStatus)
     write.hset(key(userId), CUSTOM_STATUS_FIELD, serializeCustomStatus(customStatus));
   else write.hdel(key(userId), CUSTOM_STATUS_FIELD);
@@ -97,12 +118,15 @@ export async function addSession(
  * Only when it was is the presence deleted: with two tabs open, closing one can't leave
  * anyone offline.
  */
-export async function removeSession(userId: bigint, sessionId: string): Promise<boolean> {
-  const [, remaining] = (await valkey
-    .multi()
-    .srem(sessionsKey(userId), sessionId)
-    .scard(sessionsKey(userId))
-    .exec()) as [unknown, [Error | null, number]];
+export async function removeSession(
+  userId: bigint,
+  sessionId: string,
+  live: LiveSession | null = null,
+): Promise<boolean> {
+  const write = valkey.multi().srem(sessionsKey(userId), sessionId).scard(sessionsKey(userId));
+  // Its Better Auth session no longer has the app open, unless another connection took it.
+  if (live) write.eval(DELETE_IF_MINE, 1, liveSessionKey(live.authSessionId), live.connectionId);
+  const [, remaining] = (await write.exec()) as [unknown, [Error | null, number]];
 
   if (remaining[1] > 0) return false;
 
@@ -114,14 +138,22 @@ export async function removeSession(userId: bigint, sessionId: string): Promise<
  * With every heartbeat: renews the expiry of the presence and of the sessions, and of their
  * order for the sessions cap (session-cap.ts).
  */
-export async function refreshPresence(userId: bigint, status: PresenceStatus): Promise<void> {
-  await valkey
+export async function refreshPresence(
+  userId: bigint,
+  status: PresenceStatus,
+  live: LiveSession | null = null,
+): Promise<void> {
+  const write = valkey
     .multi()
     .hset(key(userId), 'status', status, 'since', Date.now().toString())
     .expire(key(userId), PRESENCE_TTL_SECONDS)
     .expire(sessionsKey(userId), PRESENCE_TTL_SECONDS)
-    .expire(sessionOrderKey(userId), RESUME_BUFFER_TTL_SECONDS)
-    .exec();
+    .expire(sessionOrderKey(userId), RESUME_BUFFER_TTL_SECONDS);
+  // Written again, not only renewed: if it expired in a long pause, the app is open again.
+  if (live) {
+    write.set(liveSessionKey(live.authSessionId), live.connectionId, 'EX', PRESENCE_TTL_SECONDS);
+  }
+  await write.exec();
 }
 
 /**
@@ -133,6 +165,25 @@ export async function refreshPresence(userId: bigint, status: PresenceStatus): P
 export async function presenceOf(userIds: readonly bigint[]): Promise<Map<string, PresenceStatus>> {
   const full = await publicPresencesOf(userIds);
   return new Map([...full].map(([id, presence]) => [id, presence.status]));
+}
+
+/**
+ * Which of these people others see connected (online, idle or busy), in their order: only the
+ * status field of each hash, in a single round trip. It's what a server's online members start
+ * from (members.ts), over up to ten thousand ids: the game and the custom status aren't read
+ * here, only for whoever ends up in the answer.
+ */
+export async function connectedAmong(userIds: readonly bigint[]): Promise<bigint[]> {
+  if (userIds.length === 0) return [];
+
+  const pipeline = valkey.pipeline();
+  for (const userId of userIds) pipeline.hget(key(userId), 'status');
+  const results = await pipeline.exec();
+
+  return userIds.filter((_, index) => {
+    const stored = results?.[index]?.[1];
+    return typeof stored === 'string' && publicStatusOf(stored as PresenceStatus) !== 'offline';
+  });
 }
 
 /** What others see of someone: their effective status, what they're playing and their custom status. */

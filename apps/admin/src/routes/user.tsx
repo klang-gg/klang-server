@@ -60,6 +60,7 @@ import { inForce as decisionInForce } from '../components/user-peek.js';
 import { api } from '../lib/api.js';
 import { useTargetAuditLog } from '../lib/decisions.js';
 import { formatDay, formatDate, formatNumber, timeAgo } from '../lib/format.js';
+import { shownId } from '../lib/ids.js';
 import {
   routes,
   usePersonBilling,
@@ -581,7 +582,7 @@ export function User() {
           </Fact>
           <Fact label={t('page.reportsMade')}>{formatNumber(u.reportsMade)}</Fact>
           <Fact label={t('common:id')}>
-            <span className="font-mono text-xs">{u.id}</span>
+            <span className="font-mono text-xs">{shownId(u.id)}</span>
           </Fact>
         </dl>
 

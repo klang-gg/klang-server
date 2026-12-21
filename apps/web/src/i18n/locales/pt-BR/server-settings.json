@@ -266,9 +266,11 @@
     "confirmCategoryText": "A categoria some e os canais ficam soltos, com as permissões que herdavam.",
     "confirmChannelText": "O canal e tudo o que foi dito nele somem para todo mundo.",
     "rolesAndMembers": "Cargos e pessoas",
-    "addRole": "Adicionar um cargo",
+    "addRoleOrMember": "Adicionar um cargo ou membro",
     "someone": "Alguém",
     "removeRole": "Remover este cargo do canal",
+    "removeMember": "Remover este membro do canal",
+    "noMembersFound": "Ninguém com esse nome.",
     "saveError": "Não foi possível salvar. Talvez você esteja mexendo em uma permissão que você mesmo não tem.",
     "triState": {
       "deny": "Negar",

@@ -36,6 +36,8 @@ import { SmilePlus } from 'lucide-react';
 import { useId, useRef, useState, type SyntheticEvent } from 'react';
 import { useTranslation } from 'react-i18next';
 
+import { pollFromDraft, questionCharactersLeft } from '../lib/polls.js';
+
 import { EmojiPicker, preloadEmojiPicker } from './emoji-picker.js';
 import { PollAnswerEmoji } from './poll-answer-emoji.js';
 
@@ -77,8 +79,9 @@ export function CreatePollDialog({
   const [emojiFor, setEmojiFor] = useState<number | null>(null);
   const inputsRef = useRef(new Map<number, HTMLInputElement>());
 
-  const written = answers.filter((answer) => answer.text.trim() !== '');
-  const valid = question.trim() !== '' && written.length >= POLL_MIN_ANSWERS;
+  const poll = pollFromDraft({ question, answers, duration, multiple });
+  const valid = poll !== null;
+  const charactersLeft = questionCharactersLeft(question);
 
   const reset = (): void => {
     setQuestion('');
@@ -104,16 +107,8 @@ export function CreatePollDialog({
 
   const publish = (event?: SyntheticEvent): void => {
     event?.preventDefault();
-    if (!valid) return;
-    onPublish({
-      question: question.trim(),
-      answers: written.map((answer) => ({
-        text: answer.text.trim(),
-        ...(answer.emoji === null ? {} : { emoji: answer.emoji }),
-      })),
-      allowMultiselect: multiple,
-      duration,
-    });
+    if (poll === null) return;
+    onPublish(poll);
     reset();
     onOpenChange(false);
   };
@@ -151,11 +146,9 @@ export function CreatePollDialog({
               setQuestion(event.target.value.replace(/[\r\n]+/g, ' '));
             }}
             hint={
-              question.length > POLL_QUESTION_MAX_LENGTH - 50
-                ? t('poll.create.charactersLeft', {
-                    count: POLL_QUESTION_MAX_LENGTH - question.length,
-                  })
-                : undefined
+              charactersLeft === null
+                ? undefined
+                : t('poll.create.charactersLeft', { count: charactersLeft })
             }
           />
 

@@ -202,6 +202,26 @@ export async function* exportUserData(
     .limit(BATCH);
   yield `,"sessions":${json(sessions)}`;
 
+  // The phones that get notifications (docs/02, `push_devices`), one per session. Without the
+  // token: it says nothing to whoever reads it, and would let whoever has the keys send to it.
+  const pushDevices = await db
+    .select({
+      id: schema.pushDevices.id,
+      platform: schema.pushDevices.platform,
+      locale: schema.pushDevices.locale,
+      lastUsedAt: schema.pushDevices.lastUsedAt,
+    })
+    .from(schema.pushDevices)
+    .where(eq(schema.pushDevices.userId, userId))
+    .orderBy(asc(schema.pushDevices.id))
+    .limit(BATCH);
+  yield `,"pushDevices":${json(
+    pushDevices.map(({ id, ...device }) => ({
+      ...device,
+      registeredAt: createdAtOf(id),
+    })),
+  )}`;
+
   yield* list(
     'relationships',
     inBatches((after: { targetId: bigint } | null) =>

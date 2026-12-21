@@ -13,6 +13,8 @@
  * - **The lines** of what happens ("Bea claimed the ticket"), like a pin's. The transfer
  *   one, highlighted for whoever receives it, like a message that names them.
  */
+import { selectUser, useGatewayStore, useMembers } from '@klang/client/gateway-store';
+import { isPending } from '@klang/client/messages';
 import {
   ErrorCode,
   MAX_TICKET_QUESTIONS,
@@ -52,9 +54,7 @@ import { useTranslation } from 'react-i18next';
 import { useFormatter } from '../i18n/format.js';
 import { SafeTrans } from '../i18n/safe-trans.js';
 import { ApiRequestError } from '../lib/api.js';
-import { selectUser, useGatewayStore, useMembers } from '../lib/gateway-store.js';
 import { gateway } from '../lib/gateway.js';
-import { isPending } from '../lib/messages.js';
 import type { OpenProfile } from '../lib/profile-card.js';
 import {
   transferCandidates,

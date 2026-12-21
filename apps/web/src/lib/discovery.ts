@@ -7,82 +7,40 @@
  * sort changes, and it isn't requested again by itself (no polling): the API
  * caches it for a minute and whoever wants the latest comes back in.
  */
-import {
-  ErrorCode,
-  MAX_SERVERS_PER_USER,
-  type DiscoverySettings,
-  type DiscoveryCategory,
-  type DiscoverySort,
-  type DiscoveryPage,
-  type Server,
-  type UpdateDiscoveryInput,
-} from '@klang/shared';
-import { useInfiniteQuery, useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
+import { discoveryJoinFailure } from '@klang/client/discovery';
+import type { DiscoverySettings, UpdateDiscoveryInput } from '@klang/shared';
+import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { useTranslation } from 'react-i18next';
 
-import { ApiRequestError, api } from './api.js';
+import { api } from './api.js';
 
-export interface DiscoverySearch {
-  readonly q?: string | undefined;
-  readonly category?: DiscoveryCategory | undefined;
-  readonly sort?: DiscoverySort | undefined;
-}
-
-export const discoveryQueryKey = (search: DiscoverySearch) =>
-  ['discovery', search.q ?? '', search.category ?? '', search.sort ?? 'members'] as const;
-
-export function useDiscovery(search: DiscoverySearch) {
-  return useInfiniteQuery({
-    queryKey: discoveryQueryKey(search),
-    queryFn: ({ pageParam }) => {
-      const query = new URLSearchParams();
-      if (search.q) query.set('q', search.q);
-      if (search.category) query.set('category', search.category);
-      if (search.sort && search.sort !== 'members') query.set('sort', search.sort);
-      if (pageParam) query.set('cursor', pageParam);
-      const text = query.toString();
-      return api.get<DiscoveryPage>(`/api/v1/discovery/guilds${text ? `?${text}` : ''}`);
-    },
-    initialPageParam: null as string | null,
-    getNextPageParam: (last) => last.nextCursor,
-    // The same as the API's cache: coming back to the page within the minute doesn't repeat it.
-    staleTime: 60_000,
-    // When the filter changes, the previous results stay in view until the new ones arrive:
-    // without that the grid emptied and filled again with every letter.
-    placeholderData: (previous) => previous,
-  });
-}
-
-/** Join a server from Discovery, without an invite. */
-export function useJoinFromDiscovery() {
-  const queryClient = useQueryClient();
-  return useMutation({
-    mutationFn: (guildId: string) => api.put<Server>(`/api/v1/guilds/${guildId}/members/@me`),
-    onSuccess: () => {
-      // The cards count one more the next time they're requested.
-      void queryClient.invalidateQueries({ queryKey: ['discovery'], refetchType: 'none' });
-    },
-  });
-}
+// The list and joining from it are @klang/client's, shared with the phone (docs/19).
+export {
+  discoveryQueryKey,
+  useDiscovery,
+  useJoinFromDiscovery,
+  type DiscoverySearch,
+} from '@klang/client/discovery';
 
 /** Why it couldn't join, said in a way that tells you what to do. */
 export function useDiscoveryJoinError(): (error: unknown) => string {
   const { t } = useTranslation('discovery');
   return (error) => {
-    if (error instanceof ApiRequestError) {
-      if (error.code === ErrorCode.UNKNOWN_GUILD) return t('errors.noLongerListed');
-      if (error.code === ErrorCode.MISSING_ACCESS) return t('errors.banned');
-      if (error.code === ErrorCode.PLAN_LIMIT_REACHED) {
-        return t('errors.tooManyServers', { max: MAX_SERVERS_PER_USER });
-      }
-      if (error.code === ErrorCode.RATE_LIMITED) return t('errors.tooManyAttempts');
-      // The pause and the account age (docs/02): the error's text already says when.
-      if (error.code === ErrorCode.JOINS_PAUSED || error.code === ErrorCode.ACCOUNT_TOO_NEW) {
-        return error.message;
-      }
-      if (error.status === 0) return error.message;
+    const failure = discoveryJoinFailure(error);
+    switch (failure.kind) {
+      case 'noLongerListed':
+        return t('errors.noLongerListed');
+      case 'banned':
+        return t('errors.banned');
+      case 'tooManyServers':
+        return t('errors.tooManyServers', { max: failure.max });
+      case 'tooManyAttempts':
+        return t('errors.tooManyAttempts');
+      case 'asSaid':
+        return failure.message;
+      case 'other':
+        return t('errors.other');
     }
-    return t('errors.other');
   };
 }
 

@@ -7,6 +7,7 @@
  * doesn't allow (AutoMod, a permission you no longer have) is said under the field, with what
  * to do.
  */
+import { selectUser, useGatewayStore, useProfile } from '@klang/client/gateway-store';
 import {
   NICKNAME_MAX_LENGTH,
   ErrorCode,
@@ -21,7 +22,6 @@ import { useEffect, useId, useRef, useState, type SyntheticEvent } from 'react';
 import { useTranslation } from 'react-i18next';
 
 import { ApiRequestError } from '../lib/api.js';
-import { selectUser, useGatewayStore, useProfile } from '../lib/gateway-store.js';
 import { useNickname, useChangeNickname } from '../lib/nicknames.js';
 import { roleColor, hex } from '../lib/servers.js';
 

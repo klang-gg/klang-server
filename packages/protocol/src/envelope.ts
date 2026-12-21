@@ -126,26 +126,55 @@ export const clientPresenceUpdateSchema = z
     message: 'An op 3 without a status or a game changes nothing.',
   });
 
-/** Cap of members per `REQUEST_MEMBERS` page. */
+/** Cap of members per `REQUEST_MEMBERS` page, and of ids per request by `userIds`. */
 export const MEMBERS_CHUNK_LIMIT = 100;
 
 /**
- * Request the members of a server, page by page.
+ * Cap of members in the answer to `online: true` (Klang 0.0.32). Servers with more people
+ * online at once don't exist yet; past it, the rest arrive as their presence changes
+ * (`userIds`) or with the pages (docs/03, `REQUEST_MEMBERS`).
+ */
+export const ONLINE_MEMBERS_LIMIT = 1000;
+
+/**
+ * Request the members of a server. Four kinds, one per request:
  *
- * Without `query`, it walks everyone in id order: `after` is the last one of the previous
- * page. With `query`, it searches by the start of the name or the username, which is what
- * mention autocomplete needs.
+ * - **A page** (nothing else): it walks everyone in id order; `after` is the last one of the
+ *   previous page.
+ * - **A search** (`query`): by the start of the name or the username, which is what mention
+ *   autocomplete needs.
+ * - **Who is online** (`online: true`, Klang 0.0.32): the server's members whom its path
+ *   shows online, idle or busy, up to `ONLINE_MEMBERS_LIMIT`. It's what the "Online" group of
+ *   the list needs at once, wherever their ids fall in the pages.
+ * - **Some people** (`userIds`, Klang 0.0.32): those of them who are members, for whoever
+ *   came online and isn't loaded yet.
+ *
+ * `online` and `userIds` go alone (with `guildId` and `nonce`): mixing them with each other
+ * or with `after`, `limit` or `query` is an invalid payload. A gateway from before 0.0.32
+ * strips both and answers the first page.
  *
  * `nonce` travels back in the `GUILD_MEMBERS_CHUNK`, so the client knows which request
  * each page answers.
  */
-export const requestMembersPayloadSchema = z.object({
-  guildId: snowflakeSchema,
-  after: snowflakeSchema.optional(),
-  limit: z.number().int().min(1).max(MEMBERS_CHUNK_LIMIT).optional(),
-  query: z.string().trim().min(1).max(32).optional(),
-  nonce: z.string().max(64).optional(),
-});
+export const requestMembersPayloadSchema = z
+  .object({
+    guildId: snowflakeSchema,
+    after: snowflakeSchema.optional(),
+    limit: z.number().int().min(1).max(MEMBERS_CHUNK_LIMIT).optional(),
+    query: z.string().trim().min(1).max(32).optional(),
+    online: z.literal(true).optional(),
+    userIds: z.array(snowflakeSchema).min(1).max(MEMBERS_CHUNK_LIMIT).optional(),
+    nonce: z.string().max(64).optional(),
+  })
+  .refine(
+    (request) =>
+      (request.online === undefined && request.userIds === undefined) ||
+      ((request.online === undefined || request.userIds === undefined) &&
+        request.after === undefined &&
+        request.limit === undefined &&
+        request.query === undefined),
+    { message: '`online` and `userIds` go alone: not together, nor with a page or a search.' },
+  );
 
 /**
  * Op 4: join a voice channel, switch from one to another, mute yourself or leave

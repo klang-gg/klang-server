@@ -5,10 +5,9 @@
  * hook per person: each piece subscribes to its own person (`useProfile`), so when someone
  * changes their name or avatar their row repaints and not the whole list.
  */
+import { useProfile } from '@klang/client/gateway-store';
 import type { PublicProfile } from '@klang/shared';
 import { Avatar, type AvatarProps } from '@klang/ui';
-
-import { useProfile } from '../lib/gateway-store.js';
 
 /**
  * Their avatar, with their current name and color. With `serverAvatar` (their own one in the server

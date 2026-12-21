@@ -1,3 +1,10 @@
+import {
+  selectStatus,
+  useGatewayStore,
+  useServer,
+  useChannelTicket,
+} from '@klang/client/gateway-store';
+import { searchableMembers } from '@klang/client/search';
 import { Permission, normalizeSearchText, type Message } from '@klang/shared';
 import { Button, IconButton, Tooltip } from '@klang/ui';
 import { ArrowLeft, Users } from '@klang/ui/icons';
@@ -21,12 +28,6 @@ import { SearchResults } from '../components/search-results.js';
 import { ServerMembers } from '../components/server-members.js';
 import { ThreadPanel } from '../components/thread-panel.js';
 import { CreateThreadDialog, ThreadsButton } from '../components/threads.js';
-import {
-  selectStatus,
-  useGatewayStore,
-  useServer,
-  useChannelTicket,
-} from '../lib/gateway-store.js';
 import { gateway } from '../lib/gateway.js';
 import { rememberChannel, lastChannel } from '../lib/last-channel.js';
 import { jumpToMessage } from '../lib/notifications.js';
@@ -225,23 +226,8 @@ export function ServerChannel() {
   const findPeople = useCallback(
     async (query: string): Promise<readonly SearchableUser[]> => {
       const q = normalizeSearchText(query.replace(/^@/u, ''));
-      const startsWith = (text: string | null | undefined): boolean =>
-        text !== null && text !== undefined && normalizeSearchText(text).startsWith(q);
       const remote = q === '' ? [] : await gateway.searchMembers(guildId, query);
-      const byId = new Map([...Object.values(members), ...remote].map((m) => [m.user.id, m]));
-      return [...byId.values()]
-        .filter(
-          (m) =>
-            startsWith(m.nickname) || startsWith(m.user.displayName) || startsWith(m.user.username),
-        )
-        .slice(0, 8)
-        .map((m): SearchableUser => ({
-          id: m.user.id,
-          name: m.nickname ?? m.user.displayName,
-          username: m.user.username,
-          avatarUrl: m.user.avatarUrl,
-          accentColor: m.user.accentColor,
-        }));
+      return searchableMembers([...Object.values(members), ...remote], query);
     },
     [members, guildId],
   );

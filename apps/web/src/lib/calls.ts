@@ -3,14 +3,23 @@
  *
  * Calling is joining the voice of the conversation's channel: the API starts the call and
  * rings the others. What arrives through the gateway (`CALL_*`) lives in `gateway-store`;
- * here, the actions and the hooks to paint it.
+ * here, the actions and the hooks to paint it; what the phone does the same way, in
+ * `@klang/client/calls`.
  */
-import { ringingUserIds, type Call, type VoiceState } from '@klang/shared';
-import { useEffect, useMemo, useState } from 'react';
+import { useGatewayStore } from '@klang/client/gateway-store';
+import type { VoiceState } from '@klang/shared';
+import { useMemo } from 'react';
 
-import { api } from './api.js';
-import { useGatewayStore } from './gateway-store.js';
 import { toggleCamera, joinVoice, useVoice } from './voice.js';
+
+// Declining, ringing again and who it's ringing for are shared with the phone (docs/19, M1-Q).
+export {
+  canRingAgain,
+  declineCall,
+  ringAgain,
+  useRinging,
+  useConversationCall as useCall,
+} from '@klang/client/calls';
 
 /** Calls (or joins the ongoing call), with the camera on if asked. */
 export async function startCall(
@@ -27,48 +36,6 @@ export async function startCall(
   ) {
     await toggleCamera();
   }
-}
-
-/** Decline: stops ringing here and in all my sessions. */
-export function declineCall(channelId: string): void {
-  void api.delete(`/api/v1/channels/${channelId}/call/ring`).catch(() => undefined);
-}
-
-/** Ring again whoever hasn't joined. */
-export function ringAgain(channelId: string): void {
-  void api.post(`/api/v1/channels/${channelId}/call/ring`, {}).catch(() => undefined);
-}
-
-export function useCall(channelId: string | null): Call | undefined {
-  return useGatewayStore((state) => (channelId === null ? undefined : state.calls[channelId]));
-}
-
-/**
- * Who a call is ringing for right now. It repaints by itself when someone's ringing expires
- * (after 45 s), without anything having to arrive from the server.
- */
-export function useRinging(call: Call | undefined): string[] {
-  const [now, setNow] = useState(() => Date.now());
-  const next = useMemo(() => {
-    if (!call) return null;
-    const upcoming = call.ringing.map((r) => Date.parse(r.until)).filter((t) => t > now);
-    return upcoming.length === 0 ? null : Math.min(...upcoming);
-  }, [call, now]);
-
-  useEffect(() => {
-    if (next === null) return;
-    const wait = setTimeout(
-      () => {
-        setNow(Date.now());
-      },
-      Math.max(0, next - Date.now()) + 50,
-    );
-    return () => {
-      clearTimeout(wait);
-    };
-  }, [next]);
-
-  return useMemo(() => (call ? ringingUserIds(call, now) : []), [call, now]);
 }
 
 const NOBODY: readonly VoiceState[] = [];

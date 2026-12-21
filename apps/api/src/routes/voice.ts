@@ -35,6 +35,7 @@ import type { FastifyInstance } from 'fastify';
 import { AccessToken, TrackSource } from 'livekit-server-sdk';
 import { z } from 'zod';
 
+import { isBotUser } from '../applications.js';
 import { onCallJoin, isPrivateGuild, declineCall, ringAgain } from '../calls.js';
 import { db } from '../db.js';
 import {
@@ -51,6 +52,7 @@ import {
   requireChannelPermission,
   requireGuildMembership,
   missingPermissionError,
+  type ChannelAccess,
 } from '../permissions.js';
 import { BUCKETS, enforce } from '../rate-limit.js';
 import { audit } from '../servers.js';
@@ -102,6 +104,18 @@ async function waitUntilInside(
   }
 }
 
+/**
+ * Whether a conversation is a DM with a bot. A bot never answers a call (bots don't talk,
+ * docs/12), so nobody joins its voice, starts its call or rings in it there (docs/05): the
+ * clients hide Call, and the server refuses it with `MISSING_PERMISSIONS`, as the gateway
+ * refuses the op 4. A group can't have a bot (conversations.ts, `assertNoBots`). One read by
+ * the primary key, only in a DM.
+ */
+function isBotDm(access: ChannelAccess): Promise<boolean> {
+  if (access.guildType !== 'dm' || access.dmOtherUserId == null) return Promise.resolve(false);
+  return isBotUser(access.dmOtherUserId);
+}
+
 export function registerVoiceRoutes(app: FastifyInstance): void {
   app.post('/api/v1/channels/:channelId/voice', async (request, reply): Promise<VoiceToken> => {
     const session = await requireSession(request);
@@ -121,11 +135,14 @@ export function registerVoiceRoutes(app: FastifyInstance): void {
     // If their camera was taken away for exceeding their plan's quality (docs/05, enforced camera
     // quality), the token doesn't carry it while that lasts. One Valkey read, alongside the ones
     // already made: it adds nothing to the join.
-    const [states, isPrivate, cameraSuspended] = await Promise.all([
+    const [states, isPrivate, cameraSuspended, withBot] = await Promise.all([
       guildVoiceStates(access.guildId),
       isPrivateGuild(access.guildId),
       cameraRevokedUntil(me),
+      isBotDm(access),
     ]);
+    // Calling a bot: refused before anything starts (no token, no `call_started`, no ringing).
+    if (withBot) throw new ApiError(ErrorCode.MISSING_PERMISSIONS, 403);
 
     // The same rule the gateway applies, to give the reason to whoever can't join.
     const reason = voiceJoinDenial({
@@ -199,6 +216,7 @@ export function registerVoiceRoutes(app: FastifyInstance): void {
       Permission.CONNECT,
     );
     if (access.guildType !== 'server') assertNotLimited(session.account, 'direct_messages');
+    if (await isBotDm(access)) throw new ApiError(ErrorCode.MISSING_PERMISSIONS, 403);
     const call = await ringAgain({
       guildId: access.guildId,
       channelId,

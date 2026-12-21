@@ -39,6 +39,8 @@ describe('an application’s state in the panel', () => {
 describe('who the Developers (beta) form adds', () => {
   it('an id as is, a username without its @', () => {
     expect(accountOf('247513050179493888')).toEqual({ userId: '247513050179493888' });
+    // The compatible one, what the app's "Copy ID" copies (0.0.32): the API takes both.
+    expect(accountOf(' 1323802873036800123 ')).toEqual({ userId: '1323802873036800123' });
     expect(accountOf('  @ana_dev ')).toEqual({ username: 'ana_dev' });
     expect(accountOf('ana')).toEqual({ username: 'ana' });
   });

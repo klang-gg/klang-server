@@ -2,14 +2,12 @@
  * What the right-click menu options that don't belong to a single screen do (docs/08, right-click
  * menus): copying, marking as read and mentioning someone from outside the composer.
  */
-import { MAX_READ_STATES_AT_ONCE, type ChannelRead } from '@klang/shared';
+import { markChannelsRead as markChannelsReadInClient } from '@klang/client/mark-read';
 import { showToast } from '@klang/ui';
 
 import { translate } from '../i18n/index.js';
 
-import { ApiRequestError, api } from './api.js';
-import { channelHasUnread, conversationById, useGatewayStore } from './gateway-store.js';
-import { withFollowedThreads } from './threads.js';
+import { ApiRequestError } from './api.js';
 
 /**
  * Copies to the clipboard. If the browser doesn't allow it (without permission, outside
@@ -54,44 +52,13 @@ export function channelLink(guildId: string, channelId: string): string {
 }
 
 /**
- * Marks some channels as read (a server's, a category's, a conversation): up to their last
- * message, only those that have something unread.
- *
- * The mark turns off at once, in one go (a single change in the store), and the API finds out
- * afterwards with `PUT /users/@me/read-states`: one request per `MAX_READ_STATES_AT_ONCE`
- * channels, not one per channel, and a single `MESSAGE_ACK_BULK` to your other sessions. If
- * one fails, it stops; what's left unmarked shows as unread again in the next READY, which is
- * the honest thing, and it's said in a notice.
+ * Marks some channels as read (a server's, a category's, a conversation): the logic is
+ * @klang/client's (shared with the phone); here, the web's notice when the API says no.
  */
 export function markChannelsRead(channelIds: readonly string[]): void {
-  const state = useGatewayStore.getState();
-  const pending: ChannelRead[] = [];
-  // With the threads you follow in them: they show under their channel and count for it.
-  for (const channelId of withFollowedThreads(state, channelIds)) {
-    const privateChannel = conversationById(state.privateChannels, channelId);
-    const last = privateChannel ? privateChannel.lastMessageId : state.lastMessages[channelId];
-    if (last == null || !channelHasUnread(last, state.readStates[channelId])) continue;
-    pending.push({ channelId, messageId: last });
-  }
-  if (pending.length === 0) return;
-
-  // Up to each one's last message: the mentions turn off with it.
-  state.onReadAck(pending);
-
-  void (async () => {
-    for (let from = 0; from < pending.length; from += MAX_READ_STATES_AT_ONCE) {
-      try {
-        await api.put('/api/v1/users/@me/read-states', {
-          readStates: pending.slice(from, from + MAX_READ_STATES_AT_ONCE),
-        });
-      } catch {
-        // The mark has already turned off here: without this, it would look done and would
-        // show as unread again in the next READY without anyone knowing why.
-        showToast(translate('notices.markReadFailed', { ns: 'common' }), { kind: 'error' });
-        return;
-      }
-    }
-  })();
+  markChannelsReadInClient(channelIds, () => {
+    showToast(translate('notices.markReadFailed', { ns: 'common' }), { kind: 'error' });
+  });
 }
 
 /** Someone to mention: their id and the name they're seen with where you type. */

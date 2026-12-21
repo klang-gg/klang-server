@@ -1,3 +1,5 @@
+import { selectUser, useCustomStatus, useGatewayStore } from '@klang/client/gateway-store';
+import { OWN_STATUS_CHOICES, chosenStatus } from '@klang/client/own-status';
 import type { UserStatus } from '@klang/shared';
 import {
   Avatar,
@@ -17,7 +19,6 @@ import { SmilePlus } from 'lucide-react';
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 
-import { selectUser, useCustomStatus, useGatewayStore } from '../lib/gateway-store.js';
 import { gateway } from '../lib/gateway.js';
 import { openSettings } from '../lib/subscription.js';
 
@@ -28,19 +29,17 @@ import { StreamerModeMenuItem } from './streamer-mode.js';
 import { VoiceBar, VoiceButtons } from './voice.js';
 
 /**
- * The statuses you can pick, the way you'd say them. "Invisible" is for you: the others see
- * you offline. The name of each one is `card.status.<value>`; here, only the key of the
- * line that explains what it does, translated when painted.
+ * The statuses you can pick, the way you'd say them (@klang/client's, shared with the phone).
+ * "Invisible" is for you: the others see you offline. The name of each one is
+ * `card.status.<value>`; the line that explains what it does, `card.explanation.<value>`.
  */
-const STATUSES: readonly {
-  readonly value: UserStatus;
-  readonly explanation?: 'card.explanation.dnd' | 'card.explanation.invisible';
-}[] = [
-  { value: 'online' },
-  { value: 'idle' },
-  { value: 'dnd', explanation: 'card.explanation.dnd' },
-  { value: 'invisible', explanation: 'card.explanation.invisible' },
-];
+const STATUSES = OWN_STATUS_CHOICES.map((choice) => ({
+  value: choice.value,
+  explanation:
+    choice.value === 'dnd' || choice.value === 'invisible'
+      ? (`card.explanation.${choice.value}` as const)
+      : undefined,
+}));
 
 /**
  * Who you are, bottom left.
@@ -67,7 +66,7 @@ export function UserPanel({ className }: { readonly className?: string | undefin
 
   // Your status is the one you picked, not the one the others see: invisible isn't
   // "offline" for whoever is using it. (The dot is, though: the empty ring.)
-  const status: UserStatus = me.status === 'offline' ? 'online' : me.status;
+  const status: UserStatus = chosenStatus(me.status);
 
   return (
     <div

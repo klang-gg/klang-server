@@ -1,10 +1,11 @@
 import {
-  ErrorCode,
-  inviteLink,
-  getEntitlements,
-  type PublicUser,
-  type Server,
-} from '@klang/shared';
+  selectRelationships,
+  useGatewayStore,
+  usePresence,
+  type PrivateChannel,
+} from '@klang/client/gateway-store';
+import { offersCustomInvite } from '@klang/client/invites';
+import { ErrorCode, inviteLink, type PublicUser, type Server } from '@klang/shared';
 import { Avatar, Button, Dialog, DialogContent, Input, cn } from '@klang/ui';
 import { Check, Copy } from '@klang/ui/icons';
 import { useVirtualizer } from '@tanstack/react-virtual';
@@ -16,12 +17,6 @@ import { formatterFor, useFormatter } from '../i18n/format.js';
 import { ApiRequestError } from '../lib/api.js';
 import { conversationName } from '../lib/conversations.js';
 import { useCustomInvite } from '../lib/custom-invite.js';
-import {
-  selectRelationships,
-  useGatewayStore,
-  usePresence,
-  type PrivateChannel,
-} from '../lib/gateway-store.js';
 import { toClipboard } from '../lib/menu-actions.js';
 import { useJoinsPauseUntilText, useJoinsPaused } from '../lib/raid-protection.js';
 import { useCreateInvite, useSendInvite } from '../lib/servers.js';
@@ -269,7 +264,7 @@ export function InviteDialog({
   // The custom invite, if the server has what it takes and the invite isn't to a voice
   // channel. While it's unknown whether there's one, no other invite is created: it'd be
   // wasted.
-  const canUseCustom = getEntitlements(server).customInvite && voiceChannel === null;
+  const canUseCustom = offersCustomInvite(server, channelId);
   const serverInvite = useCustomInvite(server.id, open && canUseCustom);
   const custom = canUseCustom ? (serverInvite.data?.code ?? null) : null;
   const waiting = canUseCustom && serverInvite.isPending;

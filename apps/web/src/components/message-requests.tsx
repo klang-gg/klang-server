@@ -6,6 +6,12 @@
  * number is the one in its own row (the requests are something that waits for you, like the
  * friend requests: the red counter, docs/08). The person who wrote doesn't know it's here.
  */
+import {
+  useGatewayStore,
+  useMessageRequests,
+  useConversationUnread,
+  type PrivateChannel,
+} from '@klang/client/gateway-store';
 import { Avatar, Button, CountBadge, IconButton, cn } from '@klang/ui';
 import { Ban, Check, MessageCircle, X } from '@klang/ui/icons';
 import { Link, useMatchRoute, useNavigate } from '@tanstack/react-router';
@@ -13,12 +19,6 @@ import { memo, type ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
 
 import { usePrivateChannel } from '../lib/conversations.js';
-import {
-  useGatewayStore,
-  useMessageRequests,
-  useConversationUnread,
-  type PrivateChannel,
-} from '../lib/gateway-store.js';
 import { useAcceptRequest, useBlockRequest, useIgnoreRequest } from '../lib/message-requests.js';
 
 import { EmptyState, Pane } from './pane.js';

@@ -263,9 +263,11 @@
     "confirmCategoryText": "Die Kategorie verschwindet und ihre Kanäle bleiben lose, mit den Berechtigungen, die sie übernommen hatten.",
     "confirmChannelText": "Der Kanal und alles, was darin geschrieben wurde, verschwinden für alle.",
     "rolesAndMembers": "Rollen und Personen",
-    "addRole": "Rolle hinzufügen",
+    "addRoleOrMember": "Rolle oder Mitglied hinzufügen",
     "someone": "Jemand",
     "removeRole": "Diese Rolle aus dem Kanal entfernen",
+    "removeMember": "Dieses Mitglied aus dem Kanal entfernen",
+    "noMembersFound": "Niemand mit diesem Namen.",
     "saveError": "Konnte nicht gespeichert werden. Vielleicht änderst du eine Berechtigung, die du selbst nicht hast.",
     "triState": {
       "deny": "Verweigern",

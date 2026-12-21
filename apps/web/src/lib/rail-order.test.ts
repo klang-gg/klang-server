@@ -1,8 +1,7 @@
+import { useGatewayStore, type PrivateChannel } from '@klang/client/gateway-store';
+import { conversationOrder } from '@klang/client/sidebar-order';
 import type { Server } from '@klang/shared';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
-
-import { useGatewayStore, type PrivateChannel } from './gateway-store.js';
-import { conversationOrder } from './sidebar-order.js';
 
 const put = vi.fn<(path: string, body: unknown) => Promise<null>>();
 vi.mock('./api.js', () => ({

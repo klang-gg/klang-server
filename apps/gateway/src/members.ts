@@ -1,5 +1,5 @@
 /**
- * `REQUEST_MEMBERS`: the member list, on demand and by pages.
+ * `REQUEST_MEMBERS`: the member list, on demand: by pages, by search, who is online and by id.
  *
  * The `READY` doesn't carry members (docs/03): in a ten-thousand-person server they'd be
  * megabytes almost nobody is going to look at. The client asks for them when it opens the
@@ -14,16 +14,18 @@
  * find a free connection in the pool of four) with a cap of waiting ones per person, and a
  * time limit for the search in Postgres.
  */
-import { and, asc, eq, gt, ilike, inArray, or, schema, sql } from '@klang/db';
+import { and, asc, eq, gt, ilike, inArray, or, schema, sql, type SQL } from '@klang/db';
 import {
   MEMBERS_CHUNK_LIMIT,
+  ONLINE_MEMBERS_LIMIT,
   type RequestMembersPayload,
   type GuildMembersChunkPayload,
 } from '@klang/protocol';
 import { DEFAULT_PRESENCE_AUDIENCE, isPresenceVisibleOnPath } from '@klang/shared';
 
 import { db } from './db.js';
-import { publicPresencesOf } from './presence.js';
+import { logger } from './logger.js';
+import { connectedAmong, publicPresencesOf } from './presence.js';
 import { toPublicUser } from './ready.js';
 
 /** A short search goes to autocomplete: no more than this is needed. */
@@ -96,14 +98,50 @@ function escapeLike(text: string): string {
 }
 
 /**
- * A page of members, or null if whoever asks isn't in that server.
+ * How many of a server's ids are read to know who is online (`online: true`). Above it the
+ * request still answers, with the online ones among the first ten thousand, and leaves a
+ * warning in the log: the signal to build the index of docs/07 ("Mejora a futuro de U6").
+ */
+export const ONLINE_SCAN_LIMIT = 10_000;
+
+/** The servers already warned about in this process: once is enough to see it in the log. */
+const warnedScans = new Set<bigint>();
+const MAX_WARNED_SCANS = 1000;
+
+type GuildKind = (typeof schema.guilds.$inferSelect)['type'];
+
+/**
+ * The rows of an answer: the member, their user and who sees their status (R6, by the primary
+ * key of `user_settings`), in id order. Every kind of request reads the same thing.
+ */
+function memberRows(executor: Pick<typeof db, 'select'>, where: SQL | undefined, limit: number) {
+  return executor
+    .select({
+      member: schema.guildMembers,
+      user: schema.users,
+      audience: schema.userSettings.presenceAudience,
+    })
+    .from(schema.guildMembers)
+    .innerJoin(schema.users, eq(schema.users.id, schema.guildMembers.userId))
+    .leftJoin(schema.userSettings, eq(schema.userSettings.userId, schema.users.id))
+    .where(where)
+    .orderBy(asc(schema.guildMembers.userId))
+    .limit(limit);
+}
+
+type MemberRow = Awaited<ReturnType<typeof memberRows>>[number];
+
+/**
+ * An answer to `REQUEST_MEMBERS`, or null if whoever asks isn't in that server.
  *
  * It only answers members: the list of who is inside a server isn't public, and asking
- * about someone else's server can't be a way to find it out.
+ * about someone else's server can't be a way to find it out. Four kinds (docs/03): a page, a
+ * search, who is online (`online`) and some people (`userIds`).
  *
  * Indexes: the page without a search goes by the primary key of `guild_members`
- * (`guild_id`, `user_id`). The search filters by name without its own index, but always
- * within the members of **one** server, which is what bounds the cost; and it can't take
+ * (`guild_id`, `user_id`), and so do `online` (all the server's ids, up to
+ * `ONLINE_SCAN_LIMIT`) and `userIds`. The search filters by name without its own index, but
+ * always within the members of **one** server, which is what bounds the cost; and it can't take
  * more than `SEARCH_TIMEOUT_MS`. An index wouldn't help much: the three names live in two
  * tables, and one on `users` alone would search the whole platform to keep the server's.
  */
@@ -122,41 +160,46 @@ export async function memberPage(
     .limit(1);
   if (!inside) return null;
 
+  if (request.online === true) return onlineMembers(userId, guildId, inside.kind, request);
+
+  if (request.userIds !== undefined) {
+    const ids = [...new Set(request.userIds)].map((id) => BigInt(id));
+    const rows = await memberRows(
+      db,
+      and(eq(schema.guildMembers.guildId, guildId), inArray(schema.guildMembers.userId, ids)),
+      ids.length,
+    );
+    return chunkOf(userId, inside.kind, request, rows, {
+      nextCursor: null,
+      userIds: request.userIds,
+    });
+  }
+
   const limit = request.query
     ? Math.min(request.limit ?? QUERY_LIMIT, QUERY_LIMIT)
     : (request.limit ?? MEMBERS_CHUNK_LIMIT);
   const pattern = request.query ? `${escapeLike(request.query)}%` : null;
 
   const page = (executor: Pick<typeof db, 'select'>) =>
-    executor
-      .select({
-        member: schema.guildMembers,
-        user: schema.users,
-        // Who sees their status (R6), by the primary key of `user_settings`.
-        audience: schema.userSettings.presenceAudience,
-      })
-      .from(schema.guildMembers)
-      .innerJoin(schema.users, eq(schema.users.id, schema.guildMembers.userId))
-      .leftJoin(schema.userSettings, eq(schema.userSettings.userId, schema.users.id))
-      .where(
-        and(
-          eq(schema.guildMembers.guildId, guildId),
-          request.after === undefined
-            ? undefined
-            : gt(schema.guildMembers.userId, BigInt(request.after)),
-          pattern === null
-            ? undefined
-            : or(
-                ilike(schema.users.displayName, pattern),
-                ilike(schema.users.username, pattern),
-                ilike(schema.guildMembers.nickname, pattern),
-              ),
-        ),
-      )
-      .orderBy(asc(schema.guildMembers.userId))
-      .limit(limit);
+    memberRows(
+      executor,
+      and(
+        eq(schema.guildMembers.guildId, guildId),
+        request.after === undefined
+          ? undefined
+          : gt(schema.guildMembers.userId, BigInt(request.after)),
+        pattern === null
+          ? undefined
+          : or(
+              ilike(schema.users.displayName, pattern),
+              ilike(schema.users.username, pattern),
+              ilike(schema.guildMembers.nickname, pattern),
+            ),
+      ),
+      limit,
+    );
 
-  let rows: Awaited<ReturnType<typeof page>>;
+  let rows: MemberRow[];
   if (pattern === null) {
     rows = await page(db);
   } else {
@@ -173,7 +216,98 @@ export async function memberPage(
     }
   }
 
-  const ids = rows.map((row) => row.member.userId);
+  const last = rows.at(-1);
+  return chunkOf(userId, inside.kind, request, rows, {
+    // With a search there's no paging: it's for autocomplete, and twenty is enough.
+    nextCursor:
+      request.query === undefined && rows.length === limit && last
+        ? last.member.userId.toString()
+        : null,
+  });
+}
+
+/**
+ * Who is online in a server, as its path shows them (Klang 0.0.32, docs/03): the pages go by id,
+ * and whoever was online with a new account fell into the second page and didn't show (nor
+ * count) in the "Online" group until scrolling down.
+ *
+ * All the server's ids by the primary key (up to `ONLINE_SCAN_LIMIT`), their status from Valkey
+ * in one round trip, who sees the status of the connected ones (R6: the invisible already come as
+ * offline, and whoever hides it on this kind of path stays out; you always see yourself), and the
+ * rows of the first `ONLINE_MEMBERS_LIMIT`, as in a page.
+ */
+async function onlineMembers(
+  viewer: bigint,
+  guildId: bigint,
+  kind: GuildKind,
+  request: RequestMembersPayload,
+): Promise<GuildMembersChunkPayload> {
+  const everyone = await db
+    .select({ userId: schema.guildMembers.userId })
+    .from(schema.guildMembers)
+    .where(eq(schema.guildMembers.guildId, guildId))
+    .orderBy(asc(schema.guildMembers.userId))
+    .limit(ONLINE_SCAN_LIMIT + 1);
+  if (everyone.length > ONLINE_SCAN_LIMIT && !warnedScans.has(guildId)) {
+    if (warnedScans.size >= MAX_WARNED_SCANS) warnedScans.clear();
+    warnedScans.add(guildId);
+    logger.warn(
+      { guildId: guildId.toString(), scanned: ONLINE_SCAN_LIMIT },
+      'online members: a server above the scan limit (time for the online index, docs/07)',
+    );
+  }
+
+  const connected = await connectedAmong(
+    everyone.slice(0, ONLINE_SCAN_LIMIT).map((row) => row.userId),
+  );
+  const settings =
+    connected.length === 0
+      ? []
+      : await db
+          .select({
+            userId: schema.userSettings.userId,
+            audience: schema.userSettings.presenceAudience,
+          })
+          .from(schema.userSettings)
+          .where(inArray(schema.userSettings.userId, connected))
+          .limit(connected.length);
+  const audienceOf = new Map(settings.map((row) => [row.userId, row.audience] as const));
+  const shown = connected
+    .filter(
+      (id) =>
+        id === viewer ||
+        isPresenceVisibleOnPath(audienceOf.get(id) ?? DEFAULT_PRESENCE_AUDIENCE, kind),
+    )
+    .slice(0, ONLINE_MEMBERS_LIMIT);
+
+  const rows =
+    shown.length === 0
+      ? []
+      : await memberRows(
+          db,
+          and(eq(schema.guildMembers.guildId, guildId), inArray(schema.guildMembers.userId, shown)),
+          shown.length,
+        );
+  return chunkOf(viewer, kind, request, rows, { nextCursor: null, online: true });
+}
+
+/**
+ * The `GUILD_MEMBERS_CHUNK` of some rows: their roles, and their presence as **this guild's path**
+ * shows them. In the answer to `online`, whoever went offline between the two reads is left out.
+ */
+async function chunkOf(
+  viewer: bigint,
+  kind: GuildKind,
+  request: RequestMembersPayload,
+  found: readonly MemberRow[],
+  answer: {
+    readonly nextCursor: string | null;
+    readonly online?: true;
+    readonly userIds?: readonly string[];
+  },
+): Promise<GuildMembersChunkPayload> {
+  const guildId = BigInt(request.guildId);
+  const ids = found.map((row) => row.member.userId);
   const [assignments, published] = await Promise.all([
     ids.length === 0
       ? []
@@ -192,12 +326,22 @@ export async function memberPage(
   // and the guild's type. Not per viewer: a friend who doesn't see you here sees you through their
   // friend path, which the client keeps apart. You always see yourself.
   const presences = new Map(published);
-  for (const row of rows) {
+  for (const row of found) {
     const id = row.member.userId;
-    if (id === userId) continue;
-    if (!isPresenceVisibleOnPath(row.audience ?? DEFAULT_PRESENCE_AUDIENCE, inside.kind)) {
+    if (id === viewer) continue;
+    if (!isPresenceVisibleOnPath(row.audience ?? DEFAULT_PRESENCE_AUDIENCE, kind)) {
       presences.set(id.toString(), { status: 'offline', activity: null, customStatus: null });
     }
+  }
+  const rows =
+    answer.online === true
+      ? found.filter(
+          (row) => (presences.get(row.member.userId.toString())?.status ?? 'offline') !== 'offline',
+        )
+      : found;
+  if (rows !== found) {
+    const kept = new Set(rows.map((row) => row.member.userId.toString()));
+    for (const id of presences.keys()) if (!kept.has(id)) presences.delete(id);
   }
 
   const rolesOf = new Map<string, string[]>();
@@ -205,8 +349,6 @@ export async function memberPage(
     const key = row.userId.toString();
     rolesOf.set(key, [...(rolesOf.get(key) ?? []), row.roleId.toString()]);
   }
-
-  const last = rows.at(-1);
 
   return {
     guildId: request.guildId,
@@ -230,13 +372,12 @@ export async function memberPage(
         ...(member.bio === null ? {} : { bio: member.bio }),
       };
     }),
-    // With a search there's no paging: it's for autocomplete, and twenty is enough.
-    nextCursor:
-      request.query === undefined && rows.length === limit && last
-        ? last.member.userId.toString()
-        : null,
+    nextCursor: answer.nextCursor,
     query: request.query ?? null,
     nonce: request.nonce ?? null,
+    // Which kind it answers (0.0.32): only a page moves the client's cursor.
+    ...(answer.online === true ? { online: true as const } : {}),
+    ...(answer.userIds === undefined ? {} : { userIds: [...answer.userIds] }),
     activities: [...presences].flatMap(([id, presence]) =>
       presence.activity ? [{ userId: id, ...presence.activity }] : [],
     ),

@@ -7,6 +7,7 @@
  * conversation leaves the list when the API answers (`useRemoveRecipient`,
  * `useCloseConversation`) and, if it was open, the view goes back to Friends by itself.
  */
+import { selectUser, useGatewayStore } from '@klang/client/gateway-store';
 import { useCallback, useState, type ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
 
@@ -17,7 +18,6 @@ import {
   usePrivateChannel,
   useRemoveRecipient,
 } from '../lib/conversations.js';
-import { selectUser, useGatewayStore } from '../lib/gateway-store.js';
 
 import { ConfirmDialog } from './confirm-dialog.js';
 

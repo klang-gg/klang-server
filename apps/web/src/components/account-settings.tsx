@@ -7,11 +7,10 @@
  * An anonymous account has neither password nor email: it's invited to sign up, which already
  * lets it choose its name.
  */
+import { changeUsername, requestEmailChange, usernameProblem } from '@klang/client/credentials';
 import {
   USERNAME_MAX_LENGTH,
   USERNAME_MIN_LENGTH,
-  normalizeUsername,
-  usernameSchema,
   type ChangeEmail,
   type ChangeUsername,
   type PublicUser,
@@ -22,7 +21,6 @@ import { Link } from '@tanstack/react-router';
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 
-import { api } from '../lib/api.js';
 import { authClient, authErrorMessage } from '../lib/auth-client.js';
 import { useEmailOn } from '../lib/instance.js';
 import { currentUserKey, useCurrentUser } from '../lib/session.js';
@@ -52,22 +50,20 @@ function ChangeUsernameDialog({
   const confirmation = useCredentialConfirmation(hasTwoFactor);
   const [username, setUsername] = useState(user.username);
 
-  const validation = usernameSchema.safeParse(username);
-  // `usernameSchema`'s messages are in English. Its three rules are `refine`, and their
-  // `issue.code` is `custom` in all of them: which one failed is found by checking the value
-  // with the same constants, and in the same order the schema checks them.
-  const normalized = normalizeUsername(username);
+  // `usernameSchema`'s messages are in English: which rule failed comes from @klang/client.
+  const problem = usernameProblem(username);
+  const valid = username !== '' && problem === null;
   const localError =
-    username === '' || validation.success
-      ? undefined
-      : normalized.length < USERNAME_MIN_LENGTH
-        ? t('account.username.errors.tooShort', { count: USERNAME_MIN_LENGTH })
-        : normalized.length > USERNAME_MAX_LENGTH
-          ? t('account.username.errors.tooLong', { count: USERNAME_MAX_LENGTH })
-          : t('account.username.errors.characters');
+    problem === 'tooShort'
+      ? t('account.username.errors.tooShort', { count: USERNAME_MIN_LENGTH })
+      : problem === 'tooLong'
+        ? t('account.username.errors.tooLong', { count: USERNAME_MAX_LENGTH })
+        : problem === 'characters'
+          ? t('account.username.errors.characters')
+          : undefined;
 
   const change = useMutation({
-    mutationFn: (input: ChangeUsername) => api.put<PublicUser>('/api/v1/users/@me/username', input),
+    mutationFn: (input: ChangeUsername) => changeUsername(input),
     onSuccess: (me) => {
       queryClient.setQueryData(currentUserKey, me);
       onDone(t('account.username.done', { username: me.username }));
@@ -99,7 +95,7 @@ function ChangeUsernameDialog({
       onPassword={confirmation.onPassword}
       code={confirmation.code}
       onCode={confirmation.onCode}
-      ready={confirmation.ready && validation.success}
+      ready={confirmation.ready && valid}
       onSubmit={() => {
         change.mutate({ username, ...confirmation.credentials() });
       }}
@@ -138,7 +134,7 @@ function ChangeEmailDialog({
   const [email, setEmail] = useState('');
 
   const change = useMutation({
-    mutationFn: (input: ChangeEmail) => api.post('/api/v1/users/@me/email', input),
+    mutationFn: (input: ChangeEmail) => requestEmailChange(input),
     onSuccess: (_response, input) => {
       onDone(t('account.email.done', { email: input.email.trim() }));
       close(false);

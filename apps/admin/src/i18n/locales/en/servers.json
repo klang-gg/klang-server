@@ -22,7 +22,7 @@
         "empty": "The staff hasn’t removed any."
       }
     },
-    "search": "Search by name",
+    "search": "Search by name or ID",
     "ownedBy": "owned by {{name}}",
     "noOwner": "No owner",
     "hidden": "Removed from Discovery",

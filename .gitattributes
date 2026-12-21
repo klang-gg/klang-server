@@ -9,3 +9,4 @@
 # Generated files: they don't clutter diffs or count in the stats.
 pnpm-lock.yaml linguist-generated=true -diff
 packages/db/drizzle/meta/*.json linguist-generated=true -diff
+apps/mobile/src/theme/tokens.generated.ts linguist-generated=true

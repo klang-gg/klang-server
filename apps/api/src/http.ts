@@ -49,12 +49,20 @@ export function toWebRequest(request: FastifyRequest): Request {
   });
 }
 
-export async function sendWebResponse(response: Response, reply: FastifyReply): Promise<void> {
+/**
+ * Copies a web `Response` onto Fastify's reply, without the headers in `omit` (in lower case).
+ */
+export async function sendWebResponse(
+  response: Response,
+  reply: FastifyReply,
+  omit: ReadonlySet<string> = new Set(),
+): Promise<void> {
   reply.status(response.status);
 
   response.headers.forEach((value, name) => {
     // `set-cookie` is copied separately: it can come repeated and forEach would flatten it into one.
-    if (name.toLowerCase() !== 'set-cookie') reply.header(name, value);
+    const lower = name.toLowerCase();
+    if (lower !== 'set-cookie' && !omit.has(lower)) reply.header(name, value);
   });
 
   const cookies = response.headers.getSetCookie();

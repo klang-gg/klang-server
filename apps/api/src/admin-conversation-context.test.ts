@@ -186,8 +186,10 @@ describe('the conversation with context in the admin panel', () => {
       const close = await as(moderator)('POST', '/api/admin/v1/channels/1/investigation/close');
       expect(close.status).toBe(404);
       expect(close.body.code).toBe(ErrorCode.UNKNOWN_CHANNEL);
+      // What can't be an id is nobody's (0.0.32, staff-ids.ts): the same 404, not a 400.
       const bad = await as(moderator)('GET', '/api/admin/v1/channels/no-es-un-id');
-      expect(bad.status).toBe(400);
+      expect(bad.status).toBe(404);
+      expect(bad.body.code).toBe(ErrorCode.UNKNOWN_CHANNEL);
     });
   });
 

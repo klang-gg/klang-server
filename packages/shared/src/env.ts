@@ -83,6 +83,48 @@ const sentryEnv = {
 const flag = z.enum(['true', 'false']).transform((value) => value === 'true');
 
 /**
+ * A PEM key pasted in one line (a hosting platform's variable, a `.env`): its `\n` back to line
+ * breaks. One that already has them stays as it is.
+ */
+function withLineBreaks(value: string): string {
+  return value.includes('\n') ? value : value.replaceAll('\\n', '\n');
+}
+
+/** What the API needs from a Google service account (FCM, docs/19 M2). */
+export interface ServiceAccount {
+  readonly projectId: string;
+  readonly clientEmail: string;
+  readonly privateKey: string;
+  /** Where its OAuth tokens are asked for (`token_uri`). */
+  readonly tokenUri: string;
+}
+
+const serviceAccountSchema = z.object({
+  project_id: z.string().min(1),
+  client_email: z.email(),
+  private_key: z.string().includes('PRIVATE KEY'),
+  token_uri: z.url().default('https://oauth2.googleapis.com/token'),
+});
+
+/** A service account's JSON (Firebase's download, as is), or `null` if it isn't one. */
+export function parseServiceAccount(json: string): ServiceAccount | null {
+  let parsed: unknown;
+  try {
+    parsed = JSON.parse(json);
+  } catch {
+    return null;
+  }
+  const account = serviceAccountSchema.safeParse(parsed);
+  if (!account.success) return null;
+  return {
+    projectId: account.data.project_id,
+    clientEmail: account.data.client_email,
+    privateKey: withLineBreaks(account.data.private_key),
+    tokenUri: account.data.token_uri,
+  };
+}
+
+/**
  * The edition (Klang 0.0.30, docs/14): `cloud` (Klang Cloud) or `self` (a self-hosted install).
  * **Required in production, with no default**: a variable missing on a deploy must never mean
  * "everything unlocked", so the process doesn't start (the previous deploy keeps running). In
@@ -605,7 +647,59 @@ export const apiEnvSchema = baseEnvSchema
     OVERTURE_CLOSES_AT: optional(z.iso.datetime({ offset: true })),
     /** The private Overture server. Without it, a pass owner doesn't see how to join. */
     OVERTURE_SERVER_ID: optional(z.string().regex(/^\d{1,20}$/)),
+    /**
+     * The phone's notifications (docs/19, M2; docs/10, the phone app's notifications), straight to
+     * Apple. The key's id and the team's (Apple Developer › Keys and Membership), and the key
+     * itself: the `.p8`'s text, with its line breaks or with `\n` in their place. The three or
+     * none: without them, nothing goes to iPhones (the API still registers them).
+     */
+    APNS_KEY_ID: optional(z.string().regex(/^[A-Z0-9]{10}$/)),
+    APNS_TEAM_ID: optional(z.string().regex(/^[A-Z0-9]{10}$/)),
+    APNS_PRIVATE_KEY: optional(z.string().includes('PRIVATE KEY').transform(withLineBreaks)),
+    /** The app's bundle id: the topic of every notification (apps/mobile/app.config.ts). */
+    APNS_BUNDLE_ID: z.string().min(1).default('gg.klang.app'),
+    /**
+     * Which APNs: `production` for the App Store, TestFlight and the `preview` builds; `sandbox`
+     * only for a development build (the dev client), whose tokens production refuses.
+     */
+    APNS_ENVIRONMENT: z.enum(['production', 'sandbox']).default('production'),
+    /** Only for the tests: a fake APNs (`http://` is HTTP/2 without TLS). In production, unset. */
+    APNS_URL: optional(z.url()),
+    /**
+     * The same to Android, through Firebase Cloud Messaging (HTTP v1): the service account's
+     * JSON, whole (Firebase › Project settings › Service accounts › Generate new private key).
+     * Without it, nothing goes to Android phones.
+     */
+    FCM_SERVICE_ACCOUNT: optional(
+      z
+        .string()
+        .min(1)
+        .transform((value, context) => {
+          const account = parseServiceAccount(value);
+          if (account === null) {
+            context.addIssue({
+              code: 'custom',
+              message:
+                'the Firebase service account’s JSON: project_id, client_email and private_key',
+            });
+            return z.NEVER;
+          }
+          return account;
+        }),
+    ),
+    /** Only for the tests: a fake FCM and its token endpoint. In production, unset. */
+    FCM_URL: optional(z.url()),
+    FCM_TOKEN_URL: optional(z.url()),
   })
+  .refine(
+    (env) =>
+      [env.APNS_KEY_ID, env.APNS_TEAM_ID, env.APNS_PRIVATE_KEY].every((v) => v === undefined) ||
+      [env.APNS_KEY_ID, env.APNS_TEAM_ID, env.APNS_PRIVATE_KEY].every((v) => v !== undefined),
+    {
+      path: ['APNS_PRIVATE_KEY'],
+      message: 'APNS_KEY_ID, APNS_TEAM_ID and APNS_PRIVATE_KEY go together: the three or none',
+    },
+  )
   .refine((env) => (env.IGDB_CLIENT_ID === undefined) === (env.IGDB_CLIENT_SECRET === undefined), {
     path: ['IGDB_CLIENT_SECRET'],
     message: 'IGDB_CLIENT_ID and IGDB_CLIENT_SECRET go together: both or neither',

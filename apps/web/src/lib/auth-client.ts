@@ -1,3 +1,4 @@
+import { deviceId } from '@klang/client/device';
 import { DEVICE_HEADER, SIGNUP_BLOCKED_ERROR } from '@klang/shared';
 import { anonymousClient, twoFactorClient, usernameClient } from 'better-auth/client/plugins';
 import { createAuthClient } from 'better-auth/react';
@@ -5,7 +6,6 @@ import { createAuthClient } from 'better-auth/react';
 import { signUpBlockedText } from '../i18n/errors.js';
 import { translate } from '../i18n/index.js';
 
-import { deviceId } from './device.js';
 import { API_URL } from './env.js';
 
 /**

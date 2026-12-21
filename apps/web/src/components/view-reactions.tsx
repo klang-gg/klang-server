@@ -11,6 +11,9 @@
  *
  * It's the same mould as a poll's "View votes" (poll-votes.tsx).
  */
+import { liveProfile, useGatewayStore } from '@klang/client/gateway-store';
+import { useRemoveReactions } from '@klang/client/messages';
+import { reactionName, useReactors } from '@klang/client/reactions';
 import type { Message, PublicUser } from '@klang/shared';
 import { Avatar, Button, Dialog, DialogContent, DialogTitle, onRightClick, cn } from '@klang/ui';
 import { useVirtualizer } from '@tanstack/react-virtual';
@@ -18,10 +21,7 @@ import { createContext, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 
 import { useFormatter } from '../i18n/format.js';
-import { liveProfile, useGatewayStore } from '../lib/gateway-store.js';
 import { notifyFailure } from '../lib/menu-actions.js';
-import { useRemoveReactions } from '../lib/messages.js';
-import { reactionName, useReactors } from '../lib/reactions.js';
 
 import { BotTagFor } from './bot-tag.js';
 import { ConfirmDialog } from './confirm-dialog.js';

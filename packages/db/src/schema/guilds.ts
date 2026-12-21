@@ -253,6 +253,11 @@ export const guildMembers = pgTable(
     index('guild_members_requests_idx')
       .on(table.userId)
       .where(sql`${table.requestSince} IS NOT NULL`),
+    // Whoever has "All messages" in a server (docs/02, the phone's notifications; migration
+    // 0081): the push consumer finds them without walking every member for each message.
+    index('guild_members_notify_all_idx')
+      .on(table.guildId)
+      .where(sql`${table.notificationLevel} = 'all'`),
   ],
 );
 

@@ -1,3 +1,4 @@
+import { fitMediaBox } from '@klang/client/attachments';
 import type { Attachment } from '@klang/shared';
 import { IconButton } from '@klang/ui';
 import { Download, Eye, FileText, Maximize2, X } from '@klang/ui/icons';
@@ -31,9 +32,9 @@ export function reservedBox(
   attachment: Pick<Attachment, 'width' | 'height'>,
 ): CSSProperties | undefined {
   const { width, height } = attachment;
-  if (width === null || height === null || width <= 0 || height <= 0) return undefined;
-  const boxWidth = Math.min(width, MAX_WIDTH, (MAX_HEIGHT * width) / height);
-  return { width: Math.round(boxWidth), aspectRatio: `${String(width)} / ${String(height)}` };
+  const box = fitMediaBox(attachment, MAX_WIDTH, MAX_HEIGHT);
+  if (box === null || width === null || height === null) return undefined;
+  return { width: box.width, aspectRatio: `${String(width)} / ${String(height)}` };
 }
 
 /** The thin inner light line separates the image from the background when the image is dark. */

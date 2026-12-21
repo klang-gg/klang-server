@@ -4,7 +4,7 @@
  *
  * The volume, noise suppression and whether push to talk is on are saved in the account
  * (user_settings). The microphone, the speakers and the talk key belong to this machine since
- * 0.0.30 (lib/voice-devices.ts): a device id only exists on the computer that listed it, and the
+ * 0.0.30 (@klang/client/voice-devices): a device id only exists on the computer that listed it, and the
  * key depends on its keyboard and mouse. If the chosen device isn't plugged in, the default is
  * used. The shortcuts also belong to this device (lib/voice-shortcuts.ts).
  */

@@ -3,16 +3,19 @@
  * the account and, if deletion has been requested, the screen to recover it.
  */
 import {
-  ErrorCode,
-  DELETION_GRACE_DAYS,
-  FRIEND_REQUESTS_FROM,
-  type FriendRequestsFrom,
-  type DeletionRequested,
-  type PresenceAudience,
-  type WhoCanDm,
-  type DeletionBlockingServer,
-  type Server,
-} from '@klang/shared';
+  deletionDateFrom,
+  deletionFailure,
+  deletionInput,
+  deletionReady,
+  requestAccountDeletion,
+} from '@klang/client/account-deletion';
+import {
+  DIRECT_MESSAGE_CHOICES,
+  FRIEND_REQUEST_CHOICES,
+  PRESENCE_AUDIENCE_CHOICES,
+} from '@klang/client/account-settings';
+import { useGatewayStore } from '@klang/client/gateway-store';
+import { DELETION_GRACE_DAYS, type DeletionRequested, type Server } from '@klang/shared';
 import { Button, Dialog, DialogContent, Switch, TextField, cn } from '@klang/ui';
 import { Check, Download } from '@klang/ui/icons';
 import { useMutation, useQueryClient } from '@tanstack/react-query';
@@ -32,7 +35,6 @@ import {
 import { ApiRequestError, api } from '../lib/api.js';
 import { authClient } from '../lib/auth-client.js';
 import { useClearGameHistory } from '../lib/games.js';
-import { useGatewayStore } from '../lib/gateway-store.js';
 import { useSelfHosted } from '../lib/instance.js';
 import { useCurrentUser, useUpdateSettings } from '../lib/session.js';
 import { usePlan } from '../lib/subscription.js';
@@ -40,8 +42,6 @@ import { usePlan } from '../lib/subscription.js';
 import { InstanceLegalNotice } from './auth-card.js';
 import { ConfirmDialog } from './confirm-dialog.js';
 import { TransferOwnershipDialog } from './transfer-ownership-dialog.js';
-
-const DAY_MS = 86_400_000;
 
 function messageOf(error: unknown, fallback: string): string {
   return error instanceof ApiRequestError ? error.message : fallback;
@@ -211,14 +211,6 @@ function ShowInServerStats() {
     </SettingsRow>
   );
 }
-const DM_OPTIONS = ['everyone', 'mutual_servers', 'friends'] as const;
-// The values are i18n keys under `privacy.directMessages.options`.
-const OPTION_KEY = {
-  everyone: 'everyone',
-  mutual_servers: 'servers',
-  friends: 'friends',
-} as const satisfies Record<WhoCanDm, string>;
-
 /**
  * "Who can send you direct messages" (docs/02, who can message you). The API
  * enforces it, when opening a DM and on every message. Three options in sight, not a dropdown:
@@ -244,7 +236,7 @@ function WhoCanDmYouRow() {
         {t('privacy.directMessages.description')}
       </p>
       <div className="mt-3 flex max-w-sm flex-col gap-1">
-        {DM_OPTIONS.map((option) => {
+        {DIRECT_MESSAGE_CHOICES.map(({ value: option, key }) => {
           const active = (current ?? 'everyone') === option;
           return (
             <label
@@ -266,7 +258,7 @@ function WhoCanDmYouRow() {
                 className="sr-only"
               />
               <span className="min-w-0 flex-1 text-base">
-                {t(`privacy.directMessages.options.${OPTION_KEY[option]}`)}
+                {t(`privacy.directMessages.options.${key}`)}
               </span>
               <span data-still-icons className="flex size-4 shrink-0">
                 {active ? <Check aria-hidden="true" className="size-4 text-accent-text" /> : null}
@@ -278,14 +270,6 @@ function WhoCanDmYouRow() {
     </fieldset>
   );
 }
-
-const AUDIENCE_OPTIONS = ['everyone', 'friends', 'mutual_servers'] as const;
-// The values are i18n keys under `privacy.presenceAudience.options`.
-const AUDIENCE_KEY = {
-  everyone: 'everyone',
-  friends: 'friends',
-  mutual_servers: 'servers',
-} as const satisfies Record<PresenceAudience, string>;
 
 /**
  * "Who can see your status" (Klang 0.0.28, R6; docs/03, who sees your status). The gateway
@@ -315,7 +299,7 @@ function WhoCanSeeStatusRow() {
         {t('privacy.presenceAudience.description')}
       </p>
       <div className="mt-3 flex max-w-sm flex-col gap-1">
-        {AUDIENCE_OPTIONS.map((option) => {
+        {PRESENCE_AUDIENCE_CHOICES.map(({ value: option, key }) => {
           const active = (current ?? 'everyone') === option;
           return (
             <label
@@ -337,7 +321,7 @@ function WhoCanSeeStatusRow() {
                 className="sr-only"
               />
               <span className="min-w-0 flex-1 text-base">
-                {t(`privacy.presenceAudience.options.${AUDIENCE_KEY[option]}`)}
+                {t(`privacy.presenceAudience.options.${key}`)}
               </span>
               <span data-still-icons className="flex size-4 shrink-0">
                 {active ? <Check aria-hidden="true" className="size-4 text-accent-text" /> : null}
@@ -379,14 +363,6 @@ function ShowMutuals() {
   );
 }
 
-// The values are i18n keys under `privacy.friendRequests.options`, in the screen's order.
-const FRIEND_REQUEST_KEY = {
-  everyone: 'everyone',
-  friends_of_friends: 'friendsOfFriends',
-  mutual_servers: 'servers',
-  nobody: 'nobody',
-} as const satisfies Record<FriendRequestsFrom, string>;
-
 /**
  * "Who can send you friend requests" (Klang 0.0.28, R1; docs/02, "Perfil y privacidad"). The API
  * enforces it when someone asks, with its own reason. Four options in sight, like the DMs': it's
@@ -412,7 +388,7 @@ function FriendRequestsRow() {
         {t('privacy.friendRequests.description')}
       </p>
       <div className="mt-3 flex max-w-sm flex-col gap-1">
-        {FRIEND_REQUESTS_FROM.map((option) => {
+        {FRIEND_REQUEST_CHOICES.map(({ value: option, key }) => {
           const active = (current ?? 'everyone') === option;
           return (
             <label
@@ -434,7 +410,7 @@ function FriendRequestsRow() {
                 className="sr-only"
               />
               <span className="min-w-0 flex-1 text-base">
-                {t(`privacy.friendRequests.options.${FRIEND_REQUEST_KEY[option]}`)}
+                {t(`privacy.friendRequests.options.${key}`)}
               </span>
               <span data-still-icons className="flex size-4 shrink-0">
                 {active ? <Check aria-hidden="true" className="size-4 text-accent-text" /> : null}
@@ -620,25 +596,26 @@ function DeleteAccountDialog({
   const [transferring, setTransferring] = useState<Server | null>(null);
   const [transferred, setTransferred] = useState<readonly string[]>([]);
 
+  const form = {
+    isAnonymous: user?.isAnonymous ?? false,
+    username: user?.username ?? '',
+    typedUsername: username,
+    password,
+    code,
+    needsCode,
+  };
   const remove = useMutation({
     mutationFn: () => {
       // The gateway is going to close this tab with 4011: it mustn't take it down before the
       // confirmation is seen.
       startDeletion();
-      return api.post<DeletionRequested>(
-        '/api/v1/users/@me/deletion',
-        user?.isAnonymous
-          ? { username: username.trim() }
-          : { password, ...(needsCode ? { code: code.trim() } : {}) },
-      );
+      return requestAccountDeletion(deletionInput(form));
     },
     onSuccess: (response) => {
       setDone(response);
     },
     onError: (error) => {
-      if (error instanceof ApiRequestError && error.code === ErrorCode.INVALID_TWO_FACTOR_CODE) {
-        setNeedsCode(true);
-      }
+      if (deletionFailure(error).needsCode) setNeedsCode(true);
     },
   });
 
@@ -664,38 +641,28 @@ function DeleteAccountDialog({
     remove.mutate();
   };
 
-  const error = remove.error;
-  const blockingServers =
-    error instanceof ApiRequestError && error.code === ErrorCode.ACCOUNT_OWNS_SERVERS
-      ? ((error.details as { servers?: DeletionBlockingServer[] } | null)?.servers ?? []).filter(
-          (server) => !transferred.includes(server.id),
-        )
-      : null;
-  const errorCode = error instanceof ApiRequestError ? error.code : null;
   // The API says in `details` which field fails, but in English words ("That isn’t your
   // password"): the password gets its own text, and the code, its error's.
-  const passwordError =
-    errorCode === ErrorCode.INVALID_CREDENTIALS ? t('common.wrongPassword') : undefined;
-  const codeError = errorCode === ErrorCode.INVALID_TWO_FACTOR_CODE ? error?.message : undefined;
+  const failure = remove.error ? deletionFailure(remove.error, transferred) : null;
+  const blockingServers = failure?.blockingServers ?? null;
+  const passwordError = failure?.wrongPassword === true ? t('common.wrongPassword') : undefined;
+  const codeError = failure?.codeError ?? undefined;
   const generalError =
-    error &&
-    blockingServers === null &&
-    errorCode !== ErrorCode.INVALID_CREDENTIALS &&
-    errorCode !== ErrorCode.INVALID_TWO_FACTOR_CODE
-      ? error instanceof ApiRequestError && error.status === 429
+    failure?.general == null
+      ? null
+      : failure.general.kind === 'tooManyAttempts'
         ? t('common.tooManyAttempts')
-        : messageOf(error, t('deleted.error'))
-      : null;
+        : failure.general.kind === 'message'
+          ? failure.general.message
+          : t('deleted.error');
   /** When typing, the previous error stops applying. */
   const typing = (set: (value: string) => void) => (value: string) => {
     set(value);
     if (remove.isError) remove.reset();
   };
 
-  const ready = user.isAnonymous
-    ? username.trim().toLowerCase() === user.username.toLowerCase()
-    : password.length > 0 && (!needsCode || /^\d{6}$/.test(code.trim()));
-  const deletionDate = longDate(new Date(Date.now() + DELETION_GRACE_DAYS * DAY_MS).toISOString());
+  const ready = deletionReady(form);
+  const deletionDate = longDate(deletionDateFrom(Date.now()).toISOString());
 
   if (done) {
     return (

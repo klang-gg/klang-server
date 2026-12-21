@@ -6,7 +6,6 @@
 import {
   ErrorCode,
   createBetaCodesSchema,
-  snowflakeSchema,
   type AdminBetaCode,
   type BetaCodePage,
 } from '@klang/shared';
@@ -22,16 +21,18 @@ import {
 } from '../beta.js';
 import { env } from '../env.js';
 import { ApiError } from '../errors.js';
+import { anyIdSchema } from '../staff-ids.js';
 import { recordStaffAction, requireStaff } from '../staff.js';
 
-const listQuery = z.object({ before: snowflakeSchema.optional() });
-const idParams = z.object({ id: snowflakeSchema });
+// Every id of the panel takes the internal one or the compatible one (0.0.32, staff-ids.ts).
+const listQuery = z.object({ before: anyIdSchema.optional() });
+const idParams = z.object({ id: anyIdSchema });
 
 export function registerAdminBetaRoutes(app: FastifyInstance): void {
   app.get('/api/admin/v1/beta-invites', async (request): Promise<BetaCodePage> => {
     await requireStaff(request, { admin: true });
     const { before } = listQuery.parse(request.query);
-    const items = await listBetaCodes(before === undefined ? undefined : BigInt(before));
+    const items = await listBetaCodes(before);
     return {
       closed: env.BETA_CLOSED,
       items,
@@ -62,7 +63,7 @@ export function registerAdminBetaRoutes(app: FastifyInstance): void {
   app.post('/api/admin/v1/beta-invites/:id/revoke', async (request, reply) => {
     const me = await requireStaff(request, { admin: true });
     const { id } = idParams.parse(request.params);
-    const row = await revokeBetaCode({ id: BigInt(id) });
+    const row = await revokeBetaCode({ id });
     if (!row) throw new ApiError(ErrorCode.UNKNOWN_INVITE, 404);
     await recordStaffAction({
       staffId: me.userId,

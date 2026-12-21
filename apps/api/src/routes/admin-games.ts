@@ -19,7 +19,7 @@ import {
   generate,
   launchGameTaskSchema,
   gameCoverSchema,
-  snowflakeSchema,
+  MAX_ID,
   type AdminGameCounts,
   type AdminGameDetail,
   type AdminGameRow,
@@ -43,6 +43,7 @@ import { igdb } from '../igdb/index.js';
 import { readStaffDetails } from '../legacy-stored.js';
 import { logger } from '../logger.js';
 import { BUCKETS, enforce } from '../rate-limit.js';
+import { anyIdSchema, searchedId } from '../staff-ids.js';
 import { adminUsers, recordStaffAction, requireStaff } from '../staff.js';
 
 const PAGE = 50;
@@ -52,11 +53,12 @@ const SSE_LIFETIME_MS = 10 * 60 * 1000;
 /** How much of the audit log is shown on a game's details page. */
 const AUDIT_ROWS = 20;
 
-const idParams = z.object({ id: snowflakeSchema });
+/** Every id of the panel takes the internal one or the compatible one (0.0.32, staff-ids.ts). */
+const idParams = z.object({ id: anyIdSchema });
 const listQuery = z.object({
   q: z.string().trim().max(100).optional(),
   filter: gameFilterSchema.optional(),
-  before: snowflakeSchema.optional(),
+  before: anyIdSchema.optional(),
 });
 
 type GameRow = typeof schema.games.$inferSelect;
@@ -99,18 +101,23 @@ function byFilter(filter: GameFilter | undefined) {
   }
 }
 
-/** By name, alias or executable; a number, also by any of its ids. */
+/**
+ * By name, alias or executable; a number, also by any of its ids (ours, internal or compatible;
+ * Discord's, Steam's and IGDB's).
+ */
 function bySearch(q: string | undefined) {
   if (!q) return undefined;
   const pattern = `%${q.replace(/[%_\\]/g, '\\$&')}%`;
-  const number = /^\d{1,19}$/.test(q) ? BigInt(q) : null;
+  const own = searchedId(q);
+  // Past a `bigint` it isn't anybody's id (and Postgres would refuse the comparison).
+  const number = /^\d{1,19}$/.test(q) && BigInt(q) <= MAX_ID ? BigInt(q) : null;
   const small = number !== null && number <= 2_147_483_647n ? Number(number) : null;
   return or(
     ilike(g.name, pattern),
     // No index (docs/02, staff overrides): some ten thousand rows, from the panel.
     ilike(sql`array_to_string(${g.aliases}, ' ')`, pattern),
     ilike(sql`${g.executables}::text`, pattern),
-    number === null ? undefined : eq(g.id, number),
+    own === null ? undefined : eq(g.id, own),
     number === null ? undefined : eq(g.discordId, number),
     small === null ? undefined : eq(g.steamAppId, small),
     small === null ? undefined : eq(g.igdbId, small),
@@ -190,11 +197,7 @@ export function registerAdminGameRoutes(app: FastifyInstance): void {
       .select()
       .from(g)
       .where(
-        and(
-          byFilter(filter),
-          bySearch(q),
-          before === undefined ? undefined : lt(g.id, BigInt(before)),
-        ),
+        and(byFilter(filter), bySearch(q), before === undefined ? undefined : lt(g.id, before)),
       )
       .orderBy(desc(g.id))
       .limit(PAGE);
@@ -343,7 +346,7 @@ export function registerAdminGameRoutes(app: FastifyInstance): void {
   app.get('/api/admin/v1/games/:id', async (request): Promise<AdminGameDetail> => {
     await requireStaff(request, { admin: true });
     const { id } = idParams.parse(request.params);
-    return details(await readGame(BigInt(id)));
+    return details(await readGame(id));
   });
 
   app.post('/api/admin/v1/games', async (request, reply) => {
@@ -381,7 +384,7 @@ export function registerAdminGameRoutes(app: FastifyInstance): void {
     const { id } = idParams.parse(request.params);
     const input = updateGameSchema.parse(request.body);
     await enforce(BUCKETS.gameEdit, me.userId.toString(), reply);
-    const before = await readGame(BigInt(id));
+    const before = await readGame(id);
     if (input.fromDiscord && before.discordId === null) {
       throw new ApiError(ErrorCode.INVALID_BODY, 400, {
         fromDiscord: 'This game is not from the Discord list.',
@@ -438,7 +441,7 @@ export function registerAdminGameRoutes(app: FastifyInstance): void {
     const { id } = idParams.parse(request.params);
     const input = gameCoverSchema.parse(request.body);
     await enforce(BUCKETS.gameEdit, me.userId.toString(), reply);
-    const before = await readGame(BigInt(id));
+    const before = await readGame(id);
     const now = new Date();
 
     let change: Partial<GameRow>;

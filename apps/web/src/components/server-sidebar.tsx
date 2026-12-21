@@ -1,4 +1,13 @@
 import {
+  selectUser,
+  useChannelMuted,
+  useChannelUnread,
+  useGatewayStore,
+  useChannelMentions,
+  useChannelTicket,
+  useWhoIsTyping,
+} from '@klang/client/gateway-store';
+import {
   Permission,
   getEntitlements,
   effectiveTier,
@@ -45,15 +54,6 @@ import { Suspense, lazy, useCallback, useEffect, useId, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 
 import { useFormatter } from '../i18n/format.js';
-import {
-  selectUser,
-  useChannelMuted,
-  useChannelUnread,
-  useGatewayStore,
-  useChannelMentions,
-  useChannelTicket,
-  useWhoIsTyping,
-} from '../lib/gateway-store.js';
 import { openServerProfileEditor } from '../lib/guild-profile.js';
 import { useSellsPlans } from '../lib/instance.js';
 import { startReport } from '../lib/platform-moderation.js';

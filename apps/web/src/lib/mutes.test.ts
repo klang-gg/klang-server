@@ -1,8 +1,3 @@
-import type { ReadyPayload } from '@klang/protocol';
-import type { NotificationPreferences, Server } from '@klang/shared';
-import { readNotificationPreferences } from '@klang/shared';
-import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-
 import {
   isMuted,
   mentionsMe,
@@ -12,7 +7,12 @@ import {
   serverHasUnread,
   useGatewayStore,
   type PrivateChannel,
-} from './gateway-store.js';
+} from '@klang/client/gateway-store';
+import type { ReadyPayload } from '@klang/protocol';
+import type { NotificationPreferences, Server } from '@klang/shared';
+import { readNotificationPreferences } from '@klang/shared';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
+
 import { alertForMessage, type NotificationContext } from './message-alerts.js';
 
 /**

@@ -6,6 +6,7 @@
  * and options. In a component, `useFormatter()`, which also repaints it when the language
  * changes; outside React, `formato()`, with the current language.
  */
+import { countdownClock } from '@klang/client/slowmode';
 import {
   TIMESTAMP_FORMATS,
   formatPrice,
@@ -84,20 +85,7 @@ export function durationUnit(seconds: number): {
   return { value: total, unit: 'second' };
 }
 
-/**
- * What's left of a wait, as a clock reads it: "0:08", "4:59", "1:05:00". From a day on,
- * in days rounding up (`null`: let `duration` say it). Pure.
- */
-export function countdownClock(seconds: number): string | null {
-  const total = Math.max(0, Math.ceil(seconds));
-  if (total >= 86_400) return null;
-  const hours = Math.floor(total / 3600);
-  const minutes = Math.floor((total % 3600) / 60);
-  const rest = String(total % 60).padStart(2, '0');
-  return hours > 0
-    ? `${String(hours)}:${String(minutes).padStart(2, '0')}:${rest}`
-    : `${String(minutes)}:${rest}`;
-}
+export { countdownClock };
 
 /**
  * What's left of a long wait, rounded up to the unit you'd say it in: minutes below an

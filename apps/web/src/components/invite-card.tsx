@@ -1,3 +1,4 @@
+import { useGatewayStore } from '@klang/client/gateway-store';
 import type { InvitePreview } from '@klang/shared';
 import { Avatar, Button, Skeleton, cn, personColor } from '@klang/ui';
 import { Check } from '@klang/ui/icons';
@@ -7,7 +8,6 @@ import type { ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
 
 import { ApiRequestError } from '../lib/api.js';
-import { useGatewayStore } from '../lib/gateway-store.js';
 import { joinVoiceFromInvite } from '../lib/join-from-invite.js';
 import { useInvitePreview, useJoinServer, useServerErrorMessages } from '../lib/servers.js';
 import { inviteButton } from '../lib/voice-invite.js';

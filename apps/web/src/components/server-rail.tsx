@@ -1,3 +1,11 @@
+import {
+  selectServers,
+  useGatewayStore,
+  useServerMentions,
+  useUnreadPrivateChannels,
+  useServerUnread,
+  type UnreadPrivateChannel,
+} from '@klang/client/gateway-store';
 import type { Server } from '@klang/shared';
 import { Avatar, AnimatedImage, CountBadge, Tooltip, onRightClick, cn } from '@klang/ui';
 import { MessageCircle, Plus } from '@klang/ui/icons';
@@ -9,14 +17,6 @@ import { useTranslation } from 'react-i18next';
 
 import { conversationName, usePrivateChannel } from '../lib/conversations.js';
 import { shouldOfferDesktopApp, downloadsUrl } from '../lib/download-app.js';
-import {
-  selectServers,
-  useGatewayStore,
-  useServerMentions,
-  useUnreadPrivateChannels,
-  useServerUnread,
-  type UnreadPrivateChannel,
-} from '../lib/gateway-store.js';
 import { useDiscoveryOn } from '../lib/instance.js';
 import { saveRailOrder } from '../lib/rail-order.js';
 import { onlineCountOptions, useOnlineCount } from '../lib/servers.js';

@@ -266,9 +266,11 @@
     "confirmCategoryText": "La categoría desaparece y sus canales se quedan sueltos, con los permisos que heredaban.",
     "confirmChannelText": "El canal y todo lo que se ha dicho en él desaparecen para todo el mundo.",
     "rolesAndMembers": "Roles y personas",
-    "addRole": "Añadir un rol",
+    "addRoleOrMember": "Añadir un rol o un miembro",
     "someone": "Alguien",
     "removeRole": "Quitar este rol del canal",
+    "removeMember": "Quitar a este miembro del canal",
+    "noMembersFound": "Nadie con ese nombre.",
     "saveError": "No se ha podido guardar. Puede que estés tocando un permiso que tú no tienes.",
     "triState": {
       "deny": "Denegar",

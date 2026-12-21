@@ -6,6 +6,7 @@
  * finds out by itself. That's why nothing is asked of the API here after buying. Checkout
  * happens inside the app (`pay` in lib/subscription.ts, the dialog in checkout-dialog.tsx).
  */
+import { useGatewayStore } from '@klang/client/gateway-store';
 import {
   PRICES,
   approximateCharge,
@@ -37,7 +38,6 @@ import { useTranslation } from 'react-i18next';
 
 import { useFormatter, type Formatter } from '../i18n/format.js';
 import { SafeTrans } from '../i18n/safe-trans.js';
-import { useGatewayStore } from '../lib/gateway-store.js';
 import { useCanBuyOverture } from '../lib/overture.js';
 import { useCurrentUser } from '../lib/session.js';
 import {

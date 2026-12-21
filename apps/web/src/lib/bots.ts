@@ -2,25 +2,12 @@
  * How bots show in the app (Klang 0.0.25; docs/08, "The BOT tag"; docs/12, 11.4). Pure
  * functions, without React or network, so they can be tested.
  */
-import { DiscordPermission, type PresenceStatus } from '@klang/shared';
+import { DiscordPermission } from '@klang/shared';
 
 import type { PermissionKey } from './permission-catalog.js';
 
-/**
- * The presence painted on someone's avatar. A bot has none of a person's kind: its presence
- * isn't shared with people yet (docs/12, "After": the presences), so a dot would always say
- * "offline" while the bot is answering. No dot at all, instead of a wrong one.
- */
-export function shownPresence(
-  user: {
-    readonly id: string;
-    readonly status: PresenceStatus;
-    readonly bot?: boolean | undefined;
-  },
-  presenceOf: (user: { id: string; status: PresenceStatus }) => PresenceStatus,
-): PresenceStatus | undefined {
-  return user.bot === true ? undefined : presenceOf(user);
-}
+/** The presence painted on someone's avatar (none for a bot): shared with the phone. */
+export { shownPresence } from '@klang/client/member-list';
 
 /**
  * A permission a bot can ask for, in Discord's bits (the install link speaks them, docs/04,

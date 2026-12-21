@@ -515,6 +515,8 @@
       "browserOn": "{{browser}} on {{os}}",
       "appOn": "Desktop app on {{os}}",
       "app": "Desktop app",
+      "mobileAppOn": "Mobile app on {{os}}",
+      "mobileApp": "Mobile app",
       "unknownBrowserOn": "Browser on {{os}}",
       "unknown": "Unknown device",
       "activeToday": "Active today",

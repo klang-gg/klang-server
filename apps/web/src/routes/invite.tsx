@@ -1,3 +1,4 @@
+import { useGatewayStore } from '@klang/client/gateway-store';
 import { ErrorCode, isJoinsPauseActive, type Server, type InvitePreview } from '@klang/shared';
 import { Avatar, Button, Skeleton } from '@klang/ui';
 import { useMutation, useQueryClient } from '@tanstack/react-query';
@@ -13,7 +14,6 @@ import { useFormatter } from '../i18n/format.js';
 import { SafeTrans } from '../i18n/safe-trans.js';
 import { ApiRequestError, api } from '../lib/api.js';
 import { authClient, signUpBlockedMessage } from '../lib/auth-client.js';
-import { useGatewayStore } from '../lib/gateway-store.js';
 import { joinVoiceFromInvite } from '../lib/join-from-invite.js';
 import { openInApp, appOffer } from '../lib/open-in-app.js';
 import { useInvitePreview, useJoinServer, useServerErrorMessages } from '../lib/servers.js';

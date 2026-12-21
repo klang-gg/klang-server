@@ -12,6 +12,7 @@
  * Everything is saved to the account: each switch sends only its key and the API merges it
  * with the rest, so two windows changing different things don't overwrite each other.
  */
+import { useGatewayStore } from '@klang/client/gateway-store';
 import {
   readNotificationPreferences,
   platform,
@@ -28,7 +29,6 @@ import {
   requestNotificationPermission,
   useBrowserNotifications,
 } from '../lib/browser-notifications.js';
-import { useGatewayStore } from '../lib/gateway-store.js';
 import { useUpdateSettings } from '../lib/session.js';
 
 type BooleanKey = {

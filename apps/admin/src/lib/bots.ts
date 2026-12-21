@@ -22,8 +22,9 @@ export function applicationState(
 }
 
 /**
- * Who the form adds: an id as is (15 to 20 digits, a snowflake), or a username with or without
- * its @, which the API looks up (404 if there's none). Empty: nobody.
+ * Who the form adds: an id as is (15 to 20 digits, a snowflake: the internal one or the
+ * compatible one the app's "Copy ID" copies, which the API takes too since 0.0.32), or a username
+ * with or without its @, which the API looks up (404 if there's none). Empty: nobody.
  */
 export function accountOf(who: string): { userId: string } | { username: string } | null {
   const text = who.trim().replace(/^@/, '').trim();

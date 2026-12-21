@@ -8,6 +8,7 @@
  * the global ones (docs/06): without them, the picker doesn't offer GIF and the line under it
  * says where to get them. The server decides all of it (docs/15).
  */
+import { selectUser, useGatewayStore, usePresence, useServer } from '@klang/client/gateway-store';
 import {
   GUILD_BIO_MAX_LENGTH,
   MAX_AVATAR_BYTES,
@@ -21,7 +22,6 @@ import { useId, useState, type ChangeEvent, type SyntheticEvent } from 'react';
 import { useTranslation } from 'react-i18next';
 
 import { useFormatter } from '../i18n/format.js';
-import { selectUser, useGatewayStore, usePresence, useServer } from '../lib/gateway-store.js';
 import {
   closeServerProfileEditor,
   useEditServerProfile,

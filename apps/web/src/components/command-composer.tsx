@@ -8,8 +8,8 @@
  * nobody should download this to write a message. The state that outlives it (what was sent and
  * what comes back) is in lib/interactions.ts; what can be tested alone, in lib/commands.ts.
  */
+import type { MentionCandidate } from '@klang/client/suggestions';
 import type {
-  ChannelCommandChoice,
   ChannelCommandOption,
   ChannelCommands,
   CommandApplication,
@@ -37,32 +37,36 @@ import { useTranslation } from 'react-i18next';
 
 import { useFormatter } from '../i18n/format.js';
 import {
-  autocompleteOptions,
   buildOptions,
-  channelFits,
+  channelCandidates,
   commandEntries,
+  commandHint,
+  commandProblem,
   editorReducer,
   fieldKind,
+  fieldList,
   hasSeveralApps,
+  isPersonKind,
   isPicked,
-  matchingChoices,
   optionOf,
   optionalLeft,
+  personCandidates,
+  pickerView,
   rankCommands,
+  referenceQuery,
+  requestSuggestions,
+  sentenceValues,
+  wantsSuggestions as asksForSuggestions,
+  type Candidate,
   type CommandEntry,
   type EditorProblem,
   type EditorState,
   type FieldKind,
-  type PickedValue,
+  type FieldList,
   type RankedEntry,
 } from '../lib/commands.js';
-import {
-  createInteraction,
-  startAutocomplete,
-  useAutocompleteResult,
-} from '../lib/interactions.js';
+import { useAutocompleteResult } from '../lib/interactions.js';
 import { hex } from '../lib/servers.js';
-import type { MentionCandidate } from '../lib/suggestions.js';
 
 import { BotTag } from './bot-tag.js';
 
@@ -189,15 +193,16 @@ export const CommandPicker = forwardRef<CommandPickerHandle, CommandPickerProps>
     const loading = data === undefined && !failed;
     const typed = query.trim();
     // Nothing to show: with no commands at all, only the bare `/` says so; and a `/` followed by
-    // a sentence (`/shrug and so on`) is text, so it closes.
-    const shows = loading
-      ? true
-      : failed
-        ? typed === ''
-        : entries.length === 0
-          ? typed === ''
-          : ranked.length > 0 || !typed.includes(' ');
-    const usable = !loading && !failed && ranked.length > 0;
+    // a sentence (`/shrug and so on`) is text, so it closes (@klang/client/commands).
+    const view = pickerView({
+      loading,
+      failed,
+      entries: entries.length,
+      ranked: ranked.length,
+      query,
+    });
+    const shows = view.kind !== 'hidden';
+    const usable = view.kind === 'list';
 
     const choose = (index: number): void => {
       setHighlight({ query, index });
@@ -297,9 +302,9 @@ export const CommandPicker = forwardRef<CommandPickerHandle, CommandPickerProps>
           </div>
         ) : !usable ? (
           <p role="status" className="px-4 py-3 text-sm text-muted text-pretty">
-            {failed
+            {view.kind === 'message' && view.message === 'failed'
               ? t('commands.picker.failed')
-              : entries.length === 0
+              : view.kind === 'message' && view.message === 'empty'
                 ? t('commands.picker.empty')
                 : t('commands.picker.nothing', { query: typed })}
           </p>
@@ -447,20 +452,6 @@ export interface CommandEditorProps {
   readonly onExit: (text: string) => void;
 }
 
-/** One of a field's list: what's sent and what's seen. */
-interface Candidate extends PickedValue {
-  readonly key: string;
-  /** People, with their face; channels, with their sign; roles, with their colour. */
-  readonly mention?: MentionCandidate;
-}
-
-/** What a field's list shows now: its options, or why there are none. */
-type FieldList =
-  | { readonly kind: 'none' }
-  | { readonly kind: 'waiting' }
-  | { readonly kind: 'empty'; readonly free: boolean }
-  | { readonly kind: 'list'; readonly items: readonly Candidate[] };
-
 /**
  * The people, roles and channels that fit a field, with the mentions' search: the composer's,
  * with its pause, so the gateway isn't asked on every key.
@@ -472,8 +463,8 @@ function useReferenceSearch(
   searchCandidates: CommandEditorProps['searchCandidates'],
   searchChannels: CommandEditorProps['searchChannels'],
 ): readonly Candidate[] | null {
-  const people = kind === 'user' || kind === 'role' || kind === 'mentionable';
-  const query = text.replace(/^[@#]/, '');
+  const people = isPersonKind(kind);
+  const query = referenceQuery(text);
   const [found, setFound] = useState<{ query: string; items: MentionCandidate[] } | null>(null);
   const searchRef = useRef(searchCandidates);
   searchRef.current = searchCandidates;
@@ -496,35 +487,9 @@ function useReferenceSearch(
     };
   }, [people, query]);
 
-  if (kind === 'channel') {
-    return (searchChannels?.(query) ?? [])
-      .filter(
-        (channel) => option === undefined || channelFits(option, channel.voice ? 'voice' : 'text'),
-      )
-      .slice(0, 8)
-      .map((channel) => ({
-        key: `channel:${channel.id}`,
-        value: channel.id,
-        label: `#${channel.name}`,
-        mention: channel,
-      }));
-  }
+  if (kind === 'channel') return channelCandidates(option, searchChannels?.(query) ?? []);
   if (!people || found === null) return people ? null : [];
-  return found.items
-    .filter((item) =>
-      kind === 'user'
-        ? item.kind === 'user'
-        : kind === 'role'
-          ? item.kind === 'role'
-          : item.kind === 'user' || item.kind === 'role',
-    )
-    .slice(0, 8)
-    .map((item) => ({
-      key: `${item.kind}:${item.id}`,
-      value: item.id,
-      label: `@${item.name}`,
-      mention: item,
-    }));
+  return personCandidates(kind, found.items);
 }
 
 /**
@@ -564,25 +529,17 @@ export const CommandEditor = forwardRef<CommandEditorHandle, CommandEditorProps>
     // only the latest one's answer counts (lib/interactions.ts).
     const [autocompleteNonce, setAutocompleteNonce] = useState<string | null>(null);
     const autocomplete = useAutocompleteResult(autocompleteNonce);
-    const wantsSuggestions = option?.autocomplete === true && field?.picked === null;
+    const wantsSuggestions = asksForSuggestions(option, field);
     const stateRef = useRef(state);
     stateRef.current = state;
     useEffect(() => {
       if (!wantsSuggestions) return;
       const timer = setTimeout(() => {
-        const options = autocompleteOptions(entry, stateRef.current, stateRef.current.focus);
-        if (options === null) return;
         const nonce = crypto.randomUUID();
-        startAutocomplete(nonce);
+        const request = requestSuggestions(entry, stateRef.current, channelId, nonce);
+        if (request === null) return;
         setAutocompleteNonce(nonce);
-        createInteraction({
-          kind: 'autocomplete',
-          commandId: entry.command.id,
-          commandVersion: entry.command.version,
-          channelId,
-          options,
-          nonce,
-        }).catch(() => {
+        request.catch(() => {
           // No suggestions (a limit, a changed command): typing goes on, and Enter says why.
           setAutocompleteNonce(null);
         });
@@ -602,51 +559,7 @@ export const CommandEditor = forwardRef<CommandEditorHandle, CommandEditorProps>
 
     const yes = t('commands.editor.yes');
     const no = t('commands.editor.no');
-    const list: FieldList = (() => {
-      if (option === undefined || field === undefined || kind === null) return { kind: 'none' };
-      const typed = field.picked === null ? field.text : '';
-      if (kind === 'choice') {
-        const items = matchingChoices(option.choices ?? [], typed).map(
-          (choice: ChannelCommandChoice) => ({
-            key: `choice:${String(choice.value)}`,
-            value: choice.value,
-            label: choice.name,
-          }),
-        );
-        return items.length > 0 ? { kind: 'list', items } : { kind: 'empty', free: false };
-      }
-      if (kind === 'boolean') {
-        const items = matchingChoices(
-          [
-            { key: 'true', value: true, label: yes, name: yes },
-            { key: 'false', value: false, label: no, name: no },
-          ],
-          typed,
-        );
-        return items.length > 0 ? { kind: 'list', items } : { kind: 'empty', free: false };
-      }
-      if (kind === 'user' || kind === 'role' || kind === 'mentionable' || kind === 'channel') {
-        if (references === null) return { kind: 'waiting' };
-        return references.length > 0
-          ? { kind: 'list', items: references }
-          : { kind: 'empty', free: false };
-      }
-      if (wantsSuggestions) {
-        if (autocomplete === null || autocomplete === 'waiting') return { kind: 'waiting' };
-        if (autocomplete === 'failed' || autocomplete.length === 0) {
-          return { kind: 'empty', free: true };
-        }
-        return {
-          kind: 'list',
-          items: autocomplete.map((choice) => ({
-            key: `suggestion:${String(choice.value)}`,
-            value: choice.value,
-            label: choice.name,
-          })),
-        };
-      }
-      return { kind: 'none' };
-    })();
+    const list: FieldList = fieldList({ option, field, references, autocomplete, yes, no });
     const items = list.kind === 'list' && closedFor !== listKey ? list.items : [];
     const selected =
       highlight.key === listKey ? Math.min(highlight.index, Math.max(0, items.length - 1)) : 0;
@@ -921,35 +834,11 @@ function useHint(): (option: ChannelCommandOption, kind: FieldKind) => string {
   const { t } = useTranslation('chat');
   const f = useFormatter();
   return (option, kind) => {
-    const min = option.minValue;
-    const max = option.maxValue;
-    const n = (value: number): string => f.number(value);
-    switch (kind) {
-      case 'integer':
-      case 'number': {
-        const base = kind === 'integer' ? 'integer' : 'number';
-        if (min !== undefined && max !== undefined) {
-          return t(`commands.hint.${base}Range`, { min: n(min), max: n(max) });
-        }
-        if (min !== undefined) return t(`commands.hint.${base}Min`, { min: n(min) });
-        if (max !== undefined) return t(`commands.hint.${base}Max`, { max: n(max) });
-        return t(`commands.hint.${base}`);
-      }
-      case 'text': {
-        const shortest = option.minLength;
-        const longest = option.maxLength;
-        if (shortest !== undefined && shortest > 1 && longest !== undefined) {
-          return t('commands.hint.textRange', { min: n(shortest), max: n(longest) });
-        }
-        if (longest !== undefined) return t('commands.hint.textMax', { count: longest });
-        if (shortest !== undefined && shortest > 1) {
-          return t('commands.hint.textMin', { count: shortest });
-        }
-        return t('commands.hint.text');
-      }
-      default:
-        return t(`commands.hint.${kind}`);
-    }
+    const hint = commandHint(option, kind);
+    return t(
+      `commands.hint.${hint.key}`,
+      sentenceValues(hint, (value) => f.number(value)),
+    );
   };
 }
 
@@ -961,43 +850,11 @@ function useProblemText(): (
   const { t } = useTranslation('chat');
   const f = useFormatter();
   return (problem, option) => {
-    if (option === undefined) return t('commands.problem.command');
-    const name = option.displayName;
-    const kind = fieldKind(option);
-    const n = (value: number): string => f.number(value);
-    switch (problem.code) {
-      case 'missing_required':
-        return t('commands.problem.missing', { name });
-      case 'wrong_type':
-        if (kind === 'integer') return t('commands.problem.integer', { name });
-        if (kind === 'number') return t('commands.problem.number', { name });
-        return t('commands.problem.pick', { name });
-      case 'not_a_choice':
-        return t('commands.problem.pick', { name });
-      case 'out_of_range':
-        if (option.minValue !== undefined && option.maxValue !== undefined) {
-          return t('commands.problem.range', {
-            name,
-            min: n(option.minValue),
-            max: n(option.maxValue),
-          });
-        }
-        if (option.minValue !== undefined) {
-          return t('commands.problem.min', { name, min: n(option.minValue) });
-        }
-        if (option.maxValue !== undefined) {
-          return t('commands.problem.max', { name, max: n(option.maxValue) });
-        }
-        return t('commands.problem.other', { name });
-      case 'too_short':
-        return t('commands.problem.tooShort', { name, count: Math.max(1, option.minLength ?? 1) });
-      case 'too_long':
-        return t('commands.problem.tooLong', { name, count: option.maxLength ?? 6000 });
-      case 'unknown_reference':
-        return t('commands.problem.unknownReference', { name });
-      default:
-        return t('commands.problem.other', { name });
-    }
+    const sentence = commandProblem(problem, option);
+    return t(
+      `commands.problem.${sentence.key}`,
+      sentenceValues(sentence, (value) => f.number(value)),
+    );
   };
 }
 

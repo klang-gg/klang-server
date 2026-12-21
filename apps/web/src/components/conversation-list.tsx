@@ -1,11 +1,3 @@
-import { Avatar, CountBadge, IconButton, onRightClick, cn } from '@klang/ui';
-import { Users } from '@klang/ui/icons';
-import { Link, useMatchRoute } from '@tanstack/react-router';
-import { Pin, X } from 'lucide-react';
-import { memo, useId, useState, type AnimationEvent, type CSSProperties } from 'react';
-import { useTranslation } from 'react-i18next';
-
-import { conversationName as nameOf, usePrivateChannel } from '../lib/conversations.js';
 import {
   selectRelationships,
   useIsConversationPinned,
@@ -15,10 +7,18 @@ import {
   useGuildMuted,
   useConversationOrder,
   useWhoIsTyping,
-} from '../lib/gateway-store.js';
+} from '@klang/client/gateway-store';
+import { sameOrder, holdDmListOrder, type DmListOrder } from '@klang/client/sidebar-order';
+import { Avatar, CountBadge, IconButton, onRightClick, cn } from '@klang/ui';
+import { Users } from '@klang/ui/icons';
+import { Link, useMatchRoute } from '@tanstack/react-router';
+import { Pin, X } from 'lucide-react';
+import { memo, useId, useState, type AnimationEvent, type CSSProperties } from 'react';
+import { useTranslation } from 'react-i18next';
+
+import { conversationName as nameOf, usePrivateChannel } from '../lib/conversations.js';
 import { useInboxInBar } from '../lib/inbox.js';
 import { useSellsPlans } from '../lib/instance.js';
-import { sameOrder, holdDmListOrder, type DmListOrder } from '../lib/sidebar-order.js';
 import { openSettings, usePlan } from '../lib/subscription.js';
 
 import { UserGameLine } from './activity.js';

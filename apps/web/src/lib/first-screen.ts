@@ -12,9 +12,9 @@
  * in the cache and the hook doesn't repeat it on mount (that was the black-screen loop): the
  * shell shows it, with its "Try again".
  */
+import { messagesQueryOptions } from '@klang/client/messages';
 import type { QueryClient } from '@tanstack/react-query';
 
-import { messagesQueryOptions } from './messages.js';
 import { currentUserQueryOptions } from './session.js';
 
 /** The channel opened with this address, if it's a conversation (DM or server). */

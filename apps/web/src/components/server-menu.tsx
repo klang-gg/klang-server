@@ -5,6 +5,12 @@
  * One for the whole rail: `abrir` goes on each icon's right click, and `menu` (with its
  * dialogs, which live outside because the menu closes when choosing) is painted once.
  */
+import {
+  selectUser,
+  useGatewayStore,
+  useServer,
+  useServerUnread,
+} from '@klang/client/gateway-store';
 import type { Server } from '@klang/shared';
 import { MenuAtPoint, MenuItem, MenuLabel, MenuSeparator } from '@klang/ui';
 import { FolderPlus, Plus, Settings, UserPlus } from '@klang/ui/icons';
@@ -22,7 +28,6 @@ import {
 import { useCallback, useState, type ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
 
-import { selectUser, useGatewayStore, useServer, useServerUnread } from '../lib/gateway-store.js';
 import { openServerProfileEditor } from '../lib/guild-profile.js';
 import { useSellsPlans } from '../lib/instance.js';
 import { copyWithNotice, copyableId, markChannelsRead } from '../lib/menu-actions.js';

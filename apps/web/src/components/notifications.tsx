@@ -4,19 +4,28 @@
  * Each notification takes you to its place —the message, Friends— and clicking it marks
  * it as read. Friend requests are answered right here, without going to Friends.
  */
-import type { Notification } from '@klang/shared';
+import { selectRelationships, useGatewayStore, useProfile } from '@klang/client/gateway-store';
+import { gifFromMessage, type Notification } from '@klang/shared';
 import { Avatar, Button, IconButton, Skeleton, cn } from '@klang/ui';
 import { Settings } from '@klang/ui/icons';
 import { useMutation } from '@tanstack/react-query';
 import { useNavigate } from '@tanstack/react-router';
-import { BadgeCheck, Bell, CheckCheck, Code, Flag, KeyRound, TriangleAlert } from 'lucide-react';
+import {
+  BadgeCheck,
+  Bell,
+  CheckCheck,
+  Code,
+  Flag,
+  ImageIcon,
+  KeyRound,
+  TriangleAlert,
+} from 'lucide-react';
 import { useEffect, type ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
 
 import { useFormatter } from '../i18n/format.js';
 import { SafeTrans } from '../i18n/safe-trans.js';
 import { api } from '../lib/api.js';
-import { selectRelationships, useGatewayStore, useProfile } from '../lib/gateway-store.js';
 import {
   loadNotifications,
   markNotificationsRead,
@@ -95,6 +104,7 @@ function FriendRequest({ n }: { readonly n: Notification }) {
 function Row({ n, onGo }: { readonly n: Notification; readonly onGo: () => void }) {
   const { t } = useTranslation('notifications');
   const { t: tDecisions } = useTranslation('decisions');
+  const { t: tChat } = useTranslation('chat');
   const { t: tDevelopers } = useTranslation('developers');
   const f = useFormatter();
   const navigate = useNavigate();
@@ -148,11 +158,17 @@ function Row({ n, onGo }: { readonly n: Notification; readonly onGo: () => void 
           components={parts}
         />
       );
-      detail = n.data.excerpt ? (
+      // A GIF from the picker is only its clip's URL: "GIF", as the lists say (message-list-item).
+      detail = !n.data.excerpt ? null : gifFromMessage(n.data.excerpt) === null ? (
         <span className="mt-1 line-clamp-2 border-l-2 border-line pl-2 text-sm text-secondary">
           {plainMessageText(n.data.excerpt, f)}
         </span>
-      ) : null;
+      ) : (
+        <span className="mt-1 flex items-center gap-1.5 border-l-2 border-line pl-2 text-sm text-secondary">
+          <ImageIcon aria-hidden="true" className="size-3.5 text-muted" />
+          {tChat('quote.gif')}
+        </span>
+      );
       go = () => {
         const { channelId, messageId, guildId } = n;
         if (channelId === null) return;

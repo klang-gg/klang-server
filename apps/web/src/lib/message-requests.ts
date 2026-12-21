@@ -11,28 +11,20 @@
  *
  * Each one is applied here at once, without waiting for the event (it arrives too, to every tab).
  */
+import { useGatewayStore } from '@klang/client/gateway-store';
+import { acceptMessageRequest, ignoreMessageRequest } from '@klang/client/message-requests';
 import { showToast } from '@klang/ui';
 import { useMutation } from '@tanstack/react-query';
 import { useTranslation } from 'react-i18next';
 
 import { api } from './api.js';
-import { conversationById, useGatewayStore } from './gateway-store.js';
 import { notifyFailure } from './menu-actions.js';
 
 /** Accepting a request: out of Requests and into your list. */
 export function useAcceptRequest() {
   const { t } = useTranslation('people');
   return useMutation({
-    mutationFn: (channelId: string) => {
-      const channel = conversationById(useGatewayStore.getState().privateChannels, channelId);
-      if (!channel) return Promise.resolve();
-      return api.delete(`/api/v1/users/@me/guilds/${channel.guildId}/message-request`);
-    },
-    onSuccess: (_response, channelId) => {
-      const store = useGatewayStore.getState();
-      const channel = conversationById(store.privateChannels, channelId);
-      if (channel) store.onChannelCreate({ ...channel, requestSince: null });
-    },
+    mutationFn: acceptMessageRequest,
     onError: (error) => {
       notifyFailure(error, t('messageRequests.failed'));
     },
@@ -43,10 +35,7 @@ export function useAcceptRequest() {
 export function useIgnoreRequest() {
   const { t } = useTranslation('people');
   return useMutation({
-    mutationFn: (channelId: string) => api.delete(`/api/v1/channels/${channelId}`),
-    onSuccess: (_response, channelId) => {
-      useGatewayStore.getState().onChannelDelete(channelId);
-    },
+    mutationFn: ignoreMessageRequest,
     onError: (error) => {
       notifyFailure(error, t('messageRequests.failed'));
     },

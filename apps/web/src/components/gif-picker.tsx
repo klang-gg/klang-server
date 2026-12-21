@@ -10,14 +10,22 @@
  * heart next to the search box shows the favorites, newest to oldest. Saving and removing
  * is instant (lib/gifs.ts).
  */
-import { ErrorCode, MAX_FAVORITE_GIFS, type Gif, type FavoriteGif } from '@klang/shared';
+import { MAX_FAVORITE_GIFS, type FavoriteGif } from '@klang/shared';
 import { IconButton, cn } from '@klang/ui';
 import { Heart } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 
-import { ApiRequestError } from '../lib/api.js';
-import { toFavoriteGif, useToggleFavoriteGif, useGifs, useFavoriteGifs } from '../lib/gifs.js';
+import {
+  GIF_SEARCH_DEBOUNCE_MS,
+  gifFavoritesFull,
+  gifsUnavailable,
+  toFavoriteGif,
+  useToggleFavoriteGif,
+  useGifs,
+  useFavoriteGifs,
+  type GifToSend,
+} from '../lib/gifs.js';
 
 /**
  * A thumbnail: the still image (a few KB) right away, and the clip only when it is in
@@ -74,12 +82,6 @@ function Thumbnail({
     />
   );
 }
-
-/** How long to wait after typing stops before searching. */
-const DEBOUNCE_MS = 300;
-
-/** What it takes to send a GIF: the clip and its dimensions. */
-type GifToSend = Pick<Gif, 'url' | 'width' | 'height'>;
 
 /**
  * The save heart. It shows up on hovering the GIF or reaching it with the keyboard; on a
@@ -223,7 +225,7 @@ export function GifPicker({ onSelect }: { readonly onSelect: (gif: GifToSend) =>
   useEffect(() => {
     const timeout = setTimeout(() => {
       setSearchQuery(typed.trim());
-    }, DEBOUNCE_MS);
+    }, GIF_SEARCH_DEBOUNCE_MS);
     return () => {
       clearTimeout(timeout);
     };
@@ -247,10 +249,9 @@ export function GifPicker({ onSelect }: { readonly onSelect: (gif: GifToSend) =>
   }, [hasNextPage, isFetchingNextPage, fetchNextPage, view]);
 
   const gifs = query.data?.pages.flatMap((page) => page.gifs) ?? [];
-  const unavailable = query.error instanceof ApiRequestError && query.error.status === 503;
+  const unavailable = gifsUnavailable(query.error);
   const favoriteIds = new Set((favorites.data ?? []).map((gif) => gif.id));
-  const full =
-    toggle.error instanceof ApiRequestError && toggle.error.code === ErrorCode.GIF_FAVORITES_FULL;
+  const full = gifFavoritesFull(toggle.error);
 
   const onToggle = (gif: FavoriteGif, save: boolean): void => {
     toggle.mutate({ gif, save });

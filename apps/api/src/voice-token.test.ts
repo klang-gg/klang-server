@@ -1,7 +1,9 @@
-import { ErrorCode, VOICE_KEYS, type VoiceState } from '@klang/shared';
+import { eq, inArray, schema } from '@klang/db';
+import { CALL_KEYS, ErrorCode, VOICE_KEYS, generate, type VoiceState } from '@klang/shared';
 import { TrackSource } from 'livekit-server-sdk';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 
+import { db } from './db.js';
 import { valkey } from './valkey.js';
 import { roomPermission } from './voice.js';
 
@@ -225,5 +227,116 @@ describe('POST /channels/:id/voice with end-to-end encryption', () => {
     expect(video.canSubscribe).toBe(false);
     expect(video.canPublishData).toBe(true);
     expect(video.canPublishSources).toEqual(['microphone']);
+  });
+});
+
+/**
+ * A bot never answers a call (docs/05): in a DM with a bot the API gives no token and doesn't
+ * ring, whatever the client asks. The DMs are written straight to Postgres, as the API leaves
+ * them (`findOrCreateDirectMessage`), and deleted at the end with the bot. Ana and the bot share
+ * a server, as after installing it: otherwise the DM is closed (`4009`) and refused before the
+ * call is even looked at.
+ */
+describe('calls in a DM with a bot', () => {
+  let ana: User;
+  let luis: User;
+  let asAna: ReturnType<typeof actingAs>;
+  let server = '';
+  const botId = generate();
+  const botDm = { guildId: generate().toString(), channelId: generate().toString() };
+  const peopleDm = { guildId: generate().toString(), channelId: generate().toString() };
+
+  async function insertDm(dm: { guildId: string; channelId: string }, otherId: bigint) {
+    const guildId = BigInt(dm.guildId);
+    await db.insert(schema.guilds).values({ id: guildId, type: 'dm' });
+    await db.insert(schema.guildMembers).values([
+      { guildId, userId: BigInt(ana.id) },
+      { guildId, userId: otherId },
+    ]);
+    await db
+      .insert(schema.channels)
+      .values({ id: BigInt(dm.channelId), guildId, type: 'text', name: 'dm' });
+  }
+
+  beforeAll(async () => {
+    [ana, luis] = await Promise.all([createUser(), createUser()]);
+    asAna = actingAs(ana);
+    await db.insert(schema.users).values({
+      id: botId,
+      username: `bot${botId.toString(36)}`,
+      displayName: 'Call bot',
+      email: `${botId.toString()}@bots.invalid`,
+      bot: true,
+    });
+    server = String((await asAna('POST', '/api/v1/guilds', { name: 'With a bot' })).body?.['id']);
+    await db.insert(schema.guildMembers).values({ guildId: BigInt(server), userId: botId });
+    await insertDm(botDm, botId);
+    await insertDm(peopleDm, BigInt(luis.id));
+  }, 30_000);
+
+  afterAll(async () => {
+    for (const dm of [botDm, peopleDm]) {
+      await leaveVoice(dm.guildId, ana.id);
+      await valkey.del(CALL_KEYS.call(dm.channelId), CALL_KEYS.participants(dm.channelId));
+      await db.delete(schema.messages).where(eq(schema.messages.channelId, BigInt(dm.channelId)));
+    }
+    await db
+      .delete(schema.guilds)
+      .where(
+        inArray(schema.guilds.id, [
+          BigInt(botDm.guildId),
+          BigInt(peopleDm.guildId),
+          ...(server === '' ? [] : [BigInt(server)]),
+        ]),
+      );
+    await db.delete(schema.users).where(eq(schema.users.id, botId));
+  });
+
+  it('joining its call gets no token and starts nothing, even with the voice state written', async () => {
+    // As if the gateway had let the op 4 in (it doesn't either): the API still says no.
+    await joinVoice(botDm.guildId, botDm.channelId, ana.id);
+    const response = await asAna('POST', `/api/v1/channels/${botDm.channelId}/voice`, {
+      e2ee: true,
+    });
+    expect(response.status).toBe(403);
+    expect(response.body).toMatchObject({ code: ErrorCode.MISSING_PERMISSIONS });
+    expect(typeof response.body?.['message']).toBe('string');
+    expect(response.body?.['token']).toBeUndefined();
+
+    // No call and no `call_started`: nothing rings.
+    await new Promise((resolve) => setTimeout(resolve, 300));
+    expect(await valkey.exists(CALL_KEYS.call(botDm.channelId))).toBe(0);
+    const [message] = await db
+      .select({ id: schema.messages.id })
+      .from(schema.messages)
+      .where(eq(schema.messages.channelId, BigInt(botDm.channelId)))
+      .limit(1);
+    expect(message).toBeUndefined();
+  });
+
+  it('ringing in it is refused', async () => {
+    const response = await asAna('POST', `/api/v1/channels/${botDm.channelId}/call/ring`, {});
+    expect(response.status).toBe(403);
+    expect(response.body).toMatchObject({ code: ErrorCode.MISSING_PERMISSIONS });
+  });
+
+  it('a DM between two people still calls', async () => {
+    await joinVoice(peopleDm.guildId, peopleDm.channelId, ana.id);
+    const response = await asAna('POST', `/api/v1/channels/${peopleDm.channelId}/voice`, {
+      e2ee: true,
+    });
+    expect(response.status).toBe(200);
+    expect(grants(response.body?.['token']).video.room).toBe(
+      `voice:${peopleDm.guildId}:${peopleDm.channelId}`,
+    );
+    // The call starts and rings Luis (after the token: it doesn't make it wait).
+    for (let attempt = 0; attempt < 40; attempt++) {
+      if ((await valkey.exists(CALL_KEYS.call(peopleDm.channelId))) === 1) break;
+      await new Promise((resolve) => setTimeout(resolve, 50));
+    }
+    const call = JSON.parse((await valkey.get(CALL_KEYS.call(peopleDm.channelId))) ?? '{}') as {
+      ringing?: { userId: string }[];
+    };
+    expect(call.ringing?.map((entry) => entry.userId)).toEqual([luis.id]);
   });
 });

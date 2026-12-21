@@ -1,14 +1,13 @@
-import type { ReadyPayload } from '@klang/protocol';
-import { PINNED_CONVERSATIONS_LIMIT } from '@klang/shared';
-import { beforeEach, describe, expect, it, vi } from 'vitest';
-
 import {
   pinnedCount,
   pinnedFromReady,
   useGatewayStore,
   type PrivateChannel,
-} from './gateway-store.js';
-import { orderWithPinned, type DmListOrder } from './sidebar-order.js';
+} from '@klang/client/gateway-store';
+import { orderWithPinned, type DmListOrder } from '@klang/client/sidebar-order';
+import type { ReadyPayload } from '@klang/protocol';
+import { PINNED_CONVERSATIONS_LIMIT } from '@klang/shared';
+import { beforeEach, describe, expect, it, vi } from 'vitest';
 
 /**
  * Pinning conversations on the client (docs/03, pinned conversations): the reducer (what
@@ -18,7 +17,8 @@ import { orderWithPinned, type DmListOrder } from './sidebar-order.js';
  */
 const put = vi.fn<(path: string) => Promise<unknown>>();
 const del = vi.fn<(path: string) => Promise<null>>();
-vi.mock('./api.js', () => ({
+// The request is @klang/client's (shared with the phone), which imports its own api module.
+vi.mock('@klang/client/api', () => ({
   ApiRequestError: class extends Error {},
   api: {
     put: (path: string) => put(path),

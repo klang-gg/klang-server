@@ -1,3 +1,12 @@
+import { useGatewayStore } from '@klang/client/gateway-store';
+import {
+  applyCandidate,
+  mentionQuery,
+  visibleEmojiName,
+  type MentionCandidate,
+  type MentionQuery,
+  type OnClash,
+} from '@klang/client/suggestions';
 import { Avatar, cn } from '@klang/ui';
 import { AtSign, Users } from '@klang/ui/icons';
 import { Hash, Volume2 } from 'lucide-react';
@@ -14,16 +23,7 @@ import { flushSync } from 'react-dom';
 import { useTranslation } from 'react-i18next';
 
 import { searchEmojis, serversWithEmojis } from '../lib/emojis.js';
-import { useGatewayStore } from '../lib/gateway-store.js';
 import { hex } from '../lib/servers.js';
-import {
-  applyCandidate,
-  mentionQuery,
-  visibleEmojiName,
-  type MentionCandidate,
-  type MentionQuery,
-  type OnClash,
-} from '../lib/suggestions.js';
 
 import { BotTag } from './bot-tag.js';
 import { CustomEmoji } from './custom-emoji.js';

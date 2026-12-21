@@ -1,3 +1,9 @@
+import {
+  selectRelationships,
+  useGatewayStore,
+  useProfile,
+  usePresence,
+} from '@klang/client/gateway-store';
 import type { PublicUser, Relationship } from '@klang/shared';
 import {
   Avatar,
@@ -35,15 +41,10 @@ import { LiveAvatar, LiveName } from '../components/live-profile.js';
 import { EmptyState, Pane } from '../components/pane.js';
 import { ProfileDialog } from '../components/profile-dialog.js';
 import { useUserMenu } from '../components/user-menu.js';
-import { ApiRequestError, api } from '../lib/api.js';
+import { ApiRequestError } from '../lib/api.js';
 import { useCreateGroup, useOpenDirectMessage } from '../lib/conversations.js';
+import { changeRelationship, sendFriendRequest } from '../lib/friendship.js';
 import { useNow } from '../lib/games.js';
-import {
-  selectRelationships,
-  useGatewayStore,
-  useProfile,
-  usePresence,
-} from '../lib/gateway-store.js';
 import { useFeatureLimit } from '../lib/platform-moderation.js';
 
 /** The right-click menu for the people on this page: one for all the lists. */
@@ -148,11 +149,10 @@ function RowAction({
 function IncomingRequest({ relationship }: { relationship: Relationship }) {
   const { t } = useTranslation('people');
   const accept = useMutation({
-    mutationFn: () =>
-      api.put(`/api/v1/users/@me/relationships/${relationship.user.id}`, { type: 'friend' }),
+    mutationFn: () => changeRelationship(relationship.user, 'accept'),
   });
   const reject = useMutation({
-    mutationFn: () => api.delete(`/api/v1/users/@me/relationships/${relationship.user.id}`),
+    mutationFn: () => changeRelationship(relationship.user, 'decline'),
   });
 
   return (
@@ -218,7 +218,7 @@ function Friend({
 function BlockedUser({ relationship }: { relationship: Relationship }) {
   const { t } = useTranslation('people');
   const unblock = useMutation({
-    mutationFn: () => api.delete(`/api/v1/users/@me/relationships/${relationship.user.id}`),
+    mutationFn: () => changeRelationship(relationship.user, 'unblock'),
   });
 
   return (
@@ -263,7 +263,7 @@ function AddFriend() {
   const [sentTo, setSentTo] = useState<string | null>(null);
 
   const request = useMutation({
-    mutationFn: (value: string) => api.post('/api/v1/users/@me/relationships', { username: value }),
+    mutationFn: (value: string) => sendFriendRequest(value),
     onSuccess: (_response, value) => {
       setSentTo(value);
       setUsername('');

@@ -22,6 +22,10 @@ const CLOUD_ONLY = [
 ];
 for (const name of CLOUD_ONLY) Reflect.deleteProperty(process.env, name);
 process.env['KLANG_EDITION'] = 'self';
+// Bots on, as the operator would turn them on (off when unset in a self install, 0.0.31): the
+// install without them is self-edition-without-bots.test.
+const botsBefore = process.env['BOTS_ENABLED'];
+process.env['BOTS_ENABLED'] = 'true';
 process.env['LIMIT_UPLOAD_MB'] = '10';
 process.env['TERMS_URL'] = 'https://example.org/terms';
 process.env['CONTACT_EMAIL'] = 'contact@example.test';
@@ -29,9 +33,10 @@ process.env['CONTACT_EMAIL'] = 'contact@example.test';
 process.env['IMAGE_PROXY_URL'] = 'http://localhost:3001/api/image-proxy';
 process.env['IMAGE_PROXY_KEY'] = 'a-self-hosted-image-proxy-key-for-the-tests';
 
+const { schema, eq } = await import('@klang/db');
 const { buildServer } = await import('./server.js');
 const { env } = await import('./env.js');
-const { sql } = await import('./db.js');
+const { db, sql } = await import('./db.js');
 const { valkey } = await import('./valkey.js');
 const { getEntitlements, generate } = await import('@klang/shared');
 const { imageProxyAddress } = await import('@klang/shared/image-proxy');
@@ -87,6 +92,8 @@ afterAll(async () => {
   await sql.end();
   valkey.disconnect();
   delete process.env['KLANG_EDITION'];
+  if (botsBefore === undefined) delete process.env['BOTS_ENABLED'];
+  else process.env['BOTS_ENABLED'] = botsBefore;
   delete process.env['LIMIT_UPLOAD_MB'];
   delete process.env['TERMS_URL'];
 });
@@ -106,11 +113,26 @@ describe('a self-hosted install', () => {
         privacyUrl: null,
         contactEmail: 'contact@example.test',
         limits: { maxUploadBytes: 10 * MB },
-        // The development .env turns bots on (the bots below need them): the same switch as
-        // the routes' (0.0.31). Off when unset is env.test's (@klang/shared).
-        bots: env.BOTS_ENABLED,
+        // Turned on above (the bots below need them): the same switch as the routes' (0.0.31).
+        // Off when unset is env.test's (@klang/shared).
+        bots: true,
       },
     });
+  });
+
+  it('tells the panel what it is, bots included, in the /me it already asks for (0.0.32)', async () => {
+    const me = await call('GET', '/api/v1/users/@me');
+    const userId = BigInt(me.json<{ id: string }>().id);
+    await db.insert(schema.staffMembers).values({ userId, role: 'moderator' });
+    try {
+      const response = await call('GET', '/api/admin/v1/me');
+      expect(response.statusCode).toBe(200);
+      expect(response.json()).toMatchObject({
+        instance: { edition: 'self', billing: false, discovery: false, bots: true },
+      });
+    } finally {
+      await db.delete(schema.staffMembers).where(eq(schema.staffMembers.userId, userId));
+    }
   });
 
   it('has no billing, Overture Pass, gift codes, panel business screens or Discovery: 404', async () => {

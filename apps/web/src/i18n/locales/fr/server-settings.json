@@ -266,9 +266,11 @@
     "confirmCategoryText": "La catégorie disparaît et ses salons restent hors catégorie, avec les permissions dont ils héritaient.",
     "confirmChannelText": "Le salon et tout ce qui s’y est dit disparaissent pour tout le monde.",
     "rolesAndMembers": "Rôles et personnes",
-    "addRole": "Ajouter un rôle",
+    "addRoleOrMember": "Ajouter un rôle ou un membre",
     "someone": "Quelqu’un",
     "removeRole": "Retirer ce rôle du salon",
+    "removeMember": "Retirer ce membre du salon",
+    "noMembersFound": "Personne ne porte ce nom.",
     "saveError": "Impossible d’enregistrer. Vous modifiez peut-être une permission que vous n’avez pas.",
     "triState": {
       "deny": "Refuser",

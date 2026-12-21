@@ -12,6 +12,7 @@
  * with the dissolved accent, like your reaction: it's yours. The winner, with light and its
  * trophy.
  */
+import { isPending } from '@klang/client/messages';
 import {
   isPollClosed,
   winningAnswers,
@@ -35,15 +36,17 @@ import {
 import { useTranslation } from 'react-i18next';
 
 import { useFormatter } from '../i18n/format.js';
-import { isPending } from '../lib/messages.js';
-import { useVote } from '../lib/polls.js';
+import {
+  canEndPoll,
+  chooseAnswer,
+  pollMode,
+  pollTickDelay,
+  pollTimeLeft,
+  useVote,
+} from '../lib/polls.js';
 
 import { PollAnswerEmoji } from './poll-answer-emoji.js';
 import { PollVotes } from './poll-votes.js';
-
-const MINUTE = 60_000;
-const HOUR = 60 * MINUTE;
-const DAY = 24 * HOUR;
 
 /**
  * Asking for a poll to be closed: the conversation provides it, since it has the confirmation
@@ -55,10 +58,8 @@ export const PollCloseContext = createContext<((message: Message) => void) | nul
 function useTimeLeft(): (ms: number) => string {
   const { t } = useTranslation('chat');
   return (ms) => {
-    if (ms >= DAY) return t('poll.daysLeft', { count: Math.floor(ms / DAY) });
-    if (ms >= HOUR) return t('poll.hoursLeft', { count: Math.floor(ms / HOUR) });
-    if (ms >= MINUTE) return t('poll.minutesLeft', { count: Math.floor(ms / MINUTE) });
-    return t('poll.lessThanAMinuteLeft');
+    const left = pollTimeLeft(ms);
+    return left.count === undefined ? t(left.key) : t(left.key, { count: left.count });
   };
 }
 
@@ -70,11 +71,9 @@ function useTimeLeft(): (ms: number) => string {
 function useNowUntil(expiresAt: string, open: boolean): number {
   const [now, setNow] = useState(() => Date.now());
   useEffect(() => {
-    if (!open) return;
-    const remaining = Date.parse(expiresAt) - now;
-    if (remaining <= 0) return;
     // Until the number of minutes goes down (or it expires), and a bit more to pass it.
-    const wait = (remaining % MINUTE || MINUTE) + 50;
+    const wait = pollTickDelay(expiresAt, now, open);
+    if (wait === null) return;
     const timer = setTimeout(() => {
       setNow(Date.now());
     }, wait);
@@ -114,7 +113,8 @@ export function MessagePoll({
   const [showVotes, setShowVotes] = useState(false);
 
   // Just sent (unconfirmed) it looks the way it will, but it can't be voted on yet.
-  const voting = !closed && (choice !== null || (!alreadyVoted && !peeking));
+  const voting =
+    pollMode({ closed, alreadyVoted, choosing: choice !== null, peeking }) === 'voting';
   const chosen = choice ?? [];
   const leading = closed ? winningAnswers(poll) : new Set<number>();
 
@@ -135,16 +135,7 @@ export function MessagePoll({
   };
 
   const choose = (answerId: number): void => {
-    if (poll.allowMultiselect) {
-      setChoice((previous) => {
-        const current = previous ?? [];
-        return current.includes(answerId)
-          ? current.filter((id) => id !== answerId)
-          : [...current, answerId];
-      });
-    } else {
-      setChoice([answerId]);
-    }
+    setChoice((previous) => chooseAnswer(previous, answerId, poll.allowMultiselect));
   };
 
   const status = closed ? t('poll.ended') : timeLeft(Math.max(0, Date.parse(poll.expiresAt) - now));
@@ -375,7 +366,7 @@ export function MessagePoll({
               {t('poll.viewVotes')}
             </Button>
           ) : null}
-          {isMine && !closed && !pending && !voting && requestClose ? (
+          {canEndPoll(message, isMine, now) && !voting && requestClose ? (
             <Button
               variant="ghost"
               size="sm"

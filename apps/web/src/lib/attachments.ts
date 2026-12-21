@@ -2,56 +2,27 @@
  * Attachments on the client.
  *
  * Three steps, like the avatar: ask for permission, upload straight to storage and send the
- * message with the id. The file never goes through the API.
+ * message with the id. The file never goes through the API. The API calls and the error rules
+ * are `@klang/client/attachments`, the same ones the phone uses; here, the browser's part
+ * (measuring with the DOM, `fetch` with the `File`) and the texts.
  */
-import { ErrorCode, type Attachment } from '@klang/shared';
+import {
+  attachmentProblem,
+  pendingAttachment,
+  requestAttachmentUpload,
+  uploadHeaders,
+} from '@klang/client/attachments';
+import type { PendingAttachment } from '@klang/client/messages';
 
 import { formatter } from '../i18n/format.js';
 import { translate } from '../i18n/index.js';
 
-import { ApiRequestError, api } from './api.js';
 import { sellsPlans } from './instance.js';
 
-interface UploadTicket {
-  readonly id: string;
-  readonly uploadUrl: string;
-  readonly contentType: string;
-  readonly contentDisposition: string | null;
-  readonly url: string;
-  readonly maxBytes: number;
-}
+export { altTextOf, isAudio, isImage, isVideo } from '@klang/client/attachments';
 
-/** An attachment already uploaded and waiting for the message to be sent. */
-export interface PendingAttachment {
-  readonly id: string;
-  readonly filename: string;
-  readonly contentType: string;
-  readonly sizeBytes: number;
-  readonly url: string;
-  readonly width: number | null;
-  readonly height: number | null;
-}
-
-/**
- * What an image or a video says to a screen reader: its alt text (`description`, which bots and
- * webhooks set since 0.0.28) or, without one, its file name.
- */
-export function altTextOf(attachment: Pick<Attachment, 'filename' | 'description'>): string {
-  const description = attachment.description?.trim();
-  return description === undefined || description === '' ? attachment.filename : description;
-}
-
-export function isImage(attachment: Pick<Attachment, 'contentType'>): boolean {
-  return attachment.contentType.startsWith('image/');
-}
-
-export function isVideo(attachment: Pick<Attachment, 'contentType'>): boolean {
-  return attachment.contentType.startsWith('video/');
-}
-
-export function isAudio(attachment: Pick<Attachment, 'contentType'>): boolean {
-  return attachment.contentType.startsWith('audio/');
-}
+/** An attachment already uploaded and waiting for the message to be sent (@klang/client). */
+export type { PendingAttachment };
 
 /**
  * The dimensions of an image or a video, read here before uploading it: with them the
@@ -98,69 +69,56 @@ export interface AttachmentError {
 }
 
 export function attachmentError(error: unknown): AttachmentError {
-  if (error instanceof ApiRequestError && error.code === ErrorCode.PLAN_LIMIT_REACHED) {
+  // In a self-hosted install (docs/14) the limit is the install's, not a plan's.
+  const problem = attachmentProblem(error, sellsPlans());
+  switch (problem.kind) {
     // The texts in `details` (`size`, `storage`) come in English: here the same is said in
     // the reader's language, with the limits it brings alongside.
-    const details = (error.details ?? {}) as {
-      maxUploadBytes?: unknown;
-      maxStorageBytes?: unknown;
-    };
-    // In a self-hosted install (docs/14) the limit is the install's, not a plan's.
-    const billing = sellsPlans();
-    const text =
-      typeof details.maxUploadBytes === 'number'
-        ? translate(billing ? 'attachments.error.size' : 'attachments.error.sizeHere', {
-            ns: 'chat',
-            size: formatter().fileSize(details.maxUploadBytes),
-          })
-        : typeof details.maxStorageBytes === 'number'
-          ? translate(billing ? 'attachments.error.storage' : 'attachments.error.storageHere', {
-              ns: 'chat',
-              size: formatter().fileSize(details.maxStorageBytes),
-            })
-          : error.message;
-    return { text, upgradable: billing };
+    case 'size':
+      return {
+        text: translate(problem.here ? 'attachments.error.sizeHere' : 'attachments.error.size', {
+          ns: 'chat',
+          size: formatter().fileSize(problem.bytes),
+        }),
+        upgradable: problem.upgradable,
+      };
+    case 'storage':
+      return {
+        text: translate(
+          problem.here ? 'attachments.error.storageHere' : 'attachments.error.storage',
+          { ns: 'chat', size: formatter().fileSize(problem.bytes) },
+        ),
+        upgradable: problem.upgradable,
+      };
+    case 'message':
+      return { text: problem.text, upgradable: problem.upgradable };
+    case 'failed':
+      return {
+        text: translate('attachments.error.uploadFailed', { ns: 'chat' }),
+        upgradable: false,
+      };
   }
-  return {
-    text:
-      error instanceof Error
-        ? error.message
-        : translate('attachments.error.uploadFailed', { ns: 'chat' }),
-    upgradable: false,
-  };
 }
 
 export async function uploadAttachment(channelId: string, file: File): Promise<PendingAttachment> {
   const size = await measure(file);
-  const ticket = await api.post<UploadTicket>(`/api/v1/channels/${channelId}/attachments`, {
+  const request = {
     filename: file.name,
-    // The type the browser declares is a hint, not a truth: the server decides which type it's
-    // stored with and whether it's served inline or downloaded.
-    contentType: file.type === '' ? 'application/octet-stream' : file.type,
+    contentType: file.type,
     sizeBytes: file.size,
-    ...(size !== null && size.width > 0 && size.height > 0 ? size : {}),
+    width: size?.width ?? null,
+    height: size?.height ?? null,
+  };
+  const ticket = await requestAttachmentUpload(channelId, request);
+
+  const response = await fetch(ticket.uploadUrl, {
+    method: 'PUT',
+    headers: uploadHeaders(ticket),
+    body: file,
   });
-
-  const headers: Record<string, string> = { 'content-type': ticket.contentType };
-
-  // If the server signed a `content-disposition`, it's repeated as is: it's part of the
-  // signature, and rebuilding it here would break it as soon as the name differed in anything.
-  if (ticket.contentDisposition !== null) {
-    headers['content-disposition'] = ticket.contentDisposition;
-  }
-
-  const response = await fetch(ticket.uploadUrl, { method: 'PUT', headers, body: file });
   if (!response.ok) {
     throw new Error(translate('attachments.error.uploadFailedRetry', { ns: 'chat' }));
   }
 
-  return {
-    id: ticket.id,
-    filename: file.name,
-    contentType: ticket.contentType,
-    sizeBytes: file.size,
-    url: ticket.url,
-    width: size?.width ?? null,
-    height: size?.height ?? null,
-  };
+  return pendingAttachment(ticket, request);
 }

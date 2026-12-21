@@ -437,6 +437,8 @@ export async function purgeAccount(userId: bigint): Promise<void> {
       do update set value = stats_daily.value + excluded.value
     `);
     await tx.delete(schema.statsDaily).where(eq(schema.statsDaily.userId, userId));
+    // Their phones (docs/02, `push_devices`): their sessions' cascade takes them too.
+    await tx.delete(schema.pushDevices).where(eq(schema.pushDevices.userId, userId));
     await tx.delete(schema.sessions).where(eq(schema.sessions.userId, userId));
     await tx.delete(schema.accounts).where(eq(schema.accounts.userId, userId));
     await tx.delete(schema.twoFactors).where(eq(schema.twoFactors.userId, userId));

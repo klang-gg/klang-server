@@ -16,6 +16,25 @@ describe('parseUserAgent', () => {
     ).toEqual({ device: 'desktop-app', browser: null, os: 'macOS' });
   });
 
+  it('recognises the phone app, which says it is, and its system', () => {
+    expect(parseUserAgent('KlangMobile/0.0.32 (Android 17)')).toEqual({
+      device: 'mobile-app',
+      browser: null,
+      os: 'Android',
+    });
+    expect(parseUserAgent('KlangMobile/0.0.32 (iOS 18.2)')).toEqual({
+      device: 'mobile-app',
+      browser: null,
+      os: 'iOS',
+    });
+    // Firefox and Chrome on iPhone carry "FxiOS" and "CriOS": still a browser.
+    expect(parseUserAgent('Mozilla/5.0 (Macintosh) FxiOS/140.0 Safari/605.1.15')).toEqual({
+      device: 'computer',
+      browser: 'Firefox',
+      os: 'macOS',
+    });
+  });
+
   it('desktop browsers, without mistaking the Chromiums for Chrome', () => {
     expect(
       parseUserAgent(

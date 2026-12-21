@@ -4,6 +4,8 @@
  * those without an icon (mark as read, copy the link or the ID, collapse, delete). The
  * dialogs are opened by the list, which is where they live.
  */
+import { channelHasUnread, useGatewayStore } from '@klang/client/gateway-store';
+import { withFollowedThreads } from '@klang/client/threads';
 import type { Server, ServerChannel } from '@klang/shared';
 import { MenuItem, MenuLabel, MenuSeparator } from '@klang/ui';
 import { Link2, MessageCircle, Pencil, Plus, Settings, UserPlus } from '@klang/ui/icons';
@@ -11,10 +13,8 @@ import { useNavigate } from '@tanstack/react-router';
 import { CheckCheck, FoldVertical, IdCard, Trash2, UnfoldVertical } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 
-import { channelHasUnread, useGatewayStore } from '../lib/gateway-store.js';
 import { copyWithNotice, copyableId, channelLink, markChannelsRead } from '../lib/menu-actions.js';
 import { channelMenuEntries } from '../lib/menus.js';
-import { withFollowedThreads } from '../lib/threads.js';
 import { useChannelVoice } from '../lib/voice-status.js';
 
 import { MuteOptions } from './mute.js';

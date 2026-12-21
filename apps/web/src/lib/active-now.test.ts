@@ -1,3 +1,4 @@
+import { useGatewayStore } from '@klang/client/gateway-store';
 import type { Activity, PublicUser, Relationship, VoiceState } from '@klang/shared';
 import { beforeEach, describe, expect, it } from 'vitest';
 
@@ -9,7 +10,6 @@ import {
   type ActiveNowEntry,
   type ActiveNowSource,
 } from './active-now.js';
-import { useGatewayStore } from './gateway-store.js';
 
 const ME = '1';
 

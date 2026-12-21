@@ -7,9 +7,8 @@
  * the number changes: nothing repaints because of this. In the desktop app it isn't set: the
  * number goes on the taskbar or the Dock, and the window title stays "Klang".
  */
+import { pendingAttention, useGatewayStore } from '@klang/client/gateway-store';
 import { platform } from '@klang/shared';
-
-import { pendingAttention, useGatewayStore } from './gateway-store.js';
 
 const NAME = 'Klang';
 

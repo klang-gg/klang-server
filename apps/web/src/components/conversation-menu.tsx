@@ -8,6 +8,7 @@
  *
  * One for the whole list; it brings its own profile, because the list has nowhere to open it.
  */
+import { useIsConversationPinned, useConversationUnread } from '@klang/client/gateway-store';
 import type { PublicUser } from '@klang/shared';
 import { MenuAtPoint, MenuItem, MenuLabel, MenuSeparator } from '@klang/ui';
 import { CheckCheck, DoorOpen, IdCard, Pin, PinOff, X } from 'lucide-react';
@@ -15,7 +16,6 @@ import { useCallback, useState, type ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
 
 import { conversationName, usePrivateChannel } from '../lib/conversations.js';
-import { useIsConversationPinned, useConversationUnread } from '../lib/gateway-store.js';
 import { copyWithNotice, copyableId, markChannelsRead } from '../lib/menu-actions.js';
 import { unpinConversation, pinConversation } from '../lib/pinned-conversations.js';
 

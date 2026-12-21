@@ -7,6 +7,14 @@
  * thread in the store: a message in a thread repaints its number and nothing else.
  */
 import {
+  useChannelMentions,
+  useChannelMuted,
+  useChannelUnread,
+  useGatewayStore,
+} from '@klang/client/gateway-store';
+import { useFollowingThread } from '@klang/client/thread-actions';
+import { followedThreadIdsOf, messageThreadOf } from '@klang/client/threads';
+import {
   THREAD_NAME_MAX_LENGTH,
   isThreadActive,
   type Message,
@@ -44,12 +52,6 @@ import { useFormatter } from '../i18n/format.js';
 import { SafeTrans } from '../i18n/safe-trans.js';
 import { api } from '../lib/api.js';
 import { useNow } from '../lib/games.js';
-import {
-  useChannelMentions,
-  useChannelMuted,
-  useChannelUnread,
-  useGatewayStore,
-} from '../lib/gateway-store.js';
 import { componentsText } from '../lib/message-components.js';
 import type { OpenProfile } from '../lib/profile-card.js';
 import {
@@ -59,7 +61,7 @@ import {
   useActiveThreads,
   useInactiveThreads,
 } from '../lib/thread-actions.js';
-import { followedThreadIdsOf, messageThreadOf, useOpenThread } from '../lib/threads.js';
+import { useOpenThread } from '../lib/threads.js';
 import { plainMessageText } from '../lib/timestamps.js';
 
 /** The thread of a message, as a fine subscription: only its own changes repaint it. */
@@ -75,10 +77,8 @@ export function useThread(threadId: string | null): Thread | undefined {
   return useGatewayStore((state) => (threadId === null ? undefined : state.threads[threadId]));
 }
 
-/** Whether you follow a thread. */
-export function useFollowingThread(threadId: string): boolean {
-  return useGatewayStore((state) => state.followedThreads[threadId] === true);
-}
+// Whether you follow a thread: @klang/client's, shared with the phone (docs/19).
+export { useFollowingThread };
 
 /**
  * “3 replies” under a message with a thread, with the thread's name and when the last one was:

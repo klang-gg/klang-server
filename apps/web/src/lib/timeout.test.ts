@@ -1,7 +1,7 @@
+import { useGatewayStore } from '@klang/client/gateway-store';
 import type { GuildMember } from '@klang/shared';
 import { describe, expect, it } from 'vitest';
 
-import { useGatewayStore } from './gateway-store.js';
 import { ownTimeoutChange, isMemberTimedOutNow, roundTimeoutDuration } from './timeout.js';
 
 const NOW = Date.parse('2026-10-12T22:00:00Z');

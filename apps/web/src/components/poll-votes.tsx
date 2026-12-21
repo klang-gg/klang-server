@@ -5,6 +5,7 @@
  * virtualized list (a poll in a big server means thousands). If a vote arrives while it's
  * open, the list is fetched again (lib/polls.ts): no polling.
  */
+import { useGatewayStore } from '@klang/client/gateway-store';
 import { voteCount, type Poll, type PublicUser } from '@klang/shared';
 import { Avatar, Dialog, DialogContent, DialogTitle, onRightClick, cn } from '@klang/ui';
 import { useVirtualizer } from '@tanstack/react-virtual';
@@ -12,7 +13,6 @@ import { useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 
 import { useFormatter } from '../i18n/format.js';
-import { useGatewayStore } from '../lib/gateway-store.js';
 import { usePollVoters } from '../lib/polls.js';
 
 import { PollAnswerEmoji } from './poll-answer-emoji.js';

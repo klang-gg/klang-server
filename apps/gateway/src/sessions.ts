@@ -13,6 +13,7 @@ export const {
   bufferFrames,
   touchBuffer,
   dropBuffer,
+  markClosed,
   readResumeBuffer,
   rememberOwner,
   ownerOf,

@@ -6,6 +6,7 @@
  * Only the desktop app can see what you're playing: in the browser it's said in one line and
  * the app is offered. Whether others see it or not is decided in Privacy.
  */
+import { useGatewayStore } from '@klang/client/gateway-store';
 import { USER_GAME_NAME_MAX_LENGTH, type OpenProgram, type UserGame } from '@klang/shared';
 import { Button, Dialog, DialogContent, IconButton, Input, TextField, cn } from '@klang/ui';
 import { Pencil, Plus } from '@klang/ui/icons';
@@ -28,7 +29,6 @@ import {
   useRemoveGame,
   useRenameGame,
 } from '../lib/games.js';
-import { useGatewayStore } from '../lib/gateway-store.js';
 import { openSettings } from '../lib/subscription.js';
 
 import { GameTile } from './activity.js';

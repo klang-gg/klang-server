@@ -8,6 +8,21 @@
  * What the plan rules (bitrate) and the mandatory consumption settings —DTX, adaptive
  * stream, dynacast— are fixed here when creating the room, they aren't optional.
  */
+import type { ScreenNotice } from '@klang/client/gateway';
+import { useGatewayStore } from '@klang/client/gateway-store';
+import {
+  stopwatch,
+  prepareJoin,
+  stepTimings,
+  type Stopwatch,
+  type Step,
+} from '@klang/client/voice-join';
+import {
+  NO_WARNINGS,
+  withWarning,
+  type VoiceWarnings,
+  type WarningSource,
+} from '@klang/client/voice-warnings';
 import {
   cameraBitrate,
   screenShareBitrate,
@@ -51,8 +66,7 @@ import { registerDeafened } from './desktop.js';
 import { encodingCapabilities } from './encoders.js';
 import { LIVEKIT_URL } from './env.js';
 import { useLocalGame } from './games.js';
-import { useGatewayStore } from './gateway-store.js';
-import { gateway, type ScreenNotice } from './gateway.js';
+import { gateway } from './gateway.js';
 import { pickSuppression, type AppliedFilter } from './noise-suppression.js';
 import type { KeyExchangeState, KeyExchange } from './room-e2ee.js';
 import { recentlyChosenSource } from './screen-source.js';
@@ -82,14 +96,7 @@ import {
 import { playSound } from './sounds.js';
 import { readItem } from './stored-item.js';
 import { useSubscription } from './subscription.js';
-import { stopwatch, prepareJoin, stepTimings, type Stopwatch, type Step } from './voice-join.js';
 import { soundForPeer, soundForScreenShare, soundForPushToTalk } from './voice-sounds.js';
-import {
-  NO_WARNINGS,
-  withWarning,
-  type VoiceWarnings,
-  type WarningSource,
-} from './voice-warnings.js';
 import { Speaker } from './volume-boost.js';
 import { storedPercentage, volumeOutput, NORMAL_VOLUME } from './volume.js';
 import { registerReloadBlocker } from './web-reload.js';
@@ -625,7 +632,7 @@ export function setProcessing(change: { echoCancellation?: boolean; autoGain?: b
 
 // Changing the microphone, the output, noise suppression, the general volume or push to talk
 // in the settings also applies to the ongoing call: here, in another tab of this browser (the
-// devices and the talk key are this machine's, voice-devices.ts) or, what's in the account, in
+// devices and the talk key are this machine's, @klang/client/voice-devices) or, what's in the account, in
 // another session (`USER_SETTINGS_UPDATE`).
 useGatewayStore.subscribe((state, previousState) => {
   const now = state.settings;

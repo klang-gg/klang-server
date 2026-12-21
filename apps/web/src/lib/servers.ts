@@ -7,10 +7,17 @@
  * tens of milliseconds, and it's the same for whoever changed it and for everyone else.
  */
 import {
-  ErrorCode,
-  MAX_SERVERS_PER_USER,
+  addServerIfMissing,
+  createServer,
+  createServerFailure,
+  joinServerFailure,
+} from '@klang/client/add-server';
+import { useGatewayStore } from '@klang/client/gateway-store';
+import { createInvite } from '@klang/client/invites';
+import { banMember, kickMember } from '@klang/client/moderation';
+import { can } from '@klang/client/servers';
+import {
   Permission,
-  has,
   type MinAccountAge,
   type JoinPauseDuration,
   type SendInviteInput,
@@ -40,14 +47,21 @@ import { useTranslation } from 'react-i18next';
 import { activeLanguage } from '../i18n/index.js';
 
 import { ApiRequestError, api } from './api.js';
-import { useGatewayStore } from './gateway-store.js';
 
-// --- Permissions ---
+// --- Permissions, channels and roles ---
 
-/** Whether some already-resolved permissions (as they come from the server) include a given one. */
-export function can(permissions: string | undefined, permission: bigint): boolean {
-  return permissions !== undefined && has(BigInt(permissions), permission);
-}
+// The view's pure helpers live in @klang/client, shared with the phone (docs/19).
+export {
+  can,
+  channelTree,
+  entryChannel,
+  hex,
+  orderedChannels,
+  roleColor,
+  toChannelBlocks,
+  type ChannelBlock,
+  type ChannelTreeEntry,
+} from '@klang/client/servers';
 
 /**
  * Whether there's anything to show in the server settings. Without any of these
@@ -65,119 +79,13 @@ export function managesAnything(server: Server): boolean {
   ].some((permission) => can(server.permissions, permission));
 }
 
-// --- Channels ---
-
-/** What goes in the first level of the list: a loose channel, or a category with its own. */
-export type ChannelTreeEntry =
-  | { readonly kind: 'channel'; readonly channel: ServerChannel }
-  | {
-      readonly kind: 'category';
-      readonly category: ServerChannel;
-      readonly channels: readonly ServerChannel[];
-    };
-
-/**
- * At equal position, the loose channel goes before the category. Until the first reorder,
- * loose channels and categories were each numbered from 0 on their own, and this way the
- * servers from back then still look the same as they did.
- */
-const byPosition = (a: ServerChannel, b: ServerChannel): number =>
-  a.position - b.position ||
-  Number(a.type === 'category') - Number(b.type === 'category') ||
-  (BigInt(a.id) < BigInt(b.id) ? -1 : 1);
-
-/**
- * The channels as they are painted.
- *
- * `position` is the order within the parent (docs/02), and at the first level the parent is
- * the server: loose channels and categories share the order, so a loose channel can go at
- * the very top or below the last category. A channel that hangs from a category that isn't
- * visible goes loose.
- */
-export function channelTree(server: Server): ChannelTreeEntry[] {
-  const categories = new Set(server.channels.filter((c) => c.type === 'category').map((c) => c.id));
-  const sorted = [...server.channels].sort(byPosition);
-  const isLoose = (c: ServerChannel) => c.parentId === null || !categories.has(c.parentId);
-
-  return sorted
-    .filter((c) => c.type === 'category' || isLoose(c))
-    .map((c) =>
-      c.type === 'category'
-        ? {
-            kind: 'category',
-            category: c,
-            channels: sorted.filter(
-              (child) => child.type !== 'category' && child.parentId === c.id,
-            ),
-          }
-        : { kind: 'channel', channel: c },
-    );
-}
-
-export type ChannelBlock =
-  | {
-      readonly kind: 'loose';
-      readonly channels: readonly ServerChannel[];
-      /** Whether it goes below a category: it gets space above, so it doesn't look like its own. */
-      readonly afterCategory: boolean;
-    }
-  | Extract<ChannelTreeEntry, { kind: 'category' }>;
-
-/** The entries with consecutive loose channels together in a block: that's how they're painted. */
-export function toChannelBlocks(entries: readonly ChannelTreeEntry[]): ChannelBlock[] {
-  const blocks: ChannelBlock[] = [];
-  for (const entry of entries) {
-    if (entry.kind === 'category') {
-      blocks.push(entry);
-      continue;
-    }
-    const last = blocks.at(-1);
-    if (last?.kind === 'loose') {
-      blocks[blocks.length - 1] = { ...last, channels: [...last.channels, entry.channel] };
-    } else {
-      blocks.push({
-        kind: 'loose',
-        channels: [entry.channel],
-        afterCategory: last !== undefined,
-      });
-    }
-  }
-  return blocks;
-}
-
-/** The channels (without categories) in the order they're seen. */
-export function orderedChannels(server: Server): ServerChannel[] {
-  return channelTree(server).flatMap((e) => (e.kind === 'channel' ? [e.channel] : e.channels));
-}
-
-/** The first text channel that can be read: where you land in a server. */
-export function entryChannel(server: Server): ServerChannel | null {
-  const system = server.channels.find((c) => c.id === server.systemChannelId);
-  if (system?.type === 'text') return system;
-  return orderedChannels(server).find((c) => c.type === 'text') ?? null;
-}
-
-// --- Roles ---
-
-/** Someone's highest role with its own color: the one that tints their name. */
-export function roleColor(roles: readonly GuildRole[], roleIds: readonly string[]): number | null {
-  const theirs = roles.filter((role) => roleIds.includes(role.id) && role.color !== 0);
-  if (theirs.length === 0) return null;
-  return theirs.reduce((highest, role) => (role.position > highest.position ? role : highest))
-    .color;
-}
-
-export function hex(color: number): string {
-  return `#${color.toString(16).padStart(6, '0')}`;
-}
-
 // --- Mutations ---
 
 export function useCreateServer() {
   return useMutation({
     // The template's channels are created in the language the dialog shows them in.
     mutationFn: (server: { name: string; template: ServerTemplate }) =>
-      api.post<Server>('/api/v1/guilds', { ...server, locale: activeLanguage() }),
+      createServer({ ...server, locale: activeLanguage() }),
   });
 }
 
@@ -206,10 +114,7 @@ export function useDiscordImport() {
       api.post<Server>(`/api/v1/discord-templates/${encodeURIComponent(code)}/guilds`, {
         name,
       }),
-    onSuccess: (server) => {
-      const state = useGatewayStore.getState();
-      if (!state.servers.some((s) => s.id === server.id)) state.onGuildCreate(server);
-    },
+    onSuccess: addServerIfMissing,
   });
 }
 
@@ -226,61 +131,46 @@ export function useServerErrorMessages(): {
   const { t } = useTranslation('servers');
 
   const createError = (error: unknown): string => {
-    if (error instanceof ApiRequestError) {
-      if (error.code === ErrorCode.RATE_LIMITED) {
-        const { retryAfterSeconds } = (error.details ?? {}) as { retryAfterSeconds?: number };
-        // How long is left, said as one would say it: "in 3 hours", "in 20 minutes".
-        const seconds = retryAfterSeconds ?? 24 * 3600;
-        return seconds >= 3600
-          ? t('errors.create.dailyLimitHours', { count: Math.ceil(seconds / 3600) })
-          : t('errors.create.dailyLimitMinutes', {
-              count: Math.max(1, Math.ceil(seconds / 60)),
-            });
-      }
-      if (error.code === ErrorCode.PLAN_LIMIT_REACHED) {
-        return t('errors.create.tooManyServers', { max: MAX_SERVERS_PER_USER });
-      }
-      if (error.status === 0) return error.message;
+    const failure = createServerFailure(error);
+    switch (failure.kind) {
+      case 'dailyLimitHours':
+        return t('errors.create.dailyLimitHours', { count: failure.count });
+      case 'dailyLimitMinutes':
+        return t('errors.create.dailyLimitMinutes', { count: failure.count });
+      case 'tooManyServers':
+        return t('errors.create.tooManyServers', { max: failure.max });
+      case 'asSaid':
+        return failure.message;
+      case 'other':
+        return t('errors.create.other');
     }
-    return t('errors.create.other');
   };
 
   /** The same when joining with an invite. */
   const joinError = (error: unknown): string => {
-    if (error instanceof ApiRequestError) {
-      if (error.code === ErrorCode.PLAN_LIMIT_REACHED) {
-        return t('errors.connect.tooManyServers', { max: MAX_SERVERS_PER_USER });
-      }
-      if (error.code === ErrorCode.MISSING_ACCESS) return t('errors.connect.banned');
-      if (error.code === ErrorCode.RATE_LIMITED) return t('errors.connect.tooManyAttempts');
-      // The pause and the account age (docs/02): the error's text already says when.
-      if (error.code === ErrorCode.JOINS_PAUSED || error.code === ErrorCode.ACCOUNT_TOO_NEW) {
-        return error.message;
-      }
-      if (error.status === 0) return error.message;
+    const failure = joinServerFailure(error);
+    switch (failure.kind) {
+      case 'tooManyServers':
+        return t('errors.connect.tooManyServers', { max: failure.max });
+      case 'banned':
+        return t('errors.connect.banned');
+      case 'tooManyAttempts':
+        return t('errors.connect.tooManyAttempts');
+      case 'asSaid':
+        return failure.message;
+      case 'invalid':
+        return t('join.invalid');
     }
-    return t('join.invalid');
   };
 
   return { whyCreateFailed: createError, whyJoinFailed: joinError };
 }
 
-export function useJoinServer() {
-  const queryClient = useQueryClient();
-  return useMutation({
-    mutationFn: (code: string) => api.post<Server>(`/api/v1/invites/${code}`),
-    onSuccess: (_server, code) => {
-      // The cards of that invite count one more (and the person who just joined).
-      void queryClient.invalidateQueries({ queryKey: ['invites', code] });
-    },
-  });
-}
+// Joining with an invite is @klang/client's, shared with the phone (docs/19).
+export { useJoinServer } from '@klang/client/add-server';
 
-export function useLeaveServer() {
-  return useMutation({
-    mutationFn: (guildId: string) => api.delete(`/api/v1/guilds/${guildId}/members/@me`),
-  });
-}
+// Leaving a server is @klang/client's, shared with the phone (docs/19).
+export { useLeaveServer } from '@klang/client/leave-server';
 
 export function useDeleteServer() {
   return useMutation({
@@ -427,7 +317,7 @@ export function useAssignRole(guildId: string) {
 
 export function useKick(guildId: string) {
   return useMutation({
-    mutationFn: (userId: string) => api.delete(`/api/v1/guilds/${guildId}/members/${userId}`),
+    mutationFn: (userId: string) => kickMember(guildId, userId),
   });
 }
 
@@ -435,7 +325,7 @@ export function useBan(guildId: string) {
   const queryClient = useQueryClient();
   return useMutation({
     mutationFn: ({ userId, reason }: { userId: string; reason?: string }) =>
-      api.put(`/api/v1/guilds/${guildId}/bans/${userId}`, reason ? { reason } : {}),
+      banMember(guildId, userId, reason),
     onSuccess: () => {
       void queryClient.invalidateQueries({ queryKey: ['servers', guildId, 'bans'] });
     },
@@ -494,6 +384,12 @@ export function useDeleteOverwrite(channelId: string) {
   return useMutation({
     mutationFn: (targetId: string) =>
       api.delete(`/api/v1/channels/${channelId}/permissions/${targetId}`),
+    // Its row goes at once; if the API refuses, the refetch brings it back.
+    onMutate: (targetId: string) => {
+      queryClient.setQueryData<Overwrite[]>(['channel-permissions', channelId], (before) =>
+        before?.filter((overwrite) => overwrite.targetId !== targetId),
+      );
+    },
     onSettled: () => {
       void queryClient.invalidateQueries({ queryKey: ['channel-permissions', channelId] });
     },
@@ -549,48 +445,11 @@ export function useSendInvite(code: string | undefined) {
 }
 
 /**
- * The link that shows when Invite opens, per channel and settings: opening the dialog again
- * (or React's double mount in development) doesn't create another invite, which would spend
- * the server's quota (10 every 10 min) on identical links. Valid for a day: the default ones
- * last seven, so the reused one is never about to expire.
+ * Creates an invite, or reuses the one asked for with the same settings less than a day ago
+ * (`reuse`): @klang/client's `createInvite`, shared with the phone (docs/19).
  */
-const RECENT_LINKS = new Map<
-  string,
-  { readonly invite: Promise<Invite>; readonly since: number }
->();
-const REUSE_MS = 24 * 3600 * 1000;
-
 export function useCreateInvite() {
-  return useMutation({
-    mutationFn: ({
-      channelId,
-      maxUses,
-      maxAgeSeconds,
-      reuse = false,
-    }: {
-      channelId: string;
-      maxUses: number;
-      maxAgeSeconds: number;
-      /** When the dialog opens, yes; when asking for one with other settings, no: a new one is wanted. */
-      reuse?: boolean;
-    }) => {
-      const key = [channelId, maxUses, maxAgeSeconds].join(':');
-      const recent = RECENT_LINKS.get(key);
-      if (reuse && recent && Date.now() - recent.since < REUSE_MS) {
-        return recent.invite;
-      }
-      const invite = api.post<Invite>(`/api/v1/channels/${channelId}/invites`, {
-        maxUses,
-        maxAgeSeconds,
-      });
-      RECENT_LINKS.set(key, { invite, since: Date.now() });
-      // If it fails, it isn't kept: next time it's tried again.
-      invite.catch(() => {
-        if (RECENT_LINKS.get(key)?.invite === invite) RECENT_LINKS.delete(key);
-      });
-      return invite;
-    },
-  });
+  return useMutation({ mutationFn: createInvite });
 }
 
 export function useInvites(guildId: string, enabled: boolean) {

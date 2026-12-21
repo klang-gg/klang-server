@@ -96,6 +96,7 @@ import {
   clearActivity,
   refreshPresence,
   removeSession,
+  type LiveSession,
 } from './presence.js';
 import {
   FRAMES,
@@ -112,6 +113,7 @@ import { admitSession, forgetSessionOrder } from './session-cap.js';
 import {
   bufferFrame,
   bufferFrames,
+  markClosed,
   ownerOf,
   readResumeBuffer,
   rememberOwner,
@@ -239,6 +241,8 @@ interface Session {
   inPresence: boolean;
   /** It has sent IDENTIFY or RESUME: the deadline (`IDENTIFY_TIMEOUT_MS`) no longer applies. */
   handshakeStarted: boolean;
+  /** Its buffer is already marked closed (`teardown`): once is enough. */
+  bufferClosed: boolean;
 }
 
 const sessions = new Map<string, Session>();
@@ -429,11 +433,23 @@ async function listenToUser(session: Session): Promise<bigint[] | null> {
   return guildIdsOf(db, userId);
 }
 
+/** The connection's Better Auth session, for `gw:live` (presence.ts), if its ticket had one. */
+function liveSessionOf(session: Session): LiveSession | null {
+  return session.authSessionId === null
+    ? null
+    : { authSessionId: session.authSessionId, connectionId: session.id };
+}
+
 /**
  * Undoes what a session holds here: its subscriptions and, if it got that far, its
  * presence (and with it, the announcement if it was the last one, its game and its voice,
  * after the grace period). Idempotent: the close calls it, and so does an IDENTIFY or RESUME
  * that finds, after a wait, that its socket closed meanwhile.
+ *
+ * And its buffer is marked closed (`markClosed`), so that a later RESUME gets INVALID_SESSION
+ * instead of a `RESUMED` without anything published from here on, which nobody is subscribed
+ * to buffer any more (docs/03, "Buffer de RESUME"). Not when another connection took it over:
+ * that one returns above, and the close of the old one doesn't get here (`close`).
  */
 function teardown(session: Session): void {
   const userId = session.userId;
@@ -443,6 +459,11 @@ function teardown(session: Session): void {
   // this id belongs to that one now.
   const owner = sessions.get(sessionId);
   if (owner !== undefined && owner !== session) return;
+
+  if (!session.bufferClosed) {
+    session.bufferClosed = true;
+    markClosed(sessionId).catch(logFailure('mark a closed session'));
+  }
 
   if (subscriptions.removeUser(userId, sessionId)) {
     userBuckets.delete(userId.toString());
@@ -455,7 +476,7 @@ function teardown(session: Session): void {
   session.inPresence = false;
   // Presence is deleted when the person's **last** session drops, not when this one does:
   // with two tabs open, closing one doesn't disconnect.
-  void removeSession(userId, sessionId)
+  void removeSession(userId, sessionId, liveSessionOf(session))
     .then(async (wasLast) => {
       await forgetSessionOrder(userId, sessionId);
       if (wasLast) await announce(session, 'offline');
@@ -687,7 +708,13 @@ async function enterPresence(
   customStatus: CustomStatus | null,
   extra?: Promise<unknown>,
 ): Promise<void> {
-  const presence = addSession(userId, session.id, session.status, customStatus).then(() => {
+  const presence = addSession(
+    userId,
+    session.id,
+    session.status,
+    customStatus,
+    liveSessionOf(session),
+  ).then(() => {
     session.inPresence = true;
   });
   await Promise.all([presence, enforceSessionCap(userId, session.id), extra]);
@@ -1210,8 +1237,9 @@ function blocksAccessNow(data: unknown): boolean {
 function onRequestMembers(session: Session, request: RequestMembersPayload): void {
   const userId = session.userId;
   if (userId === null) return;
-  // Every op 13 spends a bucket: a search, the search one; a page, the looser pages one.
-  // Over it, it isn't answered: the client gives up after a second.
+  // Every op 13 spends a bucket: a search, the search one; a page, the looser pages one, and
+  // so do who is online and some people by id (0.0.32), which read by the primary key like a
+  // page. Over it, it isn't answered: the client gives up after a second.
   const buckets = bucketsOf(userId);
   const allowed =
     request.query === undefined
@@ -1439,6 +1467,7 @@ const app = App()
         closed: false,
         inPresence: false,
         handshakeStarted: false,
+        bufferClosed: false,
       };
 
       sessions.set(sessionId, session);
@@ -1486,7 +1515,9 @@ const app = App()
             // Only once it's in the presence set: during an IDENTIFY the user is known before
             // the account is checked (`onIdentify`), and a refused one must not show online.
             if (session.userId !== null && session.inPresence) {
-              refreshPresence(session.userId, session.status).catch(logFailure('heartbeat'));
+              refreshPresence(session.userId, session.status, liveSessionOf(session)).catch(
+                logFailure('heartbeat'),
+              );
               touchBuffer(session.id).catch(logFailure('heartbeat'));
             }
             break;
@@ -1541,11 +1572,13 @@ const app = App()
         const game = endedGame(session.activity, undefined, Date.now());
         if (game) recordEndedGame(session.userId, game, session.cover);
       }
-      // Its subscriptions and its presence. If an IDENTIFY or RESUME is still halfway, it
-      // undoes whatever it adds after this when it next looks (`abandoned`).
+      // Its subscriptions and its presence, and its buffer is marked closed. If an IDENTIFY or
+      // RESUME is still halfway, it undoes whatever it adds after this when it next looks
+      // (`abandoned`).
       teardown(session);
 
-      // The buffer stays alive for its TTL: it's what allows resuming on another instance.
+      // The buffer stays for its TTL, marked: a RESUME from now on, here or on another
+      // instance, gets INVALID_SESSION, since what's published from now on isn't buffered.
       logger.debug({ sessionId }, 'connection closed');
     },
   });
@@ -1647,8 +1680,10 @@ const close = (signal: NodeJS.Signals): void => {
     metricsSocket = null;
   }
 
-  // Closed with 4000 so that clients resume on another instance instead of identifying
-  // again from scratch.
+  // Closed with 4000, the code of a drop: clients reconnect with their usual wait, spread
+  // out. Their RESUME on another instance gets INVALID_SESSION (the close marks each buffer
+  // closed, `teardown`), since what's published until they reconnect reaches nobody, and they
+  // identify. The marks go out before Valkey's QUIT below, on the same connection.
   for (const session of sessions.values()) closeWith(session, CloseCode.UNKNOWN_ERROR);
 
   // The generator, quarantined before closing Valkey (nothing is generated anymore).

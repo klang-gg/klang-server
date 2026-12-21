@@ -4,11 +4,18 @@
  * It lives in TanStack Query and not in Zustand on purpose: it's server state, not real-time
  * state. Zustand comes in Phase 2, with the gateway, which is where real-time state lives.
  */
+import { withSettingsChange } from '@klang/client/account-settings';
+import { useGatewayStore } from '@klang/client/gateway-store';
+import { useUpdateProfile as useSaveProfile } from '@klang/client/profile-edit';
+import {
+  VOICE_DEVICES_KEY,
+  saveVoiceDevices,
+  withMachineVoiceDevices,
+  type VoiceDevices,
+} from '@klang/client/voice-devices';
 import {
   ErrorCode,
-  readNotificationPreferences,
   type PublicUser,
-  type UpdateMyUserInput,
   type UpdateSettingsInput,
   type UserSettingsPayload,
 } from '@klang/shared';
@@ -16,14 +23,7 @@ import { queryOptions, useMutation, useQuery, useQueryClient } from '@tanstack/r
 import { useCallback } from 'react';
 
 import { ApiRequestError, api } from './api.js';
-import { useGatewayStore } from './gateway-store.js';
 import { queryClient as appQueryClient } from './query-client.js';
-import {
-  VOICE_DEVICES_KEY,
-  saveVoiceDevices,
-  withMachineVoiceDevices,
-  type VoiceDevices,
-} from './voice-devices.js';
 
 /**
  * The user's shape and the settings' come from `@klang/shared`: they're the same ones the API
@@ -122,7 +122,7 @@ export function useCurrentUser() {
 export function useSettings(enabled: boolean) {
   return useQuery({
     queryKey: settingsKey,
-    // The devices and the talk key, this machine's (voice-devices.ts).
+    // The devices and the talk key, this machine's (@klang/client/voice-devices).
     queryFn: async () =>
       withMachineVoiceDevices(await api.get<UserSettings>('/api/v1/users/@me/settings')),
     enabled,
@@ -140,33 +140,12 @@ export function useSettings(enabled: boolean) {
  * A switch that waits for the server to move feels broken, and perceived performance is the
  * project's number one priority. If the request fails, it goes back to the previous value.
  */
-/**
- * Your settings with a change applied, at once. Notifications travel only with the keys that
- * change (the API merges them with the stored ones): here they're merged the same way.
- */
-export function withSettingsChange(
-  settings: UserSettings,
-  patch: UpdateSettingsInput,
-): UserSettings {
-  const { notificationPreferences, ...rest } = patch;
-  // The patch is partial but never carries `undefined` on purpose: Zod removes what's absent.
-  return {
-    ...settings,
-    ...rest,
-    ...(notificationPreferences === undefined
-      ? {}
-      : {
-          notificationPreferences: {
-            ...readNotificationPreferences(settings.notificationPreferences),
-            ...notificationPreferences,
-          },
-        }),
-  } as UserSettings;
-}
+/** Your settings with a change applied, at once (@klang/client/account-settings). */
+export { withSettingsChange };
 
 /**
  * What's saved in the account. The microphone, the speakers and the talk key aren't: they're
- * this machine's (`useSaveVoiceDevices`, voice-devices.ts), and since 0.0.30 this web never
+ * this machine's (`useSaveVoiceDevices`, @klang/client/voice-devices), and since 0.0.30 this web never
  * writes them to the account (the API still accepts them, for older clients).
  */
 export type AccountSettingsChange = Omit<UpdateSettingsInput, keyof VoiceDevices>;
@@ -215,7 +194,7 @@ export function useUpdateSettings() {
 }
 
 /**
- * Saves the microphone, the speakers or the talk key on this machine (voice-devices.ts), and
+ * Saves the microphone, the speakers or the talk key on this machine (@klang/client/voice-devices), and
  * applies it at once where voice and Settings read it. No request: nothing to wait for or undo.
  */
 export function useSaveVoiceDevices(): (change: Partial<VoiceDevices>) => void {
@@ -251,14 +230,10 @@ if (typeof window !== 'undefined') {
   });
 }
 
+/** Saves your profile (@klang/client/profile-edit), keeping this query cache's copy of you. */
 export function useUpdateProfile() {
   const queryClient = useQueryClient();
-
-  return useMutation({
-    mutationFn: (patch: Omit<UpdateMyUserInput, 'customStatus'>) =>
-      api.patch<CurrentUser>('/api/v1/users/@me', patch),
-    onSuccess: (user) => {
-      queryClient.setQueryData(currentUserKey, user);
-    },
+  return useSaveProfile((user) => {
+    queryClient.setQueryData(currentUserKey, user);
   });
 }

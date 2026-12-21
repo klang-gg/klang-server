@@ -185,7 +185,12 @@ async function connect(person: Person): Promise<Client> {
   return client;
 }
 
-/** Drops a connection and resumes its session on a new one, which gets what it missed. */
+/**
+ * Drops a connection and resumes its session on a new one, which gets what it missed. The
+ * network drops, not the socket: the gateway still has the old connection (as after a closed
+ * laptop, before the sweep), so the session keeps buffering and the RESUME closes the old one.
+ * A socket closed before the RESUME tears the session down and gets INVALID_SESSION (resume.test.ts).
+ */
 async function resume(
   person: Person,
   old: Client,
@@ -194,12 +199,13 @@ async function resume(
   const ready = old.frames.find((frame) => frame.t === GatewayEvent.READY);
   const sessionId = (ready?.d as { sessionId: string }).sessionId;
   const seq = old.lastSeq();
-  old.close();
+  // What the client got before the drop; whatever reaches the old socket from here is lost.
+  const processed = [...old.frames];
   await meanwhile();
   const fresh = new Client();
   await fresh.waitFor((frame) => frame.op === Opcode.HELLO, 'HELLO');
   // What arrived before is still this session's: the RESUME continues from there.
-  fresh.frames.unshift(...old.frames);
+  fresh.frames.unshift(...processed);
   const from = fresh.frames.length;
   fresh.send({ op: Opcode.RESUME, d: { token: await ticket(person), sessionId, seq } });
   await fresh.waitFor((frame) => frame.t === GatewayEvent.RESUMED, 'RESUMED', from - 1);

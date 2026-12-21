@@ -7,6 +7,7 @@
  * in the conversation, so neither mentions with their pill nor clickable links (a blocked link
  * mustn't be one click away in the moderators' channel).
  */
+import { useGatewayStore } from '@klang/client/gateway-store';
 import type { Message } from '@klang/shared';
 import { Tooltip } from '@klang/ui';
 import { ShieldAlert } from 'lucide-react';
@@ -16,7 +17,6 @@ import { useTranslation } from 'react-i18next';
 import { useFormatter } from '../i18n/format.js';
 import { SafeTrans } from '../i18n/safe-trans.js';
 import { channelById } from '../lib/channel-mentions.js';
-import { useGatewayStore } from '../lib/gateway-store.js';
 import type { OpenProfile } from '../lib/profile-card.js';
 
 export function AutomodAlertRow({

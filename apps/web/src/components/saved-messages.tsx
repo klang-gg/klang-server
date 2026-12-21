@@ -7,6 +7,7 @@
  * "Jump" and removing it show up. The list goes in pages of 25 and is virtualized,
  * like every message list: the next one is requested when nearing the end.
  */
+import { conversationById, liveProfile, useGatewayStore } from '@klang/client/gateway-store';
 import type { GuildMember, Message, Server } from '@klang/shared';
 import { Button, IconButton, Skeleton } from '@klang/ui';
 import { X } from '@klang/ui/icons';
@@ -18,7 +19,6 @@ import { useTranslation } from 'react-i18next';
 
 import { SafeTrans } from '../i18n/safe-trans.js';
 import { conversationName } from '../lib/conversations.js';
-import { conversationById, liveProfile, useGatewayStore } from '../lib/gateway-store.js';
 import { jumpToMessage } from '../lib/notifications.js';
 import { useToggleSavedMessage, useSavedMessages } from '../lib/saved-messages.js';
 import { roleColor } from '../lib/servers.js';

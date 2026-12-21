@@ -12,6 +12,7 @@
  * each card to its own: a new message doesn't repaint it, and a friend changing game repaints
  * their card and nothing else. The list is virtualized: with many friends it can grow.
  */
+import { useActivity, useStatusOf, useGatewayStore, useProfile } from '@klang/client/gateway-store';
 import { voiceJoinDenial, type PublicUser, type VoiceState } from '@klang/shared';
 import { Avatar, Button, LiveBadge, onRightClick, cn } from '@klang/ui';
 import { UserRoundPlus } from '@klang/ui/icons';
@@ -31,7 +32,6 @@ import {
 } from '../lib/active-now.js';
 import { startCall } from '../lib/calls.js';
 import { useNow, usePlayingSince } from '../lib/games.js';
-import { useActivity, useStatusOf, useGatewayStore, useProfile } from '../lib/gateway-store.js';
 import type { OpenProfile } from '../lib/profile-card.js';
 import { joinVoice, useVoice, watchScreen } from '../lib/voice.js';
 

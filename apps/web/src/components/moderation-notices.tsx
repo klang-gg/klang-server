@@ -3,6 +3,7 @@
  * timeouts). Both count down, so each one has its own one-second tick, and only while
  * there's something to count: that way nothing else repaints.
  */
+import { useChannelSlowmodeWait } from '@klang/client/slowmode';
 import type { PendingVerification } from '@klang/shared';
 import { Button, Tooltip } from '@klang/ui';
 import { Clock } from '@klang/ui/icons';
@@ -13,7 +14,6 @@ import { useTranslation } from 'react-i18next';
 
 import { useFormatter } from '../i18n/format.js';
 import { useNow } from '../lib/games.js';
-import { useChannelSlowmodeWait } from '../lib/slowmode.js';
 import { openSettings } from '../lib/subscription.js';
 
 const SECOND_MS = 1000;

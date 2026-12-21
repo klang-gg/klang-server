@@ -60,6 +60,7 @@ import {
   isV2Message,
   pressComponent,
   resolveMedia,
+  shownComponents,
   type ResolvedMedia,
 } from '../lib/message-components.js';
 
@@ -687,11 +688,7 @@ export const MessageComponents = memo(function MessageComponents({
         data-components={v2 ? 'v2' : 'v1'}
         className={cn('flex flex-col gap-2', v2 ? 'pt-0.5' : 'pt-1.5', className)}
       >
-        <Nodes
-          nodes={
-            v2 ? components : components.filter((node) => node.type === ComponentType.ACTION_ROW)
-          }
-        />
+        <Nodes nodes={shownComponents(message)} />
         {click?.phase === 'failed' ? <PressFailed messageId={message.id} /> : null}
       </div>
     </Tree.Provider>

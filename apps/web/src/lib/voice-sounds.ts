@@ -4,9 +4,7 @@
  * They're pure rules, without LiveKit or Web Audio, so they can be tested: whoever listens to
  * the events (voice.ts) asks them and plays what they say.
  */
-import { ringingUserIds, type Call, type VoiceState } from '@klang/shared';
-
-import type { Sound, Tone } from './sounds.js';
+import type { Sound } from './sounds.js';
 
 /**
  * Someone who isn't me joins or leaves my channel. Deafened it isn't heard: whoever deafens
@@ -62,60 +60,5 @@ export function soundForPushToTalk(change: {
   return change.soundedOnPress ? 'stopTalking' : null;
 }
 
-/** What's needed to decide which call tone sounds. */
-export interface CallsState {
-  readonly calls: Readonly<Record<string, Call>>;
-  /** The voice states of the server (DM or group) where I am, or nothing. */
-  readonly serverVoiceStates: Readonly<Record<string, VoiceState>> | undefined;
-  readonly me: string | null;
-  /** The channel I'm in voice in (connected or connecting), or null. */
-  readonly voiceChannelId: string | null;
-  /** With "Do not disturb", calls are seen but don't sound. */
-  readonly doNotDisturb: boolean;
-  readonly now: number;
-}
-
-/**
- * Which tone sounds, and until when the answer is valid (when the first ringing that counts
- * expires): past that moment it has to be asked again, without any event arriving.
- *
- *  - Incoming: a call is ringing for me and I'm not in it. It stops on accepting (I join), on
- *    declining (it stops ringing for me) and after 45 s (it expires).
- *  - Outgoing: I'm alone in a call and it's still ringing for someone. It stops as soon as
- *    someone joins, on hanging up or when it stops ringing for everyone.
- *
- * Incoming wins: if I'm called while waiting for an answer, that's what matters.
- */
-export function pickTone(state: CallsState): {
-  readonly tone: Tone | null;
-  readonly until: number | null;
-} {
-  const { calls, me, voiceChannelId: inVoiceIn, now } = state;
-  if (me === null) return { tone: null, until: null };
-
-  // The ringings that count and are still alive: the first to expire is when to look again.
-  const alive: number[] = [];
-  for (const call of Object.values(calls)) {
-    if (call.channelId === inVoiceIn) continue;
-    const mine = call.ringing.find((r) => r.userId === me);
-    if (mine && Date.parse(mine.until) > now) alive.push(Date.parse(mine.until));
-  }
-  const incoming = alive.length > 0;
-
-  const myCall = inVoiceIn === null ? undefined : calls[inVoiceIn];
-  const inside = Object.values(state.serverVoiceStates ?? {}).filter(
-    (voice) => voice.channelId === myCall?.channelId,
-  ).length;
-  const waiting =
-    myCall !== undefined && inside <= 1 && ringingUserIds(myCall, now).some((id) => id !== me);
-  if (myCall) {
-    for (const r of myCall.ringing) {
-      if (r.userId !== me && Date.parse(r.until) > now) alive.push(Date.parse(r.until));
-    }
-  }
-
-  const until = alive.length === 0 ? null : Math.min(...alive);
-  if (incoming && !state.doNotDisturb) return { tone: 'incoming', until };
-  if (waiting) return { tone: 'outgoing', until };
-  return { tone: null, until };
-}
+// Which call tone sounds is shared with the phone, which vibrates instead (docs/19, M1-Q).
+export { pickTone, type CallsState } from '@klang/client/calls';

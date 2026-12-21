@@ -6,7 +6,9 @@
  * props. When reporting someone, it also offers to block them, checked from the start if the
  * reason is harassment: that's what's almost always wanted in that case.
  */
-import { REPORT_REASONS, type CreateReport, type ReportReason } from '@klang/shared';
+import { selectRelationships, useGatewayStore } from '@klang/client/gateway-store';
+import { reportBlockTarget, reportBody, reportTargetId } from '@klang/client/reports';
+import { REPORT_REASONS, type ReportReason } from '@klang/shared';
 import { Button, Dialog, DialogContent, cn } from '@klang/ui';
 import { useMutation } from '@tanstack/react-query';
 import { useState, type SyntheticEvent } from 'react';
@@ -14,7 +16,6 @@ import { useTranslation } from 'react-i18next';
 
 import { SafeTrans } from '../i18n/safe-trans.js';
 import { ApiRequestError, api } from '../lib/api.js';
-import { selectRelationships, useGatewayStore } from '../lib/gateway-store.js';
 import {
   stopReport,
   usePlatformModeration,
@@ -23,17 +24,6 @@ import {
 } from '../lib/platform-moderation.js';
 
 import { LimitHere } from './decision-notice.js';
-
-/** Who could be blocked when reporting: the message's author or the person. */
-function blockTarget(target: ReportTarget): { id: string; displayName: string } | null {
-  if (target.targetType === 'message') return target.author;
-  if (target.targetType === 'user') return { id: target.userId, displayName: target.displayName };
-  // A bot's application: blocking it is blocking its bot, whose id is the application's.
-  if (target.targetType === 'application') {
-    return { id: target.applicationId, displayName: target.displayName };
-  }
-  return null;
-}
 
 function ReportForm({ target }: { readonly target: ReportTarget }) {
   const { t } = useTranslation(['moderation', 'common']);
@@ -44,7 +34,8 @@ function ReportForm({ target }: { readonly target: ReportTarget }) {
   const relationships = useGatewayStore(selectRelationships);
   const reportsLimited = useFeatureLimit('reports', Date.now()) !== null;
 
-  const person = blockTarget(target);
+  // The message's author or the person; a bot's application, its bot (the same id).
+  const person = reportBlockTarget(target);
   const alreadyBlocked =
     person !== null && relationships.some((r) => r.user.id === person.id && r.type === 'blocked');
   const block = person !== null && !alreadyBlocked && (blockChoice ?? reason === 'harassment');
@@ -52,18 +43,11 @@ function ReportForm({ target }: { readonly target: ReportTarget }) {
   const send = useMutation({
     // Blocking goes as a variable: when blocking, the relationship changes and the checkbox
     // is recomputed; the "you've blocked" shown afterwards has to say what was asked for.
-    mutationFn: (withBlock: boolean) => {
-      const base = { reason: reason ?? 'other', comment: comment.trim(), block: withBlock };
-      const body: CreateReport =
-        target.targetType === 'message'
-          ? { targetType: 'message', messageId: target.messageId, ...base }
-          : target.targetType === 'user'
-            ? { targetType: 'user', userId: target.userId, ...base }
-            : target.targetType === 'application'
-              ? { targetType: 'application', applicationId: target.applicationId, ...base }
-              : { targetType: 'guild', guildId: target.guildId, ...base };
-      return api.post('/api/v1/reports', body);
-    },
+    mutationFn: (withBlock: boolean) =>
+      api.post(
+        '/api/v1/reports',
+        reportBody(target, { reason: reason ?? 'other', comment, block: withBlock }),
+      ),
   });
 
   if (send.isSuccess) {
@@ -198,18 +182,7 @@ export function ReportDialog() {
       {target ? (
         <DialogContent title={t(`report.title.${target.targetType}`)} size="sm">
           {/* The key rebuilds the form with each new thing being reported. */}
-          <ReportForm
-            key={
-              target.targetType === 'message'
-                ? target.messageId
-                : target.targetType === 'user'
-                  ? target.userId
-                  : target.targetType === 'application'
-                    ? target.applicationId
-                    : target.guildId
-            }
-            target={target}
-          />
+          <ReportForm key={reportTargetId(target)} target={target} />
         </DialogContent>
       ) : null}
     </Dialog>

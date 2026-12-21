@@ -4,6 +4,7 @@
  * below, the preview with the real data. It only lets you pick what the metric supports
  * (the catalogue in @klang/shared, the same one the API validates with).
  */
+import { useMembers } from '@klang/client/gateway-store';
 import {
   METRIC_GROUPS,
   ROW_LIMIT,
@@ -36,7 +37,6 @@ import {
 import { useMemo, useState, type ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
 
-import { useMembers } from '../../lib/gateway-store.js';
 import { useStatsQuery } from '../../lib/stats.js';
 
 import { Chart } from './charts.js';

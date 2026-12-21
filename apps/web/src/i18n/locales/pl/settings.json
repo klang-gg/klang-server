@@ -525,6 +525,8 @@
       "browserOn": "{{browser}} w systemie {{os}}",
       "appOn": "Aplikacja na komputer w systemie {{os}}",
       "app": "Aplikacja na komputer",
+      "mobileAppOn": "Aplikacja mobilna w systemie {{os}}",
+      "mobileApp": "Aplikacja mobilna",
       "unknownBrowserOn": "Przeglądarka w systemie {{os}}",
       "unknown": "Nieznane urządzenie",
       "activeToday": "Ostatnia aktywność: dzisiaj",

@@ -17,8 +17,9 @@
  *    (voice-sounds.ts) or `playMessageSound` (desktop.ts).
  */
 
+import { useGatewayStore } from '@klang/client/gateway-store';
+
 import { outputContext } from './audio-output.js';
-import { useGatewayStore } from './gateway-store.js';
 import { readItem } from './stored-item.js';
 import { SOUND_RECIPES, renderSound, type SoundName } from './synthesis.js';
 

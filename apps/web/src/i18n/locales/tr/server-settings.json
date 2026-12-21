@@ -263,9 +263,11 @@
     "confirmCategoryText": "Kategori silinir ve kanalları kategorisiz kalır; devraldıkları izinler korunur.",
     "confirmChannelText": "Kanal ve içinde yazılan her şey herkes için kaybolur.",
     "rolesAndMembers": "Roller ve kişiler",
-    "addRole": "Rol ekle",
+    "addRoleOrMember": "Rol veya üye ekle",
     "someone": "Biri",
     "removeRole": "Bu rolü kanaldan kaldır",
+    "removeMember": "Bu üyeyi kanaldan kaldır",
+    "noMembersFound": "Bu adda kimse yok.",
     "saveError": "Kaydedilemedi. Kendinde olmayan bir izni değiştiriyor olabilirsin.",
     "triState": {
       "deny": "Reddet",

@@ -6,6 +6,7 @@
  * Changing the range or the comparison while viewing saves nothing: it's your view. In
  * edit mode it's saved with the dashboard, together with the widgets, their place and size.
  */
+import { selectStatus, selectUser, useGatewayStore, useServer } from '@klang/client/gateway-store';
 import {
   RANGE_PRESETS,
   Permission,
@@ -49,7 +50,6 @@ import { isEmptyResult } from '../components/stats/charts.js';
 import { WidgetEditor } from '../components/stats/widget-editor.js';
 import { WidgetGrid, useIsMobile } from '../components/stats/widget-grid.js';
 import { useFormatter } from '../i18n/format.js';
-import { selectStatus, selectUser, useGatewayStore, useServer } from '../lib/gateway-store.js';
 import { can } from '../lib/servers.js';
 import { compactLayout, inReadingOrder, freeSlot } from '../lib/stats-grid.js';
 import {
